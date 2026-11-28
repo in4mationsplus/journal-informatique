@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du samedi 28 novembre 2026, édition du soir",
+  "fichier": "journal-2026-11-28-soir.mp3",
+  "date": "Sat, 28 Nov 2026 17:04:31 +0000",
+  "taille": 749088,
+  "duree": 125,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant",
+    "rubrique": "Sécurité",
+    "debut": 15.17,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+     }
+    ]
+   },
+   {
+    "titre": "La tarification par surveillance, sous l'œil des régulateurs",
+    "rubrique": "Business et régulation",
+    "debut": 66.62,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-soir.mp3"
+ },
+ {
   "titre": "Journal du samedi 28 novembre 2026, édition de midi",
   "fichier": "journal-2026-11-28-midi.mp3",
   "date": "Sat, 28 Nov 2026 11:05:27 +0000",

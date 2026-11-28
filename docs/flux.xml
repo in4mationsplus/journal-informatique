@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 28 novembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-11-28-soir.mp3</guid>
+<pubDate>Sat, 28 Nov 2026 17:04:31 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-soir.mp3" length="749088" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-28-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] La tarification par surveillance, sous l'œil des régulateurs&lt;/b&gt; — &lt;a href="https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 28 novembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-11-28-midi.mp3</guid>
 <pubDate>Sat, 28 Nov 2026 11:05:27 +0000</pubDate>

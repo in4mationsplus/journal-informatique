@@ -1,0 +1,19 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.17,
+   "title": "Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+  },
+  {
+   "startTime": 66.62,
+   "title": "La tarification par surveillance, sous l'œil des régulateurs",
+   "url": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"
+  }
+ ]
+}
