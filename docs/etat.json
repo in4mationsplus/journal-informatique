@@ -746,7 +746,11 @@
   "https://www.zdnet.fr/guide-achat/5-reglages-video-a-modifier-dans-gta-vi-pour-que-le-jeu-soit-vraiment-eclatant-et-nettement-meilleur-dun-seul-coup-508681.htm#xtor=RSS-1": 1795885471.6515117,
   "https://next.ink/270650/flock-manhack-nettoyage/": 1795885471.6515117,
   "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/": 1795885471.6515117,
-  "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": 1795885471.6515117
+  "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": 1795885471.6515117,
+  "https://www.numerama.com/pop-culture/2385665-les-anneaux-de-pouvoir-saison-3-pourquoi-la-scene-du-balrog-fait-hurler-une-partie-des-fans.html": 1795928682.3727958,
+  "https://www.01net.com/bons-plans/black-friday-amazon-devoile-12-pepites-inedites-a-prix-casses-ce-week-end.html": 1795928682.3727958,
+  "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/": 1795928682.3727958,
+  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": 1795928682.3727958
  },
  "sujets_recents": [
   {
@@ -1280,9 +1284,55 @@
   {
    "titre": "La tarification par surveillance, sous l'œil des régulateurs",
    "t": 1795885471.6515117
+  },
+  {
+   "titre": "College Board : une violation de données confirmée",
+   "t": 1795928682.3727958
+  },
+  {
+   "titre": "Michael Nielsen retire son manuel sur l'apprentissage profond",
+   "t": 1795928682.3727958
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 29 novembre 2026, édition du matin",
+   "fichier": "journal-2026-11-29-matin.mp3",
+   "date": "Sun, 29 Nov 2026 05:04:42 +0000",
+   "taille": 790848,
+   "duree": 132,
+   "notes": "<p><b>[Sécurité] College Board : une violation de données confirmée</b> — <a href=\"https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/\">BleepingComputer</a></p>\n<p><b>[IA] Michael Nielsen retire son manuel sur l'apprentissage profond</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "College Board : une violation de données confirmée",
+     "rubrique": "Sécurité",
+     "debut": 19.03,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      }
+     ]
+    },
+    {
+     "titre": "Michael Nielsen retire son manuel sur l'apprentissage profond",
+     "rubrique": "IA",
+     "debut": 76.56,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 28 novembre 2026, édition du soir",
    "fichier": "journal-2026-11-28-soir.mp3",

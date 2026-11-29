@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du dimanche 29 novembre 2026, édition du matin",
+  "fichier": "journal-2026-11-29-matin.mp3",
+  "date": "Sun, 29 Nov 2026 05:04:42 +0000",
+  "taille": 790848,
+  "duree": 132,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "College Board : une violation de données confirmée",
+    "rubrique": "Sécurité",
+    "debut": 19.03,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+     }
+    ]
+   },
+   {
+    "titre": "Michael Nielsen retire son manuel sur l'apprentissage profond",
+    "rubrique": "IA",
+    "debut": 76.56,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-matin.mp3"
+ },
+ {
   "titre": "Journal du samedi 28 novembre 2026, édition du soir",
   "fichier": "journal-2026-11-28-soir.mp3",
   "date": "Sat, 28 Nov 2026 17:04:31 +0000",

@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 29 novembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-11-29-matin.mp3</guid>
+<pubDate>Sun, 29 Nov 2026 05:04:42 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-matin.mp3" length="790848" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-29-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] College Board : une violation de données confirmée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Michael Nielsen retire son manuel sur l'apprentissage profond&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 28 novembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-11-28-soir.mp3</guid>
 <pubDate>Sat, 28 Nov 2026 17:04:31 +0000</pubDate>
