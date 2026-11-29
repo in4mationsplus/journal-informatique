@@ -1,5 +1,54 @@
 [
  {
+  "titre": "Journal du dimanche 29 novembre 2026, édition de midi",
+  "fichier": "journal-2026-11-29-midi.mp3",
+  "date": "Sun, 29 Nov 2026 11:14:01 +0000",
+  "taille": 1119600,
+  "duree": 187,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "BADBOX : le botnet revient dans sa troisième version",
+    "rubrique": "Sécurité",
+    "debut": 16.99,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html"
+     }
+    ]
+   },
+   {
+    "titre": "Google imagine une télévision qui tourne des séries sur vous",
+    "rubrique": "IA",
+    "debut": 72.72,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html"
+     }
+    ]
+   },
+   {
+    "titre": "Ordinateurs quantiques : une première utilité possible dans l'énergie",
+    "rubrique": "Business et régulation",
+    "debut": 127.18,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-midi.mp3"
+ },
+ {
   "titre": "Journal du dimanche 29 novembre 2026, édition du matin",
   "fichier": "journal-2026-11-29-matin.mp3",
   "date": "Sun, 29 Nov 2026 05:04:42 +0000",
