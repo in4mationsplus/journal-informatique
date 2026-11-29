@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 20.59,
+   "title": "Firefox consacre un quart de ses efforts aux failles",
+   "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"
+  },
+  {
+   "startTime": 60.36,
+   "title": "New Balance Japon : 3,7 millions de fiches clients exposées",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+  },
+  {
+   "startTime": 95.4,
+   "title": "Webz.io lance des interfaces self-service sur le dark web",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+  },
+  {
+   "startTime": 130.68,
+   "title": "Retirer Copilot de Windows 11, en six étapes",
+   "url": "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1"
+  }
+ ]
+}

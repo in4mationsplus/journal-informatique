@@ -773,7 +773,22 @@
   "https://www.01net.com/bons-plans/pour-bien-attaquer-gta-6-rien-de-tel-quune-dualsense-ps5-neuve-a-prix-black-friday.html": 1795950841.4360533,
   "https://www.zdnet.fr/guide-achat/nous-avons-teste-8-paires-decouteurs-dans-notre-laboratoire-voici-le-meilleur-cote-reduction-active-du-bruit-anc-508838.htm#xtor=RSS-1": 1795950841.4360533,
   "https://www.zdnet.fr/guide-achat/test-de-limac-m6-dapple-le-meilleur-choix-parmi-les-ordinateurs-tout-en-un-dapple-508780.htm#xtor=RSS-1": 1795950841.4360533,
-  "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/": 1795950841.4360533
+  "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/": 1795950841.4360533,
+  "https://www.numerama.com/pop-culture/2363911-un-dragon-six-lignees-et-des-idees-abandonnees-ankama-nous-raconte-la-creation-des-bellaphones-de-dofus.html": 1795971896.5669127,
+  "https://www.numerama.com/pop-culture/2386555-et-si-gta-6-etait-aussi-un-formidable-outil-de-creation-artistique-ces-joueurs-repoussent-les-limites-du-jeu-grace-a-son-mode-photo.html": 1795971896.5669127,
+  "https://www.numerama.com/tech/2386807-pour-le-black-friday-cdiscount-retire-40-e-au-ssd-de-sandisk-qui-saimante-au-dos-de-votre-smartphone.html": 1795971896.5669127,
+  "https://www.numerama.com/politique/2387271-le-loup-mal-aime-dintermarche-est-de-retour-decouvrez-le-teaser-de-la-publicite-de-noel-2026.html": 1795971896.5669127,
+  "https://www.01net.com/bons-plans/bose-quietcomfort-amazon-sort-un-tarif-meurtrier-sur-le-casque-a-j-1-de-la-fin-du-black-friday.html": 1795971896.5669127,
+  "https://www.01net.com/bons-plans/a-seulement-124e-la-forerunner-55-est-la-montre-qui-fera-plaisir-a-coup-sur-a-noel.html": 1795971896.5669127,
+  "https://www.01net.com/bons-plans/2x-moins-cher-que-les-airpods-max-la-ref-ultime-des-casques-sony-tape-droit-dans-le-mille-41.html": 1795971896.5669127,
+  "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html": 1795971896.5669127,
+  "https://www.01net.com/actualites/noel-ski-chocolat-les-pirates-connaissent-ces-mots-de-passe-aussi-bien-que-le-pere-noel.html": 1795971896.5669127,
+  "https://www.01net.com/bons-plans/pourquoi-prendre-une-apple-watch-ultra-a-899-e-quand-la-garmin-fenix-8-est-a-530-e.html": 1795971896.5669127,
+  "https://www.01net.com/actualites/gp-du-qatar-2026-comment-regarder-la-course-de-f1-en-direct-et-en-streaming-gratuit.html": 1795971896.5669127,
+  "https://www.zdnet.fr/guide-achat/testees-a-41-c-loukitel-rt10-5g-tient-32-h-face-a-samsung-dell-et-getac-508844.htm#xtor=RSS-1": 1795971896.5669127,
+  "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1": 1795971896.5669127,
+  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": 1795971896.5669127,
+  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": 1795971896.5669127
  },
  "sujets_recents": [
   {
@@ -1327,9 +1342,85 @@
   {
    "titre": "Ordinateurs quantiques : une première utilité possible dans l'énergie",
    "t": 1795950841.4360533
+  },
+  {
+   "titre": "Firefox consacre un quart de ses efforts aux failles",
+   "t": 1795971896.5669127
+  },
+  {
+   "titre": "New Balance Japon : 3,7 millions de fiches clients exposées",
+   "t": 1795971896.5669127
+  },
+  {
+   "titre": "Webz.io lance des interfaces self-service sur le dark web",
+   "t": 1795971896.5669127
+  },
+  {
+   "titre": "Retirer Copilot de Windows 11, en six étapes",
+   "t": 1795971896.5669127
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 29 novembre 2026, édition du soir",
+   "fichier": "journal-2026-11-29-soir.mp3",
+   "date": "Sun, 29 Nov 2026 17:04:56 +0000",
+   "taille": 1051056,
+   "duree": 175,
+   "notes": "<p><b>[Sécurité] Firefox consacre un quart de ses efforts aux failles</b> — <a href=\"https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html\">01net</a></p>\n<p><b>[Sécurité] New Balance Japon : 3,7 millions de fiches clients exposées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Webz.io lance des interfaces self-service sur le dark web</b> — <a href=\"https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/\">BleepingComputer</a></p>\n<p><b>[IA] Retirer Copilot de Windows 11, en six étapes</b> — <a href=\"https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Firefox consacre un quart de ses efforts aux failles",
+     "rubrique": "Sécurité",
+     "debut": 20.59,
+     "liens": [
+      {
+       "source": "01net",
+       "lien": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"
+      }
+     ]
+    },
+    {
+     "titre": "New Balance Japon : 3,7 millions de fiches clients exposées",
+     "rubrique": "Sécurité",
+     "debut": 60.36,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+      }
+     ]
+    },
+    {
+     "titre": "Webz.io lance des interfaces self-service sur le dark web",
+     "rubrique": "Sécurité",
+     "debut": 95.4,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+      }
+     ]
+    },
+    {
+     "titre": "Retirer Copilot de Windows 11, en six étapes",
+     "rubrique": "IA",
+     "debut": 130.68,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 29 novembre 2026, édition de midi",
    "fichier": "journal-2026-11-29-midi.mp3",

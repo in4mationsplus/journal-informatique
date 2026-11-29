@@ -1,5 +1,65 @@
 [
  {
+  "titre": "Journal du dimanche 29 novembre 2026, édition du soir",
+  "fichier": "journal-2026-11-29-soir.mp3",
+  "date": "Sun, 29 Nov 2026 17:04:56 +0000",
+  "taille": 1051056,
+  "duree": 175,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Firefox consacre un quart de ses efforts aux failles",
+    "rubrique": "Sécurité",
+    "debut": 20.59,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"
+     }
+    ]
+   },
+   {
+    "titre": "New Balance Japon : 3,7 millions de fiches clients exposées",
+    "rubrique": "Sécurité",
+    "debut": 60.36,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+     }
+    ]
+   },
+   {
+    "titre": "Webz.io lance des interfaces self-service sur le dark web",
+    "rubrique": "Sécurité",
+    "debut": 95.4,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+     }
+    ]
+   },
+   {
+    "titre": "Retirer Copilot de Windows 11, en six étapes",
+    "rubrique": "IA",
+    "debut": 130.68,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-soir.mp3"
+ },
+ {
   "titre": "Journal du dimanche 29 novembre 2026, édition de midi",
   "fichier": "journal-2026-11-29-midi.mp3",
   "date": "Sun, 29 Nov 2026 11:14:01 +0000",
