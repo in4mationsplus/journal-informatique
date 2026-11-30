@@ -7,6 +7,30 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 30 novembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-11-30-soir.mp3</guid>
+<pubDate>Mon, 30 Nov 2026 17:06:06 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-soir.mp3" length="4086000" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-30-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] WP Rocket : une faille critique exploitée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] React2Keys : une campagne de vol d'identifiants pilotée par l'IA&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Apple cesse de faire confiance à une autorité de certification&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Cryptographie : un collectif pour gérer une éventuelle crise&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Dario Amodei propose cinq principes pour encadrer l'IA de pointe&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Claude Code : une polémique sur un prétendu sabotage&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] IA dans les soins : un guide commun de la CNIL et de la HAS&lt;/b&gt; — &lt;a href="https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Les ordinateurs savent mal additionner, et les IA en pâtissent&lt;/b&gt; — &lt;a href="https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Linux Mint 27 en bêta publique&lt;/b&gt; — &lt;a href="https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Microsoft prépare la disparition du client Telnet de Windows&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/microsoft-se-prepare-a-supprimer-le-client-telnet-dans-une-prochaine-version-de-windows/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Un système d'exploitation de 24 Ko pour faire tourner un seul modèle d'IA&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Infomaniak et Scaleway augmentent leurs tarifs de cloud public&lt;/b&gt; — &lt;a href="https://next.ink/270951/infomaniak-annonce-une-hausse-de-tarifs-sur-les-instances-de-son-cloud-public/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Le projet de centre de données d'Anthropic suspendu au Queensland&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/australie-le-projet-de-centre-de-donnees-d-anthropic-suspendu-face-aux-inquietudes-locales"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] La mémoire vive hors de prix pourrait durer jusqu'en 2028&lt;/b&gt; — &lt;a href="https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Meta simplifie le signalement des contenus illicites dans l'Union européenne&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/facebook-et-instagram-vont-simplifier-le-signalement-des-contenus-illicites-dans-lue/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] La Poste signe un accord sur l'IA au travail avec quatre syndicats&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/la-poste-sentend-avec-4-syndicats-sur-lia-au-travail-508909.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Docaposte lance Wallet Ready pour l'identité numérique&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 30 novembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-11-30-midi.mp3</guid>
 <pubDate>Mon, 30 Nov 2026 11:05:50 +0000</pubDate>

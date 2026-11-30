@@ -1,5 +1,216 @@
 [
  {
+  "titre": "Journal du lundi 30 novembre 2026, édition du soir",
+  "fichier": "journal-2026-11-30-soir.mp3",
+  "date": "Mon, 30 Nov 2026 17:06:06 +0000",
+  "taille": 4086000,
+  "duree": 681,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "WP Rocket : une faille critique exploitée",
+    "rubrique": "Sécurité",
+    "debut": 19.25,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+     }
+    ]
+   },
+   {
+    "titre": "React2Keys : une campagne de vol d'identifiants pilotée par l'IA",
+    "rubrique": "Sécurité",
+    "debut": 60.65,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+     }
+    ]
+   },
+   {
+    "titre": "Apple cesse de faire confiance à une autorité de certification",
+    "rubrique": "Sécurité",
+    "debut": 103.1,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html"
+     }
+    ]
+   },
+   {
+    "titre": "Cryptographie : un collectif pour gérer une éventuelle crise",
+    "rubrique": "Sécurité",
+    "debut": 137.93,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html"
+     }
+    ]
+   },
+   {
+    "titre": "Dario Amodei propose cinq principes pour encadrer l'IA de pointe",
+    "rubrique": "IA",
+    "debut": 178.46,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html"
+     }
+    ]
+   },
+   {
+    "titre": "Claude Code : une polémique sur un prétendu sabotage",
+    "rubrique": "IA",
+    "debut": 216.84,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html"
+     }
+    ]
+   },
+   {
+    "titre": "IA dans les soins : un guide commun de la CNIL et de la HAS",
+    "rubrique": "IA",
+    "debut": 256.42,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/"
+     }
+    ]
+   },
+   {
+    "titre": "Les ordinateurs savent mal additionner, et les IA en pâtissent",
+    "rubrique": "IA",
+    "debut": 290.9,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/"
+     }
+    ]
+   },
+   {
+    "titre": "Linux Mint 27 en bêta publique",
+    "rubrique": "Développement",
+    "debut": 330.53,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft prépare la disparition du client Telnet de Windows",
+    "rubrique": "Développement",
+    "debut": 373.27,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/microsoft-se-prepare-a-supprimer-le-client-telnet-dans-une-prochaine-version-de-windows/"
+     }
+    ]
+   },
+   {
+    "titre": "Un système d'exploitation de 24 Ko pour faire tourner un seul modèle d'IA",
+    "rubrique": "Développement",
+    "debut": 411.48,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/"
+     }
+    ]
+   },
+   {
+    "titre": "Infomaniak et Scaleway augmentent leurs tarifs de cloud public",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 450.94,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/270951/infomaniak-annonce-une-hausse-de-tarifs-sur-les-instances-de-son-cloud-public/"
+     }
+    ]
+   },
+   {
+    "titre": "Le projet de centre de données d'Anthropic suspendu au Queensland",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 491.76,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/australie-le-projet-de-centre-de-donnees-d-anthropic-suspendu-face-aux-inquietudes-locales"
+     }
+    ]
+   },
+   {
+    "titre": "La mémoire vive hors de prix pourrait durer jusqu'en 2028",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 526.06,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/"
+     }
+    ]
+   },
+   {
+    "titre": "Meta simplifie le signalement des contenus illicites dans l'Union européenne",
+    "rubrique": "Business et régulation",
+    "debut": 562.63,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/facebook-et-instagram-vont-simplifier-le-signalement-des-contenus-illicites-dans-lue/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne"
+     }
+    ]
+   },
+   {
+    "titre": "La Poste signe un accord sur l'IA au travail avec quatre syndicats",
+    "rubrique": "Business et régulation",
+    "debut": 603.62,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/la-poste-sentend-avec-4-syndicats-sur-lia-au-travail-508909.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Docaposte lance Wallet Ready pour l'identité numérique",
+    "rubrique": "Business et régulation",
+    "debut": 639.36,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-soir.mp3"
+ },
+ {
   "titre": "Journal du lundi 30 novembre 2026, édition de midi",
   "fichier": "journal-2026-11-30-midi.mp3",
   "date": "Mon, 30 Nov 2026 11:05:50 +0000",
