@@ -1,0 +1,18 @@
+{
+  "introduction": "Bonjour, nous sommes le lundi 30 novembre 2026, voici le journal du matin. Une édition courte, avec deux nouveautés : la première préversion de Windows Server 2028 et le manifeste de Framasoft pour réensauvager Internet.",
+  "sujets": [
+    {
+      "titre": "Windows Server 2028 : première préversion",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [4],
+      "texte": "Microsoft a lancé cette semaine la première version préliminaire de Windows Server 2028. Selon LeMagIT, cette version met l'accent sur la résilience, l'intelligence artificielle et la sécurité. Elle repose sur une idée fondamentale : les entreprises traiteront de plus en plus de charges de travail liées à l'IA en interne, sur leurs propres serveurs. Le sujet a été abordé lors du discours d'ouverture d'Ignite, la conférence annuelle des utilisateurs de Microsoft, organisée à San Francisco. Le patron de Microsoft, Satya Nadella, y a exhorté les dirigeants à garder le contrôle de leur propriété intellectuelle. Pour les équipes qui gèrent des serveurs Windows, c'est un signal sur la direction que prend la prochaine génération du système."
+    },
+    {
+      "titre": "Framasoft veut réensauvager Internet",
+      "rubrique": "Business et régulation",
+      "articles": [3],
+      "texte": "L'association libriste Framasoft publie un manifeste intitulé « Réensauvager Internet », accompagné d'un appel. Elle se donne trois ans pour proposer des outils simples, fluides et robustes, afin de consulter, publier et relier. Dans cette démarche, Framasoft lance entre autres une suite d'outils et une application mobile, et projette même un service de messagerie qui s'appellerait Framamail. Pour les informaticiens qui suivent le logiciel libre, c'est une initiative à surveiller : elle vise à offrir des outils libres pensés pour être faciles à utiliser, qui permettent de consulter, publier et relier des contenus."
+    }
+  ],
+  "conclusion": "Voilà pour ce matin, bonne route et bonne journée."
+}
