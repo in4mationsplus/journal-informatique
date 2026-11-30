@@ -1,0 +1,89 @@
+{
+ "introduction": "Bonjour, voici le journal informatique du lundi 30 novembre 2026, édition de midi. Au programme : la rumeur d'un craquage de RSA-2048 par l'IA, plusieurs intrusions, et les puces d'IA d'Amazon et de Nvidia.",
+ "sujets": [
+  {
+   "titre": "RSA-2048 : la rumeur d'un craquage par l'IA et la riposte des cryptographes",
+   "rubrique": "Sécurité",
+   "articles": [
+    3,
+    8,
+    30
+   ],
+   "texte": "Une rumeur enfle depuis plusieurs jours : un grand laboratoire d'intelligence artificielle aurait cassé RSA-2048, l'algorithme qui protège une bonne partie des échanges sur Internet. Elon Musk l'a relancée, mais aucune preuve n'a été publiée et rien ne la confirme. Quatre jours après qu'un informaticien réputé s'est dit presque certain que des laboratoires cachent des résultats en cryptographie, vingt et un cryptographes de premier plan, dont Dan Boneh de Stanford et Matthew Green de Johns Hopkins, ont fondé le Cryptography Incident Review Group. Ce collectif évaluera les percées annoncées dans le cassage du chiffrement. Pour un informaticien, le sujet rappelle que les progrès de l'IA en mathématiques ravivent les craintes sur la solidité du chiffrement, avant même l'arrivée des ordinateurs quantiques."
+  },
+  {
+   "titre": "Telegram alerte les utilisateurs d'iPhone non mis à jour",
+   "rubrique": "Sécurité",
+   "articles": [
+    19
+   ],
+   "texte": "Pavel Durov, le fondateur de Telegram, lance une alerte aux utilisateurs d'iPhone. Selon lui, toutes les personnes qui utilisent une ancienne version d'iOS sont actuellement piratées à grande échelle, et leurs données sont en danger. L'article ne détaille pas la faille en cause, et il s'agit ici de la déclaration d'un dirigeant, pas d'un bulletin d'éditeur. Le conseil, lui, est simple et sans regret : installer la dernière version d'iOS. Si vous administrez un parc de téléphones d'entreprise, c'est le bon moment pour vérifier lesquels n'ont pas été mis à jour."
+  },
+  {
+   "titre": "pCloud Pass confirme une intrusion",
+   "rubrique": "Sécurité",
+   "articles": [
+    21
+   ],
+   "texte": "Le gestionnaire de mots de passe pCloud Pass a confirmé avoir été victime d'une cyberattaque. Des adresses de courriel de certains utilisateurs ont été exposées. L'éditeur assure que les mots de passe et les données stockées n'ont pas été compromis. Des zones d'ombre subsistent néanmoins, notamment au sujet des alertes de connexion que des utilisateurs avaient signalées. Si vous utilisez ce service, restez attentif aux messages d'hameçonnage qui exploiteraient ces adresses, et surveillez les notifications de connexion sur votre compte."
+  },
+  {
+   "titre": "easyDNS : des données clients et des clés AWS volées",
+   "rubrique": "Sécurité",
+   "articles": [
+    44
+   ],
+   "texte": "Le bureau d'enregistrement de noms de domaine canadien easyDNS indique que des attaquants ont volé des informations personnelles de certains clients, ainsi que des clés d'accès AWS. L'intrusion a touché son compte AWS la semaine dernière. Pour un informaticien, l'enseignement est classique mais important : des clés cloud qui traînent dans un compte donnent à un attaquant un accès direct à l'infrastructure. Si vous gérez vos domaines chez ce prestataire, prévenez-vous de tout message suspect, et vérifiez la rotation de vos propres clés d'accès."
+  },
+  {
+   "titre": "Jagex, l'éditeur de RuneScape, victime d'une intrusion",
+   "rubrique": "Sécurité",
+   "articles": [
+    43
+   ],
+   "texte": "Jagex, l'éditeur britannique de RuneScape et d'Old School RuneScape, a prévenu ses joueurs que des attaquants ont volé leurs données après avoir pénétré dans ses systèmes. L'entreprise demande aux joueurs de changer leurs mots de passe. Les articles reçus ne précisent pas quelles données exactement ont été dérobées. Il s'agit d'un éditeur de jeux, mais l'enseignement vaut pour tous les services en ligne : si vous réutilisez le même mot de passe ailleurs, changez-le partout, utilisez un gestionnaire de mots de passe, et activez la double authentification quand elle existe."
+  },
+  {
+   "titre": "DeepSeek V4 Pro : des garde-fous fragiles face aux contournements",
+   "rubrique": "IA",
+   "articles": [
+    41
+   ],
+   "texte": "Une évaluation menée par Concordia AI montre la fragilité des protections de DeepSeek V4 Pro, dans sa version 0813, face aux tentatives de contournement. Le modèle chinois a progressé en matière de sûreté par rapport à sa version précédente, mais il présente encore des risques de détournement, notamment en cybersécurité. Ces résultats interrogent les entreprises qui privilégient l'auto-hébergement de leurs modèles d'IA générative : héberger soi-même un modèle à poids ouverts ne dispense pas de prévoir ses propres protections, par exemple des filtres en entrée et en sortie et une surveillance des usages."
+  },
+  {
+   "titre": "Amazon va vendre ses puces Trainium aux centres de données tiers",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    31,
+    34
+   ],
+   "texte": "Amazon veut défier Nvidia en vendant ses puces d'IA Trainium à des tiers. Jusqu'ici, ces puces étaient seulement louées sur AWS. À partir de la fin 2027, elles seront livrées en systèmes complets aux centres de données de clients. Pour les équipes infrastructure, cela signifie à terme une alternative aux GPU de Nvidia qu'on pourra installer chez soi, et plus seulement consommer dans le cloud d'Amazon. L'échéance est encore lointaine, mais le mouvement montre que la bataille du matériel d'IA ne se joue plus uniquement dans le cloud."
+  },
+  {
+   "titre": "Nvidia durcit l'attribution de ses GPU aux néoclouds",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    32
+   ],
+   "texte": "Selon ZDNet, Nvidia exigerait désormais des néoclouds, ces fournisseurs spécialisés dans la location de puissance de calcul pour l'IA, la liste de leurs clients finaux et la capacité demandée par chacun, avant de livrer ses GPU. Le constructeur pourrait aussi reprendre ses puces si un centre de données prend du retard. Cette information, présentée au conditionnel, signale que Nvidia veut contrôler où et comment ses processeurs sont utilisés. Pour les entreprises qui louent de la puissance chez ces acteurs, cela peut peser sur les délais et sur les conditions de disponibilité."
+  },
+  {
+   "titre": "OpenAI accuse Apple de freiner ses appareils d'IA",
+   "rubrique": "Business et régulation",
+   "articles": [
+    37
+   ],
+   "texte": "Poursuivi par Apple pour détournement présumé de secrets industriels, OpenAI contre-attaque en justice. L'éditeur de ChatGPT accuse le fabricant de l'iPhone de faire pression sur ses fournisseurs, d'entraver le recrutement d'ingénieurs et de récupérer des informations confidentielles. Le différend porte notamment sur l'accès aux ressources industrielles nécessaires pour fabriquer de futurs appareils dédiés à l'intelligence artificielle. Au-delà du procès, l'affaire montre que la compétition autour des terminaux d'IA se joue aussi sur les chaînes d'approvisionnement et sur les talents, au moment où chacun cherche à sécuriser ses fournisseurs."
+  },
+  {
+   "titre": "Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine",
+   "rubrique": "Business et régulation",
+   "articles": [
+    38
+   ],
+   "texte": "Dans le cadre de la révision du Cybersecurity Act, les États membres de l'Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité. La Chine ne serait donc pas classée parmi les pays à risque. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des restrictions sur les infrastructures critiques. Pour les entreprises qui achètent du matériel réseau, le texte final dira quelles contraintes s'appliqueront réellement. L'information reste au conditionnel : rien n'est encore définitif, et il faudra attendre la version finale de la révision pour mesurer l'impact sur les achats d'équipements."
+  }
+ ],
+ "conclusion": "C'était le journal de midi, bonne route et à ce soir."
+}
