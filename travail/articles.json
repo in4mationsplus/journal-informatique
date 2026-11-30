@@ -1,0 +1,682 @@
+{
+ "date": "2026-11-30",
+ "edition": "soir",
+ "date_texte": "lundi 30 novembre 2026",
+ "mots_vises": 2300,
+ "rubriques": [
+  "Sécurité",
+  "IA",
+  "Développement",
+  "Cloud et infrastructure",
+  "Business et régulation"
+ ],
+ "sujets_deja_racontes": [
+  "Cisco Expressway activement exploitée",
+  "Faille Azure API Management exploitée",
+  "OpenRouter exclut des fournisseurs d'IA après des fuites de secrets",
+  "Le CHU de Guadeloupe paralysé par un rançongiciel",
+  "Nissan : un outil de diagnostic compromis",
+  "Anthropic lance Claude Ship",
+  "L'IA et l'hypothèse de Riemann",
+  "Anthropic en Bourse : 1 600 milliards de dollars de valorisation",
+  "OpenAI propose des limites communes pour les modèles les plus puissants",
+  "Chez OpenAI, les agents surveillent mieux qu'ils ne codent",
+  "Amazon négocie le rachat de Decart",
+  "PowerShell 7 va s'intégrer à Windows",
+  "Pilotes graphiques AMD et NVIDIA : des écritures disque permanentes",
+  "OVHcloud vise deux milliards d'euros de chiffre d'affaires",
+  "Trump menace de taxer les datacenters construits à l'étranger",
+  "Jensen Huang redevient PDG de Nvidia",
+  "CrowdStrike va racheter Zscaler pour 44 milliards de dollars",
+  "Bending Spoons rachète Mailchimp",
+  "Chrome : une faille critique corrigée",
+  "Check Point : des serveurs de gestion compromis",
+  "Rackspace ferme sa plateforme Spot après une intrusion",
+  "Radware : des clés d'accès cloud de clients exposées",
+  "Piratage de la base de données criminelles du FBI",
+  "Shirudo : OpenAI et Cisco protègent Linux en attendant les correctifs",
+  "Signal veut empêcher les agents IA de lire vos messages",
+  "GLM-5.4 : un nouveau modèle chinois pour le code",
+  "Inkling 2 Mini : un modèle en boucle qui tourne sur un portable",
+  "Firefox 161 : un VPN par site et Firefox sur le tableau de bord",
+  "Visual Studio Code 1.147 : programmer ses demandes aux agents",
+  "Centres de données IA : le courant continu à 800 volts s'impose",
+  "Panne mondiale de Microsoft : le rapport final",
+  "Nvidia : Jensen Huang revient sous la pression de Donald Trump",
+  "Washington met Megaspeed et une filiale d'Alibaba sur liste noire",
+  "Quad9 quitte la France",
+  "Apple et la justice britannique : l'ordonnance secrète sur le chiffrement",
+  "Drupal : une faille critique exploitée",
+  "Microsoft : des problèmes d'authentification après les mises à jour de novembre",
+  "Intrusion dans un système d'analyse de la CIA",
+  "Ipsos : le groupe Qilin revendique un vol de données",
+  "Le CHU de Bordeaux et SIG Sauer visés par ScarlettGroup",
+  "GrapheneOS accuse Google de vouloir sa disparition",
+  "Claude permet de créer des applications pour Mac et Windows",
+  "OpenAI et Anthropic : des salariés inquiets",
+  "Epochal : trois cofondateurs de xAI lancent une start-up d'IA prédictive",
+  "Ladybird publie sa première version alpha",
+  "Pop!_OS 26.04 : le bureau COSMIC arrive",
+  "Microsoft déclenche un « Code Red » après la panne de Microsoft 365",
+  "Oracle : jusqu'à 1 390 suppressions de postes en Europe",
+  "Quantum Act : l'Union européenne veut soutenir son industrie quantique",
+  "SpaceX et Tesla : vers une fusion à 3 500 milliards de dollars ?",
+  "Nvidia : Jensen Huang s'excuse, Trump évoque une grâce",
+  "Deux milliards d'identifiants exposés",
+  "Nvidia visée par une menace de rançongiciel",
+  "Une faille critique non corrigée dans des contrôleurs Danfoss",
+  "Les failles des composants tiers dans les équipements réseau",
+  "Black Friday : des attaques dopées à l'IA contre les distributeurs",
+  "L'alerte de sécurité ne vaut que si l'on agit : dette technique et IA offensive",
+  "CrowdStrike et Zscaler : un kill switch pour les agents IA",
+  "Yann LeCun contre Dario Amodei sur les modèles ouverts",
+  "Anthropic sous son prix d'introduction en Bourse",
+  "Bulle de l'IA : qui paiera si elle éclate ?",
+  "L'IA générative aggrave l'infobésité au travail",
+  "Gemini sépare historique et entraînement",
+  "Tidal bannit la musique générée par IA",
+  "Visual Studio 2026 et Qt Creator 21",
+  "OVHcloud : de l'eau chaude pour des GPU froids",
+  "ETIX investit cent millions d'euros dans ses centres de données",
+  "Les centres de données et la qualité de l'air",
+  "HPE : un trimestre en fanfare",
+  "Facture électronique : un rodage difficile",
+  "HarmonyOS dépasse 100 millions d'appareils",
+  "Palo Alto Networks : des failles exploitées sur PAN-OS",
+  "1Password : des données clients volées via un compte GitHub",
+  "Des agences suisse et italienne alertent sur les cyberattaques autonomes",
+  "Huawei reconnu coupable par un jury américain",
+  "Artex : les attaques pilotées par des agents IA progressent",
+  "De faux tests de recrutement piègent les développeurs .NET",
+  "Windows Update installe un pilote Intel obsolète et vulnérable",
+  "Anthropic mesure les évasions de bac à sable avec Siren",
+  "OpenAI et la multiplication de matrices : une limite à 2,25 ?",
+  "SpaceX autorisé à déployer un million de satellites de calcul",
+  "Dell : 132 milliards de dollars de commandes de serveurs IA",
+  "L'Australie vote un devoir de vigilance numérique",
+  "La FIFA piratée, des données personnelles volées",
+  "Deux logiciels espions volent les courriels Gmail et Outlook",
+  "OpenAI réduit les quotas de ses abonnés après une erreur de facturation",
+  "Le Groupement Mousquetaires déploie l'IA avec Anthropic",
+  "Nvidia : S&P menace de dégrader la note, les services de renseignement écartent la piste chinoise",
+  "Des puces d'IA Nvidia inondent le marché après le durcissement des restrictions américaines",
+  "ASML : les Pays-Bas s'opposent au MATCH Act américain",
+  "RGPD : un registre allégé pour les entreprises de moins de mille salariés",
+  "Les lunettes connectées de Meta devant la justice néerlandaise",
+  "Gartner : 1 570 milliards de dollars de dépenses informatiques en Europe en 2027",
+  "GoodGuys : de fausses interviews d'experts pour voler des accès Google",
+  "Rançongiciels : une menace qui s'intensifie",
+  "IA sur site : Microsoft s'associe à Dell",
+  "Les outils d'IA accélèrent la livraison de logiciels, mais aussi les coûts informatiques",
+  "Données de santé : la Cour des comptes déplore l'absence de stratégie nationale",
+  "SAP : une cyberattaque et des soupçons d'accès au code source",
+  "L'AFP coupe sa plateforme AFP Forum après une cyberattaque",
+  "NFS2ROOT : une faille vieille de douze ans dans le serveur NFS de Linux",
+  "Drupal : une seconde faille critique exploitée",
+  "Microsoft publie un correctif d'urgence pour Windows Server 2025",
+  "Binance rétablit les retraits après un vol de 6,3 milliards de dollars",
+  "OpenAI fusionne Chat et Work, avec des quotas partagés",
+  "Perplexity lance Time Machine pour les agents IA",
+  "Talkie retiré de l'App Store, MiniMax visé par deux affaires",
+  "Linux remplace Windows sur 2 400 postes de la CNAF",
+  "SAP envisage jusqu'à 10 000 suppressions de postes",
+  "Navigateurs sur iPhone : Google rejoint Mozilla contre Apple",
+  "Cloud One de l'US Air Force piraté",
+  "Artex : l'enchaînement d'une attaque observé par le DIVD",
+  "Photoshop 2027 : le New York Times s'inquiète de l'IA générative",
+  "macOS 27 démarre sur Linux, sans machine virtuelle",
+  "Nvidia et Kioxia étendent la mémoire des GPU avec des SSD",
+  "Cloud souverain : S3NS avec Red Hat, Atos avec Scaleway",
+  "Windows Server 2028 sans WSUS",
+  "Ariane remplace la DINUM",
+  "Google va publier les coordonnées des développeurs d'applications",
+  "Nvidia règle le litige sur le minage pour 290 millions de dollars",
+  "Le Royaume-Uni refuse d'interdire les datacenters d'IA",
+  "Cacti : une faille zéro-day avec exploit public",
+  "pCloud Pass : des connexions suspectes malgré la double authentification",
+  "Boston Scientific : une fuite de données médicales",
+  "Les Gafam n'ont payé qu'une infime part de leurs amendes européennes",
+  "Cloudera promet une offre vraiment souveraine",
+  "Les petites mairies, cibles faciles des cyberattaques",
+  "KaOS Linux abandonne KDE Plasma pour Niri",
+  "SAP : les dépôts GitHub visés par des jetons volés",
+  "CheckoutSwitch : une fraude par courriel à double victime",
+  "SAP : au moins 10 000 postes supprimés, surtout dans le développement",
+  "Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant",
+  "La tarification par surveillance, sous l'œil des régulateurs",
+  "College Board : une violation de données confirmée",
+  "Michael Nielsen retire son manuel sur l'apprentissage profond",
+  "BADBOX : le botnet revient dans sa troisième version",
+  "Google imagine une télévision qui tourne des séries sur vous",
+  "Ordinateurs quantiques : une première utilité possible dans l'énergie",
+  "Firefox consacre un quart de ses efforts aux failles",
+  "New Balance Japon : 3,7 millions de fiches clients exposées",
+  "Webz.io lance des interfaces self-service sur le dark web",
+  "Retirer Copilot de Windows 11, en six étapes",
+  "Windows Server 2028 : première préversion",
+  "Framasoft veut réensauvager Internet",
+  "RSA-2048 : la rumeur d'un craquage par l'IA et la riposte des cryptographes",
+  "Telegram alerte les utilisateurs d'iPhone non mis à jour",
+  "pCloud Pass confirme une intrusion",
+  "easyDNS : des données clients et des clés AWS volées",
+  "Jagex, l'éditeur de RuneScape, victime d'une intrusion",
+  "DeepSeek V4 Pro : des garde-fous fragiles face aux contournements",
+  "Amazon va vendre ses puces Trainium aux centres de données tiers",
+  "Nvidia durcit l'attribution de ses GPU aux néoclouds",
+  "OpenAI accuse Apple de freiner ses appareils d'IA",
+  "Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine"
+ ],
+ "articles": [
+  {
+   "id": 0,
+   "source": "Numerama",
+   "titre": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
+   "resume": "La BMW i3 est la première Série 3 100 % électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59 900 €. Sur le papier, elle se classerait bien à la tête des meilleures berlines. J'ai roulé 425 km avec la version 50 xDrive et je peux assurer qu'on se rapproche de la perfection.",
+   "lien": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html"
+  },
+  {
+   "id": 1,
+   "source": "Numerama",
+   "titre": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+   "resume": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+   "lien": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html"
+  },
+  {
+   "id": 2,
+   "source": "Numerama",
+   "titre": "Si vous visiez un TV OLED de 2026 pour les fêtes, le LG G6 55″ vient de baisser son prix pour le Cyber Monday",
+   "resume": "[Deal du jour] À moins d'un mois de Noël, Darty baisse le prix du TV LG OLED55G6, le modèle 55 pouces de la gamme OLED evo 2026, qui passe à 1 299 € au lieu de 1 788 € pour le Cyber Monday.",
+   "lien": "https://www.numerama.com/tech/2388157-si-vous-visiez-un-tv-oled-de-2026-pour-les-fetes-le-lg-g6-55-vient-de-baisser-son-prix-pour-le-cyber-monday.html"
+  },
+  {
+   "id": 3,
+   "source": "Numerama",
+   "titre": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
+   "resume": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un informaticien réputé s'est dit « quasi certain » que des laboratoires d'IA cachent des résultats en cryptographie.",
+   "lien": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html"
+  },
+  {
+   "id": 4,
+   "source": "Numerama",
+   "titre": "« Je n’en dirai pas plus » : un cryptographe français affirme avoir vu la percée de Claude qu’Anthropic s’apprêterait à dévoiler, et ce n’est pas ce que l’on croyait",
+   "resume": "Après l’hypothèse de Riemann, Claude aurait frappé en cryptographie. Le cryptographe Nadim Kobeissi a affirmé, le 30 novembre, avoir lu la percée qu’Anthropic s’apprêterait à dévoiler cette semaine. Il la juge « très significative », mais elle ne ressemble pas à ce que les réseaux sociaux imaginaient. Après plusieurs jours de spéculations, quelqu’un dit enfin […]",
+   "lien": "https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html"
+  },
+  {
+   "id": 5,
+   "source": "Numerama",
+   "titre": "Apple Music Replay 2026 est disponible : comment accéder à votre rétrospective de l’année ?",
+   "resume": "Quelques heures après Deezer, Apple Music dégaine à son tour sa rétrospective annuelle. Apple Music Replay 2026 arrive avec un « Highlight Reel » repensé et un nouveau tableau de bord qui retrace toutes vos écoutes depuis votre inscription. Apple améliore son interface face à la concurrence.",
+   "lien": "https://www.numerama.com/pop-culture/2388137-apple-music-replay-2026-est-disponible-comment-acceder-a-votre-retrospective-de-lannee.html"
+  },
+  {
+   "id": 6,
+   "source": "Numerama",
+   "titre": "Le passe Navigo mensuel va passer à 93,40 € dès le 1er janvier 2027",
+   "resume": "Île-de-France Mobilités a confirmé ce lundi 30 novembre 2026 une hausse de 2,8 % de ses tarifs pour 2027, qui porte le passe Navigo mensuel à 93,40 €. C'est 2,60 € de plus qu'en 2026.",
+   "lien": "https://www.numerama.com/vroom/2388033-le-passe-navigo-mensuel-va-passer-a-9340-e-des-le-1er-janvier-2027.html"
+  },
+  {
+   "id": 7,
+   "source": "Numerama",
+   "titre": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d’IA",
+   "resume": "Depuis une semaine, la polémique enfle sur X autour de Claude Code. Anthropic dément tout sabotage, mais reconnaît avoir déjà bridé son modèle par le passé.",
+   "lien": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html"
+  },
+  {
+   "id": 8,
+   "source": "Numerama",
+   "titre": "GTA 6 reçoit une mise à jour avec 117 correctifs",
+   "resume": "La semaine débute par une nouvelle mise à jour de GTA 6, déployée ce lundi 30 novembre 2026 sur PS5, Xbox Series S et Xbox Series X. Rockstar Games y liste 117 correctifs.",
+   "lien": "https://www.numerama.com/pop-culture/2387871-gta-6-recoit-une-mise-a-jour-avec-117-correctifs.html"
+  },
+  {
+   "id": 9,
+   "source": "Numerama",
+   "titre": "No Man’s Sky va devenir beaucoup plus beau sur PS5 grâce à une nouvelle technologie de Sony",
+   "resume": "Sorti en 2016, No Man’s Sky continue de recevoir des mises à jour et de s'améliorer au fil des années. Le jeu de Hello Games va bientôt profiter d'une amélioration graphique importante sur PS5 grâce au QSSR, une technologie de mise à l'échelle par intelligence artificielle développée par Sony.",
+   "lien": "https://www.numerama.com/pop-culture/2387787-no-mans-sky-va-devenir-beaucoup-plus-beau-sur-ps5-grace-a-une-nouvelle-technologie-de-sony.html"
+  },
+  {
+   "id": 10,
+   "source": "Numerama",
+   "titre": "Le Japon a vidé son budget d’aides à la voiture électrique : Tesla empoche plus que Nissan et Honda",
+   "resume": "Le Japon a cessé d'accepter les demandes d'aide à l'achat de voitures électriques, faute d'argent. Le programme ne rouvrira pas avant janvier 2027 au mieux, et Tesla figure parmi ses plus gros bénéficiaires.",
+   "lien": "https://www.numerama.com/vroom/2387735-le-japon-a-vide-son-budget-daides-a-la-voiture-electrique-tesla-empoche-plus-que-nissan-et-honda.html"
+  },
+  {
+   "id": 11,
+   "source": "Numerama",
+   "titre": "Ariane 6 n’a qu’à bien se tenir : voilà la fusée européenne Spectrum Super Heavy, deux fois plus puissante",
+   "resume": "Isar Aerospace a présenté ce lundi 30 novembre 2026 la Spectrum Super Heavy, une fusée de 101 mètres en partie réutilisable, censée placer 50 tonnes en orbite basse à partir de 2031. La start-up allemande n'a atteint l'orbite pour la première fois qu'en septembre, avec une fusée qui emporte une tonne.",
+   "lien": "https://www.numerama.com/sciences/2387867-ariane-6-na-qua-bien-se-tenir-voila-la-fusee-europeenne-spectrum-super-heavy-deux-fois-plus-puissante.html"
+  },
+  {
+   "id": 12,
+   "source": "Numerama",
+   "titre": "Un astronaute de la Nasa photographie une magnifique aurore polaire depuis l’ISS avec un iPhone",
+   "resume": "L'astronaute de la Nasa Anil Menon a publié le 28 novembre 2026 une photo d'aurore polaire prise depuis la Station spatiale internationale (ISS) avec un iPhone, sans aucune retouche selon lui. Le cliché montre aussi le bras robotique Canadarm2, qui doit bientôt attraper un cargo.",
+   "lien": "https://www.numerama.com/sciences/2387785-un-astronaute-de-la-nasa-photographie-une-magnifique-aurore-polaire-depuis-liss-avec-un-simple-iphone.html"
+  },
+  {
+   "id": 13,
+   "source": "Numerama",
+   "titre": "« Pas d’incidents pertinents » : le Tesla FSD fait ses preuves aux Pays-Bas après 24 millions de kilomètres",
+   "resume": "Depuis l'autorisation du FSD de Tesla le 10 avril 2026, le régulateur néerlandais RDW n'a eu à intervenir sur aucun incident « pertinent » lié au système. Il avait déjà fait ce constat en juin, après environ 24 millions de kilomètres parcourus.",
+   "lien": "https://www.numerama.com/vroom/2387729-pas-dincidents-pertinents-le-tesla-fsd-fait-ses-preuves-aux-pays-bas-apres-24-millions-de-kilometres.html"
+  },
+  {
+   "id": 14,
+   "source": "01net",
+   "titre": "GTA 6 a droit à une importante mise à jour : voici tout ce qui change dans le jeu événement",
+   "resume": "Rockstar a dévoilé une nouvelle mise à jour pour GTA 6. D’un poids d’environ 1,18 Go, elle corrige d'innombrables bugs. Voici la liste complète des correctifs apportés.",
+   "lien": "https://www.01net.com/actualites/rockstar-devoile-importante-mise-jour-pour-gta-6-voici-correctifs-apportes.html"
+  },
+  {
+   "id": 15,
+   "source": "01net",
+   "titre": "4 nouveaux panneaux de signalisation arrivent sur nos routes : voici ce qu’ils signifient",
+   "resume": "Publié au Journal officiel le mardi 24 novembre dernier, un arrêté ministériel fixe l'arrivée de nouveaux panneaux de signalisation sur les routes de France. On fait le point.",
+   "lien": "https://www.01net.com/actualites/4-nouveaux-panneaux-signalisation-arrivent-sur-nos-routes-voici-ce-quils-signifient.html"
+  },
+  {
+   "id": 16,
+   "source": "01net",
+   "titre": "Comment scanner un QR code affiché sur l’écran de votre smartphone",
+   "resume": "Accéder au contenu d’un QR Code affiché sur l’écran de son smartphone est tout à fait possible, même sans pouvoir utiliser l’appareil photo de votre iPhone ou de votre smartphone Android. À condition de savoir comment s’y prendre.",
+   "lien": "https://www.01net.com/astuces/comment-scanner-un-qr-affiche-sur-votre-ecran-sans-utiliser-lappareil-photo-de-votre-smartphone.html"
+  },
+  {
+   "id": 17,
+   "source": "01net",
+   "titre": "Avis aux photographes : le Canon EOS 2000D avec objectif EF-S (18-55mm) est à un super prix 📸",
+   "resume": "L'offre se termine ce soir à minuit, et même avant si le stock s'épuise entre temps. Il n'y a donc pas une minute à perdre.",
+   "lien": "https://www.01net.com/bons-plans/avis-aux-photographes-le-canon-eos-2000d-avec-objectif-ef-s-18-55mm-est-a-un-super-prix.html"
+  },
+  {
+   "id": 18,
+   "source": "01net",
+   "titre": "Samsung Galaxy S27 Ultra : cette amélioration photo pourrait faire toute la différence",
+   "resume": "Le Samsung Galaxy S27 Ultra pourrait profiter d’importantes améliorations en photo et en vidéo nocturnes, avec des images plus lumineuses et riches en détails. Ces progrès pourraient faire oublier certains compromis attendus sur la configuration photo du smartphone.",
+   "lien": "https://www.01net.com/actualites/samsung-galaxy-s27-ultra-cette-amelioration-photo-pourrait-faire-toute-la-difference.html"
+  },
+  {
+   "id": 19,
+   "source": "01net",
+   "titre": "Cyber Monday : Surfshark tombe à 1,99 € par mois jusqu’à mardi 9 h, avant que le prix ne remonte",
+   "resume": "Pour le Cyber Monday, Surfshark est à 1,99 € par mois avec 3 mois offerts, et l'offre s'arrête mardi 1er décembre à 9 h.",
+   "lien": "https://www.01net.com/bons-plans/cyber-monday-surfshark-tombe-a-199-e-par-mois-jusqua-mardi-9-h-avant-que-le-prix-ne-remonte.html"
+  },
+  {
+   "id": 20,
+   "source": "01net",
+   "titre": "Black Friday : chez OPPO, la meilleure tablette premium du moment tombe à moins de 500€",
+   "resume": "Il serait vraiment dommage de s’en priver.",
+   "lien": "https://www.01net.com/bons-plans/black-friday-chez-oppo-la-meilleure-tablette-premium-du-moment-tombe-a-moins-de-500e.html"
+  },
+  {
+   "id": 21,
+   "source": "01net",
+   "titre": "Denon DHT-S218 : jusqu’à minuit, cette barre de son ultra-polyvalente revient à prix mini ⚡️",
+   "resume": "La Denon DHT-S218 est une barre de son faite pour les séries et les films, mais aussi la musique. Elle dispose de plusieurs formats audio et de six haut-parleurs pour offrir une bonne qualité sonore. Si elle est remisée à -29%, le deal s'arrête ce soir à minuit, soit en même temps que Black Friday sur Amazon. Profitez-en pour la sécuriser sans attendre le dernier moment.",
+   "lien": "https://www.01net.com/bons-plans/denon-dht-s218-jusqua-minuit-cette-barre-de-son-ultra-polyvalente-revient-a-prix-mini.html"
+  },
+  {
+   "id": 22,
+   "source": "01net",
+   "titre": "« Créé par un robot » : Google bloque par erreur le compte d’un utilisateur",
+   "resume": "Face à des situations de blocages de comptes automatiques de plus en plus systématiques, Google veut privilégier la vérification par SMS. De quoi permettre à davantage d'utilisateurs de débloquer eux-mêmes leur compte Google suspendu par erreur.",
+   "lien": "https://www.01net.com/actualites/cree-par-un-robot-google-bloque-par-erreur-le-compte-dun-utilisateur.html"
+  },
+  {
+   "id": 23,
+   "source": "01net",
+   "titre": "HomePod mini, AirTag, AirPods : Apple ressuscite ses produits (RED) avec cinq nouveautés",
+   "resume": "Pour la Journée mondiale de lutte contre le sida et les 20 ans de son partenariat avec (RED), Apple lance une collection de cinq produits, du HomePod mini 2 aux AirPods Max 2. Un retour inattendu, alors que la marque ne vendait plus aucun produit (RED) depuis le printemps.",
+   "lien": "https://www.01net.com/actualites/homepod-mini-airtag-airpods-apple-ressuscite-ses-produits-red-avec-cinq-nouveautes.html"
+  },
+  {
+   "id": 24,
+   "source": "01net",
+   "titre": "Idéal pour chauffer une petite pièce, ce chauffage connecté Philips à 69 € fait fureur cet hiver 🔥",
+   "resume": "Vous souhaitez faire quelques économies sur votre facture d'énergie cet hiver ? Avec ce chauffage d'appoint qui réchauffe votre chambre ou votre salon en quelques minutes, il est inutile de faire tourner votre pompe à chaleur toute la journée.",
+   "lien": "https://www.01net.com/bons-plans/ideal-pour-chauffer-une-petite-piece-ce-chauffage-connecte-philips-a-69-e-fait-fureur-cet-hiver.html"
+  },
+  {
+   "id": 25,
+   "source": "01net",
+   "titre": "Des sites risquent de ne plus fonctionner sur iPhone et Mac dès aujourd’hui",
+   "resume": "Une clé de chiffrement censée compter une centaine de chiffres valait exactement 4. Ce lundi 30 novembre, les appareils Apple s’apprêtent à tourner le dos à toute une autorité de certification, et les sites à la traîne s’afficheront en erreur.",
+   "lien": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html"
+  },
+  {
+   "id": 26,
+   "source": "01net",
+   "titre": "La Switch 2 de retour en stock sous la barre des 400 € : une ultime chance avant Noël 🎄",
+   "resume": "La dernière console de Nintendo fait son grand retour en stock et pour une toute dernière fois, elle est proposée à un prix bien plus avantageux que d'habitude sur AliExpress.",
+   "lien": "https://www.01net.com/bons-plans/la-switch-2-de-retour-en-stock-sous-la-barre-des-400-e-une-ultime-chance-avant-noel.html"
+  },
+  {
+   "id": 27,
+   "source": "01net",
+   "titre": "Pixel 10a : Amazon retire 130 € de son prix, il veut écouler le stock coûte que coûte ⚡️",
+   "resume": "Le Pixel 10a est le dernier smartphone de Google qui appartient à la gamme A. Sorti cette année, ce modèle de milieu de gamme reprend les caractéristiques principales des versions standards pour un prix plus abordable. Mieux encore, il perd -26% pour Black Friday sur Amazon.",
+   "lien": "https://www.01net.com/bons-plans/pixel-10a-amazon-retire-130-e-de-son-prix-il-veut-ecouler-le-stock-coute-que-coute.html"
+  },
+  {
+   "id": 28,
+   "source": "01net",
+   "titre": "Crackgate de l’iPhone Duo : Apple change de stratégie face aux écrans fissurés",
+   "resume": "Apple ne remplace plus systématiquement les iPhone Duo victimes de fissures sur leur écran interne et privilégie désormais les réparations. En parallèle, le crackgate continue.",
+   "lien": "https://www.01net.com/actualites/crackgate-de-liphone-duo-apple-change-de-strategie-face-aux-ecrans-fissures.html"
+  },
+  {
+   "id": 29,
+   "source": "01net",
+   "titre": "Deal du jour : le Ninja Double Stack XL à prix dingue pour le Cyber Monday (-37%)",
+   "resume": "Le marché des Air Fryers est saturé par de trop nombreux modèles. Ne vous embêtez pas à comparer et optez directement pour un modèle Ninja, qui est la marque de référence dans le domaine. Cette version XL à deux étages et quatre niveaux est parfaite pour les familles nombreuses.",
+   "lien": "https://www.01net.com/bons-plans/deal-du-jour-le-ninja-double-stack-xl-a-prix-dingue-pour-le-cyber-monday-37.html"
+  },
+  {
+   "id": 30,
+   "source": "01net",
+   "titre": "Pixel 11 : après avoir vidé le stock de la version 256 Go, Amazon s’attaque à celle de 512 Go (-34%) ⚡️",
+   "resume": "Le Pixel 11 est le dernier smartphone de Google, il se positionne sur un segment premium avec une orientation vers l'IA et la photo. Black Friday finit ce soir à minuit sur Amazon, vous avez encore quelques heures pour le sécuriser à moins de 750 euros, mais n'attendez pas.",
+   "lien": "https://www.01net.com/bons-plans/pixel-11-apres-avoir-vide-le-stock-de-la-version-256-go-amazon-sattaque-a-celle-de-512-go-34.html"
+  },
+  {
+   "id": 31,
+   "source": "01net",
+   "titre": "Alerte tsunami sur la Côte d’Azur, les smartphones vont sonner cet après-midi en France",
+   "resume": "Un exercice d'alerte au tsunami a lieu ce lundi 30 novembre, de 14 heures à 16 heures, à Nice, à Cannes et aux îles de Lérins. Les téléphones présents sur le front de mer recevront un ordre d'évacuation, clairement signalé comme un test.",
+   "lien": "https://www.01net.com/actualites/alerte-tsunami-sur-la-cote-dazur-les-smartphones-vont-sonner-cet-apres-midi-a-nice-et-cannes.html"
+  },
+  {
+   "id": 32,
+   "source": "ZDNet",
+   "titre": "Laurent Galvani, Fidens by TVH Consulting : Cyber Monday : quand les collaborateurs deviennent la première ligne de défense face aux cybermenaces",
+   "resume": "Si le Cyber Monday fait le bonheur des acheteurs, il ouvre aussi une brèche dans l'entreprise : phishing chirurgical, fraude au virement, usurpation d'identité. Laurent Galvani, Expert Cybersécurité GRC & Avant-Vente chez Fidens by TVH Consulting, explique pourquoi les collaborateurs doivent devenir le meilleur rempart de l'organisation.",
+   "lien": "https://www.zdnet.fr/tribune/laurent-galvani-fidens-by-tvh-consulting-cyber-monday-quand-les-collaborateurs-deviennent-la-premiere-ligne-de-defense-face-aux-cybermenaces-508639.htm#xtor=RSS-1"
+  },
+  {
+   "id": 33,
+   "source": "ZDNet",
+   "titre": "La Poste s’entend avec 4 syndicats sur l’IA au travail",
+   "resume": "Pour garantir aux collaborateurs un cadre de confiance, La Poste a signé un accord cadre sur l’IA avec 4 organisations syndicales (CFDT, CGT, FO et CFE-CGC). Signé pour 28 mois, il prévoit notamment la création d’un comité dialogue social.",
+   "lien": "https://www.zdnet.fr/actualites/la-poste-sentend-avec-4-syndicats-sur-lia-au-travail-508909.htm#xtor=RSS-1"
+  },
+  {
+   "id": 34,
+   "source": "ZDNet",
+   "titre": "Piratage du CHU de Bordeaux : 30 Go de données exfiltrées",
+   "resume": "Un nouveau gang vient de viser cet établissement de santé, les cybercriminels de « Scarlettgroup ».",
+   "lien": "https://www.zdnet.fr/actualites/piratage-du-chu-de-bordeaux-30-go-de-donnees-exfiltrees-508915.htm#xtor=RSS-1"
+  },
+  {
+   "id": 35,
+   "source": "Next",
+   "titre": "☕️ Flock : partenariat de Stockholm entre presse et IA",
+   "resume": "La fin de vie pour la presse ressemble-t-elle à une sédation profonde et indolore ? Une solution à un problème insoluble qui ne manquera pas de cachets.",
+   "lien": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/"
+  },
+  {
+   "id": 36,
+   "source": "Next",
+   "titre": "☕️ Fuites de données : au tour du CHU de Bordeaux",
+   "resume": "Dans un communiqué publié ce 29 novembre, le CHU de Bordeaux confirme qu’un acteur malveillant a pénétré son système d’information. L’intrusion a été constatée le 23 novembre. Selon l’établissement, environ 30 Go de données ont été consultés puis exfiltrés : 28 Go proviennent d’un serveur de documents administratifs, contractuels et juridiques, et environ 2 Go […]",
+   "lien": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/"
+  },
+  {
+   "id": 37,
+   "source": "Next",
+   "titre": "IA dans les soins : la CNIL et la HAS joignent leurs forces dans un guide",
+   "resume": "Le 27 novembre 2026, la Haute Autorité de santé (HAS) et la CNIL ont publié un guide commun sur l’usage des systèmes d’intelligence artificielle dans les soins. Il rassemble en onze fiches les obligations découlant déjà du règlement européen sur l’IA, du RGPD et du code de la santé publique, et y ajoute 72 principes […]",
+   "lien": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/"
+  },
+  {
+   "id": 38,
+   "source": "Next",
+   "titre": "☕️ Google veut faire évoluer son moteur de recherche vers un agent IA personnel",
+   "resume": "Sa domination sur le marché du moteur de recherche étant remise en question depuis l’arrivée des chatbots IA puis des agents IA, l’entreprise de Mountain View réfléchit à l’avenir de son outil le plus connu et le plus rentable. Dans un document obtenu par Business Insider, la vice-présidente de Google responsable du moteur de recherche, […]",
+   "lien": "https://next.ink/brief-article/google-veut-faire-evoluer-son-moteur-de-recherche-vers-un-agent-ia-personnel/"
+  },
+  {
+   "id": 39,
+   "source": "Next",
+   "titre": "Infomaniak et Scaleway révisent à la hausse les tarifs de leur cloud public",
+   "resume": "L’hébergeur suisse Infomaniak annonce la révision à la hausse des tarifs de son offre de cloud public. Les prix sont multipliés par trois pour les instances qui mobilisent plus de 4 Go de mémoire vive, avec une entrée en vigueur planifiée au 1ᵉʳ janvier 2027. En France, Scaleway annonce également une nouvelle augmentation générale de tarifs. […]",
+   "lien": "https://next.ink/270951/infomaniak-annonce-une-hausse-de-tarifs-sur-les-instances-de-son-cloud-public/"
+  },
+  {
+   "id": 40,
+   "source": "Next",
+   "titre": "☕️ Apple fait appel à la presse du monde entier pour améliorer les réponses de Siri AI",
+   "resume": "Siri AI est bien plus capable que Siri tout court : l’assistant d’Apple, qui fonctionne avec l’aide de modèles de Google, sait consulter le contenu affiché sur l’écran et piocher dans les données de l’utilisateur pour les requêtes d’ordre personnel. Siri AI peut également répondre à des questions d’actualité, et pour améliorer la fiabilité de […]",
+   "lien": "https://next.ink/brief-article/apple-fait-appel-a-la-presse-du-monde-entier-pour-ameliorer-les-reponses-de-siri-ai/"
+  },
+  {
+   "id": 41,
+   "source": "Next",
+   "titre": "☕️ Facebook et Instagram vont simplifier le signalement des contenus illicites dans l’UE",
+   "resume": "Meta s’est engagé à mettre en place dans l’Union européenne des mécanismes sur Facebook et Instagram afin que les utilisateurs puissent signaler les contenus illicites et contester une décision de modération. Jusqu’à présent, il fallait de 11 à 20 étapes pour accéder au formulaire de signalement ; il doit désormais être accessible en deux clics. Ces […]",
+   "lien": "https://next.ink/brief-article/facebook-et-instagram-vont-simplifier-le-signalement-des-contenus-illicites-dans-lue/"
+  },
+  {
+   "id": 42,
+   "source": "Next",
+   "titre": "Les ordinateurs ne savent pas bien compter, et ça perturbe les IA génératives",
+   "resume": "Même avec toute la meilleure volonté du monde, les réponses des IA ont une part d’aléatoire. Ce n’est (pour une fois) pas entièrement de leur faute, mais celle des ordinateurs qui ne peuvent pas toujours calculer de manière exacte de simples additions, entrainant l’effondrement d’un pilier des mathématiques dans les processeurs : l’addition n’est plus […]",
+   "lien": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/"
+  },
+  {
+   "id": 43,
+   "source": "Next",
+   "titre": "L’Iran aurait utilisé Starlink pour attaquer les États-Unis, SpaceX nie",
+   "resume": "Starlink utilisé par l’Iran pour contre-attaquer après le déclenchement de la guerre par Donald Trump ? Le Washington Post raconte qu’Elon Musk aurait fulminé en mars dernier lorsqu’il l’aurait appris. SpaceX affirme que « cela ne s’est jamais produit ». Elon Musk a du mal à imposer à ses clients engagés dans des conflits armés […]",
+   "lien": "https://next.ink/270776/liran-aurait-utilise-starlink-pour-attaquer-les-etats-unis-spacex-nie/"
+  },
+  {
+   "id": 44,
+   "source": "Next",
+   "titre": "Linux Mint 27 bêta : nouvelles applications, Cinnamon 6.8 et Ubuntu 26.04",
+   "resume": "La bêta publique de Linux Mint 27 est disponible depuis peu, et avec elle une vaste modernisation de la base, qui passe à Ubuntu 26.04. Inaugurant une nouvelle convention de nommage, cette version 27, surnommée « Adrien », embarque bon nombre de nouveautés, dont Cinnamon 6.8, une prise en charge complète de Wayland et plusieurs nouvelles applications. […]",
+   "lien": "https://next.ink/270777/linux-mint-27-beta-nouvelles-applications-cinnamon-6-8-et-ubuntu-26-04/"
+  },
+  {
+   "id": 45,
+   "source": "Next",
+   "titre": "☕️ Microsoft se prépare à supprimer le client Telnet dans une prochaine version de Windows",
+   "resume": "Microsoft vient d’ajouter le client Telnet à la liste des fonctions obsolètes de Windows. L’éditeur se prépare donc à évincer le vénérable telnet.exe de son système d’exploitation. Il ne fournit toutefois aucune date, se contentant d’indiquer que Telnet sera « supprimé de Windows dans une version ultérieure », probablement courant 2027. Telnet a été désactivé par défaut […]",
+   "lien": "https://next.ink/brief-article/microsoft-se-prepare-a-supprimer-le-client-telnet-dans-une-prochaine-version-de-windows/"
+  },
+  {
+   "id": 46,
+   "source": "Next",
+   "titre": "La RAM hors de prix pourrait durer jusqu’en 2028",
+   "resume": "C’est la question à 1 000 milliards de dollars : quand va-t-on pouvoir acheter des appareils électroniques à des prix décents ? La crise de la mémoire fait flamber les prix des smartphones, ordinateurs, consoles, de tout ce qui a besoin d’un peu de RAM et de stockage flash pour fonctionner. Il se pourrait qu’une éclaircie […]",
+   "lien": "https://next.ink/270739/la-ram-hors-de-prix-pourrait-durer-jusquen-2028/"
+  },
+  {
+   "id": 47,
+   "source": "Next",
+   "titre": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
+   "resume": "Plus de 4 actifs de la zone euro sur 10 se servent de l’IA au moins une fois par semaine pour le travail, selon la Banque centrale européenne. Une adoption rapide, mais qui ne se traduit pas nécessairement par un gain de productivité. L’adoption de l’IA par les salariés dans la zone euro suit sensiblement […]",
+   "lien": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/"
+  },
+  {
+   "id": 48,
+   "source": "LeMagIT",
+   "titre": "Content Supply Chain : ce que l’IA agentique promet de changer",
+   "resume": "<p>La «&nbsp;chaîne de production de contenus&nbsp;», plus communément appelée «&nbsp;Content Supply Chain&nbsp;», rassemble l’ensemble des étapes qu’une équipe marketing (au sens large) doit gérer pour créer, décliner et diffuser ses contenus, puis en mesurer les effets. L’arrivée de l’IA la bouscule en profondeur.</p> <section class=\"section main-article-chapter\" data-menu-title=\"Désiloter les étapes de la création marketing\"> <h2 class=\"section-title\"><i class=\"icon\" data-icon=\"1\"></i>Désilot",
+   "lien": "https://www.lemagit.fr/actualites/366655468/Content-Supply-Chain-ce-que-lIA-agentique-promet-de-changer"
+  },
+  {
+   "id": 49,
+   "source": "LeMagIT",
+   "titre": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
+   "resume": "<p>Les projets de déploiement d’ERP sur des environnements <a href=\"https://www.lemagit.fr/actualites/366645370/SecNumCloud-premier-bilan-10-ans-apres-la-sortie-du-referentiel-de-securite-francais\">SecNumCloud</a> sont promis, dans une certaine mesure, à se multiplier. Rares sont ceux aussi avancés que celui d’Arquus.</p> <p>Arquus fabrique des blindés et des camions militaires. L’industriel en maintient environ 30&nbsp;000 dans plus de 60&nbsp;pays. Tous sont fabriqués en France, avec l’aide de",
+   "lien": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain"
+  },
+  {
+   "id": 50,
+   "source": "Le Monde Informatique",
+   "titre": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+   "resume": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Services Act.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne"
+  },
+  {
+   "id": 51,
+   "source": "Le Monde Informatique",
+   "titre": "Australie : le projet de centre de données d'Anthropic suspendu face aux inquiétudes locales",
+   "resume": "L’état du Queensland a décidé de geler pendant 60 jours ouvrés l'examen d'un vaste projet de centre de données qui doit accueillir Anthropic. En cause, les besoins énergétiques et hydriques de l'installation, mais aussi l'opposition des riverains et l'absence d'un cadre réglementaire adapté.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/australie-le-projet-de-centre-de-donnees-d-anthropic-suspendu-face-aux-inquietudes-locales"
+  },
+  {
+   "id": 52,
+   "source": "Le Monde Informatique",
+   "titre": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+   "resume": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts numériques n'ont pas été compromis. L'incident ravive les interrogations sur la sécurité des services centralisant les identifiants.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees"
+  },
+  {
+   "id": 53,
+   "source": "Le Monde Informatique",
+   "titre": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+   "resume": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles"
+  },
+  {
+   "id": 54,
+   "source": "Le Monde Informatique",
+   "titre": "Identité numérique : Docaposte lance Wallet Ready",
+   "resume": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready"
+  },
+  {
+   "id": 55,
+   "source": "CERT-FR actualités",
+   "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+   "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/"
+  },
+  {
+   "id": 56,
+   "source": "Developpez.com",
+   "titre": "JetBrains annonce la disponibilité de la version 2026.3 de Qodana, son outil d'analyse de la qualité du code, avec l'intégration des projets Dart et Flutter, et des améliorations en matière de sécurit",
+   "resume": "JetBrains annonce la disponibilité de la version 2026.3 de Qodana, son outil d'analyse de la qualité du code, avec l'intégration des projets Dart et Flutter et des améliorations en matière de sécurité Qodana est un outil d'analyse de la qualité du code qui utilise l'analyse statique pour aider les utilisateurs à réaliser des revues de code, à mettre en place des contrôles de qualité et à appliquer les directives relatives à la qualité du code. Lancé officiellement en juillet 2023, il est compati",
+   "lien": "https://jetbrains.developpez.com/actu/389608/JetBrains-annonce-la-disponibilite-de-la-version-2026-3-de-Qodana-son-outil-d-analyse-de-la-qualite-du-code-avec-l-integration-des-projets-Dart-et-Flutter-et-des-ameliorations-en-matiere-de-securite/"
+  },
+  {
+   "id": 57,
+   "source": "Developpez.com",
+   "titre": "Pénurie de consoles et 1 milliard de dollars de revenus supplémentaires : GTA 6 cartonne, mais les joueurs font état de surchauffes et d'arrêts imprévus. Le jeu met à rude épreuve les composants matér",
+   "resume": "Pénurie de consoles et 1 milliard de dollars de revenus supplémentaires : GTA 6 cartonne, mais les joueurs font état de surchauffes et d'arrêts imprévus. Le jeu met à rude épreuve les composants matériels Des techniciens de réparation signalent une augmentation des pannes sur les consoles de jeux Xbox Series X/S et PlayStation 5 à la suite de longues sessions de GTA 6. Ces incidents incluent des surchauffes, des arrêts imprévus et des défaillances de démarrage, probablement attribués à une charg",
+   "lien": "https://jeux.developpez.com/actu/389603/Penurie-de-consoles-et-1-milliard-de-dollars-de-revenus-supplementaires-GTA-6-cartonne-mais-les-joueurs-font-etat-de-surchauffes-et-d-arrets-imprevus-Le-jeu-met-a-rude-epreuve-les-composants-materiels/"
+  },
+  {
+   "id": 58,
+   "source": "Developpez.com",
+   "titre": "Au lendemain de la « mathocalypse », les mathématiciens explorent les implications de l'IA pour la recherche mathématique et l'avenir, les mathématiques doivent bénéficier d'une compréhension humaine",
+   "resume": "Au lendemain de la « mathocalypse », les mathématiciens explorent les implications de l'IA pour la recherche mathématique et l'avenir, les mathématiques doivent bénéficier d'une compréhension humaine Des mathématiciens de renom du MIT, de l'université de Harvard, de l'université Northwestern et de l'université de New York — tous experts dans leurs domaines respectifs — se sont réunis pour une discussion portant sur la qualité des mathématiques générées par l'IA, sur la manière dont l'IA remet en",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/389599/Au-lendemain-de-la-mathocalypse-les-mathematiciens-explorent-les-implications-de-l-IA-pour-la-recherche-mathematique-et-l-avenir-les-mathematiques-doivent-beneficier-d-une-comprehension-humaine/"
+  },
+  {
+   "id": 59,
+   "source": "Developpez.com",
+   "titre": "Mozilla lance Firefox 161, qui propose des paramètres VPN spécifiques à chaque site, un nettoyage des données du navigateur en un clic ainsi que de nouveaux thèmes",
+   "resume": "Mozilla lance Firefox 161, qui propose des paramètres VPN spécifiques à chaque site, un nettoyage des données du navigateur en un clic et de nouveaux thèmes Mozilla a publié Firefox 161, la dernière version de son navigateur Web open source. Cette mise à jour permet d'enregistrer et de remplir automatiquement les codes de sécurité des cartes bancaires enregistrées, d'activer le VPN intégré uniquement sur des sites spécifiques et d'effacer les données de navigation à l'aide d'un nouveau bouton da",
+   "lien": "https://web.developpez.com/actu/389578/Mozilla-lance-Firefox-161-qui-propose-des-parametres-VPN-specifiques-a-chaque-site-un-nettoyage-des-donnees-du-navigateur-en-un-clic-ainsi-que-de-nouveaux-themes/"
+  },
+  {
+   "id": 60,
+   "source": "Developpez.com",
+   "titre": "Nvidia a demandé à ses partenaires fabricants, notamment Dell et Super Micro, de cesser d'expédier des serveurs vers quatre pays d'Asie du Sud-Est, dans un contexte de surveillance accrue des USA",
+   "resume": "Nvidia a demandé à ses partenaires fabricants, notamment Dell et Super Micro, de cesser d'expédier des serveurs vers quatre pays d'Asie du Sud-Est, dans un contexte de surveillance accrue des USA Nvidia a récemment demandé à ses partenaires fabricants de cesser d'expédier des serveurs vers quatre pays d'Asie du Sud-Est, alors que les États-Unis examinent de près leurs liens présumés avec la Chine, a rapporté le Financial Times, citant trois personnes proches du dossier. Selon cet article, des pa",
+   "lien": "https://hardware.developpez.com/actu/389577/Nvidia-a-demande-a-ses-partenaires-fabricants-notamment-Dell-et-Super-Micro-de-cesser-d-expedier-des-serveurs-vers-quatre-pays-d-Asie-du-Sud-Est-dans-un-contexte-de-surveillance-accrue-des-USA/"
+  },
+  {
+   "id": 61,
+   "source": "Developpez.com",
+   "titre": "Google affichera les numéros de téléphone et les adresses des développeurs Android avec leurs applications, à partir du 1er mars 2027, et les utilisateurs partout dans le monde pourront les voir",
+   "resume": "Google affichera les numéros de téléphone et les adresses des développeurs Android avec leurs applications, à partir du 1er mars 2027, et les utilisateurs partout dans le monde pourront les voir Les développeurs doivent indiquer à Google, avant le 1er février 2027, s'ils sont considérés comme des « opérateurs » au sens de la loi européenne sur les services numériques. Google considère comme des opérateurs les développeurs qui tirent des revenus de leurs applications, par exemple via des téléchar",
+   "lien": "https://android.developpez.com/actu/389576/Google-affichera-les-numeros-de-telephone-et-les-adresses-des-developpeurs-Android-avec-leurs-applications-a-partir-du-1er-mars-2027-et-les-utilisateurs-partout-dans-le-monde-pourront-les-voir/"
+  },
+  {
+   "id": 62,
+   "source": "Developpez.com",
+   "titre": "Cloud One, la plateforme phare de cloud computing de l'armée de l'air américaine, a été victime d'une cyberattaque perpétrée par des pirates informatiques, exposant ainsi des informations sensibles",
+   "resume": "Cloud One, la plateforme phare de cloud computing de l'armée de l'air américaine, a été victime d'une cyberattaque perpétrée par des pirates informatiques, exposant ainsi des informations sensibles La plateforme Air Force Cloud One a fait l'objet d'une attention particulière le 27 novembre 2026, après que des rapports ont révélé que des pirates informatiques avaient pénétré son plan de contrôle administratif. Les pirates auraient pénétré dans « Cloud One », la plateforme phare de cloud computing",
+   "lien": "https://securite.developpez.com/actu/389575/Cloud-One-la-plateforme-phare-de-cloud-computing-de-l-armee-de-l-air-americaine-a-ete-victime-d-une-cyberattaque-perpetree-par-des-pirates-informatiques-exposant-ainsi-des-informations-sensibles/"
+  },
+  {
+   "id": 63,
+   "source": "Developpez.com",
+   "titre": "Un passionné d'IA remplace Linux par un système d'exploitation de 24 Ko écrit en assembleur x86-64 pur, qui démarre en 74 millisecondes, et n'exécute que le modèle d'IA local Qwen3-0.6B",
+   "resume": "Un passionné d'IA remplace Linux par un système d'exploitation de 24 Ko écrit en assembleur x86-64 pur, qui démarre en 74 millisecondes et n'exécute que le modèle d'IA local Qwen3-0.6B Un développeur a écrit un système d'exploitation amorçable entièrement en assembleur x86-64, dont la seule fonction est d'exécuter Qwen3-0.6B. L'ensemble du système d'exploitation pèse 24 Ko, affiche l'invite de commande en moins de 100 ms et, sur le même serveur EPYC, décode les tokens plus rapidement que llama.c",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/"
+  },
+  {
+   "id": 64,
+   "source": "Developpez.com",
+   "titre": "Après que Jensen Huang, PDG de Nvidia, a été pris au piège dans une situation réelle de « piège à miel », Anthropic soumet désormais des agents IA autonomes à des simulations numériques de ce type de ",
+   "resume": "Après que Jensen Huang, PDG de Nvidia, a été pris au piège dans une situation réelle de « piège à miel », Anthropic soumet désormais des agents IA autonomes à des simulations numériques de ce type de piège Alors que des rumeurs circulent selon lesquelles le PDG de Nvidia, Jensen Huang, aurait été pris au piège dans la vie réelle, Anthropic soumet désormais des agents IA autonomes à des simulations numériques de pièges afin de vérifier s'ils franchissent la ligne rouge. Pour le découvrir, Anthrop",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/389573/Apres-que-Jensen-Huang-PDG-de-Nvidia-a-ete-pris-au-piege-dans-une-situation-reelle-de-piege-a-miel-Anthropic-soumet-desormais-des-agents-IA-autonomes-a-des-simulations-numeriques-de-ce-type-de-piege/"
+  },
+  {
+   "id": 65,
+   "source": "Developpez.com",
+   "titre": "L'Ukraine a utilisé son système de défense aérienne laser « Blysk » pour abattre, pour la première fois en situation de combat, un drone russe Shahed à propulsion à réaction",
+   "resume": "L'Ukraine a utilisé son système de défense aérienne laser « Blysk » pour abattre, pour la première fois en situation de combat, un drone russe Shahed à propulsion à réaction L'Ukraine a utilisé pour la première fois une arme laser terrestre pour abattre un drone d'attaque russe à propulsion à réaction, marquant ainsi une avancée significative dans ses efforts pour contrer les attaques aériennes de plus en plus sophistiquées de Moscou. L'interception a été réalisée à l'aide du système de défense.",
+   "lien": "https://embarque.developpez.com/actu/389572/L-Ukraine-a-utilise-son-systeme-de-defense-aerienne-laser-Blysk-pour-abattre-pour-la-premiere-fois-en-situation-de-combat-un-drone-russe-Shahed-a-propulsion-a-reaction/"
+  },
+  {
+   "id": 66,
+   "source": "Developpez.com",
+   "titre": "Les puces d'IA les plus puissantes de Nvidia, les Blackwell, découvertes dans un centre de données chinois lié à Alice Huang, le rack de serveurs GB300 NVL72 équipé de 72 GPU Blackwell Ultra",
+   "resume": "Les puces d'IA les plus puissantes de Nvidia, les Blackwell, découvertes dans un centre de données chinois lié à Alice Huang, un rack de serveurs GB300 NVL72 équipé de 72 GPU Blackwell Ultra Des puces d'IA de pointe de Nvidia, soumises aux contrôles à l'exportation américains, ont été découvertes dans un centre de données chinois lié à Alice Huang, la femme d'affaires chinoise avec laquelle le PDG de Nvidia, Jensen Huang, a entretenu une liaison extraconjugale. Ces conclusions contredisent égale",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/389571/Les-puces-d-IA-les-plus-puissantes-de-Nvidia-les-Blackwell-decouvertes-dans-un-centre-de-donnees-chinois-lie-a-Alice-Huang-le-rack-de-serveurs-GB300-NVL72-equipe-de-72-GPU-Blackwell-Ultra/"
+  },
+  {
+   "id": 67,
+   "source": "Developpez.com",
+   "titre": "Les initialiseurs désignés, la meilleure fonctionnalité de C++20, par Mathieu Ropert",
+   "resume": "Les initialiseurs désignés, la meilleure fonctionnalité de C++20, par Mathieu Ropert Si vous suivez mes analyses sans concession sur le C++, vous avez peut-être remarqué que je ne me suis pas montré très enthousiaste face aux récentes évolutions du langage. Bien que certaines d'entre elles aient constitué des ajouts intéressants, je n'ai pas eu l'impression qu'elles aient eu un impact significatif sur mon code, sauf dans des cas d'utilisation assez spécifiques. Mais depuis quelques mois, j'utili",
+   "lien": "https://cpp.developpez.com/actu/389545/Les-initialiseurs-designes-la-meilleure-fonctionnalite-de-Cplusplus20-par-Mathieu-Ropert/"
+  },
+  {
+   "id": 68,
+   "source": "BleepingComputer",
+   "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "resume": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  {
+   "id": 69,
+   "source": "BleepingComputer",
+   "titre": "AI agents can cut security corners—and you wouldn’t even notice",
+   "resume": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+  },
+  {
+   "id": 70,
+   "source": "BleepingComputer",
+   "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
+  },
+  {
+   "id": 71,
+   "source": "BleepingComputer",
+   "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "resume": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+  },
+  {
+   "id": 72,
+   "source": "BleepingComputer",
+   "titre": "Com group leader gets 14.5 years for blackmailing young girls",
+   "resume": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
+  }
+ ]
+}
