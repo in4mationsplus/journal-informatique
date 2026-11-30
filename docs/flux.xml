@@ -7,6 +7,23 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 30 novembre 2026, édition de midi</title>
+<guid isPermaLink="false">journal-2026-11-30-midi.mp3</guid>
+<pubDate>Mon, 30 Nov 2026 11:05:50 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-midi.mp3" length="2295792" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-30-midi.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] RSA-2048 : la rumeur d'un craquage par l'IA et la riposte des cryptographes&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-des-chercheurs-de-premier-plan-sunissent.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/lia-pourrait-fragiliser-le-chiffrement-avant-larrivee-des-ordinateurs-quantiques-508895.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Telegram alerte les utilisateurs d'iPhone non mis à jour&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/toutes-vos-donnees-danger-telegram-alerte-utilisateurs-diphone-qui-nont-pas-mis-a-jour-ios.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] pCloud Pass confirme une intrusion&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] easyDNS : des données clients et des clés AWS volées&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Jagex, l'éditeur de RuneScape, victime d'une intrusion&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] DeepSeek V4 Pro : des garde-fous fragiles face aux contournements&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-pro-les-garde-fous-des-modeles-a-poids-ouverts-mis-a-l-epreuve"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Amazon va vendre ses puces Trainium aux centres de données tiers&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/zdnet-morning-30-11-2026-aws-ouvre-ses-puces-trainium-aux-datacenters-tiers-framasoft-devoile-sa-feuille-de-route-la-menace-du-shimming-508907.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/amazon-veut-vendre-ses-puces-trainium-a-des-tiers-et-defier-nvidia-508890.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Nvidia durcit l'attribution de ses GPU aux néoclouds&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/nvidia-durcit-ses-regles-dattribution-de-gpu-aux-neoclouds-508893.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] OpenAI accuse Apple de freiner ses appareils d'IA&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 30 novembre 2026, édition du matin</title>
 <guid isPermaLink="false">journal-2026-11-30-matin.mp3</guid>
 <pubDate>Mon, 30 Nov 2026 05:05:13 +0000</pubDate>

@@ -1,5 +1,143 @@
 [
  {
+  "titre": "Journal du lundi 30 novembre 2026, édition de midi",
+  "fichier": "journal-2026-11-30-midi.mp3",
+  "date": "Mon, 30 Nov 2026 11:05:50 +0000",
+  "taille": 2295792,
+  "duree": 383,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "RSA-2048 : la rumeur d'un craquage par l'IA et la riposte des cryptographes",
+    "rubrique": "Sécurité",
+    "debut": 15.6,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-des-chercheurs-de-premier-plan-sunissent.html"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/lia-pourrait-fragiliser-le-chiffrement-avant-larrivee-des-ordinateurs-quantiques-508895.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Telegram alerte les utilisateurs d'iPhone non mis à jour",
+    "rubrique": "Sécurité",
+    "debut": 64.39,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/toutes-vos-donnees-danger-telegram-alerte-utilisateurs-diphone-qui-nont-pas-mis-a-jour-ios.html"
+     }
+    ]
+   },
+   {
+    "titre": "pCloud Pass confirme une intrusion",
+    "rubrique": "Sécurité",
+    "debut": 99.17,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html"
+     }
+    ]
+   },
+   {
+    "titre": "easyDNS : des données clients et des clés AWS volées",
+    "rubrique": "Sécurité",
+    "debut": 130.8,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+     }
+    ]
+   },
+   {
+    "titre": "Jagex, l'éditeur de RuneScape, victime d'une intrusion",
+    "rubrique": "Sécurité",
+    "debut": 162.84,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "DeepSeek V4 Pro : des garde-fous fragiles face aux contournements",
+    "rubrique": "IA",
+    "debut": 195.17,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-pro-les-garde-fous-des-modeles-a-poids-ouverts-mis-a-l-epreuve"
+     }
+    ]
+   },
+   {
+    "titre": "Amazon va vendre ses puces Trainium aux centres de données tiers",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 232.01,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/zdnet-morning-30-11-2026-aws-ouvre-ses-puces-trainium-aux-datacenters-tiers-framasoft-devoile-sa-feuille-de-route-la-menace-du-shimming-508907.htm#xtor=RSS-1"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/amazon-veut-vendre-ses-puces-trainium-a-des-tiers-et-defier-nvidia-508890.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia durcit l'attribution de ses GPU aux néoclouds",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 267.46,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/nvidia-durcit-ses-regles-dattribution-de-gpu-aux-neoclouds-508893.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI accuse Apple de freiner ses appareils d'IA",
+    "rubrique": "Business et régulation",
+    "debut": 301.85,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia"
+     }
+    ]
+   },
+   {
+    "titre": "Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine",
+    "rubrique": "Business et régulation",
+    "debut": 340.78,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-midi.mp3"
+ },
+ {
   "titre": "Journal du lundi 30 novembre 2026, édition du matin",
   "fichier": "journal-2026-11-30-matin.mp3",
   "date": "Mon, 30 Nov 2026 05:05:13 +0000",
