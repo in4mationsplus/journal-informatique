@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 30 novembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-11-30-matin.mp3</guid>
+<pubDate>Mon, 30 Nov 2026 05:05:13 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-matin.mp3" length="653040" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-30-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Windows Server 2028 : première préversion&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Framasoft veut réensauvager Internet&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du dimanche 29 novembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-11-29-soir.mp3</guid>
 <pubDate>Sun, 29 Nov 2026 17:04:56 +0000</pubDate>

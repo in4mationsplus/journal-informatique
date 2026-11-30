@@ -788,7 +788,12 @@
   "https://www.zdnet.fr/guide-achat/testees-a-41-c-loukitel-rt10-5g-tient-32-h-face-a-samsung-dell-et-getac-508844.htm#xtor=RSS-1": 1795971896.5669127,
   "https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1": 1795971896.5669127,
   "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": 1795971896.5669127,
-  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": 1795971896.5669127
+  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": 1795971896.5669127,
+  "https://www.numerama.com/tech/2383165-ecoute-moi-bien-cretin-ce-jeu-vous-transforme-en-larbin-dune-ia-tyrannique-persuadee-que-vous-etes-son-agent.html": 1796015113.6682532,
+  "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html": 1796015113.6682532,
+  "https://www.01net.com/bons-plans/black-friday-amazon-lache-un-deal-xl-sur-les-ray-ban-meta-headliner-et-wayfarer-35.html": 1796015113.6682532,
+  "https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1": 1796015113.6682532,
+  "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite": 1796015113.6682532
  },
  "sujets_recents": [
   {
@@ -1358,9 +1363,55 @@
   {
    "titre": "Retirer Copilot de Windows 11, en six étapes",
    "t": 1795971896.5669127
+  },
+  {
+   "titre": "Windows Server 2028 : première préversion",
+   "t": 1796015113.6682532
+  },
+  {
+   "titre": "Framasoft veut réensauvager Internet",
+   "t": 1796015113.6682532
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 30 novembre 2026, édition du matin",
+   "fichier": "journal-2026-11-30-matin.mp3",
+   "date": "Mon, 30 Nov 2026 05:05:13 +0000",
+   "taille": 653040,
+   "duree": 109,
+   "notes": "<p><b>[Cloud et infrastructure] Windows Server 2028 : première préversion</b> — <a href=\"https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite\">LeMagIT</a></p>\n<p><b>[Business et régulation] Framasoft veut réensauvager Internet</b> — <a href=\"https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Windows Server 2028 : première préversion",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 16.03,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite"
+      }
+     ]
+    },
+    {
+     "titre": "Framasoft veut réensauvager Internet",
+     "rubrique": "Business et régulation",
+     "debut": 65.3,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 29 novembre 2026, édition du soir",
    "fichier": "journal-2026-11-29-soir.mp3",
