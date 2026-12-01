@@ -1,5 +1,181 @@
 [
  {
+  "titre": "Journal du mardi 1 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-01-midi.mp3",
+  "date": "Tue, 01 Dec 2026 11:05:46 +0000",
+  "taille": 3154032,
+  "duree": 526,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Anthropic publie son attaque quantique contre les standards post-quantiques",
+    "rubrique": "Sécurité",
+    "debut": 18.94,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2388409-un-resultat-galactique-quest-ce-que-lattaque-quantique-danthropic-prouve-reellement.html"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2388389-apres-lattaque-quantique-de-claude-des-cryptographes-appellent-a-ne-pas-retarder-la-transition-vers-le-chiffrement-du-futur.html"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html"
+     },
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/un-territoire-inconfortable-et-largement-nouveau-anthropic-decouvre-une-faille-dans-le-chiffrement-qui-doit-resister-aux-ordinateurs-quantiques.html"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/anthropic-teste-les-normes-du-nist-avec-claude-aucun-risque-pour-vos-donnees-508970.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+    "rubrique": "Sécurité",
+    "debut": 82.97,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi"
+     }
+    ]
+   },
+   {
+    "titre": "Attaques par IA : la CISA alerte, Cisco et AWS répondent",
+    "rubrique": "Sécurité",
+    "debut": 128.59,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/face-aux-attaques-par-ia-cisco-et-aws-automatisent-les-operations-de-securite-508973.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic reporte le préentraînement de son prochain modèle",
+    "rubrique": "IA",
+    "debut": 173.62,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie"
+     }
+    ]
+   },
+   {
+    "titre": "ChatGPT esquisse les contours d'un système d'exploitation pour smartphone",
+    "rubrique": "IA",
+    "debut": 218.26,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/applications-developpement/chatgpt-esquisse-les-contours-d-un-os-pour-smartphone"
+     }
+    ]
+   },
+   {
+    "titre": "AWS veut des usines logicielles pilotées par un seul développeur",
+    "rubrique": "Développement",
+    "debut": 253.56,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/aws-vers-des-usines-logicielles-pilotees-par-un-seul-developpeur-508977.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "SpaceX renomme Cursor en Grok Build",
+    "rubrique": "Développement",
+    "debut": 293.45,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/spacex-renomme-cursor-en-grok-build/"
+     }
+    ]
+   },
+   {
+    "titre": "Les États-Unis ordonnent à l'opérateur RETN de débrancher ses équipements",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 331.13,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271036/les-etats-unis-ordonnent-a-loperateur-retn-de-debrancher-ses-equipements-reseaux/"
+     }
+    ]
+   },
+   {
+    "titre": "Free Pro obtient la qualification SecNumCloud 3.2",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 371.06,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/apres-quatre-ans-free-pro-obtient-sa-qualification-secnumcloud-3-2-de-lanssi/"
+     }
+    ]
+   },
+   {
+    "titre": "Ericsson : le trafic mobile de l'IA générative est multiplié par cinq",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 409.56,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ia-generative-commence-a-bousculer-le-trafic-mobile-selon-ericsson"
+     }
+    ]
+   },
+   {
+    "titre": "AI Act : le filigrane obligatoire pour les contenus d'IA générative dès mercredi",
+    "rubrique": "Business et régulation",
+    "debut": 445.08,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/ai-act-des-mercredi-chatgpt-claude-ou-encore-gemini-passent-au-filigrane-obligatoire-en-europe-508979.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "L'IA gèle les embauches des cadres et des jeunes diplômés",
+    "rubrique": "Business et régulation",
+    "debut": 481.61,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/zd-tech-cadres-et-experts-pourquoi-lia-gele-vos-embauches-selon-la-coface-508542.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-01-midi.mp3"
+ },
+ {
   "titre": "Journal du mardi 1 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-01-matin.mp3",
   "date": "Tue, 01 Dec 2026 05:05:40 +0000",
