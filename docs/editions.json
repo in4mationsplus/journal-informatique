@@ -1,5 +1,187 @@
 [
  {
+  "titre": "Journal du mardi 1 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-01-matin.mp3",
+  "date": "Tue, 01 Dec 2026 05:05:40 +0000",
+  "taille": 3718224,
+  "duree": 620,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Chiffrement : Anthropic prépare une annonce, pas un cassage de RSA",
+    "rubrique": "Sécurité",
+    "debut": 22.01,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389623/Alors-qu-OpenAI-et-Anthropic-annoncent-de-plus-en-plus-de-percees-mathematiques-des-experts-se-demandent-si-ces-laboratoires-d-IA-ne-cachent-pas-des-decouvertes-capables-de-briser-le-chiffrement/"
+     }
+    ]
+   },
+   {
+    "titre": "Rhysida : un affidé du rançongiciel s'est mis à l'IA",
+    "rubrique": "Sécurité",
+    "debut": 75.02,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA"
+     }
+    ]
+   },
+   {
+    "titre": "Quand la cyberattaque commence dans les systèmes industriels",
+    "rubrique": "Sécurité",
+    "debut": 119.23,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels"
+     }
+    ]
+   },
+   {
+    "titre": "CHU de Bordeaux : le pirate diffuse les données volées",
+    "rubrique": "Sécurité",
+    "debut": 158.23,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/"
+     }
+    ]
+   },
+   {
+    "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+    "rubrique": "Sécurité",
+    "debut": 201.62,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/"
+     }
+    ]
+   },
+   {
+    "titre": "Tchéquie : trois services publics suspendus après une cyberattaque",
+    "rubrique": "Sécurité",
+    "debut": 241.8,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/"
+     }
+    ]
+   },
+   {
+    "titre": "Deux portails publics touchés : la DSAC et le régime de retraite de l'Alabama",
+    "rubrique": "Sécurité",
+    "debut": 281.4,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/"
+     }
+    ]
+   },
+   {
+    "titre": "Google Authenticator plante sur iOS 27 et bloque des comptes",
+    "rubrique": "Sécurité",
+    "debut": 320.4,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+     }
+    ]
+   },
+   {
+    "titre": "Turnitin confirme une intrusion de plus d'un mois",
+    "rubrique": "Sécurité",
+    "debut": 360.19,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "dm : des données clients exposées chez un sous-traitant, Bazaarvoice",
+    "rubrique": "Sécurité",
+    "debut": 399.36,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "AWS lance Quick Docs, Sheets et Slides, face à Microsoft et Google",
+    "rubrique": "IA",
+    "debut": 436.87,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://cloud-computing.developpez.com/actu/389621/Amazon-AWS-Cloud-a-lance-des-applications-bureautiques-natives-de-l-IA-pour-concurrencer-Microsoft-et-Google-et-a-utilise-des-agents-de-codage-IA-pour-aider-a-developper-Quick-Docs-Sheets-et-Slides/"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/blogs/green-si/les-outils-de-collaboration-a-lere-de-lia-partie-1-508759.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Linus Torvalds s'emporte contre un correctif de 41 000 lignes, puis l'intègre",
+    "rubrique": "Développement",
+    "debut": 484.32,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/linus-torvalds-semporte-a-propos-dun-correctif-de-41-000-lignes-pour-le-noyau-linux-avant-de-lintegrer-quand-meme-508921.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Datacenters d'IA en France : The Shift Project alerte sur le manque d'électricité",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 529.22,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite"
+     }
+    ]
+   },
+   {
+    "titre": "Éric Bothorel proposé à la présidence de l'Arcep",
+    "rubrique": "Business et régulation",
+    "debut": 571.92,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-01-matin.mp3"
+ },
+ {
   "titre": "Journal du lundi 30 novembre 2026, édition du soir",
   "fichier": "journal-2026-11-30-soir.mp3",
   "date": "Mon, 30 Nov 2026 17:06:06 +0000",

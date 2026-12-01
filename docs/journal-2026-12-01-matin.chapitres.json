@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 22.01,
+   "title": "Chiffrement : Anthropic prépare une annonce, pas un cassage de RSA",
+   "url": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 75.02,
+   "title": "Rhysida : un affidé du rançongiciel s'est mis à l'IA",
+   "url": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA"
+  },
+  {
+   "startTime": 119.23,
+   "title": "Quand la cyberattaque commence dans les systèmes industriels",
+   "url": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels"
+  },
+  {
+   "startTime": 158.23,
+   "title": "CHU de Bordeaux : le pirate diffuse les données volées",
+   "url": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/"
+  },
+  {
+   "startTime": 201.62,
+   "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+   "url": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/"
+  },
+  {
+   "startTime": 241.8,
+   "title": "Tchéquie : trois services publics suspendus après une cyberattaque",
+   "url": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/"
+  },
+  {
+   "startTime": 281.4,
+   "title": "Deux portails publics touchés : la DSAC et le régime de retraite de l'Alabama",
+   "url": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/"
+  },
+  {
+   "startTime": 320.4,
+   "title": "Google Authenticator plante sur iOS 27 et bloque des comptes",
+   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+  },
+  {
+   "startTime": 360.19,
+   "title": "Turnitin confirme une intrusion de plus d'un mois",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+  },
+  {
+   "startTime": 399.36,
+   "title": "dm : des données clients exposées chez un sous-traitant, Bazaarvoice",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+  },
+  {
+   "startTime": 436.87,
+   "title": "AWS lance Quick Docs, Sheets et Slides, face à Microsoft et Google",
+   "url": "https://cloud-computing.developpez.com/actu/389621/Amazon-AWS-Cloud-a-lance-des-applications-bureautiques-natives-de-l-IA-pour-concurrencer-Microsoft-et-Google-et-a-utilise-des-agents-de-codage-IA-pour-aider-a-developper-Quick-Docs-Sheets-et-Slides/"
+  },
+  {
+   "startTime": 484.32,
+   "title": "Linus Torvalds s'emporte contre un correctif de 41 000 lignes, puis l'intègre",
+   "url": "https://www.zdnet.fr/actualites/linus-torvalds-semporte-a-propos-dun-correctif-de-41-000-lignes-pour-le-noyau-linux-avant-de-lintegrer-quand-meme-508921.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 529.22,
+   "title": "Datacenters d'IA en France : The Shift Project alerte sur le manque d'électricité",
+   "url": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite"
+  },
+  {
+   "startTime": 571.92,
+   "title": "Éric Bothorel proposé à la présidence de l'Arcep",
+   "url": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/"
+  }
+ ]
+}

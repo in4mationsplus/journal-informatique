@@ -7,6 +7,27 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du mardi 1 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-01-matin.mp3</guid>
+<pubDate>Tue, 01 Dec 2026 05:05:40 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-01-matin.mp3" length="3718224" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-01-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Chiffrement : Anthropic prépare une annonce, pas un cassage de RSA&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://intelligence-artificielle.developpez.com/actu/389623/Alors-qu-OpenAI-et-Anthropic-annoncent-de-plus-en-plus-de-percees-mathematiques-des-experts-se-demandent-si-ces-laboratoires-d-IA-ne-cachent-pas-des-decouvertes-capables-de-briser-le-chiffrement/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Rhysida : un affidé du rançongiciel s'est mis à l'IA&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Quand la cyberattaque commence dans les systèmes industriels&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] CHU de Bordeaux : le pirate diffuse les données volées&lt;/b&gt; — &lt;a href="https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Grenoble : un accès à un pare-feu Fortinet mis en vente&lt;/b&gt; — &lt;a href="https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Tchéquie : trois services publics suspendus après une cyberattaque&lt;/b&gt; — &lt;a href="https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Deux portails publics touchés : la DSAC et le régime de retraite de l'Alabama&lt;/b&gt; — &lt;a href="https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Google Authenticator plante sur iOS 27 et bloque des comptes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Turnitin confirme une intrusion de plus d'un mois&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] dm : des données clients exposées chez un sous-traitant, Bazaarvoice&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] AWS lance Quick Docs, Sheets et Slides, face à Microsoft et Google&lt;/b&gt; — &lt;a href="https://cloud-computing.developpez.com/actu/389621/Amazon-AWS-Cloud-a-lance-des-applications-bureautiques-natives-de-l-IA-pour-concurrencer-Microsoft-et-Google-et-a-utilise-des-agents-de-codage-IA-pour-aider-a-developper-Quick-Docs-Sheets-et-Slides/"&gt;Developpez.com&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/blogs/green-si/les-outils-de-collaboration-a-lere-de-lia-partie-1-508759.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Linus Torvalds s'emporte contre un correctif de 41 000 lignes, puis l'intègre&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/linus-torvalds-semporte-a-propos-dun-correctif-de-41-000-lignes-pour-le-noyau-linux-avant-de-lintegrer-quand-meme-508921.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Datacenters d'IA en France : The Shift Project alerte sur le manque d'électricité&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Éric Bothorel proposé à la présidence de l'Arcep&lt;/b&gt; — &lt;a href="https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 30 novembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-11-30-soir.mp3</guid>
 <pubDate>Mon, 30 Nov 2026 17:06:06 +0000</pubDate>
