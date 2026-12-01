@@ -1,5 +1,168 @@
 [
  {
+  "titre": "Journal du mardi 1 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-01-soir.mp3",
+  "date": "Tue, 01 Dec 2026 17:06:01 +0000",
+  "taille": 3357648,
+  "duree": 560,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "USB2Shell : une faille du noyau Linux déclenchée par un appareil USB piégé",
+    "rubrique": "Sécurité",
+    "debut": 17.95,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2389097-cette-fois-on-sattaque-au-physique-voici-usb2shell-la-faille-linux-qui-permet-de-prendre-le-controle-dune-machine-sans-un-seul-clic.html"
+     }
+    ]
+   },
+   {
+    "titre": "Serveurs HFS : l'agence américaine CISA impose un correctif d'ici jeudi",
+    "rubrique": "Sécurité",
+    "debut": 65.4,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+     }
+    ]
+   },
+   {
+    "titre": "JERA, premier producteur d'électricité du Japon, victime d'un vol de données",
+    "rubrique": "Sécurité",
+    "debut": 110.02,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+     }
+    ]
+   },
+   {
+    "titre": "UltraMob : un logiciel espion caché six mois dans une application de l'App Store",
+    "rubrique": "Sécurité",
+    "debut": 154.2,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271366/une-application-a-cache-le-logiciel-espion-ultramob-sur-lapp-store-pendant-six-mois/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft Entra ID : de nouveaux contrôles contre la fraude automatisée sur l'authentification par téléphone",
+    "rubrique": "Sécurité",
+    "debut": 196.08,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+     }
+    ]
+   },
+   {
+    "titre": "Corée du Nord : un rapport décrit une armée de pirates au service du financement nucléaire",
+    "rubrique": "Sécurité",
+    "debut": 238.08,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/389636/Les-hackers-nord-coreens-generent-des-milliards-pour-financer-les-ambitions-nucleaires-de-leur-pays-un-rapport-revele-comment-la-Coree-du-Nord-a-constitue-une-armee-de-hackers/"
+     }
+    ]
+   },
+   {
+    "titre": "Google Antigravity : la vérification par SMS étendue pour débloquer les comptes suspendus",
+    "rubrique": "IA",
+    "debut": 278.26,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/389635/Google-etend-la-verification-par-SMS-pour-debloquer-les-comptes-suspendus-apres-la-desactivation-d-un-compte-pour-cause-de-bot-lors-de-l-utilisation-de-son-outil-de-codage-agentique-Antigravity/"
+     }
+    ]
+   },
+   {
+    "titre": "Google Search pourrait devenir en 2027 le premier agent d'IA grand public au monde",
+    "rubrique": "IA",
+    "debut": 318.14,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/google-search-pourrait-devenir-le-premier-agent-dia-grand-public-au-monde-en-2027-509040.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Doctolib prépare une IA qui donne des conseils médicaux",
+    "rubrique": "IA",
+    "debut": 358.13,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/doctolib-va-lancer-une-ia-qui-donne-des-conseils-medicaux-et-veut-que-vous-lacceptiez.html"
+     }
+    ]
+   },
+   {
+    "titre": "Un logiciel audio pour casques gaming use les SSD, après les pilotes AMD et NVIDIA",
+    "rubrique": "Développement",
+    "debut": 399.26,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/apres-les-pilotes-nvidia-et-amd-un-logiciel-audio-ruine-votre-ssd.html"
+     }
+    ]
+   },
+   {
+    "titre": "JetBrains publie YouTrack 2026.3, avec une IA selon vos conditions",
+    "rubrique": "Développement",
+    "debut": 440.71,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://jetbrains.developpez.com/actu/389657/JetBrains-annonce-YouTrack-2026-3-la-derniere-version-de-son-logiciel-de-suivi-des-bogues-de-gestion-des-tickets-et-de-gestion-de-projet-avec-l-IA-selon-vos-conditions/"
+     }
+    ]
+   },
+   {
+    "titre": "L'Arcom met en demeure Meta, Telegram et X de bloquer des comptes de médias russes",
+    "rubrique": "Business et régulation",
+    "debut": 477.98,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/larcom-hausse-le-ton-face-a-meta-telegram-et-x-apres-leur-refus-de-bloquer-certains-comptes-russes.html"
+     }
+    ]
+   },
+   {
+    "titre": "Quantique : Quandela lève 130 millions d'euros, Quobly 115 millions",
+    "rubrique": "Business et régulation",
+    "debut": 518.02,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/quandela-leve-130-m-pour-industrialiser-le-quantique"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271192/quantique-les-start-up-levent-des-millions-la-france-et-leurope-misent-des-milliards/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-01-soir.mp3"
+ },
+ {
   "titre": "Journal du mardi 1 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-01-midi.mp3",
   "date": "Tue, 01 Dec 2026 11:05:46 +0000",
@@ -2483,275 +2646,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-25-matin.mp3"
- },
- {
-  "titre": "Journal du mardi 24 novembre 2026, édition du matin",
-  "fichier": "journal-2026-11-24-matin.mp3",
-  "date": "Tue, 24 Nov 2026 05:03:37 +0000",
-  "taille": 4641696,
-  "duree": 774,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cisco Expressway activement exploitée",
-    "rubrique": "Sécurité",
-    "debut": 17.71,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/"
-     }
-    ]
-   },
-   {
-    "titre": "Faille Azure API Management exploitée",
-    "rubrique": "Sécurité",
-    "debut": 67.32,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenRouter exclut des fournisseurs d'IA après des fuites de secrets",
-    "rubrique": "Sécurité",
-    "debut": 106.78,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/openrouter-durcit-son-option-zero-data-retention-apres-lenquete-de-dragos/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/"
-     },
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655292/Supply-Chain-IA-les-fuites-de-secrets-dans-les-infrastructures-dinference"
-     }
-    ]
-   },
-   {
-    "titre": "Le CHU de Guadeloupe paralysé par un rançongiciel",
-    "rubrique": "Sécurité",
-    "debut": 160.78,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/le-chu-de-la-guadeloupe-vise-par-une-attaque-par-rancongiciel-508447.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/le-chu-de-guadeloupe-est-paralyse-par-une-cyberattaque/"
-     }
-    ]
-   },
-   {
-    "titre": "Nissan : un outil de diagnostic compromis",
-    "rubrique": "Sécurité",
-    "debut": 202.85,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/apres-une-cyberattaque-nissan-coupe-un-outil-vital-pour-ses-concessionnaires.html"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic lance Claude Ship",
-    "rubrique": "IA",
-    "debut": 243.22,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2382945-anthropic-lance-claude-ship-un-outil-qui-veut-valider-votre-code-a-la-place-de-vos-collegues.html"
-     }
-    ]
-   },
-   {
-    "titre": "L'IA et l'hypothèse de Riemann",
-    "rubrique": "IA",
-    "debut": 281.9,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2382757-les-regards-se-tournent-vers-p-vs-np-apres-riemann-lia-sattaque-a-une-autre-enigme-a-un-million-de-dollars.html"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/269118/hypothese-de-riemann-une-preuve-generee-par-ia-est-elle-utile-aux-mathematiciens/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic en Bourse : 1 600 milliards de dollars de valorisation",
-    "rubrique": "IA",
-    "debut": 326.47,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-atteint-1-600-md-de-valorisation-apres-son-introduction-en-bourse"
-     },
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/laction-anthropic-frole-son-prix-dintroduction-a-sa-deuxieme-seance/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI propose des limites communes pour les modèles les plus puissants",
-    "rubrique": "IA",
-    "debut": 371.21,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-propose-des-limites-communes-pour-encadrer-le-developpement-des-modeles-d-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Chez OpenAI, les agents surveillent mieux qu'ils ne codent",
-    "rubrique": "IA",
-    "debut": 410.23,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/"
-     }
-    ]
-   },
-   {
-    "titre": "Amazon négocie le rachat de Decart",
-    "rubrique": "IA",
-    "debut": 453.07,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/amazon-negocierait-lacquisition-de-decart-specialiste-de-lefficacite-des-modeles-dia-508396.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/amazon-proche-d-un-accord-pour-acquerir-la-start-up-israelienne-decart"
-     }
-    ]
-   },
-   {
-    "titre": "PowerShell 7 va s'intégrer à Windows",
-    "rubrique": "Développement",
-    "debut": 491.69,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/269400/powershell-7-va-integrer-windows-les-entreprises-vont-devoir-verifier-sa-compatibilite/"
-     }
-    ]
-   },
-   {
-    "titre": "Pilotes graphiques AMD et NVIDIA : des écritures disque permanentes",
-    "rubrique": "Développement",
-    "debut": 531.12,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/268322/a-cause-dun-bug-les-pilotes-amd-et-nvidia-ecrivent-constamment-sur-le-disque/"
-     }
-    ]
-   },
-   {
-    "titre": "OVHcloud vise deux milliards d'euros de chiffre d'affaires",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 565.87,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655352/Le-vent-tourne-en-Europe-OVHCloud-vise-2-milliards-deuros-de-chiffre-daffaires"
-     },
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655332/Pour-Octave-Klaba-OVHcloud-les-GPU-de-Nvidia-sont-enfin-rentables"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/cloud-souverain-l-europe-cherche-a-reduire-sa-dependance-aux-geants-americains"
-     }
-    ]
-   },
-   {
-    "titre": "Trump menace de taxer les datacenters construits à l'étranger",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 615.26,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/trump-menace-de-taxer-les-datacenters-americains-construits-a-l-etranger"
-     }
-    ]
-   },
-   {
-    "titre": "Jensen Huang redevient PDG de Nvidia",
-    "rubrique": "Business et régulation",
-    "debut": 649.66,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2382845-immense-rebondissement-jensen-huang-redevient-le-patron-de-nvidia.html"
-     },
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/rebondissement-chez-nvidia-jensen-huang-est-de-retour-comme-pdg.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/nvidia-reintegre-jensen-huang-laction-bondit-de-27-508435.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/269365/nvidia-reinstalle-jensen-huang-a-son-poste-de-ceo/"
-     },
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655333/Washington-remet-Jensen-Huang-a-la-tete-de-Nvidia"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/nvidia-reinstalle-jensen-huang-au-poste-de-ceo"
-     },
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/nvidia-rappelle-jensen-huang-a-sa-tete-onze-jours-apres-sa-demission/"
-     }
-    ]
-   },
-   {
-    "titre": "CrowdStrike va racheter Zscaler pour 44 milliards de dollars",
-    "rubrique": "Business et régulation",
-    "debut": 696.94,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/crowdstrike-va-racheter-zscaler-pour-44-milliards-de-dollars/"
-     }
-    ]
-   },
-   {
-    "titre": "Bending Spoons rachète Mailchimp",
-    "rubrique": "Business et régulation",
-    "debut": 735.05,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/bending-spoons-rachete-mailchimp-pour-3-68-md-cinq-ans-apres-son-acquisition-par-intuit"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-24-matin.mp3"
  }
 ]

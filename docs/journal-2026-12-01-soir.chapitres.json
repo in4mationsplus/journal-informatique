@@ -1,0 +1,74 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.95,
+   "title": "USB2Shell : une faille du noyau Linux déclenchée par un appareil USB piégé",
+   "url": "https://www.numerama.com/cyberguerre/2389097-cette-fois-on-sattaque-au-physique-voici-usb2shell-la-faille-linux-qui-permet-de-prendre-le-controle-dune-machine-sans-un-seul-clic.html"
+  },
+  {
+   "startTime": 65.4,
+   "title": "Serveurs HFS : l'agence américaine CISA impose un correctif d'ici jeudi",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+  },
+  {
+   "startTime": 110.02,
+   "title": "JERA, premier producteur d'électricité du Japon, victime d'un vol de données",
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+  },
+  {
+   "startTime": 154.2,
+   "title": "UltraMob : un logiciel espion caché six mois dans une application de l'App Store",
+   "url": "https://next.ink/271366/une-application-a-cache-le-logiciel-espion-ultramob-sur-lapp-store-pendant-six-mois/"
+  },
+  {
+   "startTime": 196.08,
+   "title": "Microsoft Entra ID : de nouveaux contrôles contre la fraude automatisée sur l'authentification par téléphone",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+  },
+  {
+   "startTime": 238.08,
+   "title": "Corée du Nord : un rapport décrit une armée de pirates au service du financement nucléaire",
+   "url": "https://securite.developpez.com/actu/389636/Les-hackers-nord-coreens-generent-des-milliards-pour-financer-les-ambitions-nucleaires-de-leur-pays-un-rapport-revele-comment-la-Coree-du-Nord-a-constitue-une-armee-de-hackers/"
+  },
+  {
+   "startTime": 278.26,
+   "title": "Google Antigravity : la vérification par SMS étendue pour débloquer les comptes suspendus",
+   "url": "https://securite.developpez.com/actu/389635/Google-etend-la-verification-par-SMS-pour-debloquer-les-comptes-suspendus-apres-la-desactivation-d-un-compte-pour-cause-de-bot-lors-de-l-utilisation-de-son-outil-de-codage-agentique-Antigravity/"
+  },
+  {
+   "startTime": 318.14,
+   "title": "Google Search pourrait devenir en 2027 le premier agent d'IA grand public au monde",
+   "url": "https://www.zdnet.fr/actualites/google-search-pourrait-devenir-le-premier-agent-dia-grand-public-au-monde-en-2027-509040.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 358.13,
+   "title": "Doctolib prépare une IA qui donne des conseils médicaux",
+   "url": "https://www.01net.com/actualites/doctolib-va-lancer-une-ia-qui-donne-des-conseils-medicaux-et-veut-que-vous-lacceptiez.html"
+  },
+  {
+   "startTime": 399.26,
+   "title": "Un logiciel audio pour casques gaming use les SSD, après les pilotes AMD et NVIDIA",
+   "url": "https://www.01net.com/actualites/apres-les-pilotes-nvidia-et-amd-un-logiciel-audio-ruine-votre-ssd.html"
+  },
+  {
+   "startTime": 440.71,
+   "title": "JetBrains publie YouTrack 2026.3, avec une IA selon vos conditions",
+   "url": "https://jetbrains.developpez.com/actu/389657/JetBrains-annonce-YouTrack-2026-3-la-derniere-version-de-son-logiciel-de-suivi-des-bogues-de-gestion-des-tickets-et-de-gestion-de-projet-avec-l-IA-selon-vos-conditions/"
+  },
+  {
+   "startTime": 477.98,
+   "title": "L'Arcom met en demeure Meta, Telegram et X de bloquer des comptes de médias russes",
+   "url": "https://www.01net.com/actualites/larcom-hausse-le-ton-face-a-meta-telegram-et-x-apres-leur-refus-de-bloquer-certains-comptes-russes.html"
+  },
+  {
+   "startTime": 518.02,
+   "title": "Quantique : Quandela lève 130 millions d'euros, Quobly 115 millions",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/quandela-leve-130-m-pour-industrialiser-le-quantique"
+  }
+ ]
+}
