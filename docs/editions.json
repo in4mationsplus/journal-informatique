@@ -1,5 +1,162 @@
 [
  {
+  "titre": "Journal du mercredi 2 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-02-midi.mp3",
+  "date": "Wed, 02 Dec 2026 11:06:35 +0000",
+  "taille": 2923344,
+  "duree": 487,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "L'IA offensive change la donne en cyber",
+    "rubrique": "Sécurité",
+    "debut": 17.16,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2389615-le-monde-du-cyber-a-fondamentalement-change-gpt-6-2-astra-a-craque-le-test-de-piratage-le-plus-dur-des-autorites-britanniques.html"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "FBI : de faux investisseurs européens ciblent les start-up",
+    "rubrique": "Sécurité",
+    "debut": 75.55,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+     }
+    ]
+   },
+   {
+    "titre": "Google renforce la protection d'Android contre les arnaques",
+    "rubrique": "Sécurité",
+    "debut": 110.93,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
+     }
+    ]
+   },
+   {
+    "titre": "Claude Dispatch fermera à partir du 7 décembre",
+    "rubrique": "IA",
+    "debut": 150.62,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/claude-dispatch-va-disparaitre-voici-ce-quil-faut-faire-avant-la-fermeture.html"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI plaide pour des limites communes à la superintelligence",
+    "rubrique": "IA",
+    "debut": 187.46,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-veut-freiner-la-course-a-la-superintelligence-artificielle"
+     }
+    ]
+   },
+   {
+    "titre": "Apple accuse OpenAI d'avoir dérobé 481 secrets d'affaires",
+    "rubrique": "IA",
+    "debut": 225.65,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/"
+     }
+    ]
+   },
+   {
+    "titre": "Project C2 : AWS traque les bugs que l'IA ne voit pas",
+    "rubrique": "Développement",
+    "debut": 264.79,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-project-c2-aws-traque-les-bugs-logiciels-que-l-ia-ne-detecte-pas"
+     }
+    ]
+   },
+   {
+    "titre": "OVHcloud : une panne majeure en cours",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 311.47,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2389937-panne-en-cours-chez-ovhcloud-lhebergeur-francais-rencontre-des-perturbations-majeures.html"
+     }
+    ]
+   },
+   {
+    "titre": "AWS re:Invent : le cloud repensé pour les agents IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 355.87,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/des-puces-aux-llm-aws-veut-verrouiller-toute-la-chaine-des-agents-ia-en-entreprise-509059.htm#xtor=RSS-1"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/sam-altman-predit-une-renaissance-de-lia-en-2027-quentend-il-par-la-509095.htm#xtor=RSS-1"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/reinvent-2026-aws-repense-son-cloud-pour-lere-des-agents-ia-509092.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/poste-travail/amazon-investit-100-m-dans-les-laboratoires-autonomes-et-etend-son-offre-ia-avec-quick"
+     }
+    ]
+   },
+   {
+    "titre": "Fibre : les réseaux d'initiative publique au cœur d'un bras de fer",
+    "rubrique": "Business et régulation",
+    "debut": 415.66,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/fibre-optique-les-campagnes-francaises-risquent-elles-de-se-retrouver-privees-dinternet.html"
+     }
+    ]
+   },
+   {
+    "titre": "Semi-conducteurs : la stratégie électronique de la France",
+    "rubrique": "Business et régulation",
+    "debut": 453.31,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/270993/semi-conducteurs-le-plan-de-la-france-pour-renforcer-sa-souverainete/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-midi.mp3"
+ },
+ {
   "titre": "Journal du mercredi 2 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-02-matin.mp3",
   "date": "Wed, 02 Dec 2026 05:05:40 +0000",
@@ -2371,205 +2528,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-25-soir.mp3"
- },
- {
-  "titre": "Journal du mercredi 25 novembre 2026, édition de midi",
-  "fichier": "journal-2026-11-25-midi.mp3",
-  "date": "Wed, 25 Nov 2026 11:05:35 +0000",
-  "taille": 3585888,
-  "duree": 598,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Drupal : une faille critique exploitée",
-    "rubrique": "Sécurité",
-    "debut": 18.79,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
-     }
-    ]
-   },
-   {
-    "titre": "Microsoft : des problèmes d'authentification après les mises à jour de novembre",
-    "rubrique": "Sécurité",
-    "debut": 57.65,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/"
-     }
-    ]
-   },
-   {
-    "titre": "Intrusion dans un système d'analyse de la CIA",
-    "rubrique": "Sécurité",
-    "debut": 93.65,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/un-systeme-de-la-cia-et-du-renseignement-americain-victime-dune-intrusion/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
-     }
-    ]
-   },
-   {
-    "titre": "Ipsos : le groupe Qilin revendique un vol de données",
-    "rubrique": "Sécurité",
-    "debut": 129.77,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-ipsos-le-groupe-qilin-revendique-un-vol-de-donnees-sensibles"
-     }
-    ]
-   },
-   {
-    "titre": "Le CHU de Bordeaux et SIG Sauer visés par ScarlettGroup",
-    "rubrique": "Sécurité",
-    "debut": 167.45,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/"
-     }
-    ]
-   },
-   {
-    "titre": "GrapheneOS accuse Google de vouloir sa disparition",
-    "rubrique": "Sécurité",
-    "debut": 206.54,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/269832/grapheneos-accuse-directement-google-de-vouloir-sa-disparition/"
-     }
-    ]
-   },
-   {
-    "titre": "Claude permet de créer des applications pour Mac et Windows",
-    "rubrique": "IA",
-    "debut": 240.84,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2384157-claude-franchit-un-nouveau-cap-et-permet-desormais-de-creer-des-applications-maison-pour-mac-et-windows-toujours-sans-coder.html"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI et Anthropic : des salariés inquiets",
-    "rubrique": "IA",
-    "debut": 277.66,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2384181-ils-sont-les-seuls-a-voir-les-ia-les-plus-puissantes-et-ils-ont-peur-chez-openai-et-anthropic-les-salaries-tirent-la-sonnette-dalarme.html"
-     }
-    ]
-   },
-   {
-    "titre": "Epochal : trois cofondateurs de xAI lancent une start-up d'IA prédictive",
-    "rubrique": "IA",
-    "debut": 307.75,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/trois-cofondateurs-de-xai-lancent-epochal-une-start-up-specialisee-dans-l-ia-predictive"
-     }
-    ]
-   },
-   {
-    "titre": "Ladybird publie sa première version alpha",
-    "rubrique": "Développement",
-    "debut": 341.59,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/du-jamais-vu-depuis-2013-voici-ladybird-le-navigateur-qui-ne-depend-pas-de-google-apple-ou-mozilla.html"
-     }
-    ]
-   },
-   {
-    "titre": "Pop!_OS 26.04 : le bureau COSMIC arrive",
-    "rubrique": "Développement",
-    "debut": 377.4,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/269780/pop_os-26-04-degaine-ses-constellations-et-bon-nombre-de-nouveautes/"
-     }
-    ]
-   },
-   {
-    "titre": "Microsoft déclenche un « Code Red » après la panne de Microsoft 365",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 412.99,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/microsoft-declenche-un-code-red-apres-une-panne-majeure-de-microsoft-365"
-     }
-    ]
-   },
-   {
-    "titre": "Oracle : jusqu'à 1 390 suppressions de postes en Europe",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 449.09,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/oracle-envisage-jusqu-a-1-390-suppressions-de-postes-supplementaires-en-europe"
-     }
-    ]
-   },
-   {
-    "titre": "Quantum Act : l'Union européenne veut soutenir son industrie quantique",
-    "rubrique": "Business et régulation",
-    "debut": 491.62,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/quantum-act-l-ue-veut-soutenir-son-industrie-quantique-avec-un-fonds-souverain"
-     }
-    ]
-   },
-   {
-    "titre": "SpaceX et Tesla : vers une fusion à 3 500 milliards de dollars ?",
-    "rubrique": "Business et régulation",
-    "debut": 527.38,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/spacex-tesla-cinq-administrateurs-negocient-une-fusion-potentielle-a-3-500-milliards-de-dollars"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia : Jensen Huang s'excuse, Trump évoque une grâce",
-    "rubrique": "Business et régulation",
-    "debut": 560.35,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/jai-commis-de-graves-erreurs-de-retour-chez-nvidia-jensen-huang-fait-une-premiere-annonce.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/jensen-huang-trump-evoque-une-grace-et-une-prise-de-participation-de-letat-dans-nvidia-508578.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-25-midi.mp3"
  }
 ]
