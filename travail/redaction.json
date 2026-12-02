@@ -1,0 +1,99 @@
+{
+  "introduction": "Bonjour, voici le journal informatique de midi, ce mercredi 2 décembre 2026. Au programme : l'intelligence artificielle qui réussit les tests de piratage, une panne chez OVHcloud, les annonces d'AWS re:Invent et la fermeture de Claude Dispatch.",
+  "sujets": [
+    {
+      "titre": "L'IA offensive change la donne en cyber",
+      "rubrique": "Sécurité",
+      "articles": [
+        8,
+        27
+      ],
+      "texte": "Deux signaux convergent aujourd'hui sur les capacités offensives de l'intelligence artificielle. D'abord, le test de piratage le plus difficile des autorités britanniques, que des ingénieurs avaient mis cinq mois à construire, a été réussi par le modèle GPT-6.2 Astra en un peu plus de cinq heures, pour une cinquantaine de dollars. Le modèle a même trouvé une faille qu'aucun des concepteurs du test n'avait repérée. Ensuite, le National Cyber Security Centre, l'homologue britannique de l'Anssi, avertit d'une augmentation significative des capacités offensives de l'IA, qu'il qualifie de changement majeur. Pour les défenseurs, la réponse passe notamment par la chasse aux services exposés inutilement sur Internet. Pour un informaticien, le message est concret : tout ce qui est joignable depuis l'extérieur sans nécessité devient une cible plus facile à trouver et à exploiter, donc l'inventaire et la réduction de la surface d'exposition redeviennent une priorité immédiate."
+    },
+    {
+      "titre": "FBI : de faux investisseurs européens ciblent les start-up",
+      "rubrique": "Sécurité",
+      "articles": [
+        44
+      ],
+      "texte": "Le FBI met en garde les start-up technologiques américaines contre des escrocs qui se font passer pour des investisseurs en capital-risque européens. Des criminels se font donc passer pour des fonds européens afin de cibler ces jeunes entreprises. Même si l'alerte vise d'abord les fondateurs, les équipes techniques sont souvent sollicitées lors d'un tour de financement. Le réflexe à adopter est simple : vérifier l'identité réelle du fonds et de ses interlocuteurs par un canal indépendant avant de partager la moindre information sensible, et ne jamais cliquer sur un lien ou ouvrir une pièce jointe reçus dans ce contexte sans contrôle préalable."
+    },
+    {
+      "titre": "Google renforce la protection d'Android contre les arnaques",
+      "rubrique": "Sécurité",
+      "articles": [
+        45
+      ],
+      "texte": "Google annonce de nouvelles améliorations de sécurité et de confidentialité pour Android, centrées sur la lutte contre les arnaques, les appels suspects et les attaques d'ingénierie sociale. L'objectif est de protéger les utilisateurs au moment où ils sont le plus vulnérables, quand un correspondant les presse d'agir. Pour un informaticien, deux intérêts : d'abord pour sa propre protection et celle de ses proches, ensuite parce que ces mécanismes montrent où se déplacent les défenses, vers la détection des comportements plutôt que la seule vérification technique. Si vous gérez un parc de téléphones professionnels, il vaut la peine de regarder quelles fonctions sont activées par défaut et lesquelles demandent une action de l'administrateur."
+    },
+    {
+      "titre": "Claude Dispatch fermera à partir du 7 décembre",
+      "rubrique": "IA",
+      "articles": [
+        25
+      ],
+      "texte": "Anthropic va progressivement fermer Claude Dispatch à partir du 7 décembre, neuf mois seulement après son lancement. Les utilisateurs devront sauvegarder leurs conversations et reconfigurer leurs automatisations avant la disparition de l'outil. Pour ceux qui l'ont intégré à des flux de travail, la leçon est classique mais cruelle : un service d'IA récent peut disparaître vite, et les automatisations construites dessus disparaissent avec lui. Il est prudent d'exporter dès maintenant les données, de documenter les scénarios en place et de prévoir une solution de remplacement, plutôt que d'attendre les derniers jours du calendrier de fermeture."
+    },
+    {
+      "titre": "OpenAI plaide pour des limites communes à la superintelligence",
+      "rubrique": "IA",
+      "articles": [
+        42
+      ],
+      "texte": "Le même jour que les propositions de régulation formulées par Anthropic, OpenAI plaide à son tour pour des limites communes au développement des modèles d'intelligence artificielle les plus avancés. Sam Altman et Greg Brockman défendent une progression conditionnée à l'efficacité des dispositifs de sécurité, c'est-à-dire que l'on n'avancerait que si les protections suivent. Ils ne précisent toutefois pas comment ces restrictions seraient appliquées ni par qui. Pour le secteur, ces prises de position quasi simultanées des deux grands laboratoires annoncent une pression réglementaire accrue, et donc, à terme, des obligations de conformité pour les entreprises qui développent ou déploient ces modèles."
+    },
+    {
+      "titre": "Apple accuse OpenAI d'avoir dérobé 481 secrets d'affaires",
+      "rubrique": "IA",
+      "articles": [
+        36
+      ],
+      "texte": "La bataille judiciaire entre Apple et OpenAI, lancée par le constructeur de Cupertino en juillet, se poursuit. La plainte s'est enrichie le 30 novembre de nouveaux détails destinés à démontrer l'ampleur du vol de secrets industriels reproché au créateur de ChatGPT. Apple a identifié quatre cent quatre-vingt-un secrets d'affaires qu'OpenAI aurait dérobés en débauchant des salariés. L'affaire illustre la guerre des talents dans l'IA et ses risques juridiques : quand un ingénieur change d'employeur, la frontière entre savoir-faire personnel et information confidentielle devient un terrain contentieux. Les entreprises ont intérêt à clarifier les règles de départ et d'arrivée de leurs équipes techniques."
+    },
+    {
+      "titre": "Project C2 : AWS traque les bugs que l'IA ne voit pas",
+      "rubrique": "Développement",
+      "articles": [
+        41
+      ],
+      "texte": "Toujours à re:Invent, AWS présente Project Code Confidence, abrégé C2. L'outil associe une IA agentique à du raisonnement mathématique pour identifier des anomalies difficiles à déceler dans les logiciels. Ce sont surtout les systèmes distribués et les applications multithreads qui sont visés, là où les bugs de concurrence échappent aux tests classiques et aux assistants de code. AWS affirme avoir découvert plus de huit cents bugs dans vingt-deux projets open source. Si ce chiffre se confirme, l'approche est intéressante pour tous ceux qui ont déjà passé des jours à traquer une condition de concurrence rare. Reste à voir comment l'outil sera proposé et quel taux de faux positifs il produira, deux points qui décideront de son utilité réelle en production."
+    },
+    {
+      "titre": "OVHcloud : une panne majeure en cours",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        1
+      ],
+      "texte": "Ce mercredi en fin de matinée, les signalements d'utilisateurs ont brusquement augmenté pour l'hébergeur français OVHcloud, qui fait état de plusieurs incidents en cours. Une panne de ce type se répercute mécaniquement sur les sites et services hébergés par l'entreprise, avec des perturbations qualifiées de majeures. Les articles disponibles ne détaillent pas encore la cause ni la durée de l'incident. Pour les équipes qui hébergent chez OVHcloud, c'est le moment de vérifier la page d'état officielle, de prévenir les utilisateurs concernés et de regarder si un basculement vers une autre zone ou un autre fournisseur est possible. C'est aussi un rappel utile : tester régulièrement son plan de reprise coûte moins cher que de l'improviser pendant un incident."
+    },
+    {
+      "titre": "AWS re:Invent : le cloud repensé pour les agents IA",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        29,
+        30,
+        31,
+        34,
+        39
+      ],
+      "texte": "À sa conférence re:Invent, Amazon Web Services a déployé un déluge d'annonces, presque toutes tournées vers l'intelligence artificielle. Selon le patron d'AWS, l'agent IA est déjà à l'origine de l'essentiel du trafic sur Internet, et le cloud doit être repensé en conséquence, des puces à la sécurité, alors que les pénuries de composants compliquent l'accès au calcul. AWS dévoile Ergo, son tout premier modèle à poids ouverts, ainsi que des outils de contrôle des agents et AWS Quick, une suite bureautique où salariés et agents IA collaborent. Des analystes y voient une stratégie d'intégration verticale inédite : puces maison, modèle ouvert, moteur analytique et environnements de développement. Amazon lance aussi Discovery Labs, un programme de cent millions de dollars pour la découverte de matériaux par l'IA et la robotique. Sam Altman, invité, a prédit une renaissance de l'IA en 2027. Pour les architectes, l'enjeu est la dépendance à une pile unique."
+    },
+    {
+      "titre": "Fibre : les réseaux d'initiative publique au cœur d'un bras de fer",
+      "rubrique": "Business et régulation",
+      "articles": [
+        23
+      ],
+      "texte": "Les réseaux d'initiative publique, qui assurent le déploiement de la fibre dans les zones rurales françaises, sont au centre d'un bras de fer entre le gouvernement et les collectivités territoriales. Une réunion organisée à Bercy a tourné court après le départ de plusieurs élus, sur fond de désaccords concernant le financement de ces infrastructures. La question posée est de savoir si les campagnes risquent de se retrouver privées d'Internet à haut débit. Pour les entreprises et les télétravailleurs hors des grandes villes, l'issue de ce conflit conditionne l'accès à une connexion fiable, et donc la possibilité même d'y installer des activités numériques."
+    },
+    {
+      "titre": "Semi-conducteurs : la stratégie électronique de la France",
+      "rubrique": "Business et régulation",
+      "articles": [
+        35
+      ],
+      "texte": "Le gouvernement français présente sa stratégie électronique pour les dix prochaines années, qui vise à faire de la France un leader dans plusieurs domaines. Elle repose sur trois piliers aux objectifs ambitieux et s'accompagne d'une enveloppe de cinq cent cinquante millions d'euros, une somme que l'article précise avoir déjà été annoncée par Emmanuel Macron en mai. La France cherche ainsi à renforcer sa souveraineté dans les semi-conducteurs, à un moment où les pénuries de composants pèsent sur tout le secteur. Reste à voir si les moyens suivront l'ambition affichée."
+    }
+  ],
+  "conclusion": "Voilà pour ce point de midi, bonne route et à ce soir."
+}
