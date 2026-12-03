@@ -1,0 +1,115 @@
+{
+ "introduction": "Bonjour, nous sommes le jeudi 3 décembre 2026, voici le journal informatique de ce matin. Au programme : des attaques menées avec des outils d'IA, une fuite confirmée à la BRED, le conflit entre Apple et OpenAI, la panne de Microsoft qui coûte cher, et l'Europe qui veut ses propres puces.",
+ "sujets": [
+  {
+   "titre": "L'IA offensive vise Perplexity et un fournisseur d'accès",
+   "rubrique": "Sécurité",
+   "articles": [
+    25,
+    27
+   ],
+   "texte": "Deux incidents montrent des outils d'intelligence artificielle utilisés côté attaquant. Premier cas : Perplexity a été visée par un agent de piratage autonome, qui cherchait à voler des identifiants cloud donnant accès à des modèles d'IA avancés via Amazon Bedrock. La tentative a échoué. Second cas : des pirates ont employé CyberStrikeAI, un framework de test d'intrusion, pour pénétrer dans les serveurs Linux d'un fournisseur d'accès à internet. Ils ont pu interroger les fiches d'abonnés et installer des portes dérobées en PHP, c'est-à-dire des petits scripts qui leur donnent un accès durable. Pour un informaticien, le message est clair : les outils légitimes de test d'intrusion sont aussi détournés, et les identifiants cloud restent une cible prioritaire. Il faut donc les protéger et surveiller leur usage."
+  },
+  {
+   "titre": "Foxconn et Osaic Wealth confirment des fuites de données",
+   "rubrique": "Sécurité",
+   "articles": [
+    28,
+    24
+   ],
+   "texte": "Foxconn, le géant de la fabrication électronique, a confirmé une intrusion après qu'un groupe nommé WhiteArmor a affirmé avoir volé cinquante-cinq gigaoctets de données et réclamé quinze millions de dollars de rançon. De son côté, Osaic Wealth, un courtier et conseiller en investissement indépendant, prévient ses clients qu'une violation de sécurité a exposé des informations personnelles sensibles. Selon l'article, elle touche trois millions trois cent mille personnes. Deux entreprises très différentes, deux scénarios classiques : extorsion pour l'une, notification aux personnes concernées pour l'autre. Pour les équipes informatiques, c'est un rappel que la confirmation publique arrive souvent après la revendication des pirates, et qu'il faut savoir réagir vite, communiquer et préparer ses clients."
+  },
+  {
+   "titre": "BRED : la fuite de données est confirmée",
+   "rubrique": "Sécurité",
+   "articles": [
+    13
+   ],
+   "texte": "Nouveauté sur la cyberattaque contre la BRED Banque Populaire : la banque confirme une fuite de données. Elle a suspendu sa banque en ligne ainsi que certaines opérations. Ses premières vérifications n'ont révélé aucune transaction frauduleuse liée à l'attaque. Le site spécialisé qui rapporte l'information rappelle qu'après Binance, Arkéa et de nombreuses autres banques, c'est au tour de cet établissement d'être visé. Pour les clients, la vigilance s'impose face aux courriels et appels frauduleux qui profitent souvent de ce genre d'événement. Pour les professionnels, c'est un nouvel exemple de la difficulté, pour le secteur bancaire, de maintenir ses services en ligne tout en contenant un incident."
+  },
+  {
+   "titre": "Rançongiciels : n0n, Silent Ransom Group et Mattel",
+   "rubrique": "Sécurité",
+   "articles": [
+    11,
+    14,
+    15
+   ],
+   "texte": "Plusieurs enseignes d'extorsion se distinguent. Le groupe n0n applique une méthode originale : il publie d'abord une victime sous un nom anonyme, du type « Company numéro 291 », puis attend environ cent cinquante-cinq heures avant de la nommer. Le magazine LeMagIT le décrit comme prolifique, mais peu de victimes acceptent de payer. Ce groupe revendique notamment des données de vingt-neuf salariés de Mattel. Ailleurs, un site vitrine lié à Silent Ransom Group diffuse des centaines de fuites de données, et ZATAZ y a analysé cent quarante-deux victimes. Ces pratiques jouent sur la pression et le calendrier. Pour les responsables sécurité, savoir qu'un compte à rebours médiatique commence souvent bien avant le nom de l'entreprise aide à préparer sa réponse."
+  },
+  {
+   "titre": "TZRat : un cheval de Troie Android qui diffuse l'écran en secret",
+   "rubrique": "Sécurité",
+   "articles": [
+    26
+   ],
+   "texte": "Des chercheurs ont découvert TZRat, un nouveau cheval de Troie d'accès à distance pour Android. Particularité : il peut diffuser en direct tout ce qui s'affiche sur l'appareil, sans déclencher la demande d'autorisation de partage d'écran et sans afficher d'indicateur dans la barre d'état. La victime n'a donc aucun signe visible qu'on observe son écran. Pour un informaticien, c'est important pour deux raisons. D'abord, les mécanismes d'alerte intégrés au système ne suffisent pas à repérer ce type d'espionnage. Ensuite, les téléphones qui servent à l'authentification ou à la messagerie professionnelle deviennent des cibles de choix. Les bonnes pratiques restent de n'installer que des applications de confiance et de limiter les droits accordés."
+  },
+  {
+   "titre": "Proton lance une offre gratuite de partage de mots de passe",
+   "rubrique": "Sécurité",
+   "articles": [
+    8
+   ],
+   "texte": "Proton propose « Pass Basic », une offre gratuite destinée aux petites équipes. Elle s'adresse aux groupes de trente personnes au maximum et promet de rendre le partage sécurisé des identifiants de connexion aussi simple que l'envoi d'un message sur Slack. Le besoin est réel : dans de petites entreprises, les mots de passe se partagent encore par messagerie ou tableur, ce qui est risqué. Un gestionnaire dédié, avec droits d'accès et partage contrôlé, est une réponse plus saine, et gratuite ici. Pour un informaticien qui conseille une petite structure, c'est une option à évaluer, même si l'article ne détaille pas les fonctions précises de l'offre."
+  },
+  {
+   "titre": "Apple détaille ses accusations contre OpenAI",
+   "rubrique": "IA",
+   "articles": [
+    23
+   ],
+   "texte": "Le conflit entre Apple et OpenAI s'alourdit. Apple affirme qu'OpenAI a volé au moins quatre cent quatre-vingt-un de ses secrets d'affaires et assure que ce n'est que la partie émergée de l'iceberg. Beaucoup de ces nouvelles allégations visent Tang Tan, ancien cadre d'Apple qui dirige désormais la division matériel d'OpenAI. Selon Apple, il aurait dérobé des dizaines de milliers de fichiers et effacé ses traces. Apple a formulé ces accusations dans un document déposé devant la justice. Il s'agit d'allégations, pas d'un jugement. L'affaire éclaire la bataille entre les deux entreprises autour des appareils d'IA, et rappelle aux entreprises l'enjeu de la surveillance des accès aux fichiers sensibles lors des départs de salariés."
+  },
+  {
+   "titre": "Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic",
+   "rubrique": "IA",
+   "articles": [
+    22
+   ],
+   "texte": "Mustafa Suleyman, responsable de l'IA chez Microsoft, a lancé un avertissement sans détour à Anthropic. Il juge les efforts visant à protéger le bien-être de ses modèles d'intelligence artificielle totalement erronés et très dangereux. Cette sortie illustre un désaccord de fond entre acteurs majeurs : faut-il envisager qu'un modèle ait des intérêts à protéger, ou y voir uniquement un outil ? Pour les informaticiens, le débat n'est pas que philosophique, car il influence la façon dont les fournisseurs conçoivent, présentent et encadrent leurs produits. Il est utile de le suivre, même si, à ce stade, il s'agit surtout d'une prise de position publique entre concurrents."
+  },
+  {
+   "titre": "Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité",
+   "rubrique": "IA",
+   "articles": [
+    4,
+    29
+   ],
+   "texte": "Claude dispose désormais d'une application native pour l'Apple Watch. Elle permet d'utiliser le mode vocal, de consulter d'anciennes conversations et de changer de modèle. Dans le même temps, un article de Token Security décrit l'émergence d'un « web à points de contrôle ». Les agents d'IA et le trafic automatisé changent le web ouvert, et les plateformes exigent de plus en plus une preuve d'identité pour protéger leurs services. L'article estime que les agents d'IA ont besoin d'identités, de permissions et d'une responsabilité distinctes. Pour un informaticien, c'est un signal : concevoir des services qui distinguent humains et agents, avec des droits propres à chacun, devient un sujet d'architecture à part entière."
+  },
+  {
+   "titre": "Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    21
+   ],
+   "texte": "La panne de novembre chez Microsoft, qui avait rendu Outlook et d'autres services Microsoft 365 inaccessibles, pourrait coûter près de cinq cents millions de dollars à l'éditeur. Judson Althoff, patron de la division commerciale, l'a déclaré lors de la conférence UBS Global Tech. Les crédits accordés aux clients réduiraient la croissance du chiffre d'affaires. Pour les entreprises clientes, l'épisode rappelle que la messagerie dans le cloud est un point de défaillance unique et que les engagements de disponibilité ouvrent droit à des compensations. Pour les équipes informatiques, il justifie de prévoir un plan de continuité des communications si le service est indisponible."
+  },
+  {
+   "titre": "Les centres de données orbitaux de Musk : 19 milliards par an en puces",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    20
+   ],
+   "texte": "Elon Musk envisagerait d'équiper ses centres de données orbitaux avec le supercalculateur « Kyber Galaxy » de Nvidia, doté d'une protection renforcée contre les radiations. Selon Developpez.com, le projet pourrait représenter des dépenses annuelles avoisinant dix-neuf milliards de dollars rien qu'en puces électroniques, et sa viabilité commerciale reste incertaine. Pour les informaticiens, l'intérêt est double : l'idée d'installer du calcul dans l'espace illustre la course à la puissance pour l'IA, mais les contraintes, notamment le rayonnement et le coût du matériel, rappellent qu'on est encore très loin d'un service exploitable. Il s'agit d'une hypothèse rapportée, pas d'un projet confirmé."
+  },
+  {
+   "titre": "Huit groupes européens veulent leurs propres puces d'IA",
+   "rubrique": "Business et régulation",
+   "articles": [
+    19
+   ],
+   "texte": "Huit groupes industriels européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement précisé. L'Élysée en attend jusqu'à cent cinquante milliards d'euros de produit intérieur brut supplémentaire par an. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels, avec des engagements attendus au deuxième trimestre 2027 et des premières puces en 2028. Emmanuel Macron veut aussi une préférence européenne dans les achats publics. Pour un informaticien, c'est un signe de la volonté de réduire la dépendance aux fournisseurs américains, mais les calendriers montrent que les effets concrets ne sont pas pour tout de suite."
+  },
+  {
+   "titre": "Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine",
+   "rubrique": "Business et régulation",
+   "articles": [
+    7
+   ],
+   "texte": "Nouveauté dans l'affaire de contrebande de puces d'IA : après onze heures d'audition à huis clos devant le Congrès américain, Jensen Huang, patron de Nvidia, a reconnu sous serment que des processeurs de l'entreprise ont contourné l'embargo vers la Chine. Les détails de ses déclarations ne sont pas précisés dans l'article. Pour le secteur, cet aveu renforce la pression politique sur le contrôle des exportations de composants d'IA, et pourrait entraîner de nouvelles obligations de traçabilité pour les fabricants et leurs revendeurs. Les entreprises qui achètent de gros volumes de GPU devraient s'attendre à davantage de vérifications sur la destination et l'usage finals de ces équipements."
+  }
+ ],
+ "conclusion": "C'était le journal informatique de ce matin, bonne route et à bientôt."
+}
