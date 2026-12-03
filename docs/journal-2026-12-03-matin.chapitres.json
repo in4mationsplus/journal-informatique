@@ -1,0 +1,74 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.0,
+   "title": "L'IA offensive vise Perplexity et un fournisseur d'accès",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+  },
+  {
+   "startTime": 69.1,
+   "title": "Foxconn et Osaic Wealth confirment des fuites de données",
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  },
+  {
+   "startTime": 113.95,
+   "title": "BRED : la fuite de données est confirmée",
+   "url": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/"
+  },
+  {
+   "startTime": 153.65,
+   "title": "Rançongiciels : n0n, Silent Ransom Group et Mattel",
+   "url": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui"
+  },
+  {
+   "startTime": 199.78,
+   "title": "TZRat : un cheval de Troie Android qui diffuse l'écran en secret",
+   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+  },
+  {
+   "startTime": 242.28,
+   "title": "Proton lance une offre gratuite de partage de mots de passe",
+   "url": "https://www.zdnet.fr/actualites/loffre-gratuite-pass-basic-de-proton-repond-a-un-besoin-majeur-des-petites-entreprises-le-partage-securise-des-identifiants-de-connexion-509143.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 280.18,
+   "title": "Apple détaille ses accusations contre OpenAI",
+   "url": "https://droit.developpez.com/actu/389706/Apple-nomme-le-responsable-du-materiel-d-OpenAI-et-liste-481-secrets-commerciaux-voles-affirmant-que-Tang-Tan-a-derobe-des-dizaines-de-milliers-de-fichiers-et-efface-ses-traces/"
+  },
+  {
+   "startTime": 323.71,
+   "title": "Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389718/Le-responsable-de-l-IA-chez-Microsoft-a-adresse-un-avertissement-a-son-concurrent-Anthropic-qualifiant-les-efforts-visant-a-proteger-le-bien-etre-des-modeles-d-IA-de-tres-dangereuse/"
+  },
+  {
+   "startTime": 362.66,
+   "title": "Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité",
+   "url": "https://www.01net.com/actualites/claude-est-desormais-disponible-sur-lapple-watch-voici-comment-linstaller.html"
+  },
+  {
+   "startTime": 405.82,
+   "title": "Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars",
+   "url": "https://microsoft.developpez.com/actu/389719/La-panne-survenue-en-novembre-chez-Microsoft-pourrait-couter-pres-de-500-millions-au-fabricant-de-logiciels-cette-interruption-ayant-rendu-Outlook-et-d-autres-services-Microsoft-365-inaccessibles/"
+  },
+  {
+   "startTime": 447.84,
+   "title": "Les centres de données orbitaux de Musk : 19 milliards par an en puces",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389720/Le-projet-de-centres-de-donnees-orbitaux-d-Elon-Musk-pourrait-necessiter-des-depenses-annuelles-de-19-milliards-de-dollars-rien-qu-en-puces-electroniques-et-sa-viabilite-commerciale-reste-incertaine/"
+  },
+  {
+   "startTime": 487.46,
+   "title": "Huit groupes européens veulent leurs propres puces d'IA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+  },
+  {
+   "startTime": 530.98,
+   "title": "Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine",
+   "url": "https://www.zdnet.fr/actualites/contrebande-de-puces-ia-jensen-huang-avoue-sous-serment-le-detournement-de-gpu-nvidia-vers-la-chine-509148.htm#xtor=RSS-1"
+  }
+ ]
+}

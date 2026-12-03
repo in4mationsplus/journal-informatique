@@ -7,6 +7,26 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du jeudi 3 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-03-matin.mp3</guid>
+<pubDate>Thu, 03 Dec 2026 06:56:41 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-matin.mp3" length="3439440" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-03-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] L'IA offensive vise Perplexity et un fournisseur d'accès&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Foxconn et Osaic Wealth confirment des fuites de données&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] BRED : la fuite de données est confirmée&lt;/b&gt; — &lt;a href="https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Rançongiciels : n0n, Silent Ransom Group et Mattel&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui"&gt;LeMagIT&lt;/a&gt; · &lt;a href="https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] TZRat : un cheval de Troie Android qui diffuse l'écran en secret&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Proton lance une offre gratuite de partage de mots de passe&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/loffre-gratuite-pass-basic-de-proton-repond-a-un-besoin-majeur-des-petites-entreprises-le-partage-securise-des-identifiants-de-connexion-509143.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Apple détaille ses accusations contre OpenAI&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/389706/Apple-nomme-le-responsable-du-materiel-d-OpenAI-et-liste-481-secrets-commerciaux-voles-affirmant-que-Tang-Tan-a-derobe-des-dizaines-de-milliers-de-fichiers-et-efface-ses-traces/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389718/Le-responsable-de-l-IA-chez-Microsoft-a-adresse-un-avertissement-a-son-concurrent-Anthropic-qualifiant-les-efforts-visant-a-proteger-le-bien-etre-des-modeles-d-IA-de-tres-dangereuse/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/claude-est-desormais-disponible-sur-lapple-watch-voici-comment-linstaller.html"&gt;01net&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars&lt;/b&gt; — &lt;a href="https://microsoft.developpez.com/actu/389719/La-panne-survenue-en-novembre-chez-Microsoft-pourrait-couter-pres-de-500-millions-au-fabricant-de-logiciels-cette-interruption-ayant-rendu-Outlook-et-d-autres-services-Microsoft-365-inaccessibles/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Les centres de données orbitaux de Musk : 19 milliards par an en puces&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389720/Le-projet-de-centres-de-donnees-orbitaux-d-Elon-Musk-pourrait-necessiter-des-depenses-annuelles-de-19-milliards-de-dollars-rien-qu-en-puces-electroniques-et-sa-viabilite-commerciale-reste-incertaine/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Huit groupes européens veulent leurs propres puces d'IA&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/contrebande-de-puces-ia-jensen-huang-avoue-sous-serment-le-detournement-de-gpu-nvidia-vers-la-chine-509148.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du mercredi 2 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-02-soir.mp3</guid>
 <pubDate>Thu, 03 Dec 2026 06:53:37 +0000</pubDate>
@@ -322,17 +342,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] SpaceX autorisé à déployer un million de satellites de calcul&lt;/b&gt; — &lt;a href="https://www.numerama.com/sciences/2385245-un-million-de-satellites-spacex-obtient-le-feu-vert-pour-son-projet-de-data-centers-dans-lespace.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.numerama.com/sciences/2385165-civilisation-de-kardachev-de-type-ii-en-autorisant-le-million-de-satellites-de-spacex-la-fcc-vise-toute-la-puissance-du-soleil.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/starmind-la-fcc-donne-son-feu-vert-a-un-million-de-satellites-dia-de-spacex-508656.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Dell : 132 milliards de dollars de commandes de serveurs IA&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/dell-defend-la-solidite-de-ses-132-3-milliards-de-dollars-de-commandes-de-serveurs-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] L'Australie vote un devoir de vigilance numérique&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/laustralie-impose-un-devoir-de-vigilance-numerique-aux-grandes-plateformes/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du jeudi 26 novembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-11-26-matin.mp3</guid>
-<pubDate>Thu, 26 Nov 2026 05:04:50 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-26-matin.mp3" length="1135440" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-26-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Palo Alto Networks : des failles exploitées sur PAN-OS&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] 1Password : des données clients volées via un compte GitHub&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Des agences suisse et italienne alertent sur les cyberattaques autonomes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Huawei reconnu coupable par un jury américain&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/condamnation-de-huawei-aux-etats-unis-quels-risques-de-conformite-et-de-chaine-dapprovisionnement-pour-les-dsi-508631.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

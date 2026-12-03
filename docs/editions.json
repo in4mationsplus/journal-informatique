@@ -1,5 +1,184 @@
 [
  {
+  "titre": "Journal du jeudi 3 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-03-matin.mp3",
+  "date": "Thu, 03 Dec 2026 06:56:41 +0000",
+  "taille": 3439440,
+  "duree": 573,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "L'IA offensive vise Perplexity et un fournisseur d'accès",
+    "rubrique": "Sécurité",
+    "debut": 18.0,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+     }
+    ]
+   },
+   {
+    "titre": "Foxconn et Osaic Wealth confirment des fuites de données",
+    "rubrique": "Sécurité",
+    "debut": 69.1,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+     }
+    ]
+   },
+   {
+    "titre": "BRED : la fuite de données est confirmée",
+    "rubrique": "Sécurité",
+    "debut": 113.95,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/"
+     }
+    ]
+   },
+   {
+    "titre": "Rançongiciels : n0n, Silent Ransom Group et Mattel",
+    "rubrique": "Sécurité",
+    "debut": 153.65,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/"
+     }
+    ]
+   },
+   {
+    "titre": "TZRat : un cheval de Troie Android qui diffuse l'écran en secret",
+    "rubrique": "Sécurité",
+    "debut": 199.78,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+     }
+    ]
+   },
+   {
+    "titre": "Proton lance une offre gratuite de partage de mots de passe",
+    "rubrique": "Sécurité",
+    "debut": 242.28,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/loffre-gratuite-pass-basic-de-proton-repond-a-un-besoin-majeur-des-petites-entreprises-le-partage-securise-des-identifiants-de-connexion-509143.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Apple détaille ses accusations contre OpenAI",
+    "rubrique": "IA",
+    "debut": 280.18,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/389706/Apple-nomme-le-responsable-du-materiel-d-OpenAI-et-liste-481-secrets-commerciaux-voles-affirmant-que-Tang-Tan-a-derobe-des-dizaines-de-milliers-de-fichiers-et-efface-ses-traces/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic",
+    "rubrique": "IA",
+    "debut": 323.71,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389718/Le-responsable-de-l-IA-chez-Microsoft-a-adresse-un-avertissement-a-son-concurrent-Anthropic-qualifiant-les-efforts-visant-a-proteger-le-bien-etre-des-modeles-d-IA-de-tres-dangereuse/"
+     }
+    ]
+   },
+   {
+    "titre": "Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité",
+    "rubrique": "IA",
+    "debut": 362.66,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/claude-est-desormais-disponible-sur-lapple-watch-voici-comment-linstaller.html"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 405.82,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://microsoft.developpez.com/actu/389719/La-panne-survenue-en-novembre-chez-Microsoft-pourrait-couter-pres-de-500-millions-au-fabricant-de-logiciels-cette-interruption-ayant-rendu-Outlook-et-d-autres-services-Microsoft-365-inaccessibles/"
+     }
+    ]
+   },
+   {
+    "titre": "Les centres de données orbitaux de Musk : 19 milliards par an en puces",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 447.84,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389720/Le-projet-de-centres-de-donnees-orbitaux-d-Elon-Musk-pourrait-necessiter-des-depenses-annuelles-de-19-milliards-de-dollars-rien-qu-en-puces-electroniques-et-sa-viabilite-commerciale-reste-incertaine/"
+     }
+    ]
+   },
+   {
+    "titre": "Huit groupes européens veulent leurs propres puces d'IA",
+    "rubrique": "Business et régulation",
+    "debut": 487.46,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine",
+    "rubrique": "Business et régulation",
+    "debut": 530.98,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/contrebande-de-puces-ia-jensen-huang-avoue-sous-serment-le-detournement-de-gpu-nvidia-vers-la-chine-509148.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-matin.mp3"
+ },
+ {
   "titre": "Journal du mercredi 2 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-02-soir.mp3",
   "date": "Thu, 03 Dec 2026 06:53:37 +0000",
@@ -2465,65 +2644,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-26-midi.mp3"
- },
- {
-  "titre": "Journal du jeudi 26 novembre 2026, édition du matin",
-  "fichier": "journal-2026-11-26-matin.mp3",
-  "date": "Thu, 26 Nov 2026 05:04:50 +0000",
-  "taille": 1135440,
-  "duree": 189,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Palo Alto Networks : des failles exploitées sur PAN-OS",
-    "rubrique": "Sécurité",
-    "debut": 20.06,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "1Password : des données clients volées via un compte GitHub",
-    "rubrique": "Sécurité",
-    "debut": 63.1,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
-     }
-    ]
-   },
-   {
-    "titre": "Des agences suisse et italienne alertent sur les cyberattaques autonomes",
-    "rubrique": "IA",
-    "debut": 103.61,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/"
-     }
-    ]
-   },
-   {
-    "titre": "Huawei reconnu coupable par un jury américain",
-    "rubrique": "Business et régulation",
-    "debut": 143.16,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/condamnation-de-huawei-aux-etats-unis-quels-risques-de-conformite-et-de-chaine-dapprovisionnement-pour-les-dsi-508631.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-26-matin.mp3"
  }
 ]
