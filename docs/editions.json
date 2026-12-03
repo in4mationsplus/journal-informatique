@@ -1,5 +1,177 @@
 [
  {
+  "titre": "Journal du jeudi 3 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-03-soir.mp3",
+  "date": "Thu, 03 Dec 2026 17:05:44 +0000",
+  "taille": 3247200,
+  "duree": 541,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Cryptographie post-quantique : la course s'accélère",
+    "rubrique": "Sécurité",
+    "debut": 19.03,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/389736/L-Agence-US-de-securite-nationale-NSA-exhorte-les-proprietaires-et-les-exploitants-de-systemes-de-securite-nationale-a-accelerer-sans-delai-leur-transition-vers-la-cryptographie-post-quantique/"
+     }
+    ]
+   },
+   {
+    "titre": "Com Network : les données de 488 000 lycéens et enseignants dérobées",
+    "rubrique": "Sécurité",
+    "debut": 83.64,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia : le groupe INC Ransom revendique 650 Go de données",
+    "rubrique": "Sécurité",
+    "debut": 128.26,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees"
+     }
+    ]
+   },
+   {
+    "titre": "Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID",
+    "rubrique": "Sécurité",
+    "debut": 171.41,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+     }
+    ]
+   },
+   {
+    "titre": "ReLeak : trois attaques sans clic contre Microsoft 365 Copilot",
+    "rubrique": "Sécurité",
+    "debut": 214.7,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+     }
+    ]
+   },
+   {
+    "titre": "Bernie Sanders veut déclarer l'IA urgence nationale",
+    "rubrique": "IA",
+    "debut": 255.77,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389735/Bernie-Sanders-qualifie-l-IA-d-urgence-nationale-et-appelle-a-une-action-audacieuse-il-plaide-en-faveur-de-mesures-de-regulation-de-l-IA-face-aux-avertissements-concernant-les-risques-pour-l-humanite/"
+     }
+    ]
+   },
+   {
+    "titre": "Laravel Rust : une première bêta",
+    "rubrique": "Développement",
+    "debut": 303.72,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/"
+     }
+    ]
+   },
+   {
+    "titre": "Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes",
+    "rubrique": "Développement",
+    "debut": 346.75,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/"
+     },
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/windows-11-microsoft-continue-de-faire-le-menage-dans-les-composants-logiciels-obsoletes.html"
+     }
+    ]
+   },
+   {
+    "titre": "AWS adopte DuckDB pour les requêtes des agents d'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 382.42,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA"
+     }
+    ]
+   },
+   {
+    "titre": "Revolut : neuf millions de clients français migrés en moins de six heures",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 421.03,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html"
+     }
+    ]
+   },
+   {
+    "titre": "Royaume-Uni : interdiction de payer les rançons pour le secteur public",
+    "rubrique": "Business et régulation",
+    "debut": 461.74,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+     }
+    ]
+   },
+   {
+    "titre": "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
+    "rubrique": "Business et régulation",
+    "debut": 492.46,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/trop-risque-pour-les-donnees-cette-universite-francaise-tourne-le-dos-a-microsoft-teams.html"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-soir.mp3"
+ },
+ {
   "titre": "Journal du jeudi 3 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-03-midi.mp3",
   "date": "Thu, 03 Dec 2026 11:05:48 +0000",
@@ -2531,147 +2703,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-27-matin.mp3"
- },
- {
-  "titre": "Journal du jeudi 26 novembre 2026, édition du soir",
-  "fichier": "journal-2026-11-26-soir.mp3",
-  "date": "Thu, 26 Nov 2026 17:05:34 +0000",
-  "taille": 2345616,
-  "duree": 391,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "La FIFA piratée, des données personnelles volées",
-    "rubrique": "Sécurité",
-    "debut": 16.18,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2385419-infantino-peut-souffler-des-hackers-ont-pirate-la-fifa-mais-epargne-son-projet-le-plus-sensible.html"
-     },
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/la-fifa-a-ete-piratee-des-donnees-personnelles-et-professionnelles-ont-ete-compromises.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles"
-     }
-    ]
-   },
-   {
-    "titre": "Deux logiciels espions volent les courriels Gmail et Outlook",
-    "rubrique": "Sécurité",
-    "debut": 60.82,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI réduit les quotas de ses abonnés après une erreur de facturation",
-    "rubrique": "IA",
-    "debut": 106.34,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2385489-on-a-fait-une-erreur-de-facturation-openai-corrige-le-tir-et-vos-quotas-gpt-6-2-vont-fondre-jusqua-40-plus-vite.html"
-     }
-    ]
-   },
-   {
-    "titre": "Le Groupement Mousquetaires déploie l'IA avec Anthropic",
-    "rubrique": "IA",
-    "debut": 145.99,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/le-groupement-mousquetaires-choisi-anthropic-pour-deployer-l-ia-dans-500-points-de-vente"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia : S&P menace de dégrader la note, les services de renseignement écartent la piste chinoise",
-    "rubrique": "Business et régulation",
-    "debut": 180.19,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389534/Les-renseignements-americains-n-ont-trouve-aucune-preuve-que-la-Chine-ait-orchestre-l-affaire-Jensen-Huang-ni-envoye-Alice-Huang-seduire-et-espionner-le-PDG-de-Nvidia-a-t-on-indique-au-Congres/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389506/S-P-Global-Ratings-l-une-des-trois-principales-agences-de-notation-envisage-d-abaisser-la-note-de-Nvidia-invoquant-des-inquietudes-liees-aux-pratiques-de-gestion-et-de-gouvernance-de-l-entreprise/"
-     }
-    ]
-   },
-   {
-    "titre": "Des puces d'IA Nvidia inondent le marché après le durcissement des restrictions américaines",
-    "rubrique": "Business et régulation",
-    "debut": 225.96,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389501/Une-offre-exceptionnelle-de-puces-d-IA-Nvidia-de-pointe-inonde-le-marche-les-vendeurs-cherchant-de-nouveaux-acheteurs-apres-le-durcissement-des-restrictions-americaines-visant-les-entreprises-chinoises/"
-     }
-    ]
-   },
-   {
-    "titre": "ASML : les Pays-Bas s'opposent au MATCH Act américain",
-    "rubrique": "Business et régulation",
-    "debut": 256.97,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270335/asml-en-chine-les-pays-bas-haussent-le-ton-face-a-washington/"
-     }
-    ]
-   },
-   {
-    "titre": "RGPD : un registre allégé pour les entreprises de moins de mille salariés",
-    "rubrique": "Business et régulation",
-    "debut": 287.38,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries"
-     }
-    ]
-   },
-   {
-    "titre": "Les lunettes connectées de Meta devant la justice néerlandaise",
-    "rubrique": "Business et régulation",
-    "debut": 320.57,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise"
-     }
-    ]
-   },
-   {
-    "titre": "Gartner : 1 570 milliards de dollars de dépenses informatiques en Europe en 2027",
-    "rubrique": "Business et régulation",
-    "debut": 354.94,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389503/Les-depenses-informatiques-en-Europe-devraient-atteindre-1-570-milliards-en-2027-soit-une-hausse-de-9-9-pourcent-par-rapport-a-2026-d-apres-Gartner/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-26-soir.mp3"
  }
 ]

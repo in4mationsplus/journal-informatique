@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.03,
+   "title": "Cryptographie post-quantique : la course s'accélère",
+   "url": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html"
+  },
+  {
+   "startTime": 83.64,
+   "title": "Com Network : les données de 488 000 lycéens et enseignants dérobées",
+   "url": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
+  },
+  {
+   "startTime": 128.26,
+   "title": "Nvidia : le groupe INC Ransom revendique 650 Go de données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees"
+  },
+  {
+   "startTime": 171.41,
+   "title": "Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+  },
+  {
+   "startTime": 214.7,
+   "title": "ReLeak : trois attaques sans clic contre Microsoft 365 Copilot",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+  },
+  {
+   "startTime": 255.77,
+   "title": "Bernie Sanders veut déclarer l'IA urgence nationale",
+   "url": "https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/"
+  },
+  {
+   "startTime": 303.72,
+   "title": "Laravel Rust : une première bêta",
+   "url": "https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/"
+  },
+  {
+   "startTime": 346.75,
+   "title": "Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes",
+   "url": "https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/"
+  },
+  {
+   "startTime": 382.42,
+   "title": "AWS adopte DuckDB pour les requêtes des agents d'IA",
+   "url": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA"
+  },
+  {
+   "startTime": 421.03,
+   "title": "Revolut : neuf millions de clients français migrés en moins de six heures",
+   "url": "https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html"
+  },
+  {
+   "startTime": 461.74,
+   "title": "Royaume-Uni : interdiction de payer les rançons pour le secteur public",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+  },
+  {
+   "startTime": 492.46,
+   "title": "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
+   "url": "https://www.01net.com/actualites/trop-risque-pour-les-donnees-cette-universite-francaise-tourne-le-dos-a-microsoft-teams.html"
+  }
+ ]
+}
