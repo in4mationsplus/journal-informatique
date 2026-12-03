@@ -1,5 +1,162 @@
 [
  {
+  "titre": "Journal du jeudi 3 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-03-midi.mp3",
+  "date": "Thu, 03 Dec 2026 11:05:48 +0000",
+  "taille": 3093120,
+  "duree": 516,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Chiffrement : l'appel commun des géants de la tech et de la NSA",
+    "rubrique": "Sécurité",
+    "debut": 18.7,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2390739-on-nous-a-briefes-le-gotha-de-la-tech-appelle-a-migrer-durgence-vers-un-chiffrement-post-ia.html"
+     },
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271829/les-etats-unis-sonnent-lalerte-generale-sur-le-chiffrement-sans-dire-pourquoi/"
+     }
+    ]
+   },
+   {
+    "titre": "WhatsApp alerte sur des attaques visant les iPhone non mis à jour",
+    "rubrique": "Sécurité",
+    "debut": 79.15,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/whatsapp-tire-la-sonnette-dalarme-ces-iphone-sont-la-cible-dune-cyberattaque.html"
+     }
+    ]
+   },
+   {
+    "titre": "Des codes QR sur des imprimantes Xerox mènent vers un site pour adultes",
+    "rubrique": "Sécurité",
+    "debut": 123.38,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271799/des-codes-qr-sur-des-imprimantes-xerox-redirigent-vers-un-site-porno/"
+     }
+    ]
+   },
+   {
+    "titre": "Windows 11 : des mises à jour provoquent des problèmes de démarrage et de synchronisation",
+    "rubrique": "Sécurité",
+    "debut": 163.51,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+     }
+    ]
+   },
+   {
+    "titre": "Gemini 4 Live : Google vise la traduction quasi instantanée",
+    "rubrique": "IA",
+    "debut": 210.07,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/moins-2-secondes-pour-traduire-gemini-4-live-translate-google-passe-cap.html"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft 365 : une version open source des applications compagnons",
+    "rubrique": "Développement",
+    "debut": 257.98,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/microsoft-365-obligatoires-puis-abandonnees-les-applications-compagnons-reviennent-dune-maniere-inattendue.html"
+     }
+    ]
+   },
+   {
+    "titre": "LineageOS 24 arrive sur PC",
+    "rubrique": "Développement",
+    "debut": 299.66,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/lineageos-24-arrive-sur-pc-le-chrome-os-sans-google-devient-une-realite.html"
+     }
+    ]
+   },
+   {
+    "titre": "Snowflake investit plusieurs milliards de dollars dans Azure",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 337.58,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique"
+     }
+    ]
+   },
+   {
+    "titre": "Cisco et Thales Alenia Space veulent étendre l'informatique dans l'espace",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 383.98,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/cisco-et-thales-alenia-space-veulent-etendre-les-infrastructures-it-dans-l-espace"
+     }
+    ]
+   },
+   {
+    "titre": "Tesla discute avec Intel pour fabriquer ses puces d'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 426.5,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/tesla-discute-avec-intel-pour-fabriquer-ses-puces-dia-si-terafab-prend-du-retard-509182.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "PC et smartphones : IDC prévoit deux années noires",
+    "rubrique": "Business et régulation",
+    "debut": 465.5,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/vous-trouvez-smartphones-pc-trop-chers-vous-netes-pas-pret-pour-ce-qui-arrive.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/271809/la-crise-de-la-memoire-pousse-les-marches-pc-et-smartphone-vers-une-deuxieme-annee-noire/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-midi.mp3"
+ },
+ {
   "titre": "Journal du jeudi 3 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-03-matin.mp3",
   "date": "Thu, 03 Dec 2026 06:56:41 +0000",
@@ -2516,133 +2673,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-26-soir.mp3"
- },
- {
-  "titre": "Journal du jeudi 26 novembre 2026, édition de midi",
-  "fichier": "journal-2026-11-26-midi.mp3",
-  "date": "Thu, 26 Nov 2026 11:05:26 +0000",
-  "taille": 2445552,
-  "duree": 408,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Artex : les attaques pilotées par des agents IA progressent",
-    "rubrique": "Sécurité",
-    "debut": 19.61,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/artex-encore-frappe-ia-soupconnee-avoir-pirate-un-reseau-de-la-cia.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/artex-et-les-autres-ces-frameworks-offensifs-bases-sur-lia-qui-accelerent-le-tempo-de-la-menace-508642.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs"
-     }
-    ]
-   },
-   {
-    "titre": "De faux tests de recrutement piègent les développeurs .NET",
-    "rubrique": "Sécurité",
-    "debut": 74.28,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget"
-     }
-    ]
-   },
-   {
-    "titre": "Windows Update installe un pilote Intel obsolète et vulnérable",
-    "rubrique": "Sécurité",
-    "debut": 126.62,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/windows-11-distribue-des-pilotes-intel-obsoletes-et-vulnerables-via-windows-update.html"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic mesure les évasions de bac à sable avec Siren",
-    "rubrique": "IA",
-    "debut": 169.85,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/agents-ia-anthropic-mesure-les-risques-de-sortie-des-sandbox-avec-siren"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI et la multiplication de matrices : une limite à 2,25 ?",
-    "rubrique": "IA",
-    "debut": 222.53,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/"
-     },
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2385329-ne-soyez-pas-un-cretin-enrage-lia-bouscule-les-maths-et-ce-chercheur-star-pense-que-le-chiffrement-est-le-prochain-sur-la-liste.html"
-     }
-    ]
-   },
-   {
-    "titre": "SpaceX autorisé à déployer un million de satellites de calcul",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 277.61,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/sciences/2385245-un-million-de-satellites-spacex-obtient-le-feu-vert-pour-son-projet-de-data-centers-dans-lespace.html"
-     },
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/sciences/2385165-civilisation-de-kardachev-de-type-ii-en-autorisant-le-million-de-satellites-de-spacex-la-fcc-vise-toute-la-puissance-du-soleil.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/starmind-la-fcc-donne-son-feu-vert-a-un-million-de-satellites-dia-de-spacex-508656.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite/"
-     }
-    ]
-   },
-   {
-    "titre": "Dell : 132 milliards de dollars de commandes de serveurs IA",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 326.42,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/dell-defend-la-solidite-de-ses-132-3-milliards-de-dollars-de-commandes-de-serveurs-ia"
-     }
-    ]
-   },
-   {
-    "titre": "L'Australie vote un devoir de vigilance numérique",
-    "rubrique": "Business et régulation",
-    "debut": 366.07,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/laustralie-impose-un-devoir-de-vigilance-numerique-aux-grandes-plateformes/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-26-midi.mp3"
  }
 ]
