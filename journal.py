@@ -229,12 +229,25 @@ async def _synthetiser(textes):
     limite = asyncio.Semaphore(4)
 
     async def un(texte):
+        # Le 2 déc. au soir, le service a coupé la connexion avant tout audio
+        # (ConnectionClosedBeforeAudio, close code 1006) : l'édition du soir
+        # a été perdue et celle du lendemain matin bloquée. On réessaie donc,
+        # avec des pauses croissantes (5 essais, un peu plus de 2 min en tout).
         async with limite:
-            morceaux = []
-            async for m in edge_tts.Communicate(texte, VOIX).stream():
-                if m["type"] == "audio":
-                    morceaux.append(m["data"])
-            return b"".join(morceaux)
+            for essai in range(5):
+                try:
+                    morceaux = []
+                    async for m in edge_tts.Communicate(texte, VOIX).stream():
+                        if m["type"] == "audio":
+                            morceaux.append(m["data"])
+                    if morceaux:
+                        return b"".join(morceaux)
+                    raise RuntimeError("aucun audio reçu")
+                except Exception as e:
+                    if essai == 4:
+                        raise
+                    print(f"  synthèse : {e!r}, nouvel essai dans {10 * 2 ** essai} s")
+                    await asyncio.sleep(10 * 2 ** essai)
 
     return await asyncio.gather(*(un(t) for t in textes))
 
