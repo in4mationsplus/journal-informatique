@@ -1,5 +1,181 @@
 [
  {
+  "titre": "Journal du vendredi 4 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-04-soir.mp3",
+  "date": "Fri, 04 Dec 2026 17:05:50 +0000",
+  "taille": 3280032,
+  "duree": 547,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "La NSA demande à OpenAI et Anthropic de suspendre leurs recherches en cryptographie",
+    "rubrique": "Sécurité",
+    "debut": 15.82,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/"
+     }
+    ]
+   },
+   {
+    "titre": "Des failles d'OpenEMR exploitées en moins de vingt-quatre heures",
+    "rubrique": "Sécurité",
+    "debut": 72.1,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+     }
+    ]
+   },
+   {
+    "titre": "Roblox : 820 vidéos YouTube pour diffuser des extensions Chrome piégées",
+    "rubrique": "Sécurité",
+    "debut": 112.22,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+     }
+    ]
+   },
+   {
+    "titre": "Fuites de données : AstraZeneca, Kubii et le champagne",
+    "rubrique": "Sécurité",
+    "debut": 153.86,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/"
+     }
+    ]
+   },
+   {
+    "titre": "Gemini 3.8 Flash en tête d'un classement de la triche",
+    "rubrique": "IA",
+    "debut": 201.05,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/"
+     }
+    ]
+   },
+   {
+    "titre": "Les coûts des agents d'IA dérapent en entreprise",
+    "rubrique": "IA",
+    "debut": 243.1,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/julien-kopp-deloitte-l-ere-du-tokenmaxxing-c-est-fini"
+     }
+    ]
+   },
+   {
+    "titre": "Laravel Go : un framework web pour Go en bêta",
+    "rubrique": "Développement",
+    "debut": 287.83,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://go.developpez.com/actu/389774/Actuellement-en-version-beta-Laravel-Go-integre-le-routage-la-validation-les-modeles-les-files-d-attente-les-workflows-et-Inertia-de-Laravel-aux-bibliotheques-net-http-et-aux-goroutines-de-Go/"
+     }
+    ]
+   },
+   {
+    "titre": "Terminal Intelligent 0.3.33 et la norme OSC 7501",
+    "rubrique": "Développement",
+    "debut": 332.93,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://microsoft.developpez.com/actu/389775/Microsoft-publie-Terminal-Intelligent-0-3-33-avec-la-prise-en-charge-de-la-norme-OSC-7501-et-des-ameliorations-en-termes-de-qualite-au-niveau-des-agents-IA-de-la-barre-laterale-et-des-sessions/"
+     }
+    ]
+   },
+   {
+    "titre": "Bluesky : le protocole AT accueille des Spaces privés",
+    "rubrique": "Développement",
+    "debut": 377.35,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/"
+     }
+    ]
+   },
+   {
+    "titre": "IBM et S3NS portent Maximo sur le cloud de confiance",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 417.74,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance"
+     }
+    ]
+   },
+   {
+    "titre": "Goldman Sachs voit les premiers effets de l'IA sur l'emploi",
+    "rubrique": "Business et régulation",
+    "debut": 460.99,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/"
+     }
+    ]
+   },
+   {
+    "titre": "Free actualise ses conditions sur l'entraînement de ses IA",
+    "rubrique": "Business et régulation",
+    "debut": 500.57,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-04-soir.mp3"
+ },
+ {
   "titre": "Journal du vendredi 4 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-04-midi.mp3",
   "date": "Fri, 04 Dec 2026 11:06:16 +0000",
@@ -2546,158 +2722,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-matin.mp3"
- },
- {
-  "titre": "Journal du vendredi 27 novembre 2026, édition du soir",
-  "fichier": "journal-2026-11-27-soir.mp3",
-  "date": "Fri, 27 Nov 2026 17:05:56 +0000",
-  "taille": 2916288,
-  "duree": 486,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cloud One de l'US Air Force piraté",
-    "rubrique": "Sécurité",
-    "debut": 16.66,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2386483-serie-noire-aux-etats-unis-des-pirates-se-sont-infiltres-dans-cloud-one-la-plateforme-cloud-geante-de-lus-air-force.html"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression"
-     },
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655521/Cyberhebdo-du-27-novembre-2026-une-semaine-dune-intensite-sans-precedent"
-     }
-    ]
-   },
-   {
-    "titre": "Artex : l'enchaînement d'une attaque observé par le DIVD",
-    "rubrique": "Sécurité",
-    "debut": 81.05,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre"
-     }
-    ]
-   },
-   {
-    "titre": "Photoshop 2027 : le New York Times s'inquiète de l'IA générative",
-    "rubrique": "IA",
-    "debut": 128.06,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/le-new-york-times-interdit-photoshop-2027-a-ses-photographes-a-cause-de-lia/"
-     }
-    ]
-   },
-   {
-    "titre": "macOS 27 démarre sur Linux, sans machine virtuelle",
-    "rubrique": "Développement",
-    "debut": 172.25,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux/"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia et Kioxia étendent la mémoire des GPU avec des SSD",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 212.23,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655464/Stockage-Nvidia-et-Kioxia-etendent-la-memoire-des-GPU-avec-des-SSD"
-     }
-    ]
-   },
-   {
-    "titre": "Cloud souverain : S3NS avec Red Hat, Atos avec Scaleway",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 254.9,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/cloud-de-confiance-s3ns-integre-red-hat-openshift-rhel-et-ansible-sur-premi3ns-508820.htm#xtor=RSS-1"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/atos-et-scaleway-sallient-pour-industrialiser-le-cloud-souverain-par-lia-508817.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Windows Server 2028 sans WSUS",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 307.18,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/"
-     }
-    ]
-   },
-   {
-    "titre": "Ariane remplace la DINUM",
-    "rubrique": "Business et régulation",
-    "debut": 340.99,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres/"
-     }
-    ]
-   },
-   {
-    "titre": "Google va publier les coordonnées des développeurs d'applications",
-    "rubrique": "Business et régulation",
-    "debut": 380.02,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/google-va-devoiler-les-coordonnees-personnelles-des-developpeurs-dapplications-au-monde-entier.html"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia règle le litige sur le minage pour 290 millions de dollars",
-    "rubrique": "Business et régulation",
-    "debut": 413.42,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage/"
-     }
-    ]
-   },
-   {
-    "titre": "Le Royaume-Uni refuse d'interdire les datacenters d'IA",
-    "rubrique": "Business et régulation",
-    "debut": 444.24,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-27-soir.mp3"
  }
 ]

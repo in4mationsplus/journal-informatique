@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.82,
+   "title": "La NSA demande à OpenAI et Anthropic de suspendre leurs recherches en cryptographie",
+   "url": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html"
+  },
+  {
+   "startTime": 72.1,
+   "title": "Des failles d'OpenEMR exploitées en moins de vingt-quatre heures",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  {
+   "startTime": 112.22,
+   "title": "Roblox : 820 vidéos YouTube pour diffuser des extensions Chrome piégées",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+  },
+  {
+   "startTime": 153.86,
+   "title": "Fuites de données : AstraZeneca, Kubii et le champagne",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients"
+  },
+  {
+   "startTime": 201.05,
+   "title": "Gemini 3.8 Flash en tête d'un classement de la triche",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/"
+  },
+  {
+   "startTime": 243.1,
+   "title": "Les coûts des agents d'IA dérapent en entreprise",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois"
+  },
+  {
+   "startTime": 287.83,
+   "title": "Laravel Go : un framework web pour Go en bêta",
+   "url": "https://go.developpez.com/actu/389774/Actuellement-en-version-beta-Laravel-Go-integre-le-routage-la-validation-les-modeles-les-files-d-attente-les-workflows-et-Inertia-de-Laravel-aux-bibliotheques-net-http-et-aux-goroutines-de-Go/"
+  },
+  {
+   "startTime": 332.93,
+   "title": "Terminal Intelligent 0.3.33 et la norme OSC 7501",
+   "url": "https://microsoft.developpez.com/actu/389775/Microsoft-publie-Terminal-Intelligent-0-3-33-avec-la-prise-en-charge-de-la-norme-OSC-7501-et-des-ameliorations-en-termes-de-qualite-au-niveau-des-agents-IA-de-la-barre-laterale-et-des-sessions/"
+  },
+  {
+   "startTime": 377.35,
+   "title": "Bluesky : le protocole AT accueille des Spaces privés",
+   "url": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/"
+  },
+  {
+   "startTime": 417.74,
+   "title": "IBM et S3NS portent Maximo sur le cloud de confiance",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance"
+  },
+  {
+   "startTime": 460.99,
+   "title": "Goldman Sachs voit les premiers effets de l'IA sur l'emploi",
+   "url": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/"
+  },
+  {
+   "startTime": 500.57,
+   "title": "Free actualise ses conditions sur l'entraînement de ses IA",
+   "url": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/"
+  }
+ ]
+}
