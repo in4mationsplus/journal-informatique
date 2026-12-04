@@ -1324,7 +1324,25 @@
   "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": 1796317544.4376473,
   "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": 1796317544.4376473,
   "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": 1796317544.4376473,
-  "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/": 1796317544.4376473
+  "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/": 1796317544.4376473,
+  "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html": 1796360665.146125,
+  "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html": 1796360665.146125,
+  "https://www.01net.com/actualites/scandale-nvidia-accule-devant-le-senat-jensen-huang-donne-sa-version-des-faits.html": 1796360665.146125,
+  "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html": 1796360665.146125,
+  "https://www.zdnet.fr/pratique/point-tech-comment-distinguer-vos-cables-usb-c-les-uns-des-autres-509115.htm#xtor=RSS-1": 1796360665.146125,
+  "https://www.zdnet.fr/pratique/linux-pratique-premier-avis-sur-pop_os-26-04-509156.htm#xtor=RSS-1": 1796360665.146125,
+  "https://www.zdnet.fr/actualites/openai-deploie-ses-agents-autonomes-dots-en-france-sur-chatgpt-plus-et-enterprise-509229.htm#xtor=RSS-1": 1796360665.146125,
+  "https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1": 1796360665.146125,
+  "https://www.zdnet.fr/actualites/garmin-gare-a-toi-strava-assure-que-les-clients-achetent-des-montres-connectees-de-moins-en-moins-cheres-509224.htm#xtor=RSS-1": 1796360665.146125,
+  "https://www.zdnet.fr/actualites/lapplication-iphone-de-lannee-a-transforme-mon-telephone-en-appareil-photo-retro-et-cest-un-vrai-regal-509221.htm#xtor=RSS-1": 1796360665.146125,
+  "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis": 1796360665.146125,
+  "https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/": 1796360665.146125,
+  "https://intelligence-artificielle.developpez.com/actu/389757/Les-geants-de-la-tech-et-la-NSA-appellent-a-refondre-le-chiffrement-apres-des-decouvertes-non-divulguees-liees-a-l-IA-les-chercheurs-ayant-laisse-a-l-industrie-le-temps-d-agir/": 1796360665.146125,
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": 1796360665.146125,
+  "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": 1796360665.146125,
+  "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": 1796360665.146125,
+  "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": 1796360665.146125,
+  "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": 1796360665.146125
  },
  "sujets_recents": [
   {
@@ -2106,9 +2124,149 @@
   {
    "titre": "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
    "t": 1796317544.4376473
+  },
+  {
+   "titre": "vBulletin : une faille critique sans authentification",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "Linux : une faille vieille de 21 ans contourne le pare-feu IPv6",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "Macompta.fr coupe son logiciel de comptabilité après une cyberattaque",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "De fausses applications Meta Ads Manager sur l'App Store",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "Salesforce : monétiser les agents IA et les serveurs MCP",
+   "t": 1796360665.146125
+  },
+  {
+   "titre": "Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX",
+   "t": 1796360665.146125
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du vendredi 4 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-04-matin.mp3",
+   "date": "Fri, 04 Dec 2026 05:04:25 +0000",
+   "taille": 2138688,
+   "duree": 356,
+   "notes": "<p><b>[Sécurité] vBulletin : une faille critique sans authentification</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Linux : une faille vieille de 21 ans contourne le pare-feu IPv6</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés</b> — <a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Macompta.fr coupe son logiciel de comptabilité après une cyberattaque</b> — <a href=\"https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html\">01net</a></p>\n<p><b>[Sécurité] De fausses applications Meta Ads Manager sur l'App Store</b> — <a href=\"https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires</b> — <a href=\"https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Salesforce : monétiser les agents IA et les serveurs MCP</b> — <a href=\"https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis\">LeMagIT</a></p>\n<p><b>[IA] Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "vBulletin : une faille critique sans authentification",
+     "rubrique": "Sécurité",
+     "debut": 17.81,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+      }
+     ]
+    },
+    {
+     "titre": "Linux : une faille vieille de 21 ans contourne le pare-feu IPv6",
+     "rubrique": "Sécurité",
+     "debut": 59.11,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+      }
+     ]
+    },
+    {
+     "titre": "Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés",
+     "rubrique": "Sécurité",
+     "debut": 101.35,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+      }
+     ]
+    },
+    {
+     "titre": "Macompta.fr coupe son logiciel de comptabilité après une cyberattaque",
+     "rubrique": "Sécurité",
+     "debut": 145.94,
+     "liens": [
+      {
+       "source": "01net",
+       "lien": "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html"
+      }
+     ]
+    },
+    {
+     "titre": "De fausses applications Meta Ads Manager sur l'App Store",
+     "rubrique": "Sécurité",
+     "debut": 187.68,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+      }
+     ]
+    },
+    {
+     "titre": "Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX",
+     "rubrique": "IA",
+     "debut": 227.33,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/"
+      }
+     ]
+    },
+    {
+     "titre": "Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires",
+     "rubrique": "Business et régulation",
+     "debut": 273.36,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Salesforce : monétiser les agents IA et les serveurs MCP",
+     "rubrique": "Business et régulation",
+     "debut": 313.15,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du jeudi 3 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-03-soir.mp3",
@@ -4738,77 +4896,6 @@
       {
        "source": "01net",
        "lien": "https://www.01net.com/actualites/google-se-rallie-a-mozilla-chrome-et-firefox-sur-iphone-restent-des-safari-deguises-3-ans-apres-le-dma.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du vendredi 27 novembre 2026, édition du matin",
-   "fichier": "journal-2026-11-27-matin.mp3",
-   "date": "Fri, 27 Nov 2026 05:05:08 +0000",
-   "taille": 1540944,
-   "duree": 257,
-   "notes": "<p><b>[Sécurité] GoodGuys : de fausses interviews d'experts pour voler des accès Google</b> — <a href=\"https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Rançongiciels : une menace qui s'intensifie</b> — <a href=\"https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie\">LeMagIT</a></p>\n<p><b>[Cloud et infrastructure] IA sur site : Microsoft s'associe à Dell</b> — <a href=\"https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell\">LeMagIT</a></p>\n<p><b>[Développement] Les outils d'IA accélèrent la livraison de logiciels, mais aussi les coûts informatiques</b> — <a href=\"https://www.lemagit.fr/actualites/366655558/Les-outils-IA-accelerent-la-livraison-logicielle-et-la-hausse-des-couts-IT-etude\">LeMagIT</a></p>\n<p><b>[Business et régulation] Données de santé : la Cour des comptes déplore l'absence de stratégie nationale</b> — <a href=\"https://next.ink/270315/donnees-de-sante-la-cour-des-comptes-deplore-labsence-de-strategie-nationale/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "GoodGuys : de fausses interviews d'experts pour voler des accès Google",
-     "rubrique": "Sécurité",
-     "debut": 20.16,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
-      }
-     ]
-    },
-    {
-     "titre": "Rançongiciels : une menace qui s'intensifie",
-     "rubrique": "Sécurité",
-     "debut": 70.01,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie"
-      }
-     ]
-    },
-    {
-     "titre": "Les outils d'IA accélèrent la livraison de logiciels, mais aussi les coûts informatiques",
-     "rubrique": "Développement",
-     "debut": 114.67,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655558/Les-outils-IA-accelerent-la-livraison-logicielle-et-la-hausse-des-couts-IT-etude"
-      }
-     ]
-    },
-    {
-     "titre": "IA sur site : Microsoft s'associe à Dell",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 162.6,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell"
-      }
-     ]
-    },
-    {
-     "titre": "Données de santé : la Cour des comptes déplore l'absence de stratégie nationale",
-     "rubrique": "Business et régulation",
-     "debut": 209.52,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/270315/donnees-de-sante-la-cour-des-comptes-deplore-labsence-de-strategie-nationale/"
       }
      ]
     }

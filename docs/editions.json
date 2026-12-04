@@ -1,5 +1,113 @@
 [
  {
+  "titre": "Journal du vendredi 4 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-04-matin.mp3",
+  "date": "Fri, 04 Dec 2026 05:04:25 +0000",
+  "taille": 2138688,
+  "duree": 356,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "vBulletin : une faille critique sans authentification",
+    "rubrique": "Sécurité",
+    "debut": 17.81,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+     }
+    ]
+   },
+   {
+    "titre": "Linux : une faille vieille de 21 ans contourne le pare-feu IPv6",
+    "rubrique": "Sécurité",
+    "debut": 59.11,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+     }
+    ]
+   },
+   {
+    "titre": "Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés",
+    "rubrique": "Sécurité",
+    "debut": 101.35,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+     }
+    ]
+   },
+   {
+    "titre": "Macompta.fr coupe son logiciel de comptabilité après une cyberattaque",
+    "rubrique": "Sécurité",
+    "debut": 145.94,
+    "liens": [
+     {
+      "source": "01net",
+      "lien": "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html"
+     }
+    ]
+   },
+   {
+    "titre": "De fausses applications Meta Ads Manager sur l'App Store",
+    "rubrique": "Sécurité",
+    "debut": 187.68,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX",
+    "rubrique": "IA",
+    "debut": 227.33,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/"
+     }
+    ]
+   },
+   {
+    "titre": "Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires",
+    "rubrique": "Business et régulation",
+    "debut": 273.36,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Salesforce : monétiser les agents IA et les serveurs MCP",
+    "rubrique": "Business et régulation",
+    "debut": 313.15,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-04-matin.mp3"
+ },
+ {
   "titre": "Journal du jeudi 3 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-03-soir.mp3",
   "date": "Thu, 03 Dec 2026 17:05:44 +0000",
@@ -2632,76 +2740,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-27-midi.mp3"
- },
- {
-  "titre": "Journal du vendredi 27 novembre 2026, édition du matin",
-  "fichier": "journal-2026-11-27-matin.mp3",
-  "date": "Fri, 27 Nov 2026 05:05:08 +0000",
-  "taille": 1540944,
-  "duree": 257,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "GoodGuys : de fausses interviews d'experts pour voler des accès Google",
-    "rubrique": "Sécurité",
-    "debut": 20.16,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
-     }
-    ]
-   },
-   {
-    "titre": "Rançongiciels : une menace qui s'intensifie",
-    "rubrique": "Sécurité",
-    "debut": 70.01,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie"
-     }
-    ]
-   },
-   {
-    "titre": "Les outils d'IA accélèrent la livraison de logiciels, mais aussi les coûts informatiques",
-    "rubrique": "Développement",
-    "debut": 114.67,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655558/Les-outils-IA-accelerent-la-livraison-logicielle-et-la-hausse-des-couts-IT-etude"
-     }
-    ]
-   },
-   {
-    "titre": "IA sur site : Microsoft s'associe à Dell",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 162.6,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655357/IA-sur-site-Microsoft-Azure-sassocie-a-Dell"
-     }
-    ]
-   },
-   {
-    "titre": "Données de santé : la Cour des comptes déplore l'absence de stratégie nationale",
-    "rubrique": "Business et régulation",
-    "debut": 209.52,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270315/donnees-de-sante-la-cour-des-comptes-deplore-labsence-de-strategie-nationale/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-27-matin.mp3"
  }
 ]
