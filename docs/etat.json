@@ -1455,37 +1455,16 @@
   "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/": 1796447090.3113534,
   "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": 1796447090.3113534,
   "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": 1796447090.3113534,
-  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": 1796447090.3113534
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": 1796447090.3113534,
+  "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html": 1796468629.8849654,
+  "https://www.numerama.com/tech/2392819-iphone-duo-apple-revendique-400-000-applications-optimisees-mais-il-reste-du-travail.html": 1796468629.8849654,
+  "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html": 1796468629.8849654,
+  "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html": 1796468629.8849654,
+  "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html": 1796468629.8849654,
+  "https://www.zdnet.fr/pratique/les-10-parametres-par-defaut-de-windows-11-que-je-modifie-a-chaque-nouvelle-installation-509230.htm#xtor=RSS-1": 1796468629.8849654,
+  "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/": 1796468629.8849654
  },
  "sujets_recents": [
-  {
-   "titre": "Cacti : une faille zéro-day avec exploit public",
-   "t": 1795842307.66799
-  },
-  {
-   "titre": "pCloud Pass : des connexions suspectes malgré la double authentification",
-   "t": 1795842307.66799
-  },
-  {
-   "titre": "Boston Scientific : une fuite de données médicales",
-   "t": 1795842307.66799
-  },
-  {
-   "titre": "Les Gafam n'ont payé qu'une infime part de leurs amendes européennes",
-   "t": 1795842307.66799
-  },
-  {
-   "titre": "Cloudera promet une offre vraiment souveraine",
-   "t": 1795842307.66799
-  },
-  {
-   "titre": "Les petites mairies, cibles faciles des cyberattaques",
-   "t": 1795842307.66799
-  },
-  {
-   "titre": "KaOS Linux abandonne KDE Plasma pour Niri",
-   "t": 1795842307.66799
-  },
   {
    "titre": "SAP : les dépôts GitHub visés par des jetons volés",
    "t": 1795863927.5471685
@@ -2269,9 +2248,40 @@
   {
    "titre": "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
    "t": 1796447090.3113534
+  },
+  {
+   "titre": "BrixHub : trois mises en examen pour des données volées",
+   "t": 1796468629.8849654
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 5 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-05-midi.mp3",
+   "date": "Sat, 05 Dec 2026 11:03:49 +0000",
+   "taille": 333936,
+   "duree": 56,
+   "notes": "<p><b>[Sécurité] BrixHub : trois mises en examen pour des données volées</b> — <a href=\"https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/\">ZATAZ</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "BrixHub : trois mises en examen pour des données volées",
+     "rubrique": "Sécurité",
+     "debut": 12.07,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 5 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-05-matin.mp3",
@@ -4946,55 +4956,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 28 novembre 2026, édition de midi",
-   "fichier": "journal-2026-11-28-midi.mp3",
-   "date": "Sat, 28 Nov 2026 11:05:27 +0000",
-   "taille": 962496,
-   "duree": 160,
-   "notes": "<p><b>[Sécurité] SAP : les dépôts GitHub visés par des jetons volés</b> — <a href=\"https://www.zdnet.fr/actualites/sap-des-pirates-ciblent-son-code-source-sur-github-avec-laide-de-lia-508869.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Sécurité] CheckoutSwitch : une fraude par courriel à double victime</b> — <a href=\"https://www.01net.com/actualites/une-fraude-a-double-victime-une-nouvelle-arnaque-par-mail-deferle-sur-la-france.html\">01net</a></p>\n<p><b>[Business et régulation] SAP : au moins 10 000 postes supprimés, surtout dans le développement</b> — <a href=\"https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/\">ActuIA</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "SAP : les dépôts GitHub visés par des jetons volés",
-     "rubrique": "Sécurité",
-     "debut": 15.53,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/sap-des-pirates-ciblent-son-code-source-sur-github-avec-laide-de-lia-508869.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "CheckoutSwitch : une fraude par courriel à double victime",
-     "rubrique": "Sécurité",
-     "debut": 66.65,
-     "liens": [
-      {
-       "source": "01net",
-       "lien": "https://www.01net.com/actualites/une-fraude-a-double-victime-une-nouvelle-arnaque-par-mail-deferle-sur-la-france.html"
-      }
-     ]
-    },
-    {
-     "titre": "SAP : au moins 10 000 postes supprimés, surtout dans le développement",
-     "rubrique": "Business et régulation",
-     "debut": 109.51,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/"
       }
      ]
     }
