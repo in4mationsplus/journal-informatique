@@ -1,5 +1,102 @@
 [
  {
+  "titre": "Journal du samedi 5 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-05-matin.mp3",
+  "date": "Sat, 05 Dec 2026 05:04:50 +0000",
+  "taille": 1957392,
+  "duree": 326,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "TeamCity : une faille critique exploitée pour détourner des agents de build",
+    "rubrique": "Sécurité",
+    "debut": 19.63,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+     }
+    ]
+   },
+   {
+    "titre": "G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant",
+    "rubrique": "Sécurité",
+    "debut": 67.82,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+     }
+    ]
+   },
+   {
+    "titre": "IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier",
+    "rubrique": "Sécurité",
+    "debut": 107.81,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2",
+    "rubrique": "IA",
+    "debut": 151.01,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"
+     }
+    ]
+   },
+   {
+    "titre": "Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux",
+    "rubrique": "IA",
+    "debut": 195.98,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Next.js 16.5 : des builds plus rapides et un support expérimental de Go",
+    "rubrique": "Développement",
+    "debut": 237.05,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
+    "rubrique": "Business et régulation",
+    "debut": 281.35,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-matin.mp3"
+ },
+ {
   "titre": "Journal du vendredi 4 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-04-soir.mp3",
   "date": "Fri, 04 Dec 2026 17:05:50 +0000",
@@ -2629,98 +2726,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-midi.mp3"
- },
- {
-  "titre": "Journal du samedi 28 novembre 2026, édition du matin",
-  "fichier": "journal-2026-11-28-matin.mp3",
-  "date": "Sat, 28 Nov 2026 05:05:07 +0000",
-  "taille": 1805184,
-  "duree": 301,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cacti : une faille zéro-day avec exploit public",
-    "rubrique": "Sécurité",
-    "debut": 15.5,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
-     }
-    ]
-   },
-   {
-    "titre": "pCloud Pass : des connexions suspectes malgré la double authentification",
-    "rubrique": "Sécurité",
-    "debut": 60.62,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-     }
-    ]
-   },
-   {
-    "titre": "Boston Scientific : une fuite de données médicales",
-    "rubrique": "Sécurité",
-    "debut": 100.8,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-     }
-    ]
-   },
-   {
-    "titre": "Les petites mairies, cibles faciles des cyberattaques",
-    "rubrique": "Sécurité",
-    "debut": 139.75,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/gmail-perso-budget-sous-1-000-e-les-petites-mairies-particulierement-vulnerables-aux-cyberattaques-508823.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "KaOS Linux abandonne KDE Plasma pour Niri",
-    "rubrique": "Développement",
-    "debut": 176.93,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/pratique/linux-pratique-essayez-cette-distribution-legere-kaos-linux-2026-11-508763.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Cloudera promet une offre vraiment souveraine",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 215.64,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655443/Cloudera-promet-enfin-une-offre-veritablement-souveraine"
-     }
-    ]
-   },
-   {
-    "titre": "Les Gafam n'ont payé qu'une infime part de leurs amendes européennes",
-    "rubrique": "Business et régulation",
-    "debut": 259.08,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/europe-les-gafam-ont-paye-moins-de-1-de-leurs-amendes-508858.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-matin.mp3"
  }
 ]

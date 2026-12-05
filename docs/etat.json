@@ -1442,53 +1442,22 @@
   "https://droit.developpez.com/actu/389766/Le-developpeur-du-portage-non-autorise-de-Leonida-Legacy-pour-GTA-6-sur-PC-aurait-ete-arrete-pour-avoir-exploite-une-faille-de-Claude-afin-d-obtenir-plus-de-600-000-en-jetons-pratiquement-illimites/": 1796403950.3850505,
   "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": 1796403950.3850505,
   "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/": 1796403950.3850505,
-  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": 1796403950.3850505
+  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": 1796403950.3850505,
+  "https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1": 1796447090.3113534,
+  "https://www.zdnet.fr/actualites/sortie-de-microsoft-teams-comment-luniversite-de-lorraine-planifie-sa-bascule-dici-septembre-prochain-509306.htm#xtor=RSS-1": 1796447090.3113534,
+  "https://www.zdnet.fr/guide-achat/test-system76-thelio-prime-un-ordinateur-de-bureau-linux-compact-et-puissant-509215.htm#xtor=RSS-1": 1796447090.3113534,
+  "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1": 1796447090.3113534,
+  "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1": 1796447090.3113534,
+  "https://www.lemagit.fr/actualites/366655488/En-Europe-la-souverainete-numerique-reste-un-dilemme": 1796447090.3113534,
+  "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels": 1796447090.3113534,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030": 1796447090.3113534,
+  "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/": 1796447090.3113534,
+  "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/": 1796447090.3113534,
+  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": 1796447090.3113534,
+  "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": 1796447090.3113534,
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": 1796447090.3113534
  },
  "sujets_recents": [
-  {
-   "titre": "Cloud One de l'US Air Force piraté",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Artex : l'enchaînement d'une attaque observé par le DIVD",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Photoshop 2027 : le New York Times s'inquiète de l'IA générative",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "macOS 27 démarre sur Linux, sans machine virtuelle",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Nvidia et Kioxia étendent la mémoire des GPU avec des SSD",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Cloud souverain : S3NS avec Red Hat, Atos avec Scaleway",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Windows Server 2028 sans WSUS",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Ariane remplace la DINUM",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Google va publier les coordonnées des développeurs d'applications",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Nvidia règle le litige sur le minage pour 290 millions de dollars",
-   "t": 1795799156.405901
-  },
-  {
-   "titre": "Le Royaume-Uni refuse d'interdire les datacenters d'IA",
-   "t": 1795799156.405901
-  },
   {
    "titre": "Cacti : une faille zéro-day avec exploit public",
    "t": 1795842307.66799
@@ -2272,9 +2241,134 @@
   {
    "titre": "Free actualise ses conditions sur l'entraînement de ses IA",
    "t": 1796403950.3850505
+  },
+  {
+   "titre": "TeamCity : une faille critique exploitée pour détourner des agents de build",
+   "t": 1796447090.3113534
+  },
+  {
+   "titre": "G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant",
+   "t": 1796447090.3113534
+  },
+  {
+   "titre": "IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier",
+   "t": 1796447090.3113534
+  },
+  {
+   "titre": "OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2",
+   "t": 1796447090.3113534
+  },
+  {
+   "titre": "Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux",
+   "t": 1796447090.3113534
+  },
+  {
+   "titre": "Next.js 16.5 : des builds plus rapides et un support expérimental de Go",
+   "t": 1796447090.3113534
+  },
+  {
+   "titre": "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
+   "t": 1796447090.3113534
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 5 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-05-matin.mp3",
+   "date": "Sat, 05 Dec 2026 05:04:50 +0000",
+   "taille": 1957392,
+   "duree": 326,
+   "notes": "<p><b>[Sécurité] TeamCity : une faille critique exploitée pour détourner des agents de build</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/\">BleepingComputer</a></p>\n<p><b>[Sécurité] G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant</b> — <a href=\"https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/\">BleepingComputer</a></p>\n<p><b>[Sécurité] IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier</b> — <a href=\"https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030\">Le Monde Informatique</a></p>\n<p><b>[IA] OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/\">Developpez.com</a></p>\n<p><b>[IA] Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux</b> — <a href=\"https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Développement] Next.js 16.5 : des builds plus rapides et un support expérimental de Go</b> — <a href=\"https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint</b> — <a href=\"https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "TeamCity : une faille critique exploitée pour détourner des agents de build",
+     "rubrique": "Sécurité",
+     "debut": 19.63,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      }
+     ]
+    },
+    {
+     "titre": "G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant",
+     "rubrique": "Sécurité",
+     "debut": 67.82,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+      }
+     ]
+    },
+    {
+     "titre": "IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier",
+     "rubrique": "Sécurité",
+     "debut": 107.81,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2",
+     "rubrique": "IA",
+     "debut": 151.01,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"
+      }
+     ]
+    },
+    {
+     "titre": "Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux",
+     "rubrique": "IA",
+     "debut": 195.98,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Next.js 16.5 : des builds plus rapides et un support expérimental de Go",
+     "rubrique": "Développement",
+     "debut": 237.05,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"
+      }
+     ]
+    },
+    {
+     "titre": "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
+     "rubrique": "Business et régulation",
+     "debut": 281.35,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du vendredi 4 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-04-soir.mp3",
@@ -4901,99 +4995,6 @@
       {
        "source": "ActuIA",
        "lien": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 28 novembre 2026, édition du matin",
-   "fichier": "journal-2026-11-28-matin.mp3",
-   "date": "Sat, 28 Nov 2026 05:05:07 +0000",
-   "taille": 1805184,
-   "duree": 301,
-   "notes": "<p><b>[Sécurité] Cacti : une faille zéro-day avec exploit public</b> — <a href=\"https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/\">BleepingComputer</a></p>\n<p><b>[Sécurité] pCloud Pass : des connexions suspectes malgré la double authentification</b> — <a href=\"https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Boston Scientific : une fuite de données médicales</b> — <a href=\"https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Les Gafam n'ont payé qu'une infime part de leurs amendes européennes</b> — <a href=\"https://www.zdnet.fr/blogs/l-esprit-libre/europe-les-gafam-ont-paye-moins-de-1-de-leurs-amendes-508858.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Cloud et infrastructure] Cloudera promet une offre vraiment souveraine</b> — <a href=\"https://www.lemagit.fr/actualites/366655443/Cloudera-promet-enfin-une-offre-veritablement-souveraine\">LeMagIT</a></p>\n<p><b>[Sécurité] Les petites mairies, cibles faciles des cyberattaques</b> — <a href=\"https://www.zdnet.fr/actualites/gmail-perso-budget-sous-1-000-e-les-petites-mairies-particulierement-vulnerables-aux-cyberattaques-508823.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Développement] KaOS Linux abandonne KDE Plasma pour Niri</b> — <a href=\"https://www.zdnet.fr/pratique/linux-pratique-essayez-cette-distribution-legere-kaos-linux-2026-11-508763.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Cacti : une faille zéro-day avec exploit public",
-     "rubrique": "Sécurité",
-     "debut": 15.5,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
-      }
-     ]
-    },
-    {
-     "titre": "pCloud Pass : des connexions suspectes malgré la double authentification",
-     "rubrique": "Sécurité",
-     "debut": 60.62,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-      }
-     ]
-    },
-    {
-     "titre": "Boston Scientific : une fuite de données médicales",
-     "rubrique": "Sécurité",
-     "debut": 100.8,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-      }
-     ]
-    },
-    {
-     "titre": "Les petites mairies, cibles faciles des cyberattaques",
-     "rubrique": "Sécurité",
-     "debut": 139.75,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/gmail-perso-budget-sous-1-000-e-les-petites-mairies-particulierement-vulnerables-aux-cyberattaques-508823.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "KaOS Linux abandonne KDE Plasma pour Niri",
-     "rubrique": "Développement",
-     "debut": 176.93,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/pratique/linux-pratique-essayez-cette-distribution-legere-kaos-linux-2026-11-508763.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Cloudera promet une offre vraiment souveraine",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 215.64,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655443/Cloudera-promet-enfin-une-offre-veritablement-souveraine"
-      }
-     ]
-    },
-    {
-     "titre": "Les Gafam n'ont payé qu'une infime part de leurs amendes européennes",
-     "rubrique": "Business et régulation",
-     "debut": 259.08,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/europe-les-gafam-ont-paye-moins-de-1-de-leurs-amendes-508858.htm#xtor=RSS-1"
       }
      ]
     }

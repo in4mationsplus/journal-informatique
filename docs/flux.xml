@@ -7,6 +7,20 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 5 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-05-matin.mp3</guid>
+<pubDate>Sat, 05 Dec 2026 05:04:50 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-matin.mp3" length="1957392" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-05-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] TeamCity : une faille critique exploitée pour détourner des agents de build&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Next.js 16.5 : des builds plus rapides et un support expérimental de Go&lt;/b&gt; — &lt;a href="https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du vendredi 4 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-04-soir.mp3</guid>
 <pubDate>Fri, 04 Dec 2026 17:05:50 +0000</pubDate>
@@ -334,20 +348,6 @@
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] SAP : les dépôts GitHub visés par des jetons volés&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/sap-des-pirates-ciblent-son-code-source-sur-github-avec-laide-de-lia-508869.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Sécurité] CheckoutSwitch : une fraude par courriel à double victime&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/une-fraude-a-double-victime-une-nouvelle-arnaque-par-mail-deferle-sur-la-france.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] SAP : au moins 10 000 postes supprimés, surtout dans le développement&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 28 novembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-11-28-matin.mp3</guid>
-<pubDate>Sat, 28 Nov 2026 05:05:07 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-matin.mp3" length="1805184" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-28-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Cacti : une faille zéro-day avec exploit public&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] pCloud Pass : des connexions suspectes malgré la double authentification&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Boston Scientific : une fuite de données médicales&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Les Gafam n'ont payé qu'une infime part de leurs amendes européennes&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/europe-les-gafam-ont-paye-moins-de-1-de-leurs-amendes-508858.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Cloudera promet une offre vraiment souveraine&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655443/Cloudera-promet-enfin-une-offre-veritablement-souveraine"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Les petites mairies, cibles faciles des cyberattaques&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/gmail-perso-budget-sous-1-000-e-les-petites-mairies-particulierement-vulnerables-aux-cyberattaques-508823.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] KaOS Linux abandonne KDE Plasma pour Niri&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/pratique/linux-pratique-essayez-cette-distribution-legere-kaos-linux-2026-11-508763.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
