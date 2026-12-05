@@ -1462,29 +1462,27 @@
   "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html": 1796468629.8849654,
   "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html": 1796468629.8849654,
   "https://www.zdnet.fr/pratique/les-10-parametres-par-defaut-de-windows-11-que-je-modifie-a-chaque-nouvelle-installation-509230.htm#xtor=RSS-1": 1796468629.8849654,
-  "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/": 1796468629.8849654
+  "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/": 1796468629.8849654,
+  "https://www.numerama.com/pop-culture/2391113-10-mangas-a-offrir-pour-noel-a-quelquun-qui-nen-a-jamais-lu.html": 1796490277.4328053,
+  "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html": 1796490277.4328053,
+  "https://www.numerama.com/sciences/2389853-le-jour-ou-la-nasa-a-fourni-une-centaine-de-tampons-a-sally-ride-pour-une-semaine-dans-lespace.html": 1796490277.4328053,
+  "https://www.numerama.com/pop-culture/2392535-prime-video-grosse-livraison-de-films-de-noel-pour-passer-de-tres-bonnes-fetes.html": 1796490277.4328053,
+  "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html": 1796490277.4328053,
+  "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html": 1796490277.4328053,
+  "https://www.numerama.com/pop-culture/2392865-en-attendant-avengers-doomsday-on-vous-resume-avengers-infinity-war.html": 1796490277.4328053,
+  "https://www.zdnet.fr/guide-achat/lapple-watch-ultra-4-a-rendu-mes-autres-appareils-de-suivi-de-sante-obsoletes-voici-comment-je-lutilise-509240.htm#xtor=RSS-1": 1796490277.4328053,
+  "https://www.zdnet.fr/guide-achat/test-motorola-signature-27-landroid-le-plus-ambitieux-que-jaie-teste-mais-a-un-prix-eleve-509339.htm#xtor=RSS-1": 1796490277.4328053,
+  "https://www.zdnet.fr/guide-achat/test-ugreen-magflow-air-ma-batterie-externe-preferee-pour-les-longues-journees-de-voyage-voici-pourquoi-509336.htm#xtor=RSS-1": 1796490277.4328053,
+  "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/": 1796490277.4328053,
+  "https://next.ink/272422/flock-buzz-cut/": 1796490277.4328053,
+  "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/": 1796490277.4328053,
+  "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/": 1796490277.4328053,
+  "https://reseau.developpez.com/actu/389803/Amazon-signe-le-plus-gros-contrat-de-lancement-de-fusees-de-l-histoire-avec-Blue-Origin-de-Jeff-Bezos-120-vols-New-Glenn-qui-deploieront-plus-de-5-000-satellites-haut-debit-Amazon-Leo/": 1796490277.4328053,
+  "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/": 1796490277.4328053,
+  "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": 1796490277.4328053,
+  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": 1796490277.4328053
  },
  "sujets_recents": [
-  {
-   "titre": "SAP : les dépôts GitHub visés par des jetons volés",
-   "t": 1795863927.5471685
-  },
-  {
-   "titre": "CheckoutSwitch : une fraude par courriel à double victime",
-   "t": 1795863927.5471685
-  },
-  {
-   "titre": "SAP : au moins 10 000 postes supprimés, surtout dans le développement",
-   "t": 1795863927.5471685
-  },
-  {
-   "titre": "Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant",
-   "t": 1795885471.6515117
-  },
-  {
-   "titre": "La tarification par surveillance, sous l'œil des régulateurs",
-   "t": 1795885471.6515117
-  },
   {
    "titre": "College Board : une violation de données confirmée",
    "t": 1795928682.3727958
@@ -2252,9 +2250,70 @@
   {
    "titre": "BrixHub : trois mises en examen pour des données volées",
    "t": 1796468629.8849654
+  },
+  {
+   "titre": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
+   "t": 1796490277.4328053
+  },
+  {
+   "titre": "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
+   "t": 1796490277.4328053
+  },
+  {
+   "titre": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
+   "t": 1796490277.4328053
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 5 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-05-soir.mp3",
+   "date": "Sat, 05 Dec 2026 17:04:37 +0000",
+   "taille": 877680,
+   "duree": 146,
+   "notes": "<p><b>[Sécurité] GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients</b> — <a href=\"https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès</b> — <a href=\"https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/\">Developpez.com</a></p>\n<p><b>[Sécurité] Un site volontairement vulnérable pour empoisonner le marché des données volées</b> — <a href=\"https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
+     "rubrique": "Sécurité",
+     "debut": 18.38,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+      }
+     ]
+    },
+    {
+     "titre": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
+     "rubrique": "Sécurité",
+     "debut": 62.26,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
+      }
+     ]
+    },
+    {
+     "titre": "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
+     "rubrique": "Business et régulation",
+     "debut": 100.1,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 5 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-05-midi.mp3",
@@ -4918,44 +4977,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 28 novembre 2026, édition du soir",
-   "fichier": "journal-2026-11-28-soir.mp3",
-   "date": "Sat, 28 Nov 2026 17:04:31 +0000",
-   "taille": 749088,
-   "duree": 125,
-   "notes": "<p><b>[Sécurité] Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant</b> — <a href=\"https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] La tarification par surveillance, sous l'œil des régulateurs</b> — <a href=\"https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant",
-     "rubrique": "Sécurité",
-     "debut": 15.17,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-      }
-     ]
-    },
-    {
-     "titre": "La tarification par surveillance, sous l'œil des régulateurs",
-     "rubrique": "Business et régulation",
-     "debut": 66.62,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"
       }
      ]
     }

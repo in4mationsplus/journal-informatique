@@ -1,0 +1,13 @@
+Bonsoir, voici le journal informatique du samedi 5 décembre 2026, édition du soir. Au programme : un fabricant de routeurs qui reconnaît avoir pris la main sur des appareils de clients, une sénatrice américaine qui s'en prend au patron de Nvidia, et un site piège contenant six cents millions de fausses données.
+
+Rubrique sécurité.
+
+Le fabricant de routeurs GL.iNet a confirmé avoir lancé des connexions de type reverse shell vers des routeurs de ses clients. Il l'a fait pendant sa réponse à une intrusion survenue en novembre. Un reverse shell, c'est une connexion où l'appareil appelle lui-même une machine distante, qui peut alors lui donner des commandes. Autre détail gênant : l'adresse IP utilisée avait déjà été signalée comme suspecte par des chercheurs en sécurité. Pour un informaticien, l'épisode rappelle qu'un constructeur peut disposer d'un accès à distance sur des équipements installés chez ses clients. Si vous administrez des routeurs de cette marque, il est prudent de surveiller les communications sortantes et de suivre les communications officielles du fabricant.
+
+Un artiste et développeur japonais a créé un site web délibérément vulnérable, qui contient six cents millions d'enregistrements de données personnelles générés par intelligence artificielle. L'idée est d'attirer les pirates, puis de rendre sans valeur les données réellement volées. En noyant le marché de fausses fiches, il cherche à l'empoisonner : un acheteur ne pourrait plus savoir quelles données sont authentiques. C'est une approche de leurre, proche de ce que les défenseurs appellent un pot de miel, mais appliquée à l'échelle du commerce des données volées. Reste à voir si l'idée dissuade vraiment les pirates, mais elle montre comment l'IA générative peut aussi servir à brouiller les pistes.
+
+Rubrique business et régulation.
+
+La sénatrice américaine Elizabeth Warren accuse Jensen Huang, le patron de Nvidia, d'avoir induit le Congrès en erreur sous serment. Elle demande qu'il fasse l'objet d'éventuelles poursuites pénales. En cause, ses déclarations sur le détournement présumé de puces d'intelligence artificielle de pointe vers la Chine, malgré les restrictions à l'exportation. Ces accusations font suite à son audition devant le Congrès. Pour le secteur, l'affaire montre que le contrôle des exportations de processeurs d'IA reste un sujet politique brûlant. Il peut peser sur la disponibilité des puces et sur la stratégie des acteurs du cloud et de l'IA, qui en dépendent pour leurs centres de données.
+
+C'était le journal du soir ; bonne soirée et à demain.

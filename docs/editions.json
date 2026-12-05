@@ -1,5 +1,54 @@
 [
  {
+  "titre": "Journal du samedi 5 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-05-soir.mp3",
+  "date": "Sat, 05 Dec 2026 17:04:37 +0000",
+  "taille": 877680,
+  "duree": 146,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
+    "rubrique": "Sécurité",
+    "debut": 18.38,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+     }
+    ]
+   },
+   {
+    "titre": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
+    "rubrique": "Sécurité",
+    "debut": 62.26,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
+     }
+    ]
+   },
+   {
+    "titre": "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
+    "rubrique": "Business et régulation",
+    "debut": 100.1,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-soir.mp3"
+ },
+ {
   "titre": "Journal du samedi 5 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-05-midi.mp3",
   "date": "Sat, 05 Dec 2026 11:03:49 +0000",
@@ -2666,43 +2715,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-matin.mp3"
- },
- {
-  "titre": "Journal du samedi 28 novembre 2026, édition du soir",
-  "fichier": "journal-2026-11-28-soir.mp3",
-  "date": "Sat, 28 Nov 2026 17:04:31 +0000",
-  "taille": 749088,
-  "duree": 125,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant",
-    "rubrique": "Sécurité",
-    "debut": 15.17,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-     }
-    ]
-   },
-   {
-    "titre": "La tarification par surveillance, sous l'œil des régulateurs",
-    "rubrique": "Business et régulation",
-    "debut": 66.62,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-soir.mp3"
  }
 ]

@@ -1,0 +1,24 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.38,
+   "title": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+  },
+  {
+   "startTime": 62.26,
+   "title": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
+   "url": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
+  },
+  {
+   "startTime": 100.1,
+   "title": "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
+   "url": "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"
+  }
+ ]
+}

@@ -7,6 +7,16 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 5 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-05-soir.mp3</guid>
+<pubDate>Sat, 05 Dec 2026 17:04:37 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-soir.mp3" length="877680" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-05-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Un site volontairement vulnérable pour empoisonner le marché des données volées&lt;/b&gt; — &lt;a href="https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 5 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-05-midi.mp3</guid>
 <pubDate>Sat, 05 Dec 2026 11:03:49 +0000</pubDate>
@@ -337,15 +347,6 @@
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-29-matin.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] College Board : une violation de données confirmée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[IA] Michael Nielsen retire son manuel sur l'apprentissage profond&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 28 novembre 2026, édition du soir</title>
-<guid isPermaLink="false">journal-2026-11-28-soir.mp3</guid>
-<pubDate>Sat, 28 Nov 2026 17:04:31 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-28-soir.mp3" length="749088" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-28-soir.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Q-Dir et DesktopOK : des installeurs piégés par un logiciel malveillant&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] La tarification par surveillance, sous l'œil des régulateurs&lt;/b&gt; — &lt;a href="https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
