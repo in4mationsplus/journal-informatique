@@ -1480,7 +1480,14 @@
   "https://reseau.developpez.com/actu/389803/Amazon-signe-le-plus-gros-contrat-de-lancement-de-fusees-de-l-histoire-avec-Blue-Origin-de-Jeff-Bezos-120-vols-New-Glenn-qui-deploieront-plus-de-5-000-satellites-haut-debit-Amazon-Leo/": 1796490277.4328053,
   "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/": 1796490277.4328053,
   "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": 1796490277.4328053,
-  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": 1796490277.4328053
+  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": 1796490277.4328053,
+  "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html": 1796533460.4857957,
+  "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-comment-sinscrire-pour-acheter-la-peluche-officielle.html": 1796533460.4857957,
+  "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html": 1796533460.4857957,
+  "https://www.numerama.com/politique/2392993-vous-avez-rate-la-publicite-intermarche-du-loup-pour-noel-2026-voici-comment-et-ou-la-revoir.html": 1796533460.4857957,
+  "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html": 1796533460.4857957,
+  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": 1796533460.4857957,
+  "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": 1796533460.4857957
  },
  "sujets_recents": [
   {
@@ -2262,9 +2269,55 @@
   {
    "titre": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
    "t": 1796490277.4328053
+  },
+  {
+   "titre": "Mixpanel : une nouvelle intrusion",
+   "t": 1796533460.4857957
+  },
+  {
+   "titre": "Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet",
+   "t": 1796533460.4857957
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 6 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-06-matin.mp3",
+   "date": "Sun, 06 Dec 2026 05:04:20 +0000",
+   "taille": 566496,
+   "duree": 94,
+   "notes": "<p><b>[Sécurité] Mixpanel : une nouvelle intrusion</b> — <a href=\"https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet</b> — <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/\">BleepingComputer</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Mixpanel : une nouvelle intrusion",
+     "rubrique": "Sécurité",
+     "debut": 15.82,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet",
+     "rubrique": "Sécurité",
+     "debut": 55.73,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 5 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-05-soir.mp3",
@@ -4939,44 +4992,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du dimanche 29 novembre 2026, édition du matin",
-   "fichier": "journal-2026-11-29-matin.mp3",
-   "date": "Sun, 29 Nov 2026 05:04:42 +0000",
-   "taille": 790848,
-   "duree": 132,
-   "notes": "<p><b>[Sécurité] College Board : une violation de données confirmée</b> — <a href=\"https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/\">BleepingComputer</a></p>\n<p><b>[IA] Michael Nielsen retire son manuel sur l'apprentissage profond</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "College Board : une violation de données confirmée",
-     "rubrique": "Sécurité",
-     "debut": 19.03,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-      }
-     ]
-    },
-    {
-     "titre": "Michael Nielsen retire son manuel sur l'apprentissage profond",
-     "rubrique": "IA",
-     "debut": 76.56,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"
       }
      ]
     }

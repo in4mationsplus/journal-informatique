@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 6 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-06-matin.mp3</guid>
+<pubDate>Sun, 06 Dec 2026 05:04:20 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-06-matin.mp3" length="566496" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-06-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Mixpanel : une nouvelle intrusion&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 5 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-05-soir.mp3</guid>
 <pubDate>Sat, 05 Dec 2026 17:04:37 +0000</pubDate>
@@ -338,15 +347,6 @@
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] BADBOX : le botnet revient dans sa troisième version&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[IA] Google imagine une télévision qui tourne des séries sur vous&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Ordinateurs quantiques : une première utilité possible dans l'énergie&lt;/b&gt; — &lt;a href="https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 29 novembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-11-29-matin.mp3</guid>
-<pubDate>Sun, 29 Nov 2026 05:04:42 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-matin.mp3" length="790848" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-29-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] College Board : une violation de données confirmée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Michael Nielsen retire son manuel sur l'apprentissage profond&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
