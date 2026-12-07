@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06",
- "edition": "midi",
- "date_texte": "dimanche 6 décembre 2026",
+ "date": "2026-12-07",
+ "edition": "matin",
+ "date_texte": "lundi 7 décembre 2026",
  "mots_vises": 2300,
  "rubriques": [
   "Sécurité",
@@ -213,44 +213,142 @@
   {
    "id": 0,
    "source": "Numerama",
+   "titre": "En attendant Avengers: Doomsday, on vous résume Avengers: Endgame",
+   "resume": "À l'occasion de la sortie en salle, le 16 décembre 2026, d'Avengers: Doomsday, on vous résume les films et séries à voir absolument pour se préparer, dans notre calendrier de l’Avent dédié. Jour 6, c’est Avengers: Endgame, soit un gros morceau.",
+   "lien": "https://www.numerama.com/pop-culture/2392291-en-attendant-avengers-doomsday-on-vous-resume-avengers-endgame.html"
+  },
+  {
+   "id": 1,
+   "source": "Numerama",
+   "titre": "Des cryptographes devinent ce que l’IA aurait cassé, Google Chrome va lâcher une partie des certificats HTTPS et une faille prend le contrôle de Linux sans un clic : on vous raconte la semaine Cybergu",
+   "resume": "Trois actualités à retenir cette semaine dans le cyberespace, des cryptographes qui déduisent des consignes de la NSA quels algorithmes l'IA aurait fragilisés, Google qui annonce que Chrome cessera de faire confiance à une partie des certificats HTTPS dans la foulée, et une faille du noyau Linux qui permet de prendre le contrôle d'une machine en y branchant simplement un appareil USB piégé.",
+   "lien": "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html"
+  },
+  {
+   "id": 2,
+   "source": "Numerama",
+   "titre": "Disney+ : les meilleurs films de Noël sur la plateforme avec des classiques, mais pas que",
+   "resume": "Entre les grands classiques qu’on revoit tous les ans sans jamais s’en lasser et des films qui donnent le sourire sous le plaid, le catalogue de Disney+ a largement de quoi sauver vos soirées de décembre. Voici notre sélection des dix meilleurs films à lancer pour plonger dans l’ambiance des fêtes, sans prise de tête.",
+   "lien": "https://www.numerama.com/pop-culture/2391343-disney-les-meilleurs-film-de-noel-sur-la-plateforme-avec-des-classiques-mais-pas-que.html"
+  },
+  {
+   "id": 3,
+   "source": "Numerama",
+   "titre": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+   "resume": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
+   "lien": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
+  },
+  {
+   "id": 4,
+   "source": "Numerama",
+   "titre": "Cet animal minuscule au look de crêpe marine se déplace sans neurones ni muscles",
+   "resume": "Certains animaux ne possèdent pas de systèmes nerveux. Trichoplax adhaerens, un petit animal marin est capable d’interagir finement avec son environnement sans avoir besoin de neurones. Mieux connaître Trichoplax pourrait nous permettre de comprendre les stratégies que les premiers animaux ont utilisées pour se déplacer et interagir avec leur environnement.",
+   "lien": "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html"
+  },
+  {
+   "id": 5,
+   "source": "Numerama",
    "titre": "Une fusée européenne 2 fois plus puissante qu’Ariane 6, 1 000 satellites Starlink sacrifiés, bug de BepiColombo – le récap’ sciences de la semaine",
    "resume": "Le lanceur Spectrum Super Heavy, dévoilé par Isar Aerospace, est 2 fois plus puissant qu'Ariane 6. SpaceX désorbite environ 1 000 satellites Starlink, soit un peu plus de 9 % de sa constellation. Un bug a coupé les moteurs de la sonde BepiColombo en plein freinage. C'est le récap' sciences de la semaine sur Numerama !",
    "lien": "https://www.numerama.com/sciences/2392475-une-fusee-europeenne-2-fois-plus-puissante-quariane-6-1-000-satellites-starlink-sacrifies-bug-de-bepicolombo-le-recap-sciences-de-la-semaine.html"
   },
   {
-   "id": 1,
+   "id": 6,
    "source": "Numerama",
    "titre": "On dirait une lampe à lave des années 70, mais ce petit radiateur réchauffe une pièce en quelques minutes",
    "resume": "Il a la taille d'une lampe de chevet, il en a presque l'allure, et pourtant ce n'est pas sa fonction. Avec son chapeau qui se soulève, le Dreo 720S permet de chauffer à 360° et peut sauver les pièces oubliées par le chauffage central. Je l'ai testé pendant deux semaines, voici ce qu'il vaut.",
    "lien": "https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html"
   },
   {
-   "id": 2,
+   "id": 7,
    "source": "Numerama",
    "titre": "L’explosion des ventes de voitures électriques a une conséquence inattendue",
    "resume": "On a longtemps reproché à la voiture électrique de ne pas décoller assez vite. Maintenant qu’elle prend son envol, l’industrie automobile est prise de court. Cette histoire de tempo était au cœur de l'édito de la newsletter Watt Else du 3 décembre 2026.",
    "lien": "https://www.numerama.com/vroom/2392717-lexplosion-des-ventes-de-voitures-electriques-a-une-consequence-inattendue.html"
   },
   {
-   "id": 3,
+   "id": 8,
    "source": "Numerama",
    "titre": "Pourquoi vous devez jouer à la trilogie Xenoblade Chronicles sur Nintendo Switch 2",
    "resume": "Alors que le monde entier a toujours les yeux rivés sur GTA 6, Nintendo achève de préparer ses joueurs à l'arrivée d'un certain Xenoblade Genesis en 2027. Au cours des derniers mois, la Switch 2 a en effet accueilli des versions améliorées de la trilogie Xenoblade Chronicles afin de sublimer un peu plus trois RPG incroyables, loin de la notoriété de Zelda et de Pokémon, mais qui ont marqué les machines du constructeur japonais depuis 15 ans. Mais du coup, c'est quoi Xenoblade, et pourquoi c'est ",
    "lien": "https://www.numerama.com/pop-culture/2388239-pourquoi-vous-devez-jouer-a-la-trilogie-xenoblade-chronicles-sur-nintendo-switch-2.html"
   },
   {
-   "id": 4,
+   "id": 9,
+   "source": "ZDNet",
+   "titre": "Open source : l’Anssi évalue la maturité de ses bénéficiaires",
+   "resume": "L'agence conclut de son enquête que si l’open source est \"massivement utilisé\", \"la majorité des entités ne dispose pas de gouvernance solide pour le piloter\". Elle propose plusieurs actions prioritaires.",
+   "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1"
+  },
+  {
+   "id": 10,
+   "source": "ZDNet",
+   "titre": "Vous utilisez mal vos câbles USB-C : 5 erreurs (et comment les corriger)",
+   "resume": "Vos habitudes quotidiennes avec les câbles USB-C vous empêchent peut-être de tirer le meilleur de vos appareils. Voici ce qu'il faut faire autrement.",
+   "lien": "https://www.zdnet.fr/pratique/vous-nutilisez-pas-correctement-vos-cables-usb-c-5-erreurs-et-comment-les-eviter-509309.htm#xtor=RSS-1"
+  },
+  {
+   "id": 11,
+   "source": "ZDNet",
+   "titre": "Nous avons testé en laboratoire les écrans 5K haut de gamme de Samsung et d’Alienware, et c’est le moins cher qui l’a emporté",
+   "resume": "Ces écrans 5K sont de véritables bêtes de course pour le jeu vidéo et la création de contenu, mais pour moi, tout se résume à un seul facteur essentiel.",
+   "lien": "https://www.zdnet.fr/guide-achat/nous-avons-teste-en-laboratoire-les-ecrans-5k-haut-de-gamme-de-samsung-et-dalienware-et-cest-le-moins-cher-qui-la-emporte-509331.htm#xtor=RSS-1"
+  },
+  {
+   "id": 12,
    "source": "ZDNet",
    "titre": "J'ai testé le navigateur Dia : il surpasse l'outil Gemini intégré à Chrome sur un point essentiel",
    "resume": "Vous cherchez un navigateur doté d'une IA pour vous aider à gérer plusieurs onglets à la fois ? Dia est la solution qu'il vous faut.",
    "lien": "https://www.zdnet.fr/guide-achat/jai-teste-le-navigateur-dia-il-surpasse-loutil-gemini-integre-a-chrome-sur-un-point-essentiel-509328.htm#xtor=RSS-1"
   },
   {
-   "id": 5,
+   "id": 13,
    "source": "ZDNet",
    "titre": "Nothing Headphone (1) Pro : un casque audio qui défie Sony et Bose par le design",
    "resume": "Le Headphone (1) Pro vise les modèles haut de gamme avec un son riche et un design plus premium.",
    "lien": "https://www.zdnet.fr/guide-achat/jai-teste-les-nouveaux-ecouteurs-pro-de-nothing-ils-apportent-une-touche-de-fantaisie-sur-le-marche-grace-a-leurs-fonctionnalites-originales-509286.htm#xtor=RSS-1"
+  },
+  {
+   "id": 14,
+   "source": "LeMagIT",
+   "titre": "Serveurs : HPE mise sur AMD pour contrer Dell associé à Nvidia",
+   "resume": "<p>HPE devient le premier fabricant de serveurs à proposer dans son catalogue les baies de calcul <a href=\"https://www.lemagit.fr/actualites/366646238/Infrastructure-IA-AMD-devoile-Helios-sa-reponse-au-DGX-de-Nvidia\">Helios</a> et <a href=\"https://www.lemagit.fr/actualites/366654755/AMD-affirme-que-lEpyc-9006-sera-le-processeur-de-lIA-agentique\">Helion</a> d’AMD, conçues pour exécuter respectivement des modèles d’IA et les agents qui leur envoient des requêtes. Ces configurations ont été imaginé",
+   "lien": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia"
+  },
+  {
+   "id": 15,
+   "source": "BleepingComputer",
+   "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "resume": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+  },
+  {
+   "id": 16,
+   "source": "BleepingComputer",
+   "titre": "Liberty Mutual investigates data breach after hackers email customers",
+   "resume": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  {
+   "id": 17,
+   "source": "BleepingComputer",
+   "titre": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "resume": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+  },
+  {
+   "id": 18,
+   "source": "BleepingComputer",
+   "titre": "FBI urges automated defenses against AI-powered cyberattacks",
+   "resume": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
+   "id": 19,
+   "source": "BleepingComputer",
+   "titre": "Monash IVF data breach exposes fertility, patient data",
+   "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
   }
  ]
 }
