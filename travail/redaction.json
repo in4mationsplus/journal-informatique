@@ -1,0 +1,70 @@
+{
+ "introduction": "Bonjour, nous sommes le lundi 7 décembre 2026, voici le journal du matin. Au programme : le FBI face aux attaques automatisées par IA, plusieurs intrusions chez un assureur, un groupe financier et un groupe de santé, l'architecture des mélanges d'experts, et un état des lieux de l'open source par l'Anssi.",
+ "sujets": [
+  {
+   "titre": "Le FBI appelle à automatiser la défense face aux attaques menées par IA",
+   "rubrique": "Sécurité",
+   "articles": [
+    18
+   ],
+   "texte": "Le FBI lance un avertissement : des pirates utilisent désormais l'intelligence artificielle pour automatiser leurs cyberattaques. Les cibles sont des agences gouvernementales comme des entreprises privées, partout dans le monde. Le message adressé aux défenseurs est clair : puisque les attaques vont plus vite, la réponse aux incidents doit elle aussi être automatisée. Pour un informaticien, cela veut dire qu'une procédure de réaction qui dépend uniquement d'une intervention humaine risque d'arriver trop tard. Il devient utile de revoir ses outils de détection et de confinement, afin qu'une partie de la riposte se déclenche toute seule, sans attendre qu'une personne soit disponible."
+  },
+  {
+   "titre": "ArtexPot, un pot de miel qui retourne l'attaque contre les pirates",
+   "rubrique": "Sécurité",
+   "articles": [
+    15
+   ],
+   "texte": "Un pot de miel open source, baptisé ArtexPot, retourne la situation contre un outil d'attaque. Il vise ARTEX, un framework de test d'intrusion fondé sur l'IA. ArtexPot exploite une faille de cette plateforme pour contre-attaquer et compromettre l'environnement de celui qui l'utilise. Un pot de miel est un système leurre, conçu pour attirer les attaquants et observer leurs méthodes. Ici, il va plus loin et pirate l'assaillant en retour. L'histoire rappelle que les outils offensifs sont des logiciels comme les autres : ils ont leurs failles, et celui qui s'en sert peut devenir à son tour une cible."
+  },
+  {
+   "titre": "Liberty Mutual enquête sur une fuite chez un prestataire",
+   "rubrique": "Sécurité",
+   "articles": [
+    16
+   ],
+   "texte": "L'assureur américain Liberty Mutual enquête sur une fuite de données liée à l'un de ses prestataires. Un nouveau groupe d'extorsion, appelé Redwire, a commencé à envoyer des courriels à des clients de l'entreprise. Il affirme avoir volé leurs informations personnelles et les avoir diffusées. L'affaire illustre un schéma devenu courant : l'intrusion passe par un fournisseur tiers plutôt que par l'entreprise elle-même, puis les victimes finales sont contactées directement pour faire pression. Pour un informaticien, c'est un rappel de contrôler quels accès et quelles données sont confiés aux sous-traitants."
+  },
+  {
+   "titre": "Principal Financial Group met ses systèmes hors ligne après une cyberattaque",
+   "rubrique": "Sécurité",
+   "articles": [
+    17
+   ],
+   "texte": "Le groupe financier américain Principal Financial Group a subi une intrusion. Pour y faire face, il a mis l'ensemble de ses systèmes hors ligne, ce qui a perturbé le service rendu à ses clients depuis plusieurs jours. Couper tout le système d'information est une mesure radicale, qui limite la propagation d'une attaque mais coûte cher en disponibilité. Les articles ne donnent pas encore de précisions sur la nature de l'attaque ni sur la date de reprise. Pour les équipes informatiques, c'est un cas concret qui pose la question suivante : un plan de continuité d'activité est-il prêt pour fonctionner pendant plusieurs jours sans ses systèmes ?"
+  },
+  {
+   "titre": "Monash IVF : des données de santé et de fertilité volées",
+   "rubrique": "Sécurité",
+   "articles": [
+    19
+   ],
+   "texte": "Le groupe australien de santé Monash IVF a annoncé que des pirates ont pénétré son réseau. Ils ont volé des informations sur les traitements de santé et de fertilité de certains de ses patients. Ce sont des données parmi les plus sensibles qui soient, et leur divulgation peut avoir des conséquences durables pour les personnes concernées. Le groupe ne précise pas, dans les éléments disponibles, combien de patients sont touchés. Pour un informaticien travaillant dans la santé, c'est un nouveau rappel de l'importance du chiffrement et de la limitation stricte des accès aux dossiers de patients."
+  },
+  {
+   "titre": "Mixture of experts : comment faire grossir un modèle sans exploser les coûts",
+   "rubrique": "IA",
+   "articles": [
+    3
+   ],
+   "texte": "Une architecture revient sans cesse dans l'actualité des grands modèles d'IA à poids ouverts : la « mixture of experts », ou mélange d'experts. Elle équipe aujourd'hui la plupart de ces modèles, de Mistral à DeepSeek en passant par OpenAI. Son intérêt est de permettre à un modèle de grossir sans que son coût de calcul augmente dans les mêmes proportions. Autrement dit, on peut disposer d'un très gros modèle sans payer la facture correspondante à chaque requête. Pour un informaticien, comprendre cette architecture aide à interpréter les annonces sur la taille des modèles et leurs coûts de fonctionnement."
+  },
+  {
+   "titre": "HPE propose les baies d'IA d'AMD face à Dell et Nvidia",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    14
+   ],
+   "texte": "HPE devient le premier fabricant de serveurs à proposer à son catalogue deux baies de calcul d'AMD, nommées Helios et Helion. Elles sont conçues pour exécuter, respectivement, des modèles d'intelligence artificielle et les agents qui leur envoient des requêtes. Ce choix place HPE face à Dell, dont l'offre repose sur Nvidia. Pour les équipes qui achètent de l'infrastructure d'IA, cela signifie une alternative de plus à Nvidia au moment de dimensionner leurs serveurs. Les articles ne donnent pas de prix ni de dates de livraison dans les éléments disponibles."
+  },
+  {
+   "titre": "L'Anssi évalue la maturité des organisations face à l'open source",
+   "rubrique": "Business et régulation",
+   "articles": [
+    9
+   ],
+   "texte": "L'Agence nationale de la sécurité des systèmes d'information, l'Anssi, a enquêté sur ses bénéficiaires et leur usage de l'open source. Sa conclusion est nuancée : les logiciels libres sont massivement utilisés, mais la majorité des entités ne dispose pas d'une gouvernance solide pour les piloter. L'agence propose plusieurs actions prioritaires pour y remédier. Pour un informaticien, le message est que l'adoption de composants open source ne suffit pas : il faut aussi savoir ce que l'on utilise, qui en est responsable et comment suivre les mises à jour et les failles."
+  }
+ ],
+ "conclusion": "Voilà pour ce journal du matin, bonne route et à bientôt."
+}
