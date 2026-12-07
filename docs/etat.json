@@ -1552,117 +1552,67 @@
   "https://cloud-computing.developpez.com/actu/389818/-Autoriser-SpaceX-a-lancer-un-million-de-satellites-menace-notre-environnement-et-notre-securite-selon-des-experts-qui-mettent-en-garde-contre-l-impact-desastreux-sur-la-couche-d-ozone-et-l-astronomie/": 1796641513.3319943,
   "https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/": 1796641513.3319943,
   "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": 1796641513.3319943,
-  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": 1796641513.3319943
+  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": 1796641513.3319943,
+  "https://www.numerama.com/pop-culture/2394637-en-attendant-avengers-doomsday-on-vous-resume-la-serie-loki.html": 1796663179.805474,
+  "https://www.numerama.com/pop-culture/2394897-avengers-endgame-extended-sera-gratuit-pour-tout-le-monde-sur-tf1-pour-comprendre-doomsday.html": 1796663179.805474,
+  "https://www.numerama.com/tech/2394793-final-fantasy-vii-rebirth-sur-switch-2-tombe-a-un-prix-inedit-sur-amazon.html": 1796663179.805474,
+  "https://www.numerama.com/vroom/2394855-apres-seulement-978-voitures-vendues-en-europe-nio-mise-sur-sa-marque-low-cost-onvo-pour-seduire.html": 1796663179.805474,
+  "https://www.numerama.com/vroom/2394645-on-a-un-portefeuille-de-commandes-a-70-sur-lelectrique-pourquoi-volkswagen-france-nest-pas-pres-de-couler.html": 1796663179.805474,
+  "https://www.numerama.com/tech/2394719-amazon-coupe-presque-en-deux-le-prix-de-cet-immense-ecran-gaming-45%e2%80%b3-oled-incurve-de-lg.html": 1796663179.805474,
+  "https://www.numerama.com/pop-culture/2239737-quel-jeu-de-societe-choisir-pour-jouer-en-famille-notre-top-10.html": 1796663179.805474,
+  "https://www.numerama.com/pop-culture/2394147-zelda-ocarina-of-time-redevient-le-jeu-le-mieux-note-de-lhistoire-et-les-fans-de-gta-ne-sont-pas-contents.html": 1796663179.805474,
+  "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html": 1796663179.805474,
+  "https://www.numerama.com/pop-culture/2394451-avengers-secret-wars-peut-il-vraiment-sortir-en-decembre-2027.html": 1796663179.805474,
+  "https://www.numerama.com/vroom/2394493-fin-des-tickets-de-metro-en-carton-a-paris-la-methode-pour-ne-pas-perdre-vos-215-e-avant-le-14-janvier.html": 1796663179.805474,
+  "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html": 1796663179.805474,
+  "https://www.numerama.com/pop-culture/2394403-un-heros-quon-croyait-abandonne-a-lair-de-revenir-dans-avengers-doomsday.html": 1796663179.805474,
+  "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html": 1796663179.805474,
+  "https://www.numerama.com/vroom/2394471-lets-talk-deux-mots-du-designer-de-tesla-qui-font-fantasmer-sur-une-caravane-airstream-autonome.html": 1796663179.805474,
+  "https://www.zdnet.fr/tribune/chris-bonavita-gtt-communications-a-lere-de-lia-le-temps-de-decision-est-le-nouveau-goulot-detranglement-en-matiere-de-securite-509041.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/le-bug-permettant-dobtenir-de-largent-a-linfini-dans-gta-vi-existe-bel-et-bien-mais-probablement-plus-pour-longtemps-509422.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/attention-a-toi-whoop-les-ventes-du-fitbit-air-sans-ecran-et-du-garmin-cirqa-battent-tous-les-records-509419.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/publicite/hostinger-cloud-startup-faut-il-renforcer-son-hebergement-avant-le-rush-de-noel-509402.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/6-parametres-de-securite-de-liphone-a-activer-des-que-possible-sous-ios-27-surtout-si-vous-partez-en-voyage-509416.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/youtube-recap-est-de-retour-et-remonte-jusquen-2020-comment-consulter-le-votre-509413.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/collecter-maintenant-decrypter-plus-tard-lavertissement-sur-la-cryptographie-post-quantique-explique-tres-simplement-509401.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/cette-nouvelle-fonctionnalite-de-lapplication-photos-de-liphone-va-resoudre-votre-plus-gros-probleme-avec-les-favoris-509398.htm#xtor=RSS-1": 1796663179.805474,
+  "https://www.zdnet.fr/actualites/letat-facilite-lendettement-des-entreprises-pour-adopter-lia-509395.htm#xtor=RSS-1": 1796663179.805474,
+  "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/": 1796663179.805474,
+  "https://next.ink/272622/pas-de-grand-chambardement-pour-la-premiere-beta-dandroid-18/": 1796663179.805474,
+  "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/": 1796663179.805474,
+  "https://next.ink/261114/20-centimes-lactu-depuis-deux-mois-next-laisse-une-ia-publier-seule/": 1796663179.805474,
+  "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/": 1796663179.805474,
+  "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/": 1796663179.805474,
+  "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/": 1796663179.805474,
+  "https://www.lemagit.fr/actualites/366655391/IA-Pour-la-premiere-fois-mon-DAF-ne-veut-pas-couper-dans-lIT-Anne-Rigail-Air-France": 1796663179.805474,
+  "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl": 1796663179.805474,
+  "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia": 1796663179.805474,
+  "https://www.lemondeinformatique.fr/it-direction/accenture-licencie-son-patron-des-ameriques-pour-une-relation-non-declaree": 1796663179.805474,
+  "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence": 1796663179.805474,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques": 1796663179.805474,
+  "https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier": 1796663179.805474,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie": 1796663179.805474,
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/": 1796663179.805474,
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/": 1796663179.805474,
+  "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/": 1796663179.805474,
+  "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/": 1796663179.805474,
+  "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/": 1796663179.805474,
+  "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/": 1796663179.805474,
+  "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/": 1796663179.805474,
+  "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/": 1796663179.805474,
+  "https://intelligence-artificielle.developpez.com/actu/389828/La-tentative-de-Donald-Trump-d-imposer-la-terminologie-Super-Intelligence-a-la-place-de-intelligence-artificielle-a-declenche-une-ruee-vers-l-or-sur-le-nom-de-domaine-si-attribue-a-la-Slovenie/": 1796663179.805474,
+  "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/": 1796663179.805474,
+  "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/": 1796663179.805474,
+  "https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/": 1796663179.805474,
+  "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/": 1796663179.805474,
+  "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": 1796663179.805474,
+  "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": 1796663179.805474,
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": 1796663179.805474,
+  "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": 1796663179.805474
  },
  "sujets_recents": [
-  {
-   "titre": "RSA-2048 : la rumeur d'un craquage par l'IA et la riposte des cryptographes",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "Telegram alerte les utilisateurs d'iPhone non mis à jour",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "pCloud Pass confirme une intrusion",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "easyDNS : des données clients et des clés AWS volées",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "Jagex, l'éditeur de RuneScape, victime d'une intrusion",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "DeepSeek V4 Pro : des garde-fous fragiles face aux contournements",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "Amazon va vendre ses puces Trainium aux centres de données tiers",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "Nvidia durcit l'attribution de ses GPU aux néoclouds",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "OpenAI accuse Apple de freiner ses appareils d'IA",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine",
-   "t": 1796036750.2588985
-  },
-  {
-   "titre": "WP Rocket : une faille critique exploitée",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "React2Keys : une campagne de vol d'identifiants pilotée par l'IA",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Apple cesse de faire confiance à une autorité de certification",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Cryptographie : un collectif pour gérer une éventuelle crise",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Dario Amodei propose cinq principes pour encadrer l'IA de pointe",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Claude Code : une polémique sur un prétendu sabotage",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "IA dans les soins : un guide commun de la CNIL et de la HAS",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Les ordinateurs savent mal additionner, et les IA en pâtissent",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Linux Mint 27 en bêta publique",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Microsoft prépare la disparition du client Telnet de Windows",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Un système d'exploitation de 24 Ko pour faire tourner un seul modèle d'IA",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Infomaniak et Scaleway augmentent leurs tarifs de cloud public",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Le projet de centre de données d'Anthropic suspendu au Queensland",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "La mémoire vive hors de prix pourrait durer jusqu'en 2028",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Meta simplifie le signalement des contenus illicites dans l'Union européenne",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "La Poste signe un accord sur l'IA au travail avec quatre syndicats",
-   "t": 1796058366.3796098
-  },
-  {
-   "titre": "Docaposte lance Wallet Ready pour l'identité numérique",
-   "t": 1796058366.3796098
-  },
   {
    "titre": "Chiffrement : Anthropic prépare une annonce, pas un cassage de RSA",
    "t": 1796101540.3279512
@@ -2378,9 +2328,289 @@
   {
    "titre": "Cybersécurité : le plan de 200 millions d'euros de l'État se précise",
    "t": 1796641513.3319943
+  },
+  {
+   "titre": "TeamViewer : une chaîne de failles à corriger sans attendre",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Asie : des cyberattaques paralysent des usines et pèsent sur la finance",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "NRG Energy : des données de clients volées",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Meta lance Muse, son agent d'IA, en France et en Europe",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Terence Tao lit en direct une preuve mathématique écrite par Claude",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "YouTube réduit la monétisation des clips musicaux générés par IA",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "IBM se rapproche de Probabl, l'entreprise de scikit-learn",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Jensen Huang devant le Congrès : de nouvelles révélations",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Tesla et SpaceX abandonnent leur projet de fusion",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "DiversifyEU : Bruxelles veut réduire ses dépendances technologiques",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Ibou lance un moteur de recherche présenté comme entièrement français",
+   "t": 1796663179.805474
+  },
+  {
+   "titre": "Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts",
+   "t": 1796663179.805474
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 7 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-07-soir.mp3",
+   "date": "Mon, 07 Dec 2026 17:06:19 +0000",
+   "taille": 4817952,
+   "duree": 803,
+   "notes": "<p><b>[Sécurité] TeamViewer : une chaîne de failles à corriger sans attendre</b> — <a href=\"https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/\">BleepingComputer</a></p>\n<p><b>[Sécurité] DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned</b> — <a href=\"https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/\">ZATAZ</a> · <a href=\"https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Asie : des cyberattaques paralysent des usines et pèsent sur la finance</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] NRG Energy : des données de clients volées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran</b> — <a href=\"https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] Meta lance Muse, son agent d'IA, en France et en Europe</b> — <a href=\"https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html\">Numerama</a> · <a href=\"https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/\">Next</a></p>\n<p><b>[IA] Terence Tao lit en direct une preuve mathématique écrite par Claude</b> — <a href=\"https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html\">Numerama</a></p>\n<p><b>[IA] Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider</b> — <a href=\"https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html\">Numerama</a></p>\n<p><b>[IA] OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/\">Developpez.com</a></p>\n<p><b>[IA] YouTube réduit la monétisation des clips musicaux générés par IA</b> — <a href=\"https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/\">Next</a></p>\n<p><b>[Développement] IBM se rapproche de Probabl, l'entreprise de scikit-learn</b> — <a href=\"https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl\">LeMagIT</a></p>\n<p><b>[Business et régulation] Jensen Huang devant le Congrès : de nouvelles révélations</b> — <a href=\"https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/\">Developpez.com</a> · <a href=\"https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/\">Developpez.com</a> · <a href=\"https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/\">Developpez.com</a> · <a href=\"https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Tesla et SpaceX abandonnent leur projet de fusion</b> — <a href=\"https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] DiversifyEU : Bruxelles veut réduire ses dépendances technologiques</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Ibou lance un moteur de recherche présenté comme entièrement français</b> — <a href=\"https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/\">Next</a></p>\n<p><b>[Cloud et infrastructure] Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts</b> — <a href=\"https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "TeamViewer : une chaîne de failles à corriger sans attendre",
+     "rubrique": "Sécurité",
+     "debut": 19.42,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+      }
+     ]
+    },
+    {
+     "titre": "DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned",
+     "rubrique": "Sécurité",
+     "debut": 69.91,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+      }
+     ]
+    },
+    {
+     "titre": "Asie : des cyberattaques paralysent des usines et pèsent sur la finance",
+     "rubrique": "Sécurité",
+     "debut": 125.4,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie"
+      }
+     ]
+    },
+    {
+     "titre": "NRG Energy : des données de clients volées",
+     "rubrique": "Sécurité",
+     "debut": 173.33,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+      }
+     ]
+    },
+    {
+     "titre": "Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran",
+     "rubrique": "Sécurité",
+     "debut": 218.54,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Meta lance Muse, son agent d'IA, en France et en Europe",
+     "rubrique": "IA",
+     "debut": 269.54,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
+      },
+      {
+       "source": "Next",
+       "lien": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
+      }
+     ]
+    },
+    {
+     "titre": "Terence Tao lit en direct une preuve mathématique écrite par Claude",
+     "rubrique": "IA",
+     "debut": 324.36,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html"
+      }
+     ]
+    },
+    {
+     "titre": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
+     "rubrique": "IA",
+     "debut": 370.49,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés",
+     "rubrique": "IA",
+     "debut": 416.18,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/"
+      }
+     ]
+    },
+    {
+     "titre": "YouTube réduit la monétisation des clips musicaux générés par IA",
+     "rubrique": "IA",
+     "debut": 464.95,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/"
+      }
+     ]
+    },
+    {
+     "titre": "IBM se rapproche de Probabl, l'entreprise de scikit-learn",
+     "rubrique": "Développement",
+     "debut": 508.2,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl"
+      }
+     ]
+    },
+    {
+     "titre": "Ibou lance un moteur de recherche présenté comme entièrement français",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 561.02,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/"
+      }
+     ]
+    },
+    {
+     "titre": "Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 610.82,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Jensen Huang devant le Congrès : de nouvelles révélations",
+     "rubrique": "Business et régulation",
+     "debut": 652.73,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/"
+      }
+     ]
+    },
+    {
+     "titre": "Tesla et SpaceX abandonnent leur projet de fusion",
+     "rubrique": "Business et régulation",
+     "debut": 708.48,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier"
+      }
+     ]
+    },
+    {
+     "titre": "DiversifyEU : Bruxelles veut réduire ses dépendances technologiques",
+     "rubrique": "Business et régulation",
+     "debut": 753.86,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du lundi 7 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-07-midi.mp3",
@@ -5214,44 +5444,6 @@
       {
        "source": "Le Monde Informatique",
        "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du lundi 30 novembre 2026, édition du matin",
-   "fichier": "journal-2026-11-30-matin.mp3",
-   "date": "Mon, 30 Nov 2026 05:05:13 +0000",
-   "taille": 653040,
-   "duree": 109,
-   "notes": "<p><b>[Cloud et infrastructure] Windows Server 2028 : première préversion</b> — <a href=\"https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite\">LeMagIT</a></p>\n<p><b>[Business et régulation] Framasoft veut réensauvager Internet</b> — <a href=\"https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Windows Server 2028 : première préversion",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 16.03,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite"
-      }
-     ]
-    },
-    {
-     "titre": "Framasoft veut réensauvager Internet",
-     "rubrique": "Business et régulation",
-     "debut": 65.3,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1"
       }
      ]
     }

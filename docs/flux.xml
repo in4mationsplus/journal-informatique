@@ -7,6 +7,29 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 7 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-07-soir.mp3</guid>
+<pubDate>Mon, 07 Dec 2026 17:06:19 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-07-soir.mp3" length="4817952" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-07-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] TeamViewer : une chaîne de failles à corriger sans attendre&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned&lt;/b&gt; — &lt;a href="https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Asie : des cyberattaques paralysent des usines et pèsent sur la finance&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] NRG Energy : des données de clients volées&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Meta lance Muse, son agent d'IA, en France et en Europe&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Terence Tao lit en direct une preuve mathématique écrite par Claude&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] YouTube réduit la monétisation des clips musicaux générés par IA&lt;/b&gt; — &lt;a href="https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] IBM se rapproche de Probabl, l'entreprise de scikit-learn&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Jensen Huang devant le Congrès : de nouvelles révélations&lt;/b&gt; — &lt;a href="https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/"&gt;Developpez.com&lt;/a&gt; · &lt;a href="https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/"&gt;Developpez.com&lt;/a&gt; · &lt;a href="https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/"&gt;Developpez.com&lt;/a&gt; · &lt;a href="https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Tesla et SpaceX abandonnent leur projet de fusion&lt;/b&gt; — &lt;a href="https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] DiversifyEU : Bruxelles veut réduire ses dépendances technologiques&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Ibou lance un moteur de recherche présenté comme entièrement français&lt;/b&gt; — &lt;a href="https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 7 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-07-midi.mp3</guid>
 <pubDate>Mon, 07 Dec 2026 11:05:13 +0000</pubDate>
@@ -351,15 +374,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Nvidia durcit l'attribution de ses GPU aux néoclouds&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/nvidia-durcit-ses-regles-dattribution-de-gpu-aux-neoclouds-508893.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] OpenAI accuse Apple de freiner ses appareils d'IA&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du lundi 30 novembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-11-30-matin.mp3</guid>
-<pubDate>Mon, 30 Nov 2026 05:05:13 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-matin.mp3" length="653040" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-30-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Windows Server 2028 : première préversion&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Framasoft veut réensauvager Internet&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

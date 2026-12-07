@@ -1,0 +1,89 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.42,
+   "title": "TeamViewer : une chaîne de failles à corriger sans attendre",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+  },
+  {
+   "startTime": 69.91,
+   "title": "DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned",
+   "url": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/"
+  },
+  {
+   "startTime": 125.4,
+   "title": "Asie : des cyberattaques paralysent des usines et pèsent sur la finance",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie"
+  },
+  {
+   "startTime": 173.33,
+   "title": "NRG Energy : des données de clients volées",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+  },
+  {
+   "startTime": 218.54,
+   "title": "Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran",
+   "url": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 269.54,
+   "title": "Meta lance Muse, son agent d'IA, en France et en Europe",
+   "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
+  },
+  {
+   "startTime": 324.36,
+   "title": "Terence Tao lit en direct une preuve mathématique écrite par Claude",
+   "url": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html"
+  },
+  {
+   "startTime": 370.49,
+   "title": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
+   "url": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
+  },
+  {
+   "startTime": 416.18,
+   "title": "OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/"
+  },
+  {
+   "startTime": 464.95,
+   "title": "YouTube réduit la monétisation des clips musicaux générés par IA",
+   "url": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/"
+  },
+  {
+   "startTime": 508.2,
+   "title": "IBM se rapproche de Probabl, l'entreprise de scikit-learn",
+   "url": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl"
+  },
+  {
+   "startTime": 561.02,
+   "title": "Ibou lance un moteur de recherche présenté comme entièrement français",
+   "url": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/"
+  },
+  {
+   "startTime": 610.82,
+   "title": "Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts",
+   "url": "https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 652.73,
+   "title": "Jensen Huang devant le Congrès : de nouvelles révélations",
+   "url": "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/"
+  },
+  {
+   "startTime": 708.48,
+   "title": "Tesla et SpaceX abandonnent leur projet de fusion",
+   "url": "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/"
+  },
+  {
+   "startTime": 753.86,
+   "title": "DiversifyEU : Bruxelles veut réduire ses dépendances technologiques",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"
+  }
+ ]
+}

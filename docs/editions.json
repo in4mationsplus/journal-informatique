@@ -1,5 +1,221 @@
 [
  {
+  "titre": "Journal du lundi 7 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-07-soir.mp3",
+  "date": "Mon, 07 Dec 2026 17:06:19 +0000",
+  "taille": 4817952,
+  "duree": 803,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "TeamViewer : une chaîne de failles à corriger sans attendre",
+    "rubrique": "Sécurité",
+    "debut": 19.42,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+     }
+    ]
+   },
+   {
+    "titre": "DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned",
+    "rubrique": "Sécurité",
+    "debut": 69.91,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+     }
+    ]
+   },
+   {
+    "titre": "Asie : des cyberattaques paralysent des usines et pèsent sur la finance",
+    "rubrique": "Sécurité",
+    "debut": 125.4,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie"
+     }
+    ]
+   },
+   {
+    "titre": "NRG Energy : des données de clients volées",
+    "rubrique": "Sécurité",
+    "debut": 173.33,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+     }
+    ]
+   },
+   {
+    "titre": "Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran",
+    "rubrique": "Sécurité",
+    "debut": 218.54,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Meta lance Muse, son agent d'IA, en France et en Europe",
+    "rubrique": "IA",
+    "debut": 269.54,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
+     }
+    ]
+   },
+   {
+    "titre": "Terence Tao lit en direct une preuve mathématique écrite par Claude",
+    "rubrique": "IA",
+    "debut": 324.36,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html"
+     }
+    ]
+   },
+   {
+    "titre": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
+    "rubrique": "IA",
+    "debut": 370.49,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés",
+    "rubrique": "IA",
+    "debut": 416.18,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/"
+     }
+    ]
+   },
+   {
+    "titre": "YouTube réduit la monétisation des clips musicaux générés par IA",
+    "rubrique": "IA",
+    "debut": 464.95,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/"
+     }
+    ]
+   },
+   {
+    "titre": "IBM se rapproche de Probabl, l'entreprise de scikit-learn",
+    "rubrique": "Développement",
+    "debut": 508.2,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl"
+     }
+    ]
+   },
+   {
+    "titre": "Ibou lance un moteur de recherche présenté comme entièrement français",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 561.02,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/"
+     }
+    ]
+   },
+   {
+    "titre": "Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 610.82,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Jensen Huang devant le Congrès : de nouvelles révélations",
+    "rubrique": "Business et régulation",
+    "debut": 652.73,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/"
+     }
+    ]
+   },
+   {
+    "titre": "Tesla et SpaceX abandonnent leur projet de fusion",
+    "rubrique": "Business et régulation",
+    "debut": 708.48,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier"
+     }
+    ]
+   },
+   {
+    "titre": "DiversifyEU : Bruxelles veut réduire ses dépendances technologiques",
+    "rubrique": "Business et régulation",
+    "debut": 753.86,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-07-soir.mp3"
+ },
+ {
   "titre": "Journal du lundi 7 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-07-midi.mp3",
   "date": "Mon, 07 Dec 2026 11:05:13 +0000",
@@ -2836,43 +3052,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-midi.mp3"
- },
- {
-  "titre": "Journal du lundi 30 novembre 2026, édition du matin",
-  "fichier": "journal-2026-11-30-matin.mp3",
-  "date": "Mon, 30 Nov 2026 05:05:13 +0000",
-  "taille": 653040,
-  "duree": 109,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Windows Server 2028 : première préversion",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 16.03,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite"
-     }
-    ]
-   },
-   {
-    "titre": "Framasoft veut réensauvager Internet",
-    "rubrique": "Business et régulation",
-    "debut": 65.3,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-30-matin.mp3"
  }
 ]
