@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.25,
+   "title": "Le FBI appelle à automatiser la défense face aux attaques menées par IA",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
+   "startTime": 59.83,
+   "title": "ArtexPot, un pot de miel qui retourne l'attaque contre les pirates",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+  },
+  {
+   "startTime": 96.36,
+   "title": "Liberty Mutual enquête sur une fuite chez un prestataire",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  {
+   "startTime": 129.77,
+   "title": "Principal Financial Group met ses systèmes hors ligne après une cyberattaque",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+  },
+  {
+   "startTime": 165.22,
+   "title": "Monash IVF : des données de santé et de fertilité volées",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+  },
+  {
+   "startTime": 198.1,
+   "title": "Mixture of experts : comment faire grossir un modèle sans exploser les coûts",
+   "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
+  },
+  {
+   "startTime": 234.31,
+   "title": "HPE propose les baies d'IA d'AMD face à Dell et Nvidia",
+   "url": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia"
+  },
+  {
+   "startTime": 270.86,
+   "title": "L'Anssi évalue la maturité des organisations face à l'open source",
+   "url": "https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1"
+  }
+ ]
+}

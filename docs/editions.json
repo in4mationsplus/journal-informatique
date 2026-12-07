@@ -1,5 +1,109 @@
 [
  {
+  "titre": "Journal du lundi 7 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-07-matin.mp3",
+  "date": "Mon, 07 Dec 2026 05:04:50 +0000",
+  "taille": 1857312,
+  "duree": 310,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Le FBI appelle à automatiser la défense face aux attaques menées par IA",
+    "rubrique": "Sécurité",
+    "debut": 19.25,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+     }
+    ]
+   },
+   {
+    "titre": "ArtexPot, un pot de miel qui retourne l'attaque contre les pirates",
+    "rubrique": "Sécurité",
+    "debut": 59.83,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+     }
+    ]
+   },
+   {
+    "titre": "Liberty Mutual enquête sur une fuite chez un prestataire",
+    "rubrique": "Sécurité",
+    "debut": 96.36,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+     }
+    ]
+   },
+   {
+    "titre": "Principal Financial Group met ses systèmes hors ligne après une cyberattaque",
+    "rubrique": "Sécurité",
+    "debut": 129.77,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+     }
+    ]
+   },
+   {
+    "titre": "Monash IVF : des données de santé et de fertilité volées",
+    "rubrique": "Sécurité",
+    "debut": 165.22,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+     }
+    ]
+   },
+   {
+    "titre": "Mixture of experts : comment faire grossir un modèle sans exploser les coûts",
+    "rubrique": "IA",
+    "debut": 198.1,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
+     }
+    ]
+   },
+   {
+    "titre": "HPE propose les baies d'IA d'AMD face à Dell et Nvidia",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 234.31,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia"
+     }
+    ]
+   },
+   {
+    "titre": "L'Anssi évalue la maturité des organisations face à l'open source",
+    "rubrique": "Business et régulation",
+    "debut": 270.86,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-07-matin.mp3"
+ },
+ {
   "titre": "Journal du dimanche 6 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-06-matin.mp3",
   "date": "Sun, 06 Dec 2026 05:04:20 +0000",
@@ -2666,54 +2770,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-soir.mp3"
- },
- {
-  "titre": "Journal du dimanche 29 novembre 2026, édition de midi",
-  "fichier": "journal-2026-11-29-midi.mp3",
-  "date": "Sun, 29 Nov 2026 11:14:01 +0000",
-  "taille": 1119600,
-  "duree": 187,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "BADBOX : le botnet revient dans sa troisième version",
-    "rubrique": "Sécurité",
-    "debut": 16.99,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html"
-     }
-    ]
-   },
-   {
-    "titre": "Google imagine une télévision qui tourne des séries sur vous",
-    "rubrique": "IA",
-    "debut": 72.72,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html"
-     }
-    ]
-   },
-   {
-    "titre": "Ordinateurs quantiques : une première utilité possible dans l'énergie",
-    "rubrique": "Business et régulation",
-    "debut": 127.18,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-midi.mp3"
  }
 ]
