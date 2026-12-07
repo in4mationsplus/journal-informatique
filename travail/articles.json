@@ -1,0 +1,629 @@
+{
+ "date": "2026-12-07",
+ "edition": "soir",
+ "date_texte": "lundi 7 décembre 2026",
+ "mots_vises": 2300,
+ "rubriques": [
+  "Sécurité",
+  "IA",
+  "Développement",
+  "Cloud et infrastructure",
+  "Business et régulation"
+ ],
+ "sujets_deja_racontes": [
+  "RSA-2048 : la rumeur d'un craquage par l'IA et la riposte des cryptographes",
+  "Telegram alerte les utilisateurs d'iPhone non mis à jour",
+  "pCloud Pass confirme une intrusion",
+  "easyDNS : des données clients et des clés AWS volées",
+  "Jagex, l'éditeur de RuneScape, victime d'une intrusion",
+  "DeepSeek V4 Pro : des garde-fous fragiles face aux contournements",
+  "Amazon va vendre ses puces Trainium aux centres de données tiers",
+  "Nvidia durcit l'attribution de ses GPU aux néoclouds",
+  "OpenAI accuse Apple de freiner ses appareils d'IA",
+  "Cybersecurity Act : l'Union européenne renoncerait à désigner la Chine",
+  "WP Rocket : une faille critique exploitée",
+  "React2Keys : une campagne de vol d'identifiants pilotée par l'IA",
+  "Apple cesse de faire confiance à une autorité de certification",
+  "Cryptographie : un collectif pour gérer une éventuelle crise",
+  "Dario Amodei propose cinq principes pour encadrer l'IA de pointe",
+  "Claude Code : une polémique sur un prétendu sabotage",
+  "IA dans les soins : un guide commun de la CNIL et de la HAS",
+  "Les ordinateurs savent mal additionner, et les IA en pâtissent",
+  "Linux Mint 27 en bêta publique",
+  "Microsoft prépare la disparition du client Telnet de Windows",
+  "Un système d'exploitation de 24 Ko pour faire tourner un seul modèle d'IA",
+  "Infomaniak et Scaleway augmentent leurs tarifs de cloud public",
+  "Le projet de centre de données d'Anthropic suspendu au Queensland",
+  "La mémoire vive hors de prix pourrait durer jusqu'en 2028",
+  "Meta simplifie le signalement des contenus illicites dans l'Union européenne",
+  "La Poste signe un accord sur l'IA au travail avec quatre syndicats",
+  "Docaposte lance Wallet Ready pour l'identité numérique",
+  "Chiffrement : Anthropic prépare une annonce, pas un cassage de RSA",
+  "Rhysida : un affidé du rançongiciel s'est mis à l'IA",
+  "Quand la cyberattaque commence dans les systèmes industriels",
+  "CHU de Bordeaux : le pirate diffuse les données volées",
+  "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+  "Tchéquie : trois services publics suspendus après une cyberattaque",
+  "Deux portails publics touchés : la DSAC et le régime de retraite de l'Alabama",
+  "Google Authenticator plante sur iOS 27 et bloque des comptes",
+  "Turnitin confirme une intrusion de plus d'un mois",
+  "dm : des données clients exposées chez un sous-traitant, Bazaarvoice",
+  "AWS lance Quick Docs, Sheets et Slides, face à Microsoft et Google",
+  "Linus Torvalds s'emporte contre un correctif de 41 000 lignes, puis l'intègre",
+  "Datacenters d'IA en France : The Shift Project alerte sur le manque d'électricité",
+  "Éric Bothorel proposé à la présidence de l'Arcep",
+  "Anthropic publie son attaque quantique contre les standards post-quantiques",
+  "Microsoft Agent Framework : deux versions piégées sur PyPI",
+  "Attaques par IA : la CISA alerte, Cisco et AWS répondent",
+  "Anthropic reporte le préentraînement de son prochain modèle",
+  "ChatGPT esquisse les contours d'un système d'exploitation pour smartphone",
+  "AWS veut des usines logicielles pilotées par un seul développeur",
+  "SpaceX renomme Cursor en Grok Build",
+  "Les États-Unis ordonnent à l'opérateur RETN de débrancher ses équipements",
+  "Free Pro obtient la qualification SecNumCloud 3.2",
+  "Ericsson : le trafic mobile de l'IA générative est multiplié par cinq",
+  "AI Act : le filigrane obligatoire pour les contenus d'IA générative dès mercredi",
+  "L'IA gèle les embauches des cadres et des jeunes diplômés",
+  "USB2Shell : une faille du noyau Linux déclenchée par un appareil USB piégé",
+  "Serveurs HFS : l'agence américaine CISA impose un correctif d'ici jeudi",
+  "JERA, premier producteur d'électricité du Japon, victime d'un vol de données",
+  "UltraMob : un logiciel espion caché six mois dans une application de l'App Store",
+  "Microsoft Entra ID : de nouveaux contrôles contre la fraude automatisée sur l'authentification par téléphone",
+  "Corée du Nord : un rapport décrit une armée de pirates au service du financement nucléaire",
+  "Google Antigravity : la vérification par SMS étendue pour débloquer les comptes suspendus",
+  "Google Search pourrait devenir en 2027 le premier agent d'IA grand public au monde",
+  "Doctolib prépare une IA qui donne des conseils médicaux",
+  "Un logiciel audio pour casques gaming use les SSD, après les pilotes AMD et NVIDIA",
+  "JetBrains publie YouTrack 2026.3, avec une IA selon vos conditions",
+  "L'Arcom met en demeure Meta, Telegram et X de bloquer des comptes de médias russes",
+  "Quantique : Quandela lève 130 millions d'euros, Quobly 115 millions",
+  "Cyberattaques assistées par IA : le Canada et le Royaume-Uni touchés",
+  "Shadow toujours à l'arrêt après des attaques",
+  "Docker Sandboxes : une faille pouvait faire fuiter des clés d'API d'IA",
+  "De fausses applications d'authentification dans le Microsoft Store",
+  "Anthropic critiquée pour sa gestion d'une publication sur la cryptographie",
+  "Les freins des modèles d'IA touchent déjà leurs clients",
+  "OpenAI accuse Apple de pratiques déloyales",
+  "AWS Amplify : de l'application codée avec l'IA à la mise en ligne",
+  "Un responsable de Microsoft : lire et écrire du code ne serait plus nécessaire",
+  "Visual Studio 2026 18.12 : un nouveau modèle de compatibilité pour les extensions",
+  "WSO2 devient Choreo Labs et se concentre sur l'IA agentique",
+  "Donald Trump veut imposer le mot « superintelligence »",
+  "L'IA offensive change la donne en cyber",
+  "FBI : de faux investisseurs européens ciblent les start-up",
+  "Google renforce la protection d'Android contre les arnaques",
+  "Claude Dispatch fermera à partir du 7 décembre",
+  "OpenAI plaide pour des limites communes à la superintelligence",
+  "Apple accuse OpenAI d'avoir dérobé 481 secrets d'affaires",
+  "Project C2 : AWS traque les bugs que l'IA ne voit pas",
+  "OVHcloud : une panne majeure en cours",
+  "AWS re:Invent : le cloud repensé pour les agents IA",
+  "Fibre : les réseaux d'initiative publique au cœur d'un bras de fer",
+  "Semi-conducteurs : la stratégie électronique de la France",
+  "BRED Banque Populaire victime d'une cyberattaque",
+  "Deux identifiants codés en dur dans la plateforme réseau de HPE",
+  "Cinq failles dans Mitel MiCollab",
+  "Les banques centrales redoutent une panne de paiement de vingt-quatre heures",
+  "OpenAI lance dots en Europe",
+  "Amazon dévoile Ergo, son premier modèle à poids ouverts",
+  "Mistral publie Clipstral, un modèle ouvert de recherche d'images et de vidéos",
+  "Kiro d'AWS devient un harnais d'agents avec mémoire",
+  "Visual Studio Code 1.148 pense aux agents d'IA",
+  "Kotlin 2.4.0 est disponible",
+  "Raspberry Pi OS : images quotidiennes et fin des navigateurs préinstallés",
+  "Home Assistant n'accepte plus de nouvelles intégrations dans son noyau",
+  "nvdriver : un pilote Nvidia open source en Rust pour Linux",
+  "ServiceNow arrive sur le cloud de confiance de S3NS",
+  "Jensen Huang devant le Congrès : trafic de puces et affaire Alice Huang",
+  "Character.ai met aux enchères les données de 21 millions de comptes",
+  "Des parents attaquent Google pour l'intégration de Gemini dans les écoles",
+  "KIDS Act : les petits réseaux européens demandent une révision",
+  "La Chine va exiger des licences d'exportation pour certains robots",
+  "L'IA offensive vise Perplexity et un fournisseur d'accès",
+  "Foxconn et Osaic Wealth confirment des fuites de données",
+  "BRED : la fuite de données est confirmée",
+  "Rançongiciels : n0n, Silent Ransom Group et Mattel",
+  "TZRat : un cheval de Troie Android qui diffuse l'écran en secret",
+  "Proton lance une offre gratuite de partage de mots de passe",
+  "Apple détaille ses accusations contre OpenAI",
+  "Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic",
+  "Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité",
+  "Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars",
+  "Les centres de données orbitaux de Musk : 19 milliards par an en puces",
+  "Huit groupes européens veulent leurs propres puces d'IA",
+  "Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine",
+  "Chiffrement : l'appel commun des géants de la tech et de la NSA",
+  "WhatsApp alerte sur des attaques visant les iPhone non mis à jour",
+  "Des codes QR sur des imprimantes Xerox mènent vers un site pour adultes",
+  "Windows 11 : des mises à jour provoquent des problèmes de démarrage et de synchronisation",
+  "Gemini 4 Live : Google vise la traduction quasi instantanée",
+  "Snowflake investit plusieurs milliards de dollars dans Azure",
+  "Cisco et Thales Alenia Space veulent étendre l'informatique dans l'espace",
+  "Tesla discute avec Intel pour fabriquer ses puces d'IA",
+  "Microsoft 365 : une version open source des applications compagnons",
+  "LineageOS 24 arrive sur PC",
+  "PC et smartphones : IDC prévoit deux années noires",
+  "Cryptographie post-quantique : la course s'accélère",
+  "Com Network : les données de 488 000 lycéens et enseignants dérobées",
+  "Nvidia : le groupe INC Ransom revendique 650 Go de données",
+  "Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID",
+  "ReLeak : trois attaques sans clic contre Microsoft 365 Copilot",
+  "Royaume-Uni : interdiction de payer les rançons pour le secteur public",
+  "Bernie Sanders veut déclarer l'IA urgence nationale",
+  "Laravel Rust : une première bêta",
+  "Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes",
+  "AWS adopte DuckDB pour les requêtes des agents d'IA",
+  "Revolut : neuf millions de clients français migrés en moins de six heures",
+  "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
+  "vBulletin : une faille critique sans authentification",
+  "Linux : une faille vieille de 21 ans contourne le pare-feu IPv6",
+  "Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés",
+  "Macompta.fr coupe son logiciel de comptabilité après une cyberattaque",
+  "De fausses applications Meta Ads Manager sur l'App Store",
+  "Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires",
+  "Salesforce : monétiser les agents IA et les serveurs MCP",
+  "Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX",
+  "Veeam : deux failles critiques désormais exploitées",
+  "Acronis : une faille de sauvegarde exploitée dans la nature",
+  "Woolworths : jusqu'à 14 millions d'Australiens concernés par une fuite",
+  "Chrome retire sa confiance à la courbe P-256 en mars 2027",
+  "Qwen4-35B-A3B : Alibaba publie un modèle plus compact, aux poids ouverts",
+  "OneDrive deviendra l'emplacement par défaut de vos documents Office",
+  "Bouygues Telecom et Ericsson : l'IA augmente de 13 % les débits 5G",
+  "Datacenters d'IA : menace iranienne et plainte contre Microsoft",
+  "Intuit cède Mailchimp à Bending Spoons",
+  "La NSA demande à OpenAI et Anthropic de suspendre leurs recherches en cryptographie",
+  "Des failles d'OpenEMR exploitées en moins de vingt-quatre heures",
+  "Roblox : 820 vidéos YouTube pour diffuser des extensions Chrome piégées",
+  "Fuites de données : AstraZeneca, Kubii et le champagne",
+  "Gemini 3.8 Flash en tête d'un classement de la triche",
+  "Les coûts des agents d'IA dérapent en entreprise",
+  "Laravel Go : un framework web pour Go en bêta",
+  "Terminal Intelligent 0.3.33 et la norme OSC 7501",
+  "Bluesky : le protocole AT accueille des Spaces privés",
+  "IBM et S3NS portent Maximo sur le cloud de confiance",
+  "Goldman Sachs voit les premiers effets de l'IA sur l'emploi",
+  "Free actualise ses conditions sur l'entraînement de ses IA",
+  "TeamCity : une faille critique exploitée pour détourner des agents de build",
+  "G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant",
+  "IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier",
+  "OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2",
+  "Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux",
+  "Next.js 16.5 : des builds plus rapides et un support expérimental de Go",
+  "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
+  "BrixHub : trois mises en examen pour des données volées",
+  "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
+  "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
+  "Un site volontairement vulnérable pour empoisonner le marché des données volées",
+  "Mixpanel : une nouvelle intrusion",
+  "Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet",
+  "Le FBI appelle à automatiser la défense face aux attaques menées par IA",
+  "ArtexPot, un pot de miel qui retourne l'attaque contre les pirates",
+  "Liberty Mutual enquête sur une fuite chez un prestataire",
+  "Principal Financial Group met ses systèmes hors ligne après une cyberattaque",
+  "Monash IVF : des données de santé et de fertilité volées",
+  "Mixture of experts : comment faire grossir un modèle sans exploser les coûts",
+  "HPE propose les baies d'IA d'AMD face à Dell et Nvidia",
+  "L'Anssi évalue la maturité des organisations face à l'open source",
+  "Exchange : une faille zero-day exploitée dans Outlook Web Access",
+  "Azure API Management : une faille exploitée pour voler des identifiants d'API",
+  "Artex : un outil d'IA de test d'intrusion détourné contre des administrations américaines",
+  "Standard Chartered coupe ses services bancaires en ligne",
+  "DeepSeek pourrait fermer l'accès aux poids de ses futurs modèles",
+  "Bruxelles pourrait enquêter sur OpenAI et Anthropic",
+  "SQLite : l'IA entre dans le processus de développement",
+  "Wireshark 5.0 associe chaque paquet à son processus",
+  "Android 18 : première bêta, deux mois plus tôt que l'an dernier",
+  "AWS : Trainium3SR, une mémoire 58 fois plus rapide pour les agents d'IA",
+  "WhatsApp ouvre ses groupes aux messageries tierces en Europe",
+  "Cybersécurité : le plan de 200 millions d'euros de l'État se précise"
+ ],
+ "articles": [
+  {
+   "id": 0,
+   "source": "Numerama",
+   "titre": "En attendant Avengers: Doomsday, on vous résume la série Loki",
+   "resume": "À l’occasion de la sortie en salle, le 16 décembre 2026, d’Avengers: Doomsday, on vous résume les films et séries à voir absolument pour se préparer, dans notre calendrier de l’Avent dédié. Jour 7, place à Loki, sans doute l’œuvre la plus utile pour comprendre les enjeux du multivers.",
+   "lien": "https://www.numerama.com/pop-culture/2394637-en-attendant-avengers-doomsday-on-vous-resume-la-serie-loki.html"
+  },
+  {
+   "id": 1,
+   "source": "Numerama",
+   "titre": "Avengers : Endgame Extended sera gratuit pour tout le monde sur TF1 pour comprendre Doomsday",
+   "resume": "Après sa ressortie événement au cinéma en septembre 2026, puis son arrivée sur Disney+ en novembre, la version longue d’Avengers : Endgame s’offre déjà une diffusion en clair à la télévision française. TF1 diffusera Avengers : Endgame Extended le mardi 22 décembre à 21h10, en pleine effervescence autour d’Avengers : Doomsday.",
+   "lien": "https://www.numerama.com/pop-culture/2394897-avengers-endgame-extended-sera-gratuit-pour-tout-le-monde-sur-tf1-pour-comprendre-doomsday.html"
+  },
+  {
+   "id": 2,
+   "source": "Numerama",
+   "titre": "Final Fantasy VII Rebirth sur Switch 2 tombe à un prix inédit sur Amazon",
+   "resume": "En attendant Final Fantasy VII Revelation, la conclusion de la trilogie, c'est le bon moment pour rattraper le deuxième épisode. Final Fantasy VII Rebirth profite d'une belle baisse de prix sur Switch 2, avec un petit bonus pour les collectionneurs.",
+   "lien": "https://www.numerama.com/tech/2394793-final-fantasy-vii-rebirth-sur-switch-2-tombe-a-un-prix-inedit-sur-amazon.html"
+  },
+  {
+   "id": 3,
+   "source": "Numerama",
+   "titre": "Après seulement 978 voitures vendues en Europe, Nio mise sur sa marque low-cost Onvo pour séduire",
+   "resume": "Nio lancera des modèles plus abordables en Europe à partir de 2028, a annoncé son CEO William Li le 1er décembre 2026. Le constructeur chinois n'y a vendu que 978 voitures durant les 10 premiers mois de l'année.",
+   "lien": "https://www.numerama.com/vroom/2394855-apres-seulement-978-voitures-vendues-en-europe-nio-mise-sur-sa-marque-low-cost-onvo-pour-seduire.html"
+  },
+  {
+   "id": 4,
+   "source": "Numerama",
+   "titre": "« On a un portefeuille de commandes à 70 % sur l’électrique » : pourquoi Volkswagen France n’est pas près de couler",
+   "resume": "Loin des discours catastrophistes autour du groupe, Volkswagen France se maintient et voit même ses ventes électriques bondir de 80 % sur un an, à fin novembre 2026. La marque mise sur un marché français majoritairement électrique dès l’an prochain. Nous avons échangé à ce sujet avec Sylvain Charbonnier, patron de la marque en France.",
+   "lien": "https://www.numerama.com/vroom/2394645-on-a-un-portefeuille-de-commandes-a-70-sur-lelectrique-pourquoi-volkswagen-france-nest-pas-pres-de-couler.html"
+  },
+  {
+   "id": 5,
+   "source": "Numerama",
+   "titre": "Amazon coupe presque en deux le prix de cet immense écran gaming 45″ OLED incurvé de LG",
+   "resume": "[Deal du jour] Amazon fait passer l'écran gaming LG UltraGear 45GX900A à 799,99 € au lieu de 1 499,99 €. Ce modèle a une dalle OLED incurvée de 45 pouces qui monte à 240 Hz. La remise atteint 700 €, soit presque la moitié du prix.",
+   "lien": "https://www.numerama.com/tech/2394719-amazon-coupe-presque-en-deux-le-prix-de-cet-immense-ecran-gaming-45%e2%80%b3-oled-incurve-de-lg.html"
+  },
+  {
+   "id": 6,
+   "source": "Numerama",
+   "titre": "Les 10 meilleurs jeux de société à faire en famille (ou entre amis) en 2026",
+   "resume": "Quels sont les meilleurs jeux de société à faire en famille en 2026 ? Nous avons sélectionné 10 jeux accessibles dès 8 ans, faciles à prendre en main et tout aussi efficaces entre amis. Ce sont des classiques qui valent vraiment le détour, pour jouer avec les enfants, les parents comme les grands-parents.",
+   "lien": "https://www.numerama.com/pop-culture/2239737-quel-jeu-de-societe-choisir-pour-jouer-en-famille-notre-top-10.html"
+  },
+  {
+   "id": 7,
+   "source": "Numerama",
+   "titre": "Zelda Ocarina of Time redevient le jeu le mieux noté de l’histoire et les fans de GTA ne sont pas contents",
+   "resume": "Le règne de GTA 6 aura été de courte durée. Après avoir réussi à détrôner The Legend of Zelda: Ocarina of Time à sa sortie, le blockbuster de Rockstar Games vient de céder sa première place sur Metacritic au monument de la Nintendo 64. Une histoire qui lance au passage une guerre assez ridicule entre les fans des deux licences.",
+   "lien": "https://www.numerama.com/pop-culture/2394147-zelda-ocarina-of-time-redevient-le-jeu-le-mieux-note-de-lhistoire-et-les-fans-de-gta-ne-sont-pas-contents.html"
+  },
+  {
+   "id": 8,
+   "source": "Numerama",
+   "titre": "Le « Mozart des maths » a tenté une expérience : lire une preuve IA de Claude en direct pour l’expliquer (et la comprendre)",
+   "resume": "Terence Tao, médaillé Fields en 2006, surnommé le « Mozart des maths », a tenté une expérience : lire en direct la preuve mathématique signée par Claude, l'IA d'Anthropic. Au fil de la séance, il schématise la construction comme le décalage d'une machine à écrire, demande un résumé à une autre IA, avoue avoir longtemps cherché à prouver l'inverse, et finit par accepter le contre-exemple.",
+   "lien": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html"
+  },
+  {
+   "id": 9,
+   "source": "Numerama",
+   "titre": "Avengers: Secret Wars peut-il vraiment sortir en décembre 2027 ?",
+   "resume": "Kevin Feige, le patron de Marvel Studios, a confirmé que la production d'Avengers: Secret Wars avait débuté. Le studio se lance dans une course contre la montre, puisque le film est attendu en salles en décembre 2027.",
+   "lien": "https://www.numerama.com/pop-culture/2394451-avengers-secret-wars-peut-il-vraiment-sortir-en-decembre-2027.html"
+  },
+  {
+   "id": 10,
+   "source": "Numerama",
+   "titre": "Fini le ticket de métro en carton à Paris : dès le 15 décembre, les portiques ne s’ouvriront plus avec",
+   "resume": "Les tickets t+ en carton ne passeront plus les portiques du métro francilien après le lundi 14 décembre 2026. Ceux qui restent pourront être échangés au guichet jusqu'au 14 janvier 2027 (5 par jour au maximum).",
+   "lien": "https://www.numerama.com/vroom/2394493-fin-des-tickets-de-metro-en-carton-a-paris-la-methode-pour-ne-pas-perdre-vos-215-e-avant-le-14-janvier.html"
+  },
+  {
+   "id": 11,
+   "source": "Numerama",
+   "titre": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
+   "resume": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos mails, iMessage ou WhatsApp sans passer par des connecteurs MCP, est directement joignable via WhatsApp et, surtout, fonctionne sans abonnement payant.",
+   "lien": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
+  },
+  {
+   "id": 12,
+   "source": "Numerama",
+   "titre": "Avengers Doomsday : ce personnage que tout le monde pensait abandonné devrait revenir",
+   "resume": "À moins de deux semaines de la sortie d’Avengers : Doomsday en salles, la fiche IMDb du film crédite une doublure cascade d’Oscar Isaac déjà employée sur la série Moon Knight. Absent en prise de vues réelles depuis la fin de sa série sur Disney+, en mai 2022, le justicier pourrait revenir dans le prochain blockbuster des frères Russo.",
+   "lien": "https://www.numerama.com/pop-culture/2394403-un-heros-quon-croyait-abandonne-a-lair-de-revenir-dans-avengers-doomsday.html"
+  },
+  {
+   "id": 13,
+   "source": "Numerama",
+   "titre": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué »",
+   "resume": "Le comité de cinq physiciens chargé d'examiner la preuve d'OpenAI sur la théorie de Yang-Mills a mis en ligne tous les documents que l'entreprise lui avait confiés, sans les valider. Il reconnaît aussi que le premier théorème formel d'OpenAI était au départ un peu trop faible pour démontrer ce qu'il annonçait, ce qui l'a obligé à écrire ses propres tests.",
+   "lien": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
+  },
+  {
+   "id": 14,
+   "source": "Numerama",
+   "titre": "« Let’s talk » : deux mots du designer de Tesla qui font fantasmer sur une caravane Airstream autonome",
+   "resume": "Le 5 décembre 2026, Franz von Holzhausen, designer en chef de Tesla, a répondu « Let's talk! » à une invitation publique d'Airstream. Deux jours plus tôt, Elon Musk avait dit qu'une « Airstream autonome » serait « plutôt cool ». Aucune des deux marques n'a annoncé de partenariat.",
+   "lien": "https://www.numerama.com/vroom/2394471-lets-talk-deux-mots-du-designer-de-tesla-qui-font-fantasmer-sur-une-caravane-airstream-autonome.html"
+  },
+  {
+   "id": 15,
+   "source": "ZDNet",
+   "titre": "Chris Bonavita, GTT Communications : A l’ère de l’IA, le temps de décision est le nouveau goulot d’étranglement en matière de sécurité",
+   "resume": "L'IA accélère la détection des menaces à la vitesse des machines, mais la décision reste humaine, et c'est là que tout se joue. Chris Bonavita, Vice President of Strategy & Technology chez GTT Communications, explique pourquoi rapprocher DSI et RSSI devient le véritable levier pour réduire le temps de réparation.",
+   "lien": "https://www.zdnet.fr/tribune/chris-bonavita-gtt-communications-a-lere-de-lia-le-temps-de-decision-est-le-nouveau-goulot-detranglement-en-matiere-de-securite-509041.htm#xtor=RSS-1"
+  },
+  {
+   "id": 16,
+   "source": "ZDNet",
+   "titre": "83% des entreprises suppriment des données pour réduire leurs coûts, et la plupart le regrettent",
+   "resume": "Les entreprises suppriment des données pour faire des économies, avant de se rendre compte qu'elles en ont besoin par la suite. Le nouveau rapport de Seagate met en lumière les conséquences coûteuses de cette pratique et explique pourquoi l'intelligence artificielle bouleverse la donne en matière de conservation des données.",
+   "lien": "https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1"
+  },
+  {
+   "id": 17,
+   "source": "ZDNet",
+   "titre": "Le bug permettant d'obtenir de l'argent à l'infini dans GTA VI existe bel et bien, mais probablement plus pour longtemps",
+   "resume": "Les joueurs ont déjà découvert plusieurs failles et bugs depuis le lancement, mais celle-ci est la plus lucrative. Voici comment ça marche.",
+   "lien": "https://www.zdnet.fr/actualites/le-bug-permettant-dobtenir-de-largent-a-linfini-dans-gta-vi-existe-bel-et-bien-mais-probablement-plus-pour-longtemps-509422.htm#xtor=RSS-1"
+  },
+  {
+   "id": 18,
+   "source": "ZDNet",
+   "titre": "Attention à toi, Whoop : les ventes du Fitbit Air sans écran et du Garmin Cirqa battent tous les records",
+   "resume": "Les bracelets de fitness sans écran ont le vent en poupe comme jamais auparavant. Et ils comptent désormais un nouveau leader, pour le moins inattendu.",
+   "lien": "https://www.zdnet.fr/actualites/attention-a-toi-whoop-les-ventes-du-fitbit-air-sans-ecran-et-du-garmin-cirqa-battent-tous-les-records-509419.htm#xtor=RSS-1"
+  },
+  {
+   "id": 19,
+   "source": "ZDNet",
+   "titre": "Hostinger Cloud Startup : faut-il renforcer son hébergement avant le rush de Noël ?",
+   "resume": "Avec 69 % de réduction sur quatre ans, Hostinger Cloud Startup vise les boutiques en ligne et les projets qui anticipent une activité plus soutenue pendant les fêtes.",
+   "lien": "https://www.zdnet.fr/publicite/hostinger-cloud-startup-faut-il-renforcer-son-hebergement-avant-le-rush-de-noel-509402.htm#xtor=RSS-1"
+  },
+  {
+   "id": 20,
+   "source": "ZDNet",
+   "titre": "6 paramètres de sécurité de l'iPhone à activer dès que possible sous iOS 27, surtout si vous partez en voyage",
+   "resume": "La mise à jour iOS 27 d'Apple propose de nouvelles fonctionnalités pour protéger vos données personnelles, éviter les arnaques et vous prémunir contre le vol de votre appareil. Voici comment j'en tire le meilleur parti.",
+   "lien": "https://www.zdnet.fr/actualites/6-parametres-de-securite-de-liphone-a-activer-des-que-possible-sous-ios-27-surtout-si-vous-partez-en-voyage-509416.htm#xtor=RSS-1"
+  },
+  {
+   "id": 21,
+   "source": "ZDNet",
+   "titre": "« YouTube Recap » est de retour et remonte jusqu'en 2020, comment consulter le vôtre",
+   "resume": "« YouTube Recap » inclut désormais de la musique, des vidéos, des podcasts, des Shorts et bien plus encore. Nous vous expliquons comment trouver ceux qui vous intéressent.",
+   "lien": "https://www.zdnet.fr/actualites/youtube-recap-est-de-retour-et-remonte-jusquen-2020-comment-consulter-le-votre-509413.htm#xtor=RSS-1"
+  },
+  {
+   "id": 22,
+   "source": "ZDNet",
+   "titre": "« Collecter maintenant, décrypter plus tard » : l'avertissement sur la cryptographie post-quantique expliqué (très) simplement",
+   "resume": "L'Anssi et la NSA souhaitent que vous passiez immédiatement à la cryptographie post-quantique. Les récentes découvertes en matière d'IA expliquent pourquoi et soulèvent une question dérangeante : combien de temps encore les méthodes de chiffrement actuelles pourront-elles tenir le coup ?",
+   "lien": "https://www.zdnet.fr/actualites/collecter-maintenant-decrypter-plus-tard-lavertissement-sur-la-cryptographie-post-quantique-explique-tres-simplement-509401.htm#xtor=RSS-1"
+  },
+  {
+   "id": 23,
+   "source": "ZDNet",
+   "titre": "Cyberattaque des frigos : la France aurait riposté contre l'Iran, Paris dément",
+   "resume": "La France aurait mené une opération cyber secrète contre des infrastructures télécoms et énergétiques iraniennes sur l'île de Qeshm, trois semaines après le sabotage des réfrigérateurs de supermarchés. Le ministère des Armées dément.",
+   "lien": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1"
+  },
+  {
+   "id": 24,
+   "source": "ZDNet",
+   "titre": "Cette nouvelle fonctionnalité de l'application Photos de l'iPhone va résoudre votre plus gros problème avec les « Favoris »",
+   "resume": "Vous cherchez un moyen plus efficace d'organiser vos milliers de photos et de vidéos ? Essayez cette nouvelle fonctionnalité d'iOS 27.",
+   "lien": "https://www.zdnet.fr/actualites/cette-nouvelle-fonctionnalite-de-lapplication-photos-de-liphone-va-resoudre-votre-plus-gros-probleme-avec-les-favoris-509398.htm#xtor=RSS-1"
+  },
+  {
+   "id": 25,
+   "source": "ZDNet",
+   "titre": "L’Etat facilite l’endettement des entreprises pour adopter l’IA",
+   "resume": "Dans le cadre du plan Osez l’IA, le gouvernement décide de rassurer les banques finançant les dépenses en IA des entreprises. Comment ? Avec 27,8 millions d’euros d’un fonds de garantie en soutien à 130 millions d’euros de prêts aux entreprises.",
+   "lien": "https://www.zdnet.fr/actualites/letat-facilite-lendettement-des-entreprises-pour-adopter-lia-509395.htm#xtor=RSS-1"
+  },
+  {
+   "id": 26,
+   "source": "Next",
+   "titre": "Ibou lance son moteur de recherche « 100 % français »",
+   "resume": "Ibou vient de mettre en ligne la brique principale de son moteur de recherche qui revendique une approche résolument souveraine, puisque l’index de 50 milliards de pages et les algorithmes de classement des résultats ont tous été élaborés en interne. C’est le jour J pour ibou (qui tient à écrire son nom en minuscules) : […]",
+   "lien": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/"
+  },
+  {
+   "id": 27,
+   "source": "Next",
+   "titre": "Pas de grand chambardement pour la première bêta d’Android 18",
+   "resume": "Depuis quelques versions, les grosses mises à jour d’Android sont presque des non-événements : le robinet des nouveautés est désormais ouvert tout au long de l’année via les « Android Drop » qui tombent chaque trimestre (« Pixel Drop » pour les smartphones de Google). C’est pourquoi l’annonce d’une première beta pour la toute nouvelle version 18 d’Android soulève […]",
+   "lien": "https://next.ink/272622/pas-de-grand-chambardement-pour-la-premiere-beta-dandroid-18/"
+  },
+  {
+   "id": 28,
+   "source": "Next",
+   "titre": "Entre Tesla et SpaceX, la fusion capote",
+   "resume": "Alors que les deux entreprises dirigées par Elon Musk réfléchissaient à une fusion, les discussions avec les autres actionnaires de Tesla ont achoppé notamment sur l’évaluation de la valorisation de Tesla. Le projet est donc officiellement abandonné. Dans un document envoyé à la SEC (U.S. Securities and Exchange Commission, l’organisme de contrôle des marchés américain), […]",
+   "lien": "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/"
+  },
+  {
+   "id": 29,
+   "source": "Next",
+   "titre": "20 centimes l’actu : depuis deux mois, Next laisse une IA publier seule",
+   "resume": "20 centimes pour un article généré par IA, qui n’est même pas détecté à 100 % comme IA par Pangram ? C’est possible et cela n’a demandé que 15 minutes de travail à un agent, avec des articles identifiés comme humain à plus de 90 %. Le script et le site tournent en totale autonomie […]",
+   "lien": "https://next.ink/261114/20-centimes-lactu-depuis-deux-mois-next-laisse-une-ia-publier-seule/"
+  },
+  {
+   "id": 30,
+   "source": "Next",
+   "titre": "Meta lance son agent IA Muse en Europe",
+   "resume": "Muse, l’agent IA de Meta, arrive dans l’Union européenne. Accessible gratuitement avec certaines limites, il peut comparer des prix, préparer un voyage ou gérer les rendez-vous. Pour profiter de toutes ses fonctions, encore faut-il avoir envie de lui confier sa vie. Après les Dots d’OpenAI apparus la semaine dernière en Europe, c’est au tour de […]",
+   "lien": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
+  },
+  {
+   "id": 31,
+   "source": "Next",
+   "titre": "YouTube va réduire la monétisation des vidéos musicales générées par IA",
+   "resume": "YouTube a annoncé vendredi que les vidéos musicales générées par IA seraient exclues du partage des revenus liés aux abonnements. La plateforme promet également aux artistes et musiciens de nouveaux outils visant à renforcer la protection de leurs droits. À son tour, YouTube s’attelle au problème de la musique générée par IA. La plateforme vidéo […]",
+   "lien": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/"
+  },
+  {
+   "id": 32,
+   "source": "Next",
+   "titre": "L’ANSSI pousse à muscler la gouvernance open source pour augmenter la sécurité",
+   "resume": "Après avoir mené une enquête auprès de ses bénéficiaires, l’ANSSI constate que l’open source est massivement utilisé alors qu’une majorité n’a pas de « gouvernance solide pour le piloter ». L’agence incite donc à définir une vraie stratégie open source, en augmentant l’expertise et en clarifiant les responsabilités. L’enquête qu’a menée l’ANSSI auprès de ses […]",
+   "lien": "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/"
+  },
+  {
+   "id": 33,
+   "source": "LeMagIT",
+   "titre": "IA : « Pour la première fois, mon DAF ne veut pas couper dans l’IT » (Anne Rigail, Air France)",
+   "resume": "<p><strong>Avec 800&nbsp;vols et 100&nbsp;000&nbsp;passagers transportés par jour</strong>, des données, Air France en a. D’autant que la compagnie aérienne suit «&nbsp;à peu près tout&nbsp;», selon les mots d’Anne Rigail, sa directrice générale, lors de sa venue à AdoptAI vendredi&nbsp;4&nbsp;décembre 2026.</p> <p>Une grande partie de ces informations est traquée en temps réel. Et dans un contexte très réglementé. «&nbsp;Cela fait des décennies que nous exploitons les données&nbsp;», rappelle A",
+   "lien": "https://www.lemagit.fr/actualites/366655391/IA-Pour-la-premiere-fois-mon-DAF-ne-veut-pas-couper-dans-lIT-Anne-Rigail-Air-France"
+  },
+  {
+   "id": 34,
+   "source": "LeMagIT",
+   "titre": "Harnais IA et machine learning : IBM se rapproche du Français Probabl",
+   "resume": "<p>Le 19&nbsp;novembre dernier, IBM a signé un protocole d’accord avec Probabl.</p> <p>Ce spin-off de l’INRIA a été fondé en 2023 pour maintenir et développer scikit-learn, un framework open source dédié au machine learning né au sein de l’institut de recherche.</p> <p>Probabl propose à la fois un support commercial pour scikit-learn et TabICL.</p> <p>Son directeur scientifique, Gaël Varoquaux, dirige également l’équipe de recherche SODA au sein de l’INRIA, à l’origine de ce modèle de fondation ",
+   "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl"
+  },
+  {
+   "id": 35,
+   "source": "Le Monde Informatique",
+   "titre": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
+   "resume": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entreprise française veut accélérer l'entraînement de ses réseaux de neurones topologiques sur des infrastructures européennes équipées notamment de GPU Nvidia B300. Les modalités techniques et financières de l'accord restent à préciser.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia"
+  },
+  {
+   "id": 36,
+   "source": "Le Monde Informatique",
+   "titre": "Accenture licencie son patron des Amériques pour une relation non déclarée",
+   "resume": "Accenture a licencié John Walsh, directeur général de la région Amériques, après une enquête indépendante ayant révélé une relation personnelle non déclarée avec une salariée, contraire aux règles internes du groupe. Manish Sharma lui succède immédiatement, tout en conservant la direction de la stratégie et des services de transformation du cabinet de conseil.",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/accenture-licencie-son-patron-des-ameriques-pour-une-relation-non-declaree"
+  },
+  {
+   "id": 37,
+   "source": "Le Monde Informatique",
+   "titre": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
+   "resume": "Face à l'accélération des progrès de l'intelligence artificielle, Sam Altman plaide pour des limites communes entre les principaux laboratoires. Le directeur général d'OpenAI s'inquiète notamment de l'émergence de systèmes capables de contribuer à leur propre amélioration. Les récentes découvertes en cryptographie illustrent les risques d'une évolution technologique plus rapide que la capacité des organisations à s'y adapter.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence"
+  },
+  {
+   "id": 38,
+   "source": "Le Monde Informatique",
+   "titre": "L'UE prépare de nouvelles restrictions contre ses dépendances technologiques",
+   "resume": "Avec DiversifyEU, la Commission européenne envisage de renforcer ses instruments commerciaux pour sécuriser les approvisionnements stratégiques. Semi-conducteurs, logiciels de conception de puces et matières premières critiques figurent parmi les secteurs examinés. Le projet comprend également un mécanisme d'urgence susceptible de limiter l'accès de fournisseurs étrangers au marché unique.",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"
+  },
+  {
+   "id": 39,
+   "source": "Le Monde Informatique",
+   "titre": "Tesla et SpaceX abandonnent leur projet de fusion faute d'accord financier",
+   "resume": "Tesla et SpaceX mettent fin à leurs discussions en vue d'une fusion, les deux entreprises d'Elon Musk n'étant pas parvenues à s'entendre sur les conditions financières de l'opération. Ce rapprochement aurait réuni des activités dans l'automobile, le spatial, les télécommunications satellitaires, l'intelligence artificielle et la robotique. Les deux groupes coopèrent par ailleurs dans les semi-conducteurs.",
+   "lien": "https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier"
+  },
+  {
+   "id": 40,
+   "source": "Le Monde Informatique",
+   "titre": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "resume": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les circonstances d'une fuite massive de données. Ces incidents illustrent les répercussions des intrusions informatiques sur la continuité d'activité et le financement des entreprises.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie"
+  },
+  {
+   "id": 41,
+   "source": "CERT-FR alertes",
+   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/"
+  },
+  {
+   "id": 42,
+   "source": "CERT-FR actualités",
+   "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+   "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/"
+  },
+  {
+   "id": 43,
+   "source": "ZATAZ",
+   "titre": "Football : une nouvelle fausse billetterie imite la FFF",
+   "resume": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
+   "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/"
+  },
+  {
+   "id": 44,
+   "source": "ZATAZ",
+   "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
+   "resume": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
+   "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/"
+  },
+  {
+   "id": 45,
+   "source": "ZATAZ",
+   "titre": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+   "resume": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes. Des noms, des numéros de téléphone et des adresses de livraison figurent parmi les informations dérobées. DoorDash a découvert l’intrusion […]",
+   "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/"
+  },
+  {
+   "id": 46,
+   "source": "ZATAZ",
+   "titre": "Handala revendique le piratage de prisons américaines",
+   "resume": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.",
+   "lien": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/"
+  },
+  {
+   "id": 47,
+   "source": "ZATAZ",
+   "titre": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
+   "resume": "GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.",
+   "lien": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/"
+  },
+  {
+   "id": 48,
+   "source": "Developpez.com",
+   "titre": "« Incroyable » : les législateurs remettent en cause les déclarations de Jensen Huang devant le Congrès en raison de contradictions, de mensonges présumés et de ses liens obscurs avec Donald Trump",
+   "resume": "« Incroyable » : les législateurs remettent en cause les déclarations de Jensen Huang devant le Congrès en raison de contradictions, de mensonges présumés et de ses liens obscurs avec Donald Trump Jensen Huang s'est contredit et a menti lors de son audition devant le Congrès . Les législateurs ont remis en question sa gestion de la sécurité nationale, notamment concernant la contrebande de puces électroniques vers la Chine par l'intermédiaire de partenaires tels que Megaspeed. Face à ces révélat",
+   "lien": "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/"
+  },
+  {
+   "id": 49,
+   "source": "Developpez.com",
+   "titre": "La tentative de Donald Trump d'imposer la terminologie Super Intelligence a la place de intelligence artificielle a déclenché une ruée vers l'or sur le nom de domaine .si attribué à la Slovénie",
+   "resume": "La tentative de Donald Trump d'imposer la terminologie Super Intelligence a la place de IA a déclenché une espèce de ruée vers l'or sur le nom de domaine .si attribué à la Slovénie C'est une espèce de redite du boom de l'extension .ai de l'île d'Anguilla. Dans le cas d'espèce, le lien entre les noms de domaine .si de la Slovénie et le terme « Super Intelligence » (SI) repose sur une coïncidence d'acronyme exploitée par le marché de l'immobilier numérique à la suite d'une tentative officielle de ",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/389828/La-tentative-de-Donald-Trump-d-imposer-la-terminologie-Super-Intelligence-a-la-place-de-intelligence-artificielle-a-declenche-une-ruee-vers-l-or-sur-le-nom-de-domaine-si-attribue-a-la-Slovenie/"
+  },
+  {
+   "id": 50,
+   "source": "Developpez.com",
+   "titre": "Les marchés reculent après une vague de ventes dans la tech liée aux objectifs de chiffre d'affaires manqués par OpenAI en Q4, la bulle IA étant jugée pire que celle d'Internet à la fin des années 199",
+   "resume": "Les marchés reculent après une vague de ventes dans la tech liée aux objectifs de chiffre d'affaires manqués par OpenAI au Q4, la bulle IA étant jugée pire que celle d'Internet à la fin des années 1990 L'information selon laquelle OpenAI n'aurait pas atteint ses objectifs de chiffre d'affaires internes a déclenché une vague de ventes généralisée dans l'écosystème de l'IA, ce qui a durement touché les indices à forte composante technologique. Le Nasdaq Composite a chuté d'environ 2,3 %, le S&P...",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/"
+  },
+  {
+   "id": 51,
+   "source": "Developpez.com",
+   "titre": "Des entreprises russes obtiennent pour 108 millions $ de produits Nvidia malgré les sanctions occidentales, les puces d'IA de Nvidia propulsant les missiles de croisière furtifs russes",
+   "resume": "Des entreprises russes obtiennent pour 108 millions $ de produits Nvidia malgré les sanctions occidentales, les puces d'IA de Nvidia propulsant les missiles de croisière furtifs russes Les entreprises russes ont acheté pour plus de 108 millions de dollars de produits auprès de Nvidia depuis le début de l'invasion à grande échelle de l'Ukraine, contournant ainsi les sanctions occidentales grâce à un vaste réseau d'intermédiaires internationaux, selon une enquête de la chaîne publique finlandaise ",
+   "lien": "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/"
+  },
+  {
+   "id": 52,
+   "source": "Developpez.com",
+   "titre": "Jensen Huang, PDG de Nvidia, a répondu « Je ne m'en souviens pas » à 138 reprises et « Je ne sais pas » à 122 reprises lors d'une audition à huis clos devant deux commissions du Congrès",
+   "resume": "Jensen Huang, PDG de Nvidia, a répondu « Je ne m'en souviens pas » à 138 reprises et « Je ne sais pas » à 122 reprises lors d'une audition à huis clos devant deux commissions du Congrès Jensen Huang, PDG de Nvidia, a répondu « Je ne m'en souviens pas » à 138 reprises et « Je ne sais pas » à 122 reprises lors d'une audition à huis clos devant deux commissions du Congrès. Les présidents des commissions ont déclaré que Huang « faisait preuve d'une cécité volontaire quant à son rôle dans notre sécur",
+   "lien": "https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/"
+  },
+  {
+   "id": 53,
+   "source": "Developpez.com",
+   "titre": "Le président Donald Trump aurait initialement exigé 50 % des ventes de puces de Nvidia en Chine, selon Jensen Huang, et serait impliqué dans la vente illégale de puces d'IA à la Chine",
+   "resume": "Le président Donald Trump aurait initialement exigé 50 % des ventes de puces de Nvidia en Chine, selon Jensen Huang, et serait impliqué dans la vente illégale de puces d'IA à la Chine Jensen Huang, PDG de Nvidia, a révélé de nouveaux détails concernant ses négociations avec le président Donald Trump au sujet de la vente de puces d'IA de pointe à la Chine, apportant ainsi un éclairage sur la manière dont l'administration est parvenue à un accord controversé de 25 %. Selon le témoignage de Huang d",
+   "lien": "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/"
+  },
+  {
+   "id": 54,
+   "source": "BleepingComputer",
+   "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "resume": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+  },
+  {
+   "id": 55,
+   "source": "BleepingComputer",
+   "titre": "DoorDash hack allegedly exposed 274 million email addresses",
+   "resume": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  {
+   "id": 56,
+   "source": "BleepingComputer",
+   "titre": "TeamViewer urges customers to patch max severity RCE chain",
+   "resume": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+  },
+  {
+   "id": 57,
+   "source": "BleepingComputer",
+   "titre": "NRG Energy discloses data breach exposing customer information",
+   "resume": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+  }
+ ]
+}
