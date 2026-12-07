@@ -7,6 +7,25 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 7 décembre 2026, édition de midi</title>
+<guid isPermaLink="false">journal-2026-12-07-midi.mp3</guid>
+<pubDate>Mon, 07 Dec 2026 11:05:13 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-07-midi.mp3" length="2773152" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-07-midi.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Exchange : une faille zero-day exploitée dans Outlook Web Access&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2394129-93-de-gravite-des-hackers-exploitent-une-faille-exchange-et-obligent-microsoft-a-reactiver-une-protection-bannie-en-juillet.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee"&gt;Le Monde Informatique&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Azure API Management : une faille exploitée pour voler des identifiants d'API&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Artex : un outil d'IA de test d'intrusion détourné contre des administrations américaines&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Standard Chartered coupe ses services bancaires en ligne&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] DeepSeek pourrait fermer l'accès aux poids de ses futurs modèles&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/deepseek-pourrait-restreindre-l-ouverture-de-ses-modeles-d-ia-les-plus-puissants"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Bruxelles pourrait enquêter sur OpenAI et Anthropic&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] SQLite : l'IA entre dans le processus de développement&lt;/b&gt; — &lt;a href="https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Wireshark 5.0 associe chaque paquet à son processus&lt;/b&gt; — &lt;a href="https://next.ink/272444/wireshark-5-0-relie-enfin-chaque-paquet-recu-ou-envoye-a-son-processus/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Android 18 : première bêta, deux mois plus tôt que l'an dernier&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2394199-android-18-nouveautes-date-de-sortie-compatibilite-comment-linstaller.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] AWS : Trainium3SR, une mémoire 58 fois plus rapide pour les agents d'IA&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655663/Puces-IA-avec-Trainium3SR-AWS-se-dote-dune-memoire-58-fois-plus-rapide"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] WhatsApp ouvre ses groupes aux messageries tierces en Europe&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2394169-des-annees-plus-tard-whatsapp-ouvre-enfin-ses-groupes-aux-applis-tierces-mais-un-seul-rival-repond-a-lappel.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Cybersécurité : le plan de 200 millions d'euros de l'État se précise&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/200-millions-deuros-pour-la-cybersecurite-on-connait-enfin-les-grandes-lignes-du-plan-de-letat-509316.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 7 décembre 2026, édition du matin</title>
 <guid isPermaLink="false">journal-2026-12-07-matin.mp3</guid>
 <pubDate>Mon, 07 Dec 2026 05:04:50 +0000</pubDate>
@@ -341,17 +360,6 @@
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-30-matin.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Windows Server 2028 : première préversion&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Framasoft veut réensauvager Internet&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 29 novembre 2026, édition du soir</title>
-<guid isPermaLink="false">journal-2026-11-29-soir.mp3</guid>
-<pubDate>Sun, 29 Nov 2026 17:04:56 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-11-29-soir.mp3" length="1051056" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-11-29-soir.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Firefox consacre un quart de ses efforts aux failles&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] New Balance Japon : 3,7 millions de fiches clients exposées&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Webz.io lance des interfaces self-service sur le dark web&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Retirer Copilot de Windows 11, en six étapes&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/pratique/comment-supprimer-completement-lia-copilot-de-windows-11-en-6-etapes-508789.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
