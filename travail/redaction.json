@@ -1,0 +1,120 @@
+{
+ "introduction": "Bonsoir, nous sommes le mardi 8 décembre 2026, voici le journal informatique du soir. Au programme : une faille de neuf ans dans le noyau Linux, l'échéance fixée par la CISA pour Exchange, Kotlin 2.5.0 et TeamCity 2026.3, et la bataille des puces d'IA.",
+ "sujets": [
+  {
+   "titre": "Linux : une faille de neuf ans dans les ports TCP",
+   "rubrique": "Sécurité",
+   "articles": [
+    9
+   ],
+   "texte": "Une faille qui dormait depuis neuf ans vient d'être révélée dans le noyau Linux. Elle venait d'un raccourci pris dans le code de gestion des ports TCP, au cœur du noyau. Concrètement, n'importe quel utilisateur sans privilège pouvait détourner le trafic réseau d'un service qui tournait sur la même machine. Autrement dit, un compte local très limité pouvait se glisser entre un service et ses clients. Pour un informaticien, le risque est surtout réel sur les serveurs partagés, les machines d'hébergement ou les conteneurs où plusieurs utilisateurs cohabitent. Le défaut est désormais identifié : il reste à vérifier auprès de vos distributions la disponibilité d'un noyau corrigé, et à planifier la mise à jour qui va avec."
+  },
+  {
+   "titre": "Exchange : la CISA fixe une échéance jeudi",
+   "rubrique": "Sécurité",
+   "articles": [
+    52
+   ],
+   "texte": "Nouvel épisode dans l'affaire de la faille Exchange déjà évoquée plus tôt dans la journée. L'agence américaine de cybersécurité, la CISA, a ordonné lundi aux agences fédérales de réduire le risque lié à une vulnérabilité d'Exchange Server activement exploitée. Elles ont jusqu'à jeudi pour appliquer les mesures d'atténuation. Quand la CISA impose une date aussi proche, c'est le signe que les attaques sont bien réelles et que le délai de réaction se compte en jours. Même si cette obligation ne vise que les administrations américaines, elle sert de signal à toutes les entreprises qui exploitent leur propre serveur de messagerie : si vous avez un Exchange accessible depuis Internet, appliquez les mesures recommandées sans attendre."
+  },
+  {
+   "titre": "Nestlé enquête sur une cyberattaque revendiquée",
+   "rubrique": "Sécurité",
+   "articles": [
+    50
+   ],
+   "texte": "Le géant suisse de l'agroalimentaire Nestlé enquête sur un incident de cybersécurité. Deux groupes de pirates affirment avoir pénétré dans ses systèmes et dérobé des données internes de l'entreprise. À ce stade, il s'agit de revendications : l'entreprise dit mener ses investigations et l'ampleur réelle de la fuite n'est pas établie. Ce type d'annonce suit un schéma devenu classique, où les attaquants revendiquent publiquement un vol de données pour faire pression sur leur victime. Pour les équipes informatiques, c'est un rappel que les grands groupes industriels, avec leurs nombreuses filiales et leurs prestataires, restent des cibles de choix, et que la préparation d'une cellule de crise se joue bien avant l'incident."
+  },
+  {
+   "titre": "Agents d'IA : un contexte portable d'un outil à l'autre",
+   "rubrique": "IA",
+   "articles": [
+    24
+   ],
+   "texte": "OpenAI, Microsoft, Nvidia et Notion ont publié une déclaration commune pour rendre le contexte des agents interopérable. Leur idée : l'utilisateur doit pouvoir transférer ses préférences, ses instructions, ses compétences, ses documents et ses productions d'un agent ou d'un outil à l'autre. L'objectif affiché est de faciliter la vie des utilisateurs et de lutter contre l'enfermement chez un fournisseur. Pour un informaticien, l'enjeu est concret : plus on investit dans la configuration d'un agent, plus il devient coûteux d'en changer. Reste à voir si cette intention se traduira par des formats et des interfaces réellement partagés, ce qu'une simple lettre ne garantit pas."
+  },
+  {
+   "titre": "Amazon présente FAR-1, un modèle pour la robotique",
+   "rubrique": "IA",
+   "articles": [
+    37
+   ],
+   "texte": "Amazon dévoile FAR-1, un modèle multimodal dédié à la robotique. D'après les évaluations publiées par ses propres équipes, il dépasse plusieurs modèles, généralistes comme spécialisés, sur certaines tâches visuelles, y compris GPT-6 Astra et Claude Fable 5.2. Il faut donc lire ces résultats avec prudence : ce sont des mesures annoncées par le constructeur, sur des tâches choisies. Le signal reste intéressant, car il confirme que les grands fournisseurs de cloud ne se contentent plus des modèles de langage et visent désormais l'IA qui perçoit et agit dans le monde physique, un terrain où les besoins en calcul et en données sont particulièrement lourds."
+  },
+  {
+   "titre": "Kotlin 2.5.0 est disponible",
+   "rubrique": "Développement",
+   "articles": [
+    45
+   ],
+   "texte": "JetBrains publie la version 2.5.0 du langage Kotlin. Elle ajoute la prise en charge de Java 28 et de la cible JavaScript es2020. Elle rend aussi plus cohérent le comportement des fonctions inline lors de la compilation au format klib, le format de bibliothèque utilisé pour les projets multiplateformes. Pour les équipes qui développent des applications serveur ou mobiles en Kotlin, c'est surtout la compatibilité avec les dernières versions de Java qui compte, puisqu'elle permet de suivre le rythme de la plateforme sans attendre. Comme toujours, il est prudent de tester la montée de version sur une branche dédiée, en particulier si vous compilez du code multiplateforme."
+  },
+  {
+   "titre": "TeamCity 2026.3 : de l'IA dans les builds",
+   "rubrique": "Développement",
+   "articles": [
+    46
+   ],
+   "texte": "JetBrains annonce TeamCity 2026.3, la nouvelle version de son serveur d'intégration et de livraison continues. Au programme, de l'intelligence artificielle intégrée aux builds, des caches répartis sur plusieurs nœuds et des améliorations des pipelines. Les caches multinœuds visent à éviter de recompiler ou de retélécharger les mêmes dépendances d'un agent de build à l'autre, ce qui peut faire gagner du temps sur les grosses chaînes d'intégration. Pour les équipes qui utilisent TeamCity, c'est une mise à jour à regarder de près, notamment pour juger ce que l'IA apporte réellement dans le diagnostic des builds en échec avant de l'activer en production."
+  },
+  {
+   "titre": "Linux 7.4 prévu pour Noël",
+   "rubrique": "Développement",
+   "articles": [
+    16
+   ],
+   "texte": "Linus Torvalds prévoit de publier Linux 7.4 pour Noël, mais à une condition. Selon le compte rendu de ZDNet, il a déclaré qu'il compte bien que tout le monde se détende pendant les fêtes, lui y compris. Le résumé disponible ne précise pas la condition posée. Pour les équipes qui suivent le noyau de près, par exemple pour du matériel récent ou des fonctions précises, c'est tout de même une indication utile : une sortie autour de Noël, donc un noyau à tester dans les semaines qui suivent les fêtes."
+  },
+  {
+   "titre": "Anything, start-up de vibe-coding, ferme son service",
+   "rubrique": "Développement",
+   "articles": [
+    41
+   ],
+   "texte": "La start-up Anything, qui proposait de créer des applications par vibe-coding, c'est-à-dire en décrivant ce que l'on veut à une IA, met fin à son service. Elle avait été valorisée jusqu'à 100 millions de dollars. Elle a épuisé les 19,5 millions de dollars levés auprès d'investisseurs. Son application avait déjà été retirée de la boutique d'Apple au début du deuxième trimestre. Pour les développeurs et les entreprises qui s'appuient sur des outils d'IA récents, l'histoire rappelle un risque simple : un service de ce type peut disparaître du jour au lendemain, et il vaut mieux garder le contrôle du code et des données produits."
+  },
+  {
+   "titre": "75 millions d'euros pour trois projets de cloud français",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    14
+   ],
+   "texte": "La Direction générale des entreprises a dévoilé lundi les lauréats de son appel à projets « Renforcement de l'offre de services cloud ». Cloud Temple, OVHcloud et Scaleway se partageront 75 millions d'euros de financement, pour développer trois projets distincts. Le détail des projets n'est pas donné dans l'annonce relevée ici. Pour les DSI qui cherchent des alternatives aux géants américains, c'est un soutien public aux acteurs français du secteur, qui s'ajoute aux démarches de souveraineté déjà en cours. Il faudra suivre ce que ces financements produiront concrètement dans les catalogues de services proposés aux entreprises."
+  },
+  {
+   "titre": "Puces d'IA : AMD et AWS font valoir leurs offres",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    31,
+    32
+   ],
+   "texte": "Deux dossiers de LeMagIT font le point sur la bataille des puces d'IA. Du côté d'AMD, le fabricant a dévoilé ces derniers mois le processeur Epyc 9006 « Venice », le GPU Instinct MI455X, la baie de calcul Helios et l'architecture de référence Helion. Il a aussi racheté la start-up Taalas et signé des accords avec Anthropic et HPE. Du côté d'AWS, qui conçoit ses propres puces comme Microsoft Azure et Google Cloud, l'entreprise revendique l'offre de puces d'IA la plus adaptée à la demande, avec une extension de son accélérateur Trainium3 présentée à la conférence re:Invent. Pour un architecte, la diversité croissante des puces ouvre de nouvelles options, mais complique aussi les choix."
+  },
+  {
+   "titre": "Le New York Times attaque SpaceX pour l'entraînement de Grok",
+   "rubrique": "Business et régulation",
+   "articles": [
+    26
+   ],
+   "texte": "Le New York Times dépose plainte contre SpaceXSI, l'entreprise d'Elon Musk, pour avoir entraîné Grok sur ses contenus sans son accord. Le journal accuse aussi l'entreprise de laisser son chatbot régurgiter à la demande le contenu de ses articles. Le quotidien avait déjà attaqué OpenAI, Microsoft, Perplexity et Brave. Pour les informaticiens qui intègrent des modèles dans leurs produits, la multiplication de ces procédures montre que la question des données d'entraînement reste ouverte sur le plan juridique, et qu'elle peut un jour peser sur les fournisseurs dont on dépend."
+  },
+  {
+   "titre": "Numeum : le numérique français repart, mais les marges souffrent",
+   "rubrique": "Business et régulation",
+   "articles": [
+    36
+   ],
+   "texte": "Selon l'Observatoire Numeum-Xerfi, le marché français du numérique devrait progresser de 3,5 % en 2026, pour atteindre 73,7 milliards d'euros. La reprise est portée par le cloud et par le redressement des entreprises de services du numérique. Elle s'accompagne toutefois de difficultés persistantes : une rentabilité sous pression, des gains de productivité attendus de l'IA revus à la baisse et des recrutements toujours prudents. Pour les professionnels du secteur, le tableau est donc celui d'un marché qui croît modestement, où l'IA n'a pas encore tenu toutes ses promesses de productivité."
+  },
+  {
+   "titre": "Bulle de l'IA : financements circulaires et clients rares",
+   "rubrique": "Business et régulation",
+   "articles": [
+    38,
+    43
+   ],
+   "texte": "Deux publications nourrissent le débat sur une éventuelle bulle de l'IA. Un rapport décrit un système de financements circulaires : des investissements croisés, des garanties de location et des partenariats où les fabricants de puces et les fournisseurs de cloud financent leurs propres clients, si bien que l'argent quitte Nvidia pour y revenir. Son opacité et son ampleur inquiètent les institutions financières. Par ailleurs, un document de travail de la Harvard Business School indique que seuls 2,9 % des consommateurs américains avaient acheté un produit d'IA générative en avril 2026, avec une fidélisation annuelle de 20 à 45 % chez OpenAI, Anthropic, Google et xAI. Pour les entreprises, c'est un argument pour rester prudent dans leurs dépendances."
+  }
+ ],
+ "conclusion": "C'est la fin de cette édition du soir, merci de votre écoute et bonne soirée."
+}
