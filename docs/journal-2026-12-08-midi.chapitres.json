@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.13,
+   "title": "Australie : Australia Post et Woolworths touchés",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  {
+   "startTime": 68.64,
+   "title": "Fortra révoque toutes les licences de Cobalt Strike",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+  },
+  {
+   "startTime": 118.94,
+   "title": "Godfather Tech : un kit de fraude bancaire Android piégé par son auteur",
+   "url": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/"
+  },
+  {
+   "startTime": 169.46,
+   "title": "Okta : les agents d'IA, premier défi des identités en 2027",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise"
+  },
+  {
+   "startTime": 213.77,
+   "title": "Gemini : Google double les tarifs de ses API",
+   "url": "https://www.zdnet.fr/actualites/zdnet-morning-08-12-2026-gemini-double-ses-tarifs-malaise-pour-les-datacenters-ia-en-europe-meta-muse-debarque-en-france-509475.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 262.7,
+   "title": "PANAME : un outil français pour savoir si une IA a mémorisé des données personnelles",
+   "url": "https://www.numerama.com/tech/2395357-cest-quoi-paname-ce-nouvel-outil-francais-qui-attaque-les-ia-pour-tester-leur-memoire.html"
+  },
+  {
+   "startTime": 313.8,
+   "title": "Apple envisagerait un App Store pour les agents d'IA",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/apple-reflechit-a-un-app-store-pour-les-agents-ia-afin-de-preserver-son-modele-economique"
+  },
+  {
+   "startTime": 359.42,
+   "title": "Copilot Code : Microsoft veut que chacun crée ses propres applications",
+   "url": "https://next.ink/272787/copilot-code-microsoft-souhaite-que-les-utilisateurs-creent-leurs-propres-applications/"
+  },
+  {
+   "startTime": 404.71,
+   "title": "L'IA augmente le stress des professionnels de la tech",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389858/Les-pros-de-la-Tech-affirment-que-l-IA-est-synonyme-de-plus-de-travail-et-de-plus-de-stress-selon-un-rapport-et-des-avis-de-developpeurs-le-temps-gagne-sans-ecrire-du-code-est-perdu-pour-corriger-l-IA/"
+  },
+  {
+   "startTime": 445.85,
+   "title": "DMA : AWS et Azure désignés contrôleurs d'accès",
+   "url": "https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/"
+  },
+  {
+   "startTime": 492.5,
+   "title": "Datacenters d'IA en Europe : la fronde menace la facture cloud",
+   "url": "https://www.zdnet.fr/actualites/zd-tech-data-centers-ia-en-europe-comment-la-fronde-contre-google-menace-votre-cloud-509261.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 535.1,
+   "title": "Nvidia : un actionnaire attaque le conseil, et un accord secret avec Pékin fait débat",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/nvidia-un-actionnaire-poursuit-le-conseil-pour-avoir-reintegre-jensen-huang"
+  }
+ ]
+}
