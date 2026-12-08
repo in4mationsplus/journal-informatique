@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.06,
+   "title": "Linux : une faille de neuf ans dans les ports TCP",
+   "url": "https://www.numerama.com/cyberguerre/2395551-faille-linux-dans-les-ports-tcp-ce-raccourci-de-code-cachait-une-breche-au-coeur-du-noyau-depuis-neuf-ans.html"
+  },
+  {
+   "startTime": 63.26,
+   "title": "Exchange : la CISA fixe une échéance jeudi",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+  },
+  {
+   "startTime": 103.32,
+   "title": "Nestlé enquête sur une cyberattaque revendiquée",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+  },
+  {
+   "startTime": 143.18,
+   "title": "Agents d'IA : un contexte portable d'un outil à l'autre",
+   "url": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable/"
+  },
+  {
+   "startTime": 185.09,
+   "title": "Amazon présente FAR-1, un modèle pour la robotique",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/amazon-devoile-far-1-un-modele-multimodal-dedie-a-la-robotique"
+  },
+  {
+   "startTime": 223.37,
+   "title": "Kotlin 2.5.0 est disponible",
+   "url": "https://jetbrains.developpez.com/actu/389863/La-version-2-5-0-du-langage-de-programmation-Kotlin-est-disponible-avec-la-prise-en-charge-de-Java-28-et-de-es2020-et-un-comportement-plus-coherent-des-fonctions-inline-lors-de-la-compilation-klib/"
+  },
+  {
+   "startTime": 264.55,
+   "title": "TeamCity 2026.3 : de l'IA dans les builds",
+   "url": "https://jetbrains.developpez.com/actu/389860/JetBrains-annonce-TeamCity-2026-3-la-derniere-version-de-son-serveur-de-gestion-des-builds-et-d-integration-CI-CD-avec-l-IA-dans-les-builds-des-caches-multinoeuds-et-des-ameliorations-des-pipelines/"
+  },
+  {
+   "startTime": 301.18,
+   "title": "Linux 7.4 prévu pour Noël",
+   "url": "https://www.zdnet.fr/actualites/linus-torvalds-prevoit-de-sortir-linux-7-4-pour-noel-mais-a-une-condition-509507.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 331.39,
+   "title": "Anything, start-up de vibe-coding, ferme son service",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389867/Anything-une-start-up-de-vibe-coding-dont-la-valorisation-atteignait-autrefois-100-M-met-fin-a-son-service-de-creation-d-applications-apres-l-epuisement-de-19-5-M-de-fonds-leves-aupres-d-investisseurs/"
+  },
+  {
+   "startTime": 366.84,
+   "title": "75 millions d'euros pour trois projets de cloud français",
+   "url": "https://www.zdnet.fr/actualites/la-dge-met-75-millions-deuros-sur-la-table-pour-trois-projets-cloud-francais-509508.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 405.5,
+   "title": "Puces d'IA : AMD et AWS font valoir leurs offres",
+   "url": "https://www.lemagit.fr/essentialguide/Dossier-loffensive-dAMD-pour-simposer-dans-les-infrastructures-dIA"
+  },
+  {
+   "startTime": 449.47,
+   "title": "Le New York Times attaque SpaceX pour l'entraînement de Grok",
+   "url": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/"
+  },
+  {
+   "startTime": 485.69,
+   "title": "Numeum : le numérique français repart, mais les marges souffrent",
+   "url": "https://www.lemondeinformatique.fr/it-direction/numeum-le-numerique-francais-repart-mais-les-marges-restent-sous-pression"
+  },
+  {
+   "startTime": 520.99,
+   "title": "Bulle de l'IA : financements circulaires et clients rares",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389891/La-bulle-de-l-IA-repose-sur-un-vaste-systeme-de-financements-circulaires-dont-l-opacite-et-l-ampleur-croissante-suscitent-l-inquietude-des-institutions-financieres-L-argent-quitte-Nvidia-pour-y-revenir/"
+  }
+ ]
+}
