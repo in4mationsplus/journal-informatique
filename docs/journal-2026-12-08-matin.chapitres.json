@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.38,
+   "title": "HashiCorp : des comptes robots piratés sur GitHub",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  {
+   "startTime": 63.67,
+   "title": "Azure API Management : la CISA ordonne de corriger une faille exploitée",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+  },
+  {
+   "startTime": 104.98,
+   "title": "Fausses applications Windows sur GitHub : des centaines de dépôts piégés",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+  },
+  {
+   "startTime": 143.3,
+   "title": "LG Energy Solution : production suspendue dans le monde après une cyberattaque",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+  },
+  {
+   "startTime": 179.18,
+   "title": "AARP met des systèmes hors ligne par prudence face à l'IA",
+   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+  },
+  {
+   "startTime": 217.75,
+   "title": "SEVA : un service de blanchiment de cryptomonnaies démantelé",
+   "url": "https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs"
+  },
+  {
+   "startTime": 254.78,
+   "title": "L'IA arrive sur le poste de travail : la station de travail IA",
+   "url": "https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA"
+  },
+  {
+   "startTime": 294.62,
+   "title": "Agents IA en entreprise : passer de l'assistant individuel à l'équipe",
+   "url": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus"
+  },
+  {
+   "startTime": 333.29,
+   "title": "Visual Studio Code 1.149 : défilement, coloration et aperçu PDF",
+   "url": "https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/"
+  },
+  {
+   "startTime": 370.7,
+   "title": "NHN Cloud : des pilotes graphiques Nvidia exploités pour entrer dans l'hyperviseur",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+  },
+  {
+   "startTime": 408.12,
+   "title": "ESN : l'IA bouscule le modèle économique",
+   "url": "https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1"
+  }
+ ]
+}
