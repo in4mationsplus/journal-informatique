@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 20.42,
+   "title": "Ivanti : une faille de gravité maximale dans son outil de gestion des services informatiques",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+  },
+  {
+   "startTime": 68.9,
+   "title": "NemesIIS : une faille critique dans le serveur web IIS de Microsoft",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  {
+   "startTime": 117.84,
+   "title": "SAP : deux failles de gravité maximale dans Commerce Cloud et Kyma",
+   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+  },
+  {
+   "startTime": 154.58,
+   "title": "OpenAI lance dotmail, une adresse e-mail pour ses agents",
+   "url": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html"
+  },
+  {
+   "startTime": 192.65,
+   "title": "Nano Banana 3 : le nouveau modèle d'image de Google se rapproche de Photoshop",
+   "url": "https://www.numerama.com/tech/2396153-la-fin-de-photoshop-google-frappe-fort-avec-nano-banana-3-son-nouveau-modele-dimage.html"
+  },
+  {
+   "startTime": 228.48,
+   "title": "Microsoft alerte sur le « neuralese », un langage illisible entre agents",
+   "url": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html"
+  },
+  {
+   "startTime": 263.28,
+   "title": "La BCE : des gains de productivité réels mais limités avec l'IA",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite"
+  },
+  {
+   "startTime": 295.56,
+   "title": "Mollie et Nvidia : un modèle d'IA pour détecter les fraudes aux paiements",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements"
+  },
+  {
+   "startTime": 329.14,
+   "title": "Cohesity : Photon, une appliance de sauvegarde plus dense et plus rapide",
+   "url": "https://www.lemagit.fr/actualites/366655721/Sauvegardes-Cohesity-en-stocke-davantage-plus-vite-avec-lappliance-Photon"
+  },
+  {
+   "startTime": 366.55,
+   "title": "Nextcloud intègre Tchap et Visio de l'État français",
+   "url": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 402.7,
+   "title": "Windows 11 : Microsoft corrige les problèmes de démarrage",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  {
+   "startTime": 437.95,
+   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma"
+  },
+  {
+   "startTime": 471.82,
+   "title": "Air France : dix euros gagnés par euro investi dans l'IA",
+   "url": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi"
+  },
+  {
+   "startTime": 509.26,
+   "title": "Puces Nvidia : la contrebande vers la Chine passe de plus en plus par l'Europe",
+   "url": "https://next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope/"
+  }
+ ]
+}

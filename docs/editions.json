@@ -1,5 +1,187 @@
 [
  {
+  "titre": "Journal du mercredi 9 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-09-midi.mp3",
+  "date": "Wed, 09 Dec 2026 11:05:52 +0000",
+  "taille": 3290400,
+  "duree": 548,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Ivanti : une faille de gravité maximale dans son outil de gestion des services informatiques",
+    "rubrique": "Sécurité",
+    "debut": 20.42,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+     }
+    ]
+   },
+   {
+    "titre": "NemesIIS : une faille critique dans le serveur web IIS de Microsoft",
+    "rubrique": "Sécurité",
+    "debut": 68.9,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "SAP : deux failles de gravité maximale dans Commerce Cloud et Kyma",
+    "rubrique": "Sécurité",
+    "debut": 117.84,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI lance dotmail, une adresse e-mail pour ses agents",
+    "rubrique": "IA",
+    "debut": 154.58,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html"
+     }
+    ]
+   },
+   {
+    "titre": "Nano Banana 3 : le nouveau modèle d'image de Google se rapproche de Photoshop",
+    "rubrique": "IA",
+    "debut": 192.65,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2396153-la-fin-de-photoshop-google-frappe-fort-avec-nano-banana-3-son-nouveau-modele-dimage.html"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/le-nouveau-nano-banana-3-de-google-pourrait-bien-detroner-photoshop-509570.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft alerte sur le « neuralese », un langage illisible entre agents",
+    "rubrique": "IA",
+    "debut": 228.48,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html"
+     }
+    ]
+   },
+   {
+    "titre": "La BCE : des gains de productivité réels mais limités avec l'IA",
+    "rubrique": "IA",
+    "debut": 263.28,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite"
+     }
+    ]
+   },
+   {
+    "titre": "Mollie et Nvidia : un modèle d'IA pour détecter les fraudes aux paiements",
+    "rubrique": "IA",
+    "debut": 295.56,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements"
+     }
+    ]
+   },
+   {
+    "titre": "Cohesity : Photon, une appliance de sauvegarde plus dense et plus rapide",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 329.14,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655721/Sauvegardes-Cohesity-en-stocke-davantage-plus-vite-avec-lappliance-Photon"
+     }
+    ]
+   },
+   {
+    "titre": "Nextcloud intègre Tchap et Visio de l'État français",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 366.55,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/273020/nextcloud-va-integrer-tchap-et-visio-dariane-dans-sa-suite/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/poste-travail/nextcloud-integre-tchap-et-visio-a-sa-plateforme-collaborative"
+     }
+    ]
+   },
+   {
+    "titre": "Windows 11 : Microsoft corrige les problèmes de démarrage",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 402.7,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+     }
+    ]
+   },
+   {
+    "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+    "rubrique": "Business et régulation",
+    "debut": 437.95,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma"
+     }
+    ]
+   },
+   {
+    "titre": "Air France : dix euros gagnés par euro investi dans l'IA",
+    "rubrique": "Business et régulation",
+    "debut": 471.82,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi"
+     }
+    ]
+   },
+   {
+    "titre": "Puces Nvidia : la contrebande vers la Chine passe de plus en plus par l'Europe",
+    "rubrique": "Business et régulation",
+    "debut": 509.26,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-09-midi.mp3"
+ },
+ {
   "titre": "Journal du mercredi 9 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-09-matin.mp3",
   "date": "Wed, 09 Dec 2026 05:04:16 +0000",
@@ -2810,168 +2992,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-matin.mp3"
- },
- {
-  "titre": "Journal du mardi 1 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-01-soir.mp3",
-  "date": "Tue, 01 Dec 2026 17:06:01 +0000",
-  "taille": 3357648,
-  "duree": 560,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "USB2Shell : une faille du noyau Linux déclenchée par un appareil USB piégé",
-    "rubrique": "Sécurité",
-    "debut": 17.95,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2389097-cette-fois-on-sattaque-au-physique-voici-usb2shell-la-faille-linux-qui-permet-de-prendre-le-controle-dune-machine-sans-un-seul-clic.html"
-     }
-    ]
-   },
-   {
-    "titre": "Serveurs HFS : l'agence américaine CISA impose un correctif d'ici jeudi",
-    "rubrique": "Sécurité",
-    "debut": 65.4,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-     }
-    ]
-   },
-   {
-    "titre": "JERA, premier producteur d'électricité du Japon, victime d'un vol de données",
-    "rubrique": "Sécurité",
-    "debut": 110.02,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
-     }
-    ]
-   },
-   {
-    "titre": "UltraMob : un logiciel espion caché six mois dans une application de l'App Store",
-    "rubrique": "Sécurité",
-    "debut": 154.2,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271366/une-application-a-cache-le-logiciel-espion-ultramob-sur-lapp-store-pendant-six-mois/"
-     }
-    ]
-   },
-   {
-    "titre": "Microsoft Entra ID : de nouveaux contrôles contre la fraude automatisée sur l'authentification par téléphone",
-    "rubrique": "Sécurité",
-    "debut": 196.08,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
-     }
-    ]
-   },
-   {
-    "titre": "Corée du Nord : un rapport décrit une armée de pirates au service du financement nucléaire",
-    "rubrique": "Sécurité",
-    "debut": 238.08,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/389636/Les-hackers-nord-coreens-generent-des-milliards-pour-financer-les-ambitions-nucleaires-de-leur-pays-un-rapport-revele-comment-la-Coree-du-Nord-a-constitue-une-armee-de-hackers/"
-     }
-    ]
-   },
-   {
-    "titre": "Google Antigravity : la vérification par SMS étendue pour débloquer les comptes suspendus",
-    "rubrique": "IA",
-    "debut": 278.26,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/389635/Google-etend-la-verification-par-SMS-pour-debloquer-les-comptes-suspendus-apres-la-desactivation-d-un-compte-pour-cause-de-bot-lors-de-l-utilisation-de-son-outil-de-codage-agentique-Antigravity/"
-     }
-    ]
-   },
-   {
-    "titre": "Google Search pourrait devenir en 2027 le premier agent d'IA grand public au monde",
-    "rubrique": "IA",
-    "debut": 318.14,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/google-search-pourrait-devenir-le-premier-agent-dia-grand-public-au-monde-en-2027-509040.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Doctolib prépare une IA qui donne des conseils médicaux",
-    "rubrique": "IA",
-    "debut": 358.13,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/doctolib-va-lancer-une-ia-qui-donne-des-conseils-medicaux-et-veut-que-vous-lacceptiez.html"
-     }
-    ]
-   },
-   {
-    "titre": "Un logiciel audio pour casques gaming use les SSD, après les pilotes AMD et NVIDIA",
-    "rubrique": "Développement",
-    "debut": 399.26,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/apres-les-pilotes-nvidia-et-amd-un-logiciel-audio-ruine-votre-ssd.html"
-     }
-    ]
-   },
-   {
-    "titre": "JetBrains publie YouTrack 2026.3, avec une IA selon vos conditions",
-    "rubrique": "Développement",
-    "debut": 440.71,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://jetbrains.developpez.com/actu/389657/JetBrains-annonce-YouTrack-2026-3-la-derniere-version-de-son-logiciel-de-suivi-des-bogues-de-gestion-des-tickets-et-de-gestion-de-projet-avec-l-IA-selon-vos-conditions/"
-     }
-    ]
-   },
-   {
-    "titre": "L'Arcom met en demeure Meta, Telegram et X de bloquer des comptes de médias russes",
-    "rubrique": "Business et régulation",
-    "debut": 477.98,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/larcom-hausse-le-ton-face-a-meta-telegram-et-x-apres-leur-refus-de-bloquer-certains-comptes-russes.html"
-     }
-    ]
-   },
-   {
-    "titre": "Quantique : Quandela lève 130 millions d'euros, Quobly 115 millions",
-    "rubrique": "Business et régulation",
-    "debut": 518.02,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/quandela-leve-130-m-pour-industrialiser-le-quantique"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271192/quantique-les-start-up-levent-des-millions-la-france-et-leurope-misent-des-milliards/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-01-soir.mp3"
  }
 ]
