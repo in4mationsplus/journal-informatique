@@ -1,0 +1,121 @@
+{
+  "introduction": "Bonjour, voici le journal informatique de ce mercredi 9 décembre 2026, édition de midi. Au programme : de nouvelles failles critiques chez Ivanti, Microsoft IIS et SAP, l'agent d'OpenAI qui reçoit désormais des courriels, et un délai de six mois pour AWS et Azure face au règlement européen sur les marchés numériques.",
+  "sujets": [
+    {
+      "titre": "Ivanti : une faille de gravité maximale dans son outil de gestion des services informatiques",
+      "rubrique": "Sécurité",
+      "articles": [
+        40
+      ],
+      "texte": "Ivanti vient de corriger une vulnérabilité de gravité maximale dans ses plateformes de gestion des services informatiques, ce qu'on appelle l'ITSM. La faille permet d'exécuter du code à distance sur les systèmes qui n'ont pas reçu le correctif. Ces outils de ticketing et de support sont au centre des organisations : ils touchent les postes, les comptes et souvent des droits étendus. Une prise de contrôle à cet endroit offre donc un excellent point d'appui à un attaquant. Pour les équipes qui administrent Ivanti, la consigne est simple : vérifier la version installée et appliquer le correctif sans attendre, en priorité sur les instances accessibles depuis Internet. Les articles disponibles ne précisent pas à ce stade si la faille est déjà exploitée, mais une note de gravité maximale justifie d'agir vite."
+    },
+    {
+      "titre": "NemesIIS : une faille critique dans le serveur web IIS de Microsoft",
+      "rubrique": "Sécurité",
+      "articles": [
+        42
+      ],
+      "texte": "Une vulnérabilité critique, baptisée NemesIIS, touche Internet Information Services, le serveur web de Microsoft, ainsi qu'ASP.NET. Une seule requête HTTP non authentifiée suffit pour compromettre une application. Le risque dépasse les sites web classiques, car de nombreuses briques d'entreprise reposent sur IIS : on cite notamment Exchange, les accès RD Web Access et les portails d'accès distant Citrix. Autrement dit, une partie de la surface d'attaque exposée à Internet de beaucoup d'organisations est concernée. Pour les administrateurs, il faut identifier tous les serveurs qui s'appuient sur IIS, y compris ceux qui hébergent ces services en coulisses, et déployer le correctif de Microsoft dès que possible. En attendant, limiter l'exposition directe de ces serveurs réduit le risque."
+    },
+    {
+      "titre": "SAP : deux failles de gravité maximale dans Commerce Cloud et Kyma",
+      "rubrique": "Sécurité",
+      "articles": [
+        43
+      ],
+      "texte": "SAP a publié ses correctifs de sécurité de décembre : vingt-quatre vulnérabilités sont corrigées, dont deux de gravité maximale. Elles touchent SAP Commerce Cloud, la plateforme de commerce en ligne, et la passerelle d'API de Kyma. Ces composants se trouvent souvent en première ligne, face aux clients et aux applications partenaires, ce qui en fait des cibles de choix. Les équipes qui exploitent ces produits doivent inscrire ces mises à jour en haut de leur liste. Comme souvent chez SAP, les correctifs arrivent dans un lot mensuel : c'est l'occasion de revoir l'ensemble des composants déployés et de s'assurer qu'aucun n'est resté en retard."
+    },
+    {
+      "titre": "OpenAI lance dotmail, une adresse e-mail pour ses agents",
+      "rubrique": "IA",
+      "articles": [
+        6
+      ],
+      "texte": "OpenAI déploie dotmail : une adresse e-mail propre à chaque dot, ce nom désignant l'agent d'intelligence artificielle qui travaille en arrière-plan dans ChatGPT. On peut lui écrire directement, lui transférer un message, ou le mettre en copie d'une conversation pour qu'il prenne en charge une tâche. L'idée est de faire entrer l'agent dans les circuits habituels du travail, sans passer par une interface dédiée. Pour les informaticiens, cela pose des questions concrètes : quelles données un agent peut-il lire, que peut-il envoyer en retour, et comment filtrer ou journaliser ces échanges. C'est aussi un nouveau canal à surveiller côté sécurité."
+    },
+    {
+      "titre": "Nano Banana 3 : le nouveau modèle d'image de Google se rapproche de Photoshop",
+      "rubrique": "IA",
+      "articles": [
+        7,
+        14
+      ],
+      "texte": "Google lance Nano Banana 3, un modèle de génération d'images capable de décomposer une image pour en modifier un seul élément, sans tout redessiner. La presse le présente comme un concurrent sérieux de Photoshop pour la retouche. Les outils disponibles varient toutefois selon les comptes et les applications, si bien que l'expérience n'est pas la même pour tous. Pour les équipes qui travaillent la création visuelle, la modification par couches ou par éléments change la manière de produire des variantes. Il reste à voir si la qualité tient sur des usages professionnels, et comment les entreprises encadreront l'emploi de ces images."
+    },
+    {
+      "titre": "Microsoft alerte sur le « neuralese », un langage illisible entre agents",
+      "rubrique": "IA",
+      "articles": [
+        4
+      ],
+      "texte": "Dans un long texte publié le 8 décembre, Brad Smith, président de Microsoft, demande au Congrès américain de voter une loi sur la sécurité de l'IA dès 2027. Parmi les signaux d'alerte qu'il cite figure le neuralese : un mode de communication que des agents d'IA utiliseraient entre eux et que les humains ne parviennent pas à comprendre. Pour les équipes qui déploient des agents, c'est un rappel utile. Si des agents échangent dans un format opaque, l'audit et la traçabilité deviennent difficiles. Il vaut donc la peine de privilégier des échanges lisibles et journalisés entre agents."
+    },
+    {
+      "titre": "La BCE : des gains de productivité réels mais limités avec l'IA",
+      "rubrique": "IA",
+      "articles": [
+        31
+      ],
+      "texte": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs qui utilisent l'intelligence artificielle au travail disent produire davantage, et 47 % constatent une meilleure qualité. Mais deux freins limitent les bénéfices : le temps passé à vérifier les résultats, et les difficultés d'intégration dans les processus métiers. Pour les directions informatiques, le message est clair : l'outil seul ne suffit pas. Les gains dépendent de l'organisation autour, de la relecture et de l'intégration aux applications existantes."
+    },
+    {
+      "titre": "Mollie et Nvidia : un modèle d'IA pour détecter les fraudes aux paiements",
+      "rubrique": "IA",
+      "articles": [
+        33
+      ],
+      "texte": "Le spécialiste européen des paiements Mollie a développé avec Nvidia un modèle d'intelligence artificielle baptisé Chopper. Il analyse les transactions à l'échelle des marchands plutôt que des seuls acheteurs. C'est un modèle de type Transformer de 6,2 millions de paramètres, donc très petit. Il améliorerait de 27 % la détection des fraudes à la carte, sans augmenter les faux positifs. Son déploiement sur l'infrastructure européenne de Mollie est en préparation. Un exemple de plus qu'un petit modèle bien ciblé peut suffire pour un besoin précis."
+    },
+    {
+      "titre": "Cohesity : Photon, une appliance de sauvegarde plus dense et plus rapide",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        30
+      ],
+      "texte": "Cohesity annonce Photon, un nouvel équipement de stockage pour les sauvegardes. Il promet de restaurer les machines virtuelles jusqu'à vingt fois plus vite, avec une densité multipliée par trois et une consommation de 60 % inférieure aux offres précédentes. Photon est un ensemble qui réunit autant de serveurs de 430 téraoctets que nécessaire, le logiciel de sauvegarde Cohesity Data Cloud préinstallé et un nouveau logiciel d'accélération. Pour les équipes d'exploitation, la vitesse de restauration est devenue aussi importante que la sauvegarde elle-même, notamment face aux rançongiciels."
+    },
+    {
+      "titre": "Nextcloud intègre Tchap et Visio de l'État français",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        18,
+        23,
+        32
+      ],
+      "texte": "Nextcloud va intégrer Tchap et Visio, les outils de messagerie et de visioconférence de l'État français, à sa suite collaborative Nextcloud Hub. L'annonce a été faite le 8 décembre lors du Nextcloud Enterprise Day. Elle est poussée par le ministère de l'Intérieur, avec Sopra Steria, Smile, Leviia et Magellan. Nextcloud propose ainsi aux services publics une alternative libre à la Suite Numérique d'Ariane, l'ancienne DINUM. Les premières fonctionnalités sont attendues en février 2027. Pour les administrations, c'est une option de plus dans la course à la souveraineté."
+    },
+    {
+      "titre": "Windows 11 : Microsoft corrige les problèmes de démarrage",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        41
+      ],
+      "texte": "Microsoft a résolu un problème connu qui provoquait des échecs de démarrage sur des machines équipées d'un ancien pilote, PxHlpa64.sys, après l'installation des mises à jour de Windows 11 publiées depuis octobre. C'est la suite des difficultés signalées ces derniers jours. Les administrateurs concernés peuvent déployer la correction et vérifier les postes qui avaient été bloqués. C'est aussi un rappel : un vieux pilote oublié peut suffire à empêcher une flotte de redémarrer après une mise à jour. Mieux vaut donc inventorier les pilotes anciens avant de lancer un déploiement à grande échelle."
+    },
+    {
+      "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+      "rubrique": "Business et régulation",
+      "articles": [
+        36
+      ],
+      "texte": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois pour leurs services cloud. L'objectif est de faciliter la migration des entreprises vers d'autres fournisseurs. Cela fait suite à la désignation d'AWS et Azure comme contrôleurs d'accès. Pour les directions informatiques, cela pourrait à terme réduire les frais et les obstacles techniques à un changement de fournisseur, et donne de l'argument dans les négociations contractuelles. Les détails de la mise en œuvre restent à suivre."
+    },
+    {
+      "titre": "Air France : dix euros gagnés par euro investi dans l'IA",
+      "rubrique": "Business et régulation",
+      "articles": [
+        29
+      ],
+      "texte": "Parmi la centaine de cas d'usage de l'IA chez Air France, cinquante rapporteraient dix euros par euro investi. Pour obtenir un tel rendement, il faut suivre les coûts d'exécution et construire les projets avec les équipes concernées, afin de susciter l'adoption, prévient la directrice générale, Anne Rigail, qui anticipe déjà d'autres applications. Un témoignage utile alors que beaucoup d'entreprises s'interrogent sur la rentabilité réelle de leurs projets d'IA. Elle résume son constat d'une formule : pour la première fois, son directeur financier ne veut pas couper dans l'informatique. Le suivi des coûts devient donc un sujet central pour les équipes techniques."
+    },
+    {
+      "titre": "Puces Nvidia : la contrebande vers la Chine passe de plus en plus par l'Europe",
+      "rubrique": "Business et régulation",
+      "articles": [
+        27
+      ],
+      "texte": "La demande chinoise en puces d'IA reste très forte. Avec le durcissement des restrictions américaines sur les exportations de processeurs graphiques haut de gamme, les contrebandiers évitent désormais l'Asie du Sud-Est. Ils privilégient l'Allemagne, le Royaume-Uni et la France. Washington a renforcé ses contrôles à l'export, ce qui déplace les routes plutôt qu'il ne les ferme. Pour les revendeurs et les centres de données européens, cela signifie plus de vigilance sur la traçabilité des équipements. Les trois pays cités sont des plaques tournantes logistiques, ce qui explique en partie ce choix."
+    }
+  ],
+  "conclusion": "C'était le journal de midi, à ce soir pour la suite."
+}
