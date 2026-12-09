@@ -1,5 +1,176 @@
 [
  {
+  "titre": "Journal du mercredi 9 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-09-soir.mp3",
+  "date": "Wed, 09 Dec 2026 17:06:18 +0000",
+  "taille": 3291120,
+  "duree": 549,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "IIS2Bleed et NemesIIS : deux failles sur les serveurs IIS",
+    "rubrique": "Sécurité",
+    "debut": 16.78,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+     },
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html"
+     },
+     {
+      "source": "CERT-FR alertes",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/"
+     }
+    ]
+   },
+   {
+    "titre": "Emperador : un rançongiciel qui désactive trente antivirus",
+    "rubrique": "Sécurité",
+    "debut": 78.94,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+     }
+    ]
+   },
+   {
+    "titre": "Agents d'IA compromis : une réaction trop lente",
+    "rubrique": "Sécurité",
+    "debut": 117.36,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/agents-ia-compromis-pres-de-50-des-entreprises-mettent-jusqua-24-h-a-reagir-509588.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "MiniMax M4 : un modèle ouvert chinois très gros",
+    "rubrique": "IA",
+    "debut": 160.01,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389902/MiniMax-lance-le-M4-modele-d-IA-multimodale-pour-environnements-materiels-limites-qui-egale-le-Kimi-K3-1-Pro-comme-meilleur-modele-open-source-chinois-et-reduit-de-moitie-les-couts/"
+     }
+    ]
+   },
+   {
+    "titre": "Meta Muse : les sites marchands voient arriver l'agent",
+    "rubrique": "IA",
+    "debut": 202.99,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/"
+     }
+    ]
+   },
+   {
+    "titre": "ChatGPTforce : le CRM Salesforce rejoint la publicité d'OpenAI",
+    "rubrique": "IA",
+    "debut": 244.18,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/"
+     }
+    ]
+   },
+   {
+    "titre": "Compose Multiplatform 1.13.0 est disponible",
+    "rubrique": "Développement",
+    "debut": 284.5,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://jetbrains.developpez.com/actu/389893/Compose-Multiplatform-1-13-0-est-disponible-la-derniere-version-du-framework-d-interface-utilisateur-open-source-utilisant-Kotlin-avec-le-redimensionnement-base-sur-le-contenu-dans-SwiftUI-et-UIKit/"
+     }
+    ]
+   },
+   {
+    "titre": "Cloudflare et Nebius sécurisent l'IA en production",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 325.08,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft corrige un problème de SQL Server causé par Windows",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 362.45,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft réclame une loi américaine sur la sécurité de l'IA",
+    "rubrique": "Business et régulation",
+    "debut": 399.67,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389900/-L-IA-echappe-peu-a-peu-a-notre-controle-Brad-Smith-president-de-Microsoft-appelle-a-l-adoption-urgente-de-lois-visant-a-reglementer-les-modeles-d-IA-avances-et-a-prevenir-les-cybermenaces/"
+     }
+    ]
+   },
+   {
+    "titre": "Contrebande de puces Nvidia : un intermédiaire de Megaspeed inculpé",
+    "rubrique": "Business et régulation",
+    "debut": 438.22,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/contrebande-de-puces-nvidia-vers-la-chine-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-509731.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Apple conteste son amende de 1,84 milliard d'euros",
+    "rubrique": "Business et régulation",
+    "debut": 477.94,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/273085/affaire-spotify-apple-conteste-son-amende-de-184-milliard-deuros/"
+     }
+    ]
+   },
+   {
+    "titre": "Meta perd son recours contre l'encadrement de la publicité ciblée",
+    "rubrique": "Business et régulation",
+    "debut": 512.11,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-09-soir.mp3"
+ },
+ {
   "titre": "Journal du mercredi 9 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-09-midi.mp3",
   "date": "Wed, 09 Dec 2026 11:05:52 +0000",
@@ -2836,161 +3007,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-midi.mp3"
- },
- {
-  "titre": "Journal du mercredi 2 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-02-matin.mp3",
-  "date": "Wed, 02 Dec 2026 05:05:40 +0000",
-  "taille": 2750400,
-  "duree": 458,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cyberattaques assistées par IA : le Canada et le Royaume-Uni touchés",
-    "rubrique": "Sécurité",
-    "debut": 17.14,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
-     }
-    ]
-   },
-   {
-    "titre": "Shadow toujours à l'arrêt après des attaques",
-    "rubrique": "Sécurité",
-    "debut": 62.14,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/"
-     }
-    ]
-   },
-   {
-    "titre": "Docker Sandboxes : une faille pouvait faire fuiter des clés d'API d'IA",
-    "rubrique": "Sécurité",
-    "debut": 99.6,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
-     }
-    ]
-   },
-   {
-    "titre": "De fausses applications d'authentification dans le Microsoft Store",
-    "rubrique": "Sécurité",
-    "debut": 133.63,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic critiquée pour sa gestion d'une publication sur la cryptographie",
-    "rubrique": "IA",
-    "debut": 166.54,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
-     }
-    ]
-   },
-   {
-    "titre": "Les freins des modèles d'IA touchent déjà leurs clients",
-    "rubrique": "IA",
-    "debut": 201.26,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI accuse Apple de pratiques déloyales",
-    "rubrique": "IA",
-    "debut": 244.73,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/des-pratiques-illegales-deloyales-et-abusives-openai-fait-de-nouvelles-accusations-contre-apple.html"
-     }
-    ]
-   },
-   {
-    "titre": "AWS Amplify : de l'application codée avec l'IA à la mise en ligne",
-    "rubrique": "Développement",
-    "debut": 278.86,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655481/AWS-lance-Amplify-pour-passer-du-code-a-lapplication-en-moins-dune-minute"
-     }
-    ]
-   },
-   {
-    "titre": "Un responsable de Microsoft : lire et écrire du code ne serait plus nécessaire",
-    "rubrique": "Développement",
-    "debut": 312.55,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389667/-Cette-epoque-est-revolue-Desormais-on-decrit-les-applis-a-une-IA-en-langue-naturelle-un-haut-responsable-de-Microsoft-estime-que-lire-et-ecrire-le-code-n-est-plus-necessaire-a-l-instar-de-l-assembleur/"
-     }
-    ]
-   },
-   {
-    "titre": "Visual Studio 2026 18.12 : un nouveau modèle de compatibilité pour les extensions",
-    "rubrique": "Développement",
-    "debut": 348.1,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://visualstudio.developpez.com/actu/389665/Avec-la-version-18-12-de-Visual-Studio-2026-Microsoft-annonce-un-nouveau-modele-de-compatibilite-pour-les-extensions-Visual-Studio-permettant-d-installer-la-charge-utile-adaptee-a-chaque-client/"
-     }
-    ]
-   },
-   {
-    "titre": "WSO2 devient Choreo Labs et se concentre sur l'IA agentique",
-    "rubrique": "Business et régulation",
-    "debut": 383.16,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655606/API-WSO2-devient-Choreo-Labs-et-se-concentre-sur-lIA-agentique"
-     }
-    ]
-   },
-   {
-    "titre": "Donald Trump veut imposer le mot « superintelligence »",
-    "rubrique": "Business et régulation",
-    "debut": 420.31,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389663/Donald-Trump-veut-imposer-l-usage-du-terme-superintelligence-face-a-son-adoption-timide-y-compris-par-ses-propres-allies-Le-president-ne-dispose-toutefois-d-aucun-pouvoir-legal-en-la-matiere/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-matin.mp3"
  }
 ]
