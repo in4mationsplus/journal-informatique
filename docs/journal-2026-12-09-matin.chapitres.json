@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.02,
+   "title": "Patch Tuesday de décembre : un record de 1541 failles corrigées",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+  },
+  {
+   "startTime": 71.4,
+   "title": "Apereo CAS : des pirates assistés par IA volent des secrets d'authentification",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+  },
+  {
+   "startTime": 110.33,
+   "title": "Cyberattaques : l'IA agentique change la réponse à incident",
+   "url": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident"
+  },
+  {
+   "startTime": 142.9,
+   "title": "Anthropic bloque la cryptanalyse assistée par IA",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  {
+   "startTime": 172.2,
+   "title": "ExtendThemes : une attaque sur la chaîne d'approvisionnement crée de faux administrateurs WordPress",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+  },
+  {
+   "startTime": 204.29,
+   "title": "Texas : le portail du chômage hors ligne depuis des jours après des détournements de comptes",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+  },
+  {
+   "startTime": 234.41,
+   "title": "AGCO : une cyberattaque perturbe la production et retarde des commandes",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+  },
+  {
+   "startTime": 261.34,
+   "title": "LawfulRAT : un logiciel malveillant macOS se cache derrière un écran virtuel",
+   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+  },
+  {
+   "startTime": 287.95,
+   "title": "Mistral AI présente Crashstral, son premier modèle de simulation physique",
+   "url": "https://www.lemagit.fr/actualites/366655759/Crashstral-Mistral-AI-tient-son-premier-modele-IA-de-simulation-physique"
+  },
+  {
+   "startTime": 323.52,
+   "title": "L'Enisia présente ses premiers travaux sur les risques de l'IA avancée",
+   "url": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres"
+  },
+  {
+   "startTime": 358.7,
+   "title": "LibreOffice bat des records : six millions de téléchargements par mois",
+   "url": "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/"
+  }
+ ]
+}
