@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.7,
+   "title": "Apache 2.4.72 : une faille critique dans mod_http2",
+   "url": "https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/"
+  },
+  {
+   "startTime": 68.4,
+   "title": "NemesIIS : plus de 2 000 serveurs déjà touchés",
+   "url": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html"
+  },
+  {
+   "startTime": 107.21,
+   "title": "Nestlé confirme une cyberattaque",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+  },
+  {
+   "startTime": 142.68,
+   "title": "OpenRouter : les agents consomment 24 fois plus de jetons",
+   "url": "https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 186.36,
+   "title": "GitHub Copilot Fusion : un agent de codage à un tiers du coût",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/"
+  },
+  {
+   "startTime": 225.67,
+   "title": "Spring AI Agent : JetBrains et Spring s'attaquent aux agents",
+   "url": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/"
+  },
+  {
+   "startTime": 268.68,
+   "title": "Space Grade Linux : une fondation pour les systèmes spatiaux",
+   "url": "https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/"
+  },
+  {
+   "startTime": 307.01,
+   "title": "Windows 11 : une barre de recherche enfin plus rapide",
+   "url": "https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/"
+  },
+  {
+   "startTime": 341.38,
+   "title": "Cloudflare quitte la Belgique avec son DNS public 1.1.1.1",
+   "url": "https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html"
+  },
+  {
+   "startTime": 381.36,
+   "title": "Devoteam et AWS : cinq ans pour déployer des agents en entreprise",
+   "url": "https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS"
+  },
+  {
+   "startTime": 420.98,
+   "title": "Chat Control 2.0 : l'UE tenterait de le faire passer par la bande",
+   "url": "https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/"
+  },
+  {
+   "startTime": 461.3,
+   "title": "Quality Jobs Act : personne ne devrait être licencié par une IA",
+   "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/"
+  }
+ ]
+}

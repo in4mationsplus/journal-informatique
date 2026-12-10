@@ -1893,57 +1893,59 @@
   "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/": 1796900780.5661879,
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": 1796900780.5661879,
   "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": 1796900780.5661879,
-  "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": 1796900780.5661879
+  "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": 1796900780.5661879,
+  "https://www.numerama.com/pop-culture/2397935-en-attendant-avengers-doomsday-on-vous-resume-doctor-strange-in-the-multiverse-of-madness.html": 1796922378.72272,
+  "https://www.numerama.com/pop-culture/2397973-marvel-devoile-la-bande-originale-davengers-doomsday-et-spoile-lintegralite-du-scenario.html": 1796922378.72272,
+  "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html": 1796922378.72272,
+  "https://www.numerama.com/pop-culture/2276859-avengers-doomsday-guide-de-survie-pour-les-differentes-terre-xxx-du-mcu.html": 1796922378.72272,
+  "https://www.numerama.com/pop-culture/2397761-tf1-veut-racheter-m6-pour-19-milliard-deuros-quarrivera-t-il-aux-chaines-et-au-streaming.html": 1796922378.72272,
+  "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html": 1796922378.72272,
+  "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html": 1796922378.72272,
+  "https://www.numerama.com/tech/2397885-un-samsung-galaxy-s26-et-une-enceinte-jbl-flip-7-pour-370-e-de-moins-boulanger-propose-un-pack-qui-vaut-vraiment-le-detour.html": 1796922378.72272,
+  "https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html": 1796922378.72272,
+  "https://www.numerama.com/tech/2397823-cinq-ans-de-plus-a-radio-france-pour-luc-julia-le-cofondateur-de-siri-qui-na-pas-cofonde-siri.html": 1796922378.72272,
+  "https://www.numerama.com/tech/2148615-cultura-brade-les-ecouteurs-nothing-ear-a-sous-les-40-e-juste-a-temps-pour-noel.html": 1796922378.72272,
+  "https://www.numerama.com/pop-culture/2397805-twin-peaks-en-jeu-video-devient-enfin-une-realite-avec-une-direction-artistique-bien-particuliere.html": 1796922378.72272,
+  "https://www.numerama.com/pop-culture/2397315-game-awards-2026-en-direct.html": 1796922378.72272,
+  "https://www.numerama.com/tech/364736-guide-dachat-les-meilleurs-ecouteurs-vraiment-sans-fil.html": 1796922378.72272,
+  "https://www.numerama.com/vroom/2397231-honda-mise-sur-un-nouveau-patron-de-49-ans-pour-accelerer-mais-toujours-pas-sur-lelectrique.html": 1796922378.72272,
+  "https://www.zdnet.fr/tribune/alexis-falcin-loiseau-rare-ia-generative-et-bien-etre-des-salaries-entre-soulagement-et-nouvelles-tensions-509427.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/actualites/lassistant-ia-de-sonos-ne-remplacera-pas-alexa-mais-cest-un-excellent-dj-personnel-509909.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/publicite/arnaques-virus-faux-sites-avast-premium-security-profite-de-60-de-remise-509406.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/guide-achat/resilier-son-vpn-les-etapes-a-suivre-avant-le-prochain-prelevement-509138.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/actualites/avec-hypairion-larmee-experimente-un-premier-vol-dia-embarquee-sur-un-mirage-509865.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1": 1796922378.72272,
+  "https://www.zdnet.fr/actualites/6g-ia-modernisation-des-reseaux-les-operateurs-a-nouveau-face-au-mur-de-linvestissement-509846.htm#xtor=RSS-1": 1796922378.72272,
+  "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/": 1796922378.72272,
+  "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/": 1796922378.72272,
+  "https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/": 1796922378.72272,
+  "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/": 1796922378.72272,
+  "https://next.ink/273361/reseaux-sociaux-interdits-aux-ados-apres-6-mois-la-loi-australienne-peu-efficace/": 1796922378.72272,
+  "https://next.ink/brief-article/sony-precise-le-calendrier-de-la-fin-des-disques-playstation/": 1796922378.72272,
+  "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles/": 1796922378.72272,
+  "https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS": 1796922378.72272,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy": 1796922378.72272,
+  "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus": 1796922378.72272,
+  "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter": 1796922378.72272,
+  "https://www.lemondeinformatique.fr/donnees-ia/amd-accelere-de-84-la-generation-video-avec-comfyui-sur-radeon-ai-pro-r9700": 1796922378.72272,
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/": 1796922378.72272,
+  "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/": 1796922378.72272,
+  "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/": 1796922378.72272,
+  "https://droit.developpez.com/actu/389990/Un-acte-d-accusation-du-DOJ-vise-trois-personnes-pour-avoir-achemine-des-milliards-de-dollars-de-puces-Nvidia-sous-restrictions-vers-la-Chine-Alice-Huang-pourtant-au-coeur-de-ce-trafic-n-est-pas-poursuivie/": 1796922378.72272,
+  "https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/": 1796922378.72272,
+  "https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/": 1796922378.72272,
+  "https://jeux.developpez.com/actu/389960/Paradox-admet-avoir-utilise-l-IA-pour-l-ecriture-apres-que-les-fans-de-Crusader-Kings-3-aient-emis-des-soupcons-et-se-soient-plaints-de-la-qualite-des-dialogues-les-regles-de-divulgation-IA-de-Steam-ont-echoue/": 1796922378.72272,
+  "https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/": 1796922378.72272,
+  "https://hardware.developpez.com/actu/389950/Nvidia-reduit-le-salaire-de-Jensen-Huang-a-1-et-fait-etat-d-enquetes-plus-larges-avertissant-sur-le-risque-de-se-voir-infliger-de-lourdes-sanctions-pour-d-eventuelles-violations-de-la-legislation/": 1796922378.72272,
+  "https://intelligence-artificielle.developpez.com/actu/389949/Google-deploie-a-l-echelle-mondiale-Gemini-agent-une-IA-axee-sur-le-travail-capable-d-accomplir-des-taches-dans-Google-Workspace-et-d-autres-services-connectes-comme-Slack/": 1796922378.72272,
+  "https://intelligence-artificielle.developpez.com/actu/389948/Muse-l-agent-d-IA-personnel-de-Meta-concu-pour-accomplir-des-taches-concretes-du-quotidien-pour-le-compte-des-utilisateurs-est-desormais-disponible-dans-toute-l-UE/": 1796922378.72272,
+  "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/": 1796922378.72272,
+  "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/": 1796922378.72272,
+  "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/": 1796922378.72272,
+  "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/": 1796922378.72272
  },
  "sujets_recents": [
-  {
-   "titre": "Cryptographie post-quantique : la course s'accélère",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Com Network : les données de 488 000 lycéens et enseignants dérobées",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Nvidia : le groupe INC Ransom revendique 650 Go de données",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "ReLeak : trois attaques sans clic contre Microsoft 365 Copilot",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Royaume-Uni : interdiction de payer les rançons pour le secteur public",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Bernie Sanders veut déclarer l'IA urgence nationale",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Laravel Rust : une première bêta",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "AWS adopte DuckDB pour les requêtes des agents d'IA",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Revolut : neuf millions de clients français migrés en moins de six heures",
-   "t": 1796317544.4376473
-  },
-  {
-   "titre": "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
-   "t": 1796317544.4376473
-  },
   {
    "titre": "vBulletin : une faille critique sans authentification",
    "t": 1796360665.146125
@@ -2639,9 +2641,213 @@
   {
    "titre": "Nvidia : Jensen Huang réduit sa rémunération à un dollar",
    "t": 1796900780.5661879
+  },
+  {
+   "titre": "Apache 2.4.72 : une faille critique dans mod_http2",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "NemesIIS : plus de 2 000 serveurs déjà touchés",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Nestlé confirme une cyberattaque",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "OpenRouter : les agents consomment 24 fois plus de jetons",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "GitHub Copilot Fusion : un agent de codage à un tiers du coût",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Spring AI Agent : JetBrains et Spring s'attaquent aux agents",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Space Grade Linux : une fondation pour les systèmes spatiaux",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Windows 11 : une barre de recherche enfin plus rapide",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Cloudflare quitte la Belgique avec son DNS public 1.1.1.1",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Devoteam et AWS : cinq ans pour déployer des agents en entreprise",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Chat Control 2.0 : l'UE tenterait de le faire passer par la bande",
+   "t": 1796922378.72272
+  },
+  {
+   "titre": "Quality Jobs Act : personne ne devrait être licencié par une IA",
+   "t": 1796922378.72272
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du jeudi 10 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-10-soir.mp3",
+   "date": "Thu, 10 Dec 2026 17:06:18 +0000",
+   "taille": 3018960,
+   "duree": 503,
+   "notes": "<p><b>[Sécurité] Apache 2.4.72 : une faille critique dans mod_http2</b> — <a href=\"https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/\">Next</a></p>\n<p><b>[Sécurité] NemesIIS : plus de 2 000 serveurs déjà touchés</b> — <a href=\"https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html\">Numerama</a></p>\n<p><b>[Sécurité] Nestlé confirme une cyberattaque</b> — <a href=\"https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/\">BleepingComputer</a></p>\n<p><b>[IA] OpenRouter : les agents consomment 24 fois plus de jetons</b> — <a href=\"https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter\">Le Monde Informatique</a></p>\n<p><b>[IA] GitHub Copilot Fusion : un agent de codage à un tiers du coût</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/\">Developpez.com</a></p>\n<p><b>[Développement] Spring AI Agent : JetBrains et Spring s'attaquent aux agents</b> — <a href=\"https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/\">Developpez.com</a></p>\n<p><b>[Développement] Space Grade Linux : une fondation pour les systèmes spatiaux</b> — <a href=\"https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/\">Developpez.com</a></p>\n<p><b>[Développement] Windows 11 : une barre de recherche enfin plus rapide</b> — <a href=\"https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] Cloudflare quitte la Belgique avec son DNS public 1.1.1.1</b> — <a href=\"https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html\">Numerama</a> · <a href=\"https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/\">Next</a></p>\n<p><b>[Cloud et infrastructure] Devoteam et AWS : cinq ans pour déployer des agents en entreprise</b> — <a href=\"https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS\">LeMagIT</a></p>\n<p><b>[Business et régulation] Chat Control 2.0 : l'UE tenterait de le faire passer par la bande</b> — <a href=\"https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Quality Jobs Act : personne ne devrait être licencié par une IA</b> — <a href=\"https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/\">Next</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Apache 2.4.72 : une faille critique dans mod_http2",
+     "rubrique": "Sécurité",
+     "debut": 19.7,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/"
+      }
+     ]
+    },
+    {
+     "titre": "NemesIIS : plus de 2 000 serveurs déjà touchés",
+     "rubrique": "Sécurité",
+     "debut": 68.4,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html"
+      }
+     ]
+    },
+    {
+     "titre": "Nestlé confirme une cyberattaque",
+     "rubrique": "Sécurité",
+     "debut": 107.21,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+      }
+     ]
+    },
+    {
+     "titre": "OpenRouter : les agents consomment 24 fois plus de jetons",
+     "rubrique": "IA",
+     "debut": 142.68,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm#xtor=RSS-1"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter"
+      }
+     ]
+    },
+    {
+     "titre": "GitHub Copilot Fusion : un agent de codage à un tiers du coût",
+     "rubrique": "IA",
+     "debut": 186.36,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/"
+      }
+     ]
+    },
+    {
+     "titre": "Spring AI Agent : JetBrains et Spring s'attaquent aux agents",
+     "rubrique": "Développement",
+     "debut": 225.67,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/"
+      }
+     ]
+    },
+    {
+     "titre": "Space Grade Linux : une fondation pour les systèmes spatiaux",
+     "rubrique": "Développement",
+     "debut": 268.68,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/"
+      }
+     ]
+    },
+    {
+     "titre": "Windows 11 : une barre de recherche enfin plus rapide",
+     "rubrique": "Développement",
+     "debut": 307.01,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/"
+      }
+     ]
+    },
+    {
+     "titre": "Cloudflare quitte la Belgique avec son DNS public 1.1.1.1",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 341.38,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html"
+      },
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/"
+      }
+     ]
+    },
+    {
+     "titre": "Devoteam et AWS : cinq ans pour déployer des agents en entreprise",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 381.36,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS"
+      }
+     ]
+    },
+    {
+     "titre": "Chat Control 2.0 : l'UE tenterait de le faire passer par la bande",
+     "rubrique": "Business et régulation",
+     "debut": 420.98,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/"
+      }
+     ]
+    },
+    {
+     "titre": "Quality Jobs Act : personne ne devrait être licencié par une IA",
+     "rubrique": "Business et régulation",
+     "debut": 461.3,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du jeudi 10 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-10-midi.mp3",
@@ -5344,185 +5550,6 @@
       {
        "source": "Next",
        "lien": "https://next.ink/271809/la-crise-de-la-memoire-pousse-les-marches-pc-et-smartphone-vers-une-deuxieme-annee-noire/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du jeudi 3 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-03-matin.mp3",
-   "date": "Thu, 03 Dec 2026 06:56:41 +0000",
-   "taille": 3439440,
-   "duree": 573,
-   "notes": "<p><b>[Sécurité] L'IA offensive vise Perplexity et un fournisseur d'accès</b> — <a href=\"https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Foxconn et Osaic Wealth confirment des fuites de données</b> — <a href=\"https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/\">BleepingComputer</a></p>\n<p><b>[Sécurité] BRED : la fuite de données est confirmée</b> — <a href=\"https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/\">ZATAZ</a></p>\n<p><b>[Sécurité] Rançongiciels : n0n, Silent Ransom Group et Mattel</b> — <a href=\"https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui\">LeMagIT</a> · <a href=\"https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/\">ZATAZ</a> · <a href=\"https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/\">ZATAZ</a></p>\n<p><b>[Sécurité] TZRat : un cheval de Troie Android qui diffuse l'écran en secret</b> — <a href=\"https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Proton lance une offre gratuite de partage de mots de passe</b> — <a href=\"https://www.zdnet.fr/actualites/loffre-gratuite-pass-basic-de-proton-repond-a-un-besoin-majeur-des-petites-entreprises-le-partage-securise-des-identifiants-de-connexion-509143.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] Apple détaille ses accusations contre OpenAI</b> — <a href=\"https://droit.developpez.com/actu/389706/Apple-nomme-le-responsable-du-materiel-d-OpenAI-et-liste-481-secrets-commerciaux-voles-affirmant-que-Tang-Tan-a-derobe-des-dizaines-de-milliers-de-fichiers-et-efface-ses-traces/\">Developpez.com</a></p>\n<p><b>[IA] Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389718/Le-responsable-de-l-IA-chez-Microsoft-a-adresse-un-avertissement-a-son-concurrent-Anthropic-qualifiant-les-efforts-visant-a-proteger-le-bien-etre-des-modeles-d-IA-de-tres-dangereuse/\">Developpez.com</a></p>\n<p><b>[IA] Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité</b> — <a href=\"https://www.01net.com/actualites/claude-est-desormais-disponible-sur-lapple-watch-voici-comment-linstaller.html\">01net</a> · <a href=\"https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/\">BleepingComputer</a></p>\n<p><b>[Cloud et infrastructure] Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars</b> — <a href=\"https://microsoft.developpez.com/actu/389719/La-panne-survenue-en-novembre-chez-Microsoft-pourrait-couter-pres-de-500-millions-au-fabricant-de-logiciels-cette-interruption-ayant-rendu-Outlook-et-d-autres-services-Microsoft-365-inaccessibles/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] Les centres de données orbitaux de Musk : 19 milliards par an en puces</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389720/Le-projet-de-centres-de-donnees-orbitaux-d-Elon-Musk-pourrait-necessiter-des-depenses-annuelles-de-19-milliards-de-dollars-rien-qu-en-puces-electroniques-et-sa-viabilite-commerciale-reste-incertaine/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Huit groupes européens veulent leurs propres puces d'IA</b> — <a href=\"https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/\">ActuIA</a></p>\n<p><b>[Business et régulation] Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine</b> — <a href=\"https://www.zdnet.fr/actualites/contrebande-de-puces-ia-jensen-huang-avoue-sous-serment-le-detournement-de-gpu-nvidia-vers-la-chine-509148.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "L'IA offensive vise Perplexity et un fournisseur d'accès",
-     "rubrique": "Sécurité",
-     "debut": 18.0,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
-      }
-     ]
-    },
-    {
-     "titre": "Foxconn et Osaic Wealth confirment des fuites de données",
-     "rubrique": "Sécurité",
-     "debut": 69.1,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
-      }
-     ]
-    },
-    {
-     "titre": "BRED : la fuite de données est confirmée",
-     "rubrique": "Sécurité",
-     "debut": 113.95,
-     "liens": [
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/"
-      }
-     ]
-    },
-    {
-     "titre": "Rançongiciels : n0n, Silent Ransom Group et Mattel",
-     "rubrique": "Sécurité",
-     "debut": 153.65,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui"
-      },
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/"
-      },
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/"
-      }
-     ]
-    },
-    {
-     "titre": "TZRat : un cheval de Troie Android qui diffuse l'écran en secret",
-     "rubrique": "Sécurité",
-     "debut": 199.78,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
-      }
-     ]
-    },
-    {
-     "titre": "Proton lance une offre gratuite de partage de mots de passe",
-     "rubrique": "Sécurité",
-     "debut": 242.28,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/loffre-gratuite-pass-basic-de-proton-repond-a-un-besoin-majeur-des-petites-entreprises-le-partage-securise-des-identifiants-de-connexion-509143.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Apple détaille ses accusations contre OpenAI",
-     "rubrique": "IA",
-     "debut": 280.18,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://droit.developpez.com/actu/389706/Apple-nomme-le-responsable-du-materiel-d-OpenAI-et-liste-481-secrets-commerciaux-voles-affirmant-que-Tang-Tan-a-derobe-des-dizaines-de-milliers-de-fichiers-et-efface-ses-traces/"
-      }
-     ]
-    },
-    {
-     "titre": "Microsoft critique l'idée de bien-être des modèles d'IA d'Anthropic",
-     "rubrique": "IA",
-     "debut": 323.71,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389718/Le-responsable-de-l-IA-chez-Microsoft-a-adresse-un-avertissement-a-son-concurrent-Anthropic-qualifiant-les-efforts-visant-a-proteger-le-bien-etre-des-modeles-d-IA-de-tres-dangereuse/"
-      }
-     ]
-    },
-    {
-     "titre": "Claude arrive sur l'Apple Watch, et le web se hérisse de contrôles d'identité",
-     "rubrique": "IA",
-     "debut": 362.66,
-     "liens": [
-      {
-       "source": "01net",
-       "lien": "https://www.01net.com/actualites/claude-est-desormais-disponible-sur-lapple-watch-voici-comment-linstaller.html"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
-      }
-     ]
-    },
-    {
-     "titre": "Microsoft : la panne de novembre pourrait coûter près de 500 millions de dollars",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 405.82,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://microsoft.developpez.com/actu/389719/La-panne-survenue-en-novembre-chez-Microsoft-pourrait-couter-pres-de-500-millions-au-fabricant-de-logiciels-cette-interruption-ayant-rendu-Outlook-et-d-autres-services-Microsoft-365-inaccessibles/"
-      }
-     ]
-    },
-    {
-     "titre": "Les centres de données orbitaux de Musk : 19 milliards par an en puces",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 447.84,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389720/Le-projet-de-centres-de-donnees-orbitaux-d-Elon-Musk-pourrait-necessiter-des-depenses-annuelles-de-19-milliards-de-dollars-rien-qu-en-puces-electroniques-et-sa-viabilite-commerciale-reste-incertaine/"
-      }
-     ]
-    },
-    {
-     "titre": "Huit groupes européens veulent leurs propres puces d'IA",
-     "rubrique": "Business et régulation",
-     "debut": 487.46,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"
-      }
-     ]
-    },
-    {
-     "titre": "Nvidia : Jensen Huang reconnaît le détournement de GPU vers la Chine",
-     "rubrique": "Business et régulation",
-     "debut": 530.98,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/contrebande-de-puces-ia-jensen-huang-avoue-sous-serment-le-detournement-de-gpu-nvidia-vers-la-chine-509148.htm#xtor=RSS-1"
       }
      ]
     }
