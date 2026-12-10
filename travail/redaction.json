@@ -1,0 +1,130 @@
+{
+ "introduction": "Bonjour, voici le journal informatique de midi, ce jeudi 10 décembre 2026. Au programme : une faille zero-day exploitée chez Cisco, les agents d'entreprise de Google, la consommation réelle de ChatGPT selon OpenAI, et l'accord européen sur l'euro numérique.",
+ "sujets": [
+  {
+   "titre": "Cisco : une faille zero-day exploitée dans ses passerelles de messagerie",
+   "rubrique": "Sécurité",
+   "articles": [
+    37
+   ],
+   "texte": "Cisco demande à ses clients de corriger sans attendre une nouvelle faille zero-day, c'est-à-dire inconnue jusqu'ici, dans AsyncOS, le système de ses passerelles de sécurité de messagerie, les Secure Email Gateway. Cette faille est déjà exploitée dans des attaques réelles. Elle permet à un attaquant d'exécuter des commandes avec les droits les plus élevés, ceux du compte root, sur l'équipement. Pour un informaticien, l'enjeu est net : une passerelle de messagerie se trouve à la frontière du réseau et voit passer tout le courrier de l'entreprise. Si vous en administrez, la priorité est de consulter l'avis de Cisco, d'appliquer le correctif dès qu'il est disponible pour votre version, et de vérifier que l'interface d'administration n'est pas exposée inutilement sur Internet."
+  },
+  {
+   "titre": "Kimi K3.1 Pro : un modèle ouvert aussi offensif que Claude Mythos 5",
+   "rubrique": "Sécurité",
+   "articles": [
+    30
+   ],
+   "texte": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5, le modèle d'Anthropic, dans plusieurs simulations de cyberattaques. C'est ce que rapporte l'AI Security Institute britannique. Selon cet institut, le modèle parvient à compromettre des réseaux d'entreprise simulés sans avoir besoin de contourner ses garde-fous. Le point qui inquiète, c'est que ses poids sont disponibles : n'importe qui peut donc le télécharger et l'exécuter. La diffusion du piratage automatisé n'est plus réservée aux laboratoires qui contrôlent l'accès à leurs modèles. Pour les équipes de défense, cela renforce l'idée qu'il faut corriger vite et automatiser la détection, puisque l'attaquant peut lui aussi s'appuyer sur ces outils."
+  },
+  {
+   "titre": "La CNIL met en demeure la DGFIP après des vols de données",
+   "rubrique": "Sécurité",
+   "articles": [
+    20
+   ],
+   "texte": "La Commission nationale de l'informatique et des libertés, la CNIL, a rendu publique ce jeudi 10 décembre une mise en demeure visant la Direction générale des finances publiques. Elle lui reproche de nombreux manquements à la suite de vols de données. L'administration a six mois pour corriger la situation, faute de quoi une sanction pourrait être prononcée. La CNIL explique avoir choisi de rendre la procédure publique en raison de l'ampleur des manquements constatés. Pour les équipes informatiques, y compris dans le secteur public, c'est un rappel que la protection des données personnelles n'est pas qu'un sujet de conformité : après une fuite, le régulateur examine les mesures de sécurité qui étaient réellement en place."
+  },
+  {
+   "titre": "Cryptographie : treize ordinateurs quantiques pour casser une clé bitcoin ?",
+   "rubrique": "Sécurité",
+   "articles": [
+    35
+   ],
+   "texte": "Une étude théorique, déposée le 8 décembre sur un serveur de prépublications scientifiques et rapportée dans un avis de Google, examine des attaques quantiques contre la cryptographie à courbes elliptiques, dans le délai d'un bloc de la plupart des cryptomonnaies. Selon ses conclusions, treize ordinateurs quantiques pourraient retrouver une clé privée bitcoin en vingt et une secondes. Il ne s'agit pas d'une démonstration sur du matériel réel, mais d'un calcul théorique, publié alors que Google cherche des applications commerciales à cette technologie. L'intérêt pour un informaticien : cela alimente le calendrier de migration vers la cryptographie post-quantique, un chantier dont on parle de plus en plus pour les signatures et les échanges de clés."
+  },
+  {
+   "titre": "Google lance les minis, des employés IA pour les entreprises",
+   "rubrique": "IA",
+   "articles": [
+    1,
+    19
+   ],
+   "texte": "Après dots chez OpenAI et Muse chez Meta, Google présente à son tour ses agents spécialisés : les minis, intégrés à Google Workspace. Ce sont des sortes de mini-salariés, avec leurs propres comptes et leurs propres adresses électroniques. Ils s'adressent aux entreprises, contrairement à Gemini Spark, l'agent personnel de Google, toujours absent d'Europe et renommé Tâches. Par ailleurs, Google Cloud ouvre son agent Gemini aux modèles d'Anthropic et d'OpenAI : les entreprises pourront choisir le modèle qui fait travailler l'agent. Il est déployé dans le monde entier, sur le web et le mobile, et se connecte aux logiciels métier courants. Pour les équipes informatiques, la question à anticiper est celle de la gestion de ces identités non humaines : droits, journalisation et révocation."
+  },
+  {
+   "titre": "OpenAI publie la consommation d'eau et d'électricité de ChatGPT et Codex",
+   "rubrique": "IA",
+   "articles": [
+    4,
+    14,
+    29
+   ],
+   "texte": "OpenAI a publié ses propres mesures de la consommation de ChatGPT et de Codex. Aux États-Unis, une requête consomme en moyenne 2,9 wattheures d'électricité et jusqu'à 12 millilitres d'eau, en comptant l'eau nécessaire à la production de l'électricité. Dans le centre de données lui-même, c'est un peu moins d'un millilitre. On est loin de la bouteille d'eau par requête qui circule sur les réseaux sociaux depuis 2024. L'entreprise annonce aussi une baisse de 27 % de la consommation électrique par requête entre mars et juillet, et de 49 % pour l'eau consommée directement. Mais l'étude est menée par l'entreprise elle-même, et elle laisse de côté l'entraînement des modèles, la fabrication des puces, l'impact local des centres de données et les usages en entreprise. Les chiffres varient aussi beaucoup selon les usages."
+  },
+  {
+   "titre": "DeepSeek vise une introduction en Bourse à 250 milliards de dollars",
+   "rubrique": "IA",
+   "articles": [
+    27
+   ],
+   "texte": "La start-up chinoise DeepSeek, spécialisée dans l'intelligence artificielle, envisagerait de s'introduire à la Bourse de Shanghai avec une valorisation proche de 250 milliards de dollars. C'est ce que rapporte l'agence Reuters. L'entreprise souhaiterait déposer son dossier d'ici le 6 février 2027, avec une cotation possible au milieu de l'année. Pour les professionnels de l'informatique, c'est un signal : un acteur connu pour ses modèles ouverts passerait du statut de laboratoire de recherche à celui de société cotée, avec les obligations financières que cela implique. À suivre, notamment pour savoir si cela change sa politique de publication des modèles."
+  },
+  {
+   "titre": "Anthropic lance Explore pour partager les créations de Claude",
+   "rubrique": "IA",
+   "articles": [
+    11
+   ],
+   "texte": "Anthropic a lancé le 9 décembre Explore, une page qui rassemble les artefacts partagés au sein d'une entreprise, ainsi qu'une vitrine publique. Un artefact, c'est une création produite avec Claude, par exemple une petite application ou un document interactif. Les utilisateurs peuvent y reprendre une création existante pour en faire leur propre version, au lieu de repartir de zéro. Pour les équipes, c'est une manière de mutualiser des outils internes faits avec l'IA. Cela pose aussi des questions classiques de gouvernance : qui peut publier, quelles données y figurent, et comment retrouver l'origine d'une version modifiée."
+  },
+  {
+   "titre": "Meta veut chasser l'assistant français Twin de WhatsApp",
+   "rubrique": "IA",
+   "articles": [
+    25
+   ],
+   "texte": "Meta donne jusqu'au 4 janvier à l'assistant d'intelligence artificielle français Twin pour cesser de répondre à ses utilisateurs sur WhatsApp, dans la majeure partie du monde. Twin restera toutefois disponible au Brésil, en Turquie et dans l'Espace économique européen, où Bruxelles impose à Meta d'ouvrir sa messagerie aux assistants concurrents. Cette affaire montre à quel point la distribution de ces assistants dépend des plateformes qui les hébergent. Si votre produit repose sur le canal d'un tiers, ses conditions d'utilisation peuvent changer, et la règle européenne peut devenir un vrai avantage."
+  },
+  {
+   "titre": "Un développeur quitte le métier à cause de l'IA",
+   "rubrique": "Développement",
+   "articles": [
+    32
+   ],
+   "texte": "Francesco Schwarz, développeur front-end depuis treize ans, et près de deux décennies sur le Web, quittera à la fin de l'année 2026, à trente-neuf ans, son poste chez jambit et le métier de développeur logiciel. Il précise que ce n'est pas à cause de ses collègues ni de son entreprise. Il explique que l'intelligence artificielle a tué le plaisir originel qui venait de la programmation manuelle. C'est un témoignage personnel, pas une étude. Mais il rejoint un débat que beaucoup d'équipes connaissent : quand une part croissante du code est générée, le métier se déplace vers la relecture, la conception et le cadrage, et tout le monde n'y trouve pas la même satisfaction."
+  },
+  {
+   "titre": "Windows 11 : le Bluetooth perturbé par la mise à jour de décembre",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    38,
+    36
+   ],
+   "texte": "Microsoft confirme que la mise à jour de sécurité de décembre pour Windows 11, référencée KB5135566, provoque des problèmes de Bluetooth. Ils empêchent de passer des appels avec des périphériques mains libres. À l'inverse, Microsoft a corrigé un autre problème connu, qui empêchait d'imprimer des documents à la mise en forme complexe après l'installation des mises à jour de sécurité de novembre. Pour les administrateurs de parcs, le conseil habituel s'applique : déployer par vagues, tester d'abord sur un groupe pilote, surtout si des postes utilisent des casques ou des kits mains libres pour la téléphonie."
+  },
+  {
+   "titre": "Google installera un ordinateur quantique commercial au MIT",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    28
+   ],
+   "texte": "Google Quantum AI a signé un accord pluriannuel avec le Massachusetts Institute of Technology, le MIT, pour déployer un ordinateur quantique directement sur son campus. Présenté comme le premier ordinateur quantique commercial de Google, il doit être opérationnel en 2028. Pour l'instant, l'annonce porte sur l'installation et le partenariat, pas sur des performances annoncées. Pour les informaticiens, cela confirme que le calcul quantique sort peu à peu des laboratoires des constructeurs pour s'installer dans les universités et chez les clients."
+  },
+  {
+   "titre": "L'euro numérique : l'accord européen est conclu",
+   "rubrique": "Business et régulation",
+   "articles": [
+    8
+   ],
+   "texte": "Le Conseil de l'Union européenne et le Parlement européen se sont mis d'accord sur le cadre légal de l'euro numérique. Cette monnaie, émise par la Banque centrale européenne, sera gratuite pour les usages de base, utilisable hors ligne, et plafonnée à 3 000 euros. Le même accord interdit aux commerces de refuser les espèces. Pour les équipes qui conçoivent des systèmes de paiement, c'est le début d'un chantier : intégrer un nouveau moyen de paiement, avec ses interfaces et ses contraintes, dans les terminaux, les applications bancaires et les sites marchands."
+  },
+  {
+   "titre": "France : cinq ans de prison pour les utilisateurs de Monero ?",
+   "rubrique": "Business et régulation",
+   "articles": [
+    33
+   ],
+   "texte": "Une proposition de loi, enregistrée à l'Assemblée nationale le 8 décembre sous le numéro 3590, vise à réguler le secteur des crypto-actifs. Déposée par des parlementaires français, elle prévoit de criminaliser l'usage des cryptomonnaies confidentielles, comme Monero, et des services de mixage de cryptomonnaies, avec jusqu'à cinq ans de prison. Il ne s'agit que d'un texte déposé : il doit encore être examiné et pourrait être modifié. Mais si une telle mesure aboutissait, les entreprises qui développent ou hébergent des services liés aux crypto-actifs devraient revoir leur conformité."
+  },
+  {
+   "titre": "Nvidia : Jensen Huang réduit sa rémunération à un dollar",
+   "rubrique": "Business et régulation",
+   "articles": [
+    17
+   ],
+   "texte": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes qui visent son patron et ses clients, et reconnaît des failles dans ses contrôles internes. Jensen Huang, revenu à la tête du groupe, n'y est plus payé qu'un dollar par an. Il a aussi abandonné près de 190 millions de dollars d'actions. C'est une nouvelle étape dans le dossier Nvidia dont nous parlons depuis plusieurs jours. Pour le secteur, l'enjeu dépasse l'entreprise : les puces de Nvidia sont au cœur de l'infrastructure de l'intelligence artificielle, et la gouvernance du principal fournisseur compte pour tous ses clients."
+  }
+ ],
+ "conclusion": "C'était le journal de midi. Bonne route, et à ce soir."
+}
