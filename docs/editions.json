@@ -1,5 +1,91 @@
 [
  {
+  "titre": "Journal du jeudi 10 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-10-matin.mp3",
+  "date": "Thu, 10 Dec 2026 05:04:41 +0000",
+  "taille": 1667664,
+  "duree": 278,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "NemesIIS : l'exploitation s'étend",
+    "rubrique": "Sécurité",
+    "debut": 16.58,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee"
+     }
+    ]
+   },
+   {
+    "titre": "ClickFix : un agent d'IA légitime détourné",
+    "rubrique": "Sécurité",
+    "debut": 71.52,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+     }
+    ]
+   },
+   {
+    "titre": "Gemini agent : disponibilité générale en 2027",
+    "rubrique": "IA",
+    "debut": 112.37,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027"
+     }
+    ]
+   },
+   {
+    "titre": "HashiCorp suspend HCP Terraform après une intrusion",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 154.61,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+     }
+    ]
+   },
+   {
+    "titre": "Latitude.sh : une attaque conduit au piratage de serveurs clients",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 200.38,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+     }
+    ]
+   },
+   {
+    "titre": "Les centres de données polluent, jusque depuis l'espace",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 237.46,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-10-matin.mp3"
+ },
+ {
   "titre": "Journal du mercredi 9 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-09-soir.mp3",
   "date": "Wed, 09 Dec 2026 17:06:18 +0000",
@@ -2850,162 +2936,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-soir.mp3"
- },
- {
-  "titre": "Journal du mercredi 2 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-02-midi.mp3",
-  "date": "Wed, 02 Dec 2026 11:06:35 +0000",
-  "taille": 2923344,
-  "duree": 487,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "L'IA offensive change la donne en cyber",
-    "rubrique": "Sécurité",
-    "debut": 17.16,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2389615-le-monde-du-cyber-a-fondamentalement-change-gpt-6-2-astra-a-craque-le-test-de-piratage-le-plus-dur-des-autorites-britanniques.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "FBI : de faux investisseurs européens ciblent les start-up",
-    "rubrique": "Sécurité",
-    "debut": 75.55,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
-     }
-    ]
-   },
-   {
-    "titre": "Google renforce la protection d'Android contre les arnaques",
-    "rubrique": "Sécurité",
-    "debut": 110.93,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
-     }
-    ]
-   },
-   {
-    "titre": "Claude Dispatch fermera à partir du 7 décembre",
-    "rubrique": "IA",
-    "debut": 150.62,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/claude-dispatch-va-disparaitre-voici-ce-quil-faut-faire-avant-la-fermeture.html"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI plaide pour des limites communes à la superintelligence",
-    "rubrique": "IA",
-    "debut": 187.46,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-veut-freiner-la-course-a-la-superintelligence-artificielle"
-     }
-    ]
-   },
-   {
-    "titre": "Apple accuse OpenAI d'avoir dérobé 481 secrets d'affaires",
-    "rubrique": "IA",
-    "debut": 225.65,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/"
-     }
-    ]
-   },
-   {
-    "titre": "Project C2 : AWS traque les bugs que l'IA ne voit pas",
-    "rubrique": "Développement",
-    "debut": 264.79,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-project-c2-aws-traque-les-bugs-logiciels-que-l-ia-ne-detecte-pas"
-     }
-    ]
-   },
-   {
-    "titre": "OVHcloud : une panne majeure en cours",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 311.47,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2389937-panne-en-cours-chez-ovhcloud-lhebergeur-francais-rencontre-des-perturbations-majeures.html"
-     }
-    ]
-   },
-   {
-    "titre": "AWS re:Invent : le cloud repensé pour les agents IA",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 355.87,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/des-puces-aux-llm-aws-veut-verrouiller-toute-la-chaine-des-agents-ia-en-entreprise-509059.htm#xtor=RSS-1"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/sam-altman-predit-une-renaissance-de-lia-en-2027-quentend-il-par-la-509095.htm#xtor=RSS-1"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/reinvent-2026-aws-repense-son-cloud-pour-lere-des-agents-ia-509092.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/poste-travail/amazon-investit-100-m-dans-les-laboratoires-autonomes-et-etend-son-offre-ia-avec-quick"
-     }
-    ]
-   },
-   {
-    "titre": "Fibre : les réseaux d'initiative publique au cœur d'un bras de fer",
-    "rubrique": "Business et régulation",
-    "debut": 415.66,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/fibre-optique-les-campagnes-francaises-risquent-elles-de-se-retrouver-privees-dinternet.html"
-     }
-    ]
-   },
-   {
-    "titre": "Semi-conducteurs : la stratégie électronique de la France",
-    "rubrique": "Business et régulation",
-    "debut": 453.31,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/270993/semi-conducteurs-le-plan-de-la-france-pour-renforcer-sa-souverainete/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-midi.mp3"
  }
 ]

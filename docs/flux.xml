@@ -7,6 +7,19 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du jeudi 10 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-10-matin.mp3</guid>
+<pubDate>Thu, 10 Dec 2026 05:04:41 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-10-matin.mp3" length="1667664" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-10-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] NemesIIS : l'exploitation s'étend&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse"&gt;LeMagIT&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] ClickFix : un agent d'IA légitime détourné&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] HashiCorp suspend HCP Terraform après une intrusion&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Latitude.sh : une attaque conduit au piratage de serveurs clients&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Gemini agent : disponibilité générale en 2027&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Les centres de données polluent, jusque depuis l'espace&lt;/b&gt; — &lt;a href="https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du mercredi 9 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-09-soir.mp3</guid>
 <pubDate>Wed, 09 Dec 2026 17:06:18 +0000</pubDate>
@@ -353,24 +366,6 @@
 &lt;p&gt;&lt;b&gt;[Business et régulation] Des parents attaquent Google pour l'intégration de Gemini dans les écoles&lt;/b&gt; — &lt;a href="https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] KIDS Act : les petits réseaux européens demandent une révision&lt;/b&gt; — &lt;a href="https://next.ink/271746/kids-act-les-petits-reseaux-europeens-denoncent-des-regles-trop-lourdes/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] La Chine va exiger des licences d'exportation pour certains robots&lt;/b&gt; — &lt;a href="https://embarque.developpez.com/actu/389680/Les-nouvelles-regles-chinoises-en-matiere-d-exportation-pourraient-empecher-les-USA-d-acceder-au-materiel-robotique-alors-que-des-societes-US-comme-Tesla-dependent-fortement-de-fournisseurs-chinois/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du mercredi 2 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-02-midi.mp3</guid>
-<pubDate>Wed, 02 Dec 2026 11:06:35 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-midi.mp3" length="2923344" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-02-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] L'IA offensive change la donne en cyber&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2389615-le-monde-du-cyber-a-fondamentalement-change-gpt-6-2-astra-a-craque-le-test-de-piratage-le-plus-dur-des-autorites-britanniques.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] FBI : de faux investisseurs européens ciblent les start-up&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Google renforce la protection d'Android contre les arnaques&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Claude Dispatch fermera à partir du 7 décembre&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/claude-dispatch-va-disparaitre-voici-ce-quil-faut-faire-avant-la-fermeture.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] OpenAI plaide pour des limites communes à la superintelligence&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/openai-veut-freiner-la-course-a-la-superintelligence-artificielle"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Apple accuse OpenAI d'avoir dérobé 481 secrets d'affaires&lt;/b&gt; — &lt;a href="https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Project C2 : AWS traque les bugs que l'IA ne voit pas&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/avec-project-c2-aws-traque-les-bugs-logiciels-que-l-ia-ne-detecte-pas"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] OVHcloud : une panne majeure en cours&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2389937-panne-en-cours-chez-ovhcloud-lhebergeur-francais-rencontre-des-perturbations-majeures.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] AWS re:Invent : le cloud repensé pour les agents IA&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/des-puces-aux-llm-aws-veut-verrouiller-toute-la-chaine-des-agents-ia-en-entreprise-509059.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/sam-altman-predit-une-renaissance-de-lia-en-2027-quentend-il-par-la-509095.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/reinvent-2026-aws-repense-son-cloud-pour-lere-des-agents-ia-509092.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/poste-travail/amazon-investit-100-m-dans-les-laboratoires-autonomes-et-etend-son-offre-ia-avec-quick"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Fibre : les réseaux d'initiative publique au cœur d'un bras de fer&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/fibre-optique-les-campagnes-francaises-risquent-elles-de-se-retrouver-privees-dinternet.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Semi-conducteurs : la stratégie électronique de la France&lt;/b&gt; — &lt;a href="https://next.ink/270993/semi-conducteurs-le-plan-de-la-france-pour-renforcer-sa-souverainete/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

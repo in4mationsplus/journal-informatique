@@ -1,0 +1,39 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 16.58,
+   "title": "NemesIIS : l'exploitation s'étend",
+   "url": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse"
+  },
+  {
+   "startTime": 71.52,
+   "title": "ClickFix : un agent d'IA légitime détourné",
+   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  {
+   "startTime": 112.37,
+   "title": "Gemini agent : disponibilité générale en 2027",
+   "url": "https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027"
+  },
+  {
+   "startTime": 154.61,
+   "title": "HashiCorp suspend HCP Terraform après une intrusion",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+  },
+  {
+   "startTime": 200.38,
+   "title": "Latitude.sh : une attaque conduit au piratage de serveurs clients",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+  },
+  {
+   "startTime": 237.46,
+   "title": "Les centres de données polluent, jusque depuis l'espace",
+   "url": "https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/"
+  }
+ ]
+}
