@@ -1,0 +1,84 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.38,
+   "title": "Cisco : une faille zero-day exploitée dans ses passerelles de messagerie",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  {
+   "startTime": 62.95,
+   "title": "Kimi K3.1 Pro : un modèle ouvert aussi offensif que Claude Mythos 5",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5"
+  },
+  {
+   "startTime": 110.3,
+   "title": "La CNIL met en demeure la DGFIP après des vols de données",
+   "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/"
+  },
+  {
+   "startTime": 149.54,
+   "title": "Cryptographie : treize ordinateurs quantiques pour casser une clé bitcoin ?",
+   "url": "https://quantique.developpez.com/actu/389951/13-ordinateurs-quantiques-sont-susceptibles-de-dechiffrer-une-cle-privee-bitcoin-en-21-secondes-d-apres-un-avis-de-Google-qui-parait-dans-un-contexte-de-recherche-d-applis-commerciales-pour-cette-technologie/"
+  },
+  {
+   "startTime": 191.18,
+   "title": "Google lance les minis, des employés IA pour les entreprises",
+   "url": "https://www.numerama.com/tech/2397201-google-lance-les-minis-des-employes-ia-avec-leur-propre-adresse-mail-pour-contrer-dots-et-muse.html"
+  },
+  {
+   "startTime": 239.4,
+   "title": "OpenAI publie la consommation d'eau et d'électricité de ChatGPT et Codex",
+   "url": "https://www.numerama.com/tech/2397065-non-chatgpt-ne-vide-pas-une-bouteille-deau-a-chaque-question-openai-devoile-sa-vraie-consommation.html"
+  },
+  {
+   "startTime": 287.59,
+   "title": "DeepSeek vise une introduction en Bourse à 250 milliards de dollars",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-vise-une-valorisation-de-250-md-pour-son-introduction-en-bourse"
+  },
+  {
+   "startTime": 327.12,
+   "title": "Anthropic lance Explore pour partager les créations de Claude",
+   "url": "https://www.numerama.com/tech/2397045-plus-besoin-de-tout-refaire-claude-vous-laisse-chiper-les-creations-de-vos-collegues-avec-explore.html"
+  },
+  {
+   "startTime": 363.72,
+   "title": "Meta veut chasser l'assistant français Twin de WhatsApp",
+   "url": "https://next.ink/273303/meta-veut-chasser-lassistant-francais-twin-de-whatsapp/"
+  },
+  {
+   "startTime": 397.42,
+   "title": "Un développeur quitte le métier à cause de l'IA",
+   "url": "https://intelligence-artificielle.developpez.com/actu/389958/-L-IA-m-a-fait-abandonner-ma-carriere-rapporte-un-developpeur-front-end-qui-se-plaint-de-ce-que-cette-technologie-a-tue-le-plaisir-originel-qui-decoulait-de-la-programmation-manuelle/"
+  },
+  {
+   "startTime": 438.14,
+   "title": "Windows 11 : le Bluetooth perturbé par la mise à jour de décembre",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  {
+   "startTime": 477.22,
+   "title": "Google installera un ordinateur quantique commercial au MIT",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/google-installe-son-premier-ordinateur-quantique-commercial-au-mit-operationnel-en-2028"
+  },
+  {
+   "startTime": 509.78,
+   "title": "L'euro numérique : l'accord européen est conclu",
+   "url": "https://www.numerama.com/tech/2397063-lue-officialise-leuro-numerique-gratuit-utilisable-hors-ligne-et-plafonne-a-3-000-euros.html"
+  },
+  {
+   "startTime": 543.84,
+   "title": "France : cinq ans de prison pour les utilisateurs de Monero ?",
+   "url": "https://droit.developpez.com/actu/389955/France-un-projet-de-loi-prevoit-jusqu-a-cinq-ans-de-prison-pour-les-utilisateurs-de-Monero-et-de-services-de-mixage-de-cryptomonnaies/"
+  },
+  {
+   "startTime": 579.07,
+   "title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar",
+   "url": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1"
+  }
+ ]
+}

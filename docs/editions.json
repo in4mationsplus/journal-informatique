@@ -1,5 +1,202 @@
 [
  {
+  "titre": "Journal du jeudi 10 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-10-midi.mp3",
+  "date": "Thu, 10 Dec 2026 11:06:20 +0000",
+  "taille": 3712176,
+  "duree": 619,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Cisco : une faille zero-day exploitée dans ses passerelles de messagerie",
+    "rubrique": "Sécurité",
+    "debut": 17.38,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "Kimi K3.1 Pro : un modèle ouvert aussi offensif que Claude Mythos 5",
+    "rubrique": "Sécurité",
+    "debut": 62.95,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5"
+     }
+    ]
+   },
+   {
+    "titre": "La CNIL met en demeure la DGFIP après des vols de données",
+    "rubrique": "Sécurité",
+    "debut": 110.3,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/"
+     }
+    ]
+   },
+   {
+    "titre": "Cryptographie : treize ordinateurs quantiques pour casser une clé bitcoin ?",
+    "rubrique": "Sécurité",
+    "debut": 149.54,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://quantique.developpez.com/actu/389951/13-ordinateurs-quantiques-sont-susceptibles-de-dechiffrer-une-cle-privee-bitcoin-en-21-secondes-d-apres-un-avis-de-Google-qui-parait-dans-un-contexte-de-recherche-d-applis-commerciales-pour-cette-technologie/"
+     }
+    ]
+   },
+   {
+    "titre": "Google lance les minis, des employés IA pour les entreprises",
+    "rubrique": "IA",
+    "debut": 191.18,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2397201-google-lance-les-minis-des-employes-ia-avec-leur-propre-adresse-mail-pour-contrer-dots-et-muse.html"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/google-cloud-ouvre-son-agent-gemini-aux-modeles-danthropic-et-dopenai-509780.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI publie la consommation d'eau et d'électricité de ChatGPT et Codex",
+    "rubrique": "IA",
+    "debut": 239.4,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2397065-non-chatgpt-ne-vide-pas-une-bouteille-deau-a-chaque-question-openai-devoile-sa-vraie-consommation.html"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/empreinte-energetique-de-lia-une-etude-dopenai-revele-le-poids-des-requetes-complexes-sur-linference-509800.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete"
+     }
+    ]
+   },
+   {
+    "titre": "DeepSeek vise une introduction en Bourse à 250 milliards de dollars",
+    "rubrique": "IA",
+    "debut": 287.59,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-vise-une-valorisation-de-250-md-pour-son-introduction-en-bourse"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic lance Explore pour partager les créations de Claude",
+    "rubrique": "IA",
+    "debut": 327.12,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2397045-plus-besoin-de-tout-refaire-claude-vous-laisse-chiper-les-creations-de-vos-collegues-avec-explore.html"
+     }
+    ]
+   },
+   {
+    "titre": "Meta veut chasser l'assistant français Twin de WhatsApp",
+    "rubrique": "IA",
+    "debut": 363.72,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/273303/meta-veut-chasser-lassistant-francais-twin-de-whatsapp/"
+     }
+    ]
+   },
+   {
+    "titre": "Un développeur quitte le métier à cause de l'IA",
+    "rubrique": "Développement",
+    "debut": 397.42,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/389958/-L-IA-m-a-fait-abandonner-ma-carriere-rapporte-un-developpeur-front-end-qui-se-plaint-de-ce-que-cette-technologie-a-tue-le-plaisir-originel-qui-decoulait-de-la-programmation-manuelle/"
+     }
+    ]
+   },
+   {
+    "titre": "Windows 11 : le Bluetooth perturbé par la mise à jour de décembre",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 438.14,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+     }
+    ]
+   },
+   {
+    "titre": "Google installera un ordinateur quantique commercial au MIT",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 477.22,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/google-installe-son-premier-ordinateur-quantique-commercial-au-mit-operationnel-en-2028"
+     }
+    ]
+   },
+   {
+    "titre": "L'euro numérique : l'accord européen est conclu",
+    "rubrique": "Business et régulation",
+    "debut": 509.78,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2397063-lue-officialise-leuro-numerique-gratuit-utilisable-hors-ligne-et-plafonne-a-3-000-euros.html"
+     }
+    ]
+   },
+   {
+    "titre": "France : cinq ans de prison pour les utilisateurs de Monero ?",
+    "rubrique": "Business et régulation",
+    "debut": 543.84,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/389955/France-un-projet-de-loi-prevoit-jusqu-a-cinq-ans-de-prison-pour-les-utilisateurs-de-Monero-et-de-services-de-mixage-de-cryptomonnaies/"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia : Jensen Huang réduit sa rémunération à un dollar",
+    "rubrique": "Business et régulation",
+    "debut": 579.07,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-10-midi.mp3"
+ },
+ {
   "titre": "Journal du jeudi 10 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-10-matin.mp3",
   "date": "Thu, 10 Dec 2026 05:04:41 +0000",
@@ -2687,254 +2884,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-matin.mp3"
- },
- {
-  "titre": "Journal du mercredi 2 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-02-soir.mp3",
-  "date": "Thu, 03 Dec 2026 06:53:37 +0000",
-  "taille": 4513392,
-  "duree": 752,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "BRED Banque Populaire victime d'une cyberattaque",
-    "rubrique": "Sécurité",
-    "debut": 18.5,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html"
-     },
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/une-nouvelle-banque-francaise-a-ete-piratee-des-donnees-ont-ete-volees-ors-dune-cyberattaque.html"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/"
-     }
-    ]
-   },
-   {
-    "titre": "Deux identifiants codés en dur dans la plateforme réseau de HPE",
-    "rubrique": "Sécurité",
-    "debut": 63.5,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
-     }
-    ]
-   },
-   {
-    "titre": "Cinq failles dans Mitel MiCollab",
-    "rubrique": "Sécurité",
-    "debut": 102.38,
-    "liens": [
-     {
-      "source": "CERT-FR alertes",
-      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/"
-     }
-    ]
-   },
-   {
-    "titre": "Les banques centrales redoutent une panne de paiement de vingt-quatre heures",
-    "rubrique": "Sécurité",
-    "debut": 140.71,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/panne-geante-paiements-carte-ia-donne-sueurs-froides-banques-centrales.html"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI lance dots en Europe",
-    "rubrique": "IA",
-    "debut": 176.26,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2388809-openai-lance-dots-en-europe-jai-teste-lagent-ia-qui-travaille-pendant-que-je-dors.html"
-     },
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/test-chatgpt-dots-nouvel-assistant-personnel-ia.html"
-     }
-    ]
-   },
-   {
-    "titre": "Amazon dévoile Ergo, son premier modèle à poids ouverts",
-    "rubrique": "IA",
-    "debut": 218.42,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655369/Amazon-Ergo-le-geant-du-e-commerce-revient-dans-la-course-au-LLM"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389675/Amazon-est-desormais-un-laboratoire-de-pointe-en-matiere-d-IA-et-annonce-Ergo-son-premier-modele-d-IA-a-poids-ouvert-comptant-1-100-milliards-de-parametres-concu-pour-le-codage-et-les-taches-agentiques/"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram/"
-     }
-    ]
-   },
-   {
-    "titre": "Mistral publie Clipstral, un modèle ouvert de recherche d'images et de vidéos",
-    "rubrique": "IA",
-    "debut": 260.42,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389695/La-societe-francaise-d-IA-Mistral-lance-Clipstral-un-modele-a-poids-ouvert-pour-la-recherche-d-images-et-de-videos-1-24-milliard-de-parametres-sur-un-seul-GPU-et-gratuit-sous-licence-Apache-2-0/"
-     }
-    ]
-   },
-   {
-    "titre": "Kiro d'AWS devient un harnais d'agents avec mémoire",
-    "rubrique": "Développement",
-    "debut": 295.2,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655483/Harnais-IA-chez-AWS-Kiro-passe-en-mode-collaboratif"
-     }
-    ]
-   },
-   {
-    "titre": "Visual Studio Code 1.148 pense aux agents d'IA",
-    "rubrique": "Développement",
-    "debut": 335.06,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://visualstudio.developpez.com/actu/389696/Microsoft-publie-Visual-Studio-Code-1-148-qui-permet-d-empecher-la-mise-en-veille-de-votre-PC-lorsque-les-agents-IA-sont-actifs-et-de-creer-des-conteneurs-de-developpement-pour-les-sessions-d-agent/"
-     }
-    ]
-   },
-   {
-    "titre": "Kotlin 2.4.0 est disponible",
-    "rubrique": "Développement",
-    "debut": 371.88,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://jetbrains.developpez.com/actu/389679/La-version-2-4-0-du-langage-de-programmation-Kotlin-est-disponible-avec-la-prise-en-charge-de-Java-26-des-paquets-Swift-en-tant-que-dependances-et-la-compatibilite-avec-Gradle-9-5-0/"
-     }
-    ]
-   },
-   {
-    "titre": "Raspberry Pi OS : images quotidiennes et fin des navigateurs préinstallés",
-    "rubrique": "Développement",
-    "debut": 410.76,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271738/raspberry-pi-os-passe-aux-images-quotidiennes-et-retire-les-navigateurs/"
-     }
-    ]
-   },
-   {
-    "titre": "Home Assistant n'accepte plus de nouvelles intégrations dans son noyau",
-    "rubrique": "Développement",
-    "debut": 448.13,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/home-assistant-renvoie-desormais-les-nouvelles-integrations-a-sa-marketplace/"
-     }
-    ]
-   },
-   {
-    "titre": "nvdriver : un pilote Nvidia open source en Rust pour Linux",
-    "rubrique": "Développement",
-    "debut": 484.82,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389714/Un-developpeur-procede-a-une-ingenierie-inverse-du-pilote-Nvidia-et-publie-un-pilote-open-source-pour-le-noyau-Linux-liberant-davantage-de-performances-en-supprimant-les-limitations-logicielles-artificielles/"
-     }
-    ]
-   },
-   {
-    "titre": "ServiceNow arrive sur le cloud de confiance de S3NS",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 526.2,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655617/Cloud-de-confiance-ServiceNow-rejoint-SAP-et-OpenText-sur-S3NS"
-     }
-    ]
-   },
-   {
-    "titre": "Jensen Huang devant le Congrès : trafic de puces et affaire Alice Huang",
-    "rubrique": "Business et régulation",
-    "debut": 564.98,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/nouveau-scandale-nvidia-sous-serment-jensen-huang-reconnait-un-trafic-de-puces-vers-la-chine.html"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389672/Jensen-Huang-declare-au-Congres-Je-ne-crois-pas-avoir-jamais-fourni-d-informations-secretes-a-Alice-Huang-et-je-ne-pensais-pas-qu-elle-etait-un-agent-du-renseignement-chinois/"
-     }
-    ]
-   },
-   {
-    "titre": "Character.ai met aux enchères les données de 21 millions de comptes",
-    "rubrique": "Business et régulation",
-    "debut": 606.05,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389707/Dans-le-cadre-de-sa-procedure-de-faillite-Character-ai-met-aux-encheres-les-donnees-de-21-millions-de-comptes-incluant-des-discussions-intimes-des-adresses-IP-et-des-metadonnees-de-localisation/"
-     }
-    ]
-   },
-   {
-    "titre": "Des parents attaquent Google pour l'intégration de Gemini dans les écoles",
-    "rubrique": "Business et régulation",
-    "debut": 642.58,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/"
-     }
-    ]
-   },
-   {
-    "titre": "KIDS Act : les petits réseaux européens demandent une révision",
-    "rubrique": "Business et régulation",
-    "debut": 677.28,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/271746/kids-act-les-petits-reseaux-europeens-denoncent-des-regles-trop-lourdes/"
-     }
-    ]
-   },
-   {
-    "titre": "La Chine va exiger des licences d'exportation pour certains robots",
-    "rubrique": "Business et régulation",
-    "debut": 711.94,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://embarque.developpez.com/actu/389680/Les-nouvelles-regles-chinoises-en-matiere-d-exportation-pourraient-empecher-les-USA-d-acceder-au-materiel-robotique-alors-que-des-societes-US-comme-Tesla-dependent-fortement-de-fournisseurs-chinois/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-02-soir.mp3"
  }
 ]
