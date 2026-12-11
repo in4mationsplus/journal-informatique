@@ -1,0 +1,54 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 20.59,
+   "title": "Fortinet : des pare-feu compromis et une faille exploitée",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+  },
+  {
+   "startTime": 72.96,
+   "title": "Microsoft publie un correctif d'urgence pour IIS",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  {
+   "startTime": 117.22,
+   "title": "Palo Alto Networks : une faille PAN-OS visée par des attaques",
+   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+  },
+  {
+   "startTime": 157.58,
+   "title": "TurnTag : un logiciel malveillant industriel contre l'eau potable américaine",
+   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+  },
+  {
+   "startTime": 201.5,
+   "title": "Le FBI reconnaît une fuite touchant au moins 100 000 personnes",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+  },
+  {
+   "startTime": 239.57,
+   "title": "Visas et passeports : un chercheur ouvre l'accès à des millions de dossiers",
+   "url": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html"
+  },
+  {
+   "startTime": 281.71,
+   "title": "WSP-Harness : corriger un modèle d'IA en réécrivant ses poids",
+   "url": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/"
+  },
+  {
+   "startTime": 331.75,
+   "title": "Anneal : Google annonce un vérificateur formel pour Rust",
+   "url": "https://rust.developpez.com/actu/389994/Anneal-un-verificateur-formel-pour-Rust-a-ete-concu-pour-etendre-l-aphorisme-Si-ca-compile-ca-marche-au-dela-du-Rust-sur-au-Rust-non-sur-et-au-dela-de-la-securite-memoire/"
+  },
+  {
+   "startTime": 377.71,
+   "title": "Nvidia corrige des erreurs dans ses dépôts auprès de la SEC",
+   "url": "https://hardware.developpez.com/actu/390000/Nvidia-admet-des-erreurs-dans-ses-depots-aupres-de-la-SEC-concernant-le-montage-fiscal-de-Jensen-Huang-evalue-a-26-milliards-de-dollars-L-entreprise-est-confrontee-a-plusieurs-lacunes-internes/"
+  }
+ ]
+}

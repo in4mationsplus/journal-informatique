@@ -7,6 +7,22 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du vendredi 11 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-11-matin.mp3</guid>
+<pubDate>Fri, 11 Dec 2026 05:05:10 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-11-matin.mp3" length="2546064" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-11-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Fortinet : des pare-feu compromis et une faille exploitée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Microsoft publie un correctif d'urgence pour IIS&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Palo Alto Networks : une faille PAN-OS visée par des attaques&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] TurnTag : un logiciel malveillant industriel contre l'eau potable américaine&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Le FBI reconnaît une fuite touchant au moins 100 000 personnes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Visas et passeports : un chercheur ouvre l'accès à des millions de dossiers&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] WSP-Harness : corriger un modèle d'IA en réécrivant ses poids&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Anneal : Google annonce un vérificateur formel pour Rust&lt;/b&gt; — &lt;a href="https://rust.developpez.com/actu/389994/Anneal-un-verificateur-formel-pour-Rust-a-ete-concu-pour-etendre-l-aphorisme-Si-ca-compile-ca-marche-au-dela-du-Rust-sur-au-Rust-non-sur-et-au-dela-de-la-securite-memoire/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia corrige des erreurs dans ses dépôts auprès de la SEC&lt;/b&gt; — &lt;a href="https://hardware.developpez.com/actu/390000/Nvidia-admet-des-erreurs-dans-ses-depots-aupres-de-la-SEC-concernant-le-montage-fiscal-de-Jensen-Huang-evalue-a-26-milliards-de-dollars-L-entreprise-est-confrontee-a-plusieurs-lacunes-internes/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du jeudi 10 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-10-soir.mp3</guid>
 <pubDate>Thu, 10 Dec 2026 17:06:18 +0000</pubDate>
@@ -343,24 +359,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] AWS adopte DuckDB pour les requêtes des agents d'IA&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Revolut : neuf millions de clients français migrés en moins de six heures&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/trop-risque-pour-les-donnees-cette-universite-francaise-tourne-le-dos-a-microsoft-teams.html"&gt;01net&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du jeudi 3 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-03-midi.mp3</guid>
-<pubDate>Thu, 03 Dec 2026 11:05:48 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-midi.mp3" length="3093120" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-03-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Chiffrement : l'appel commun des géants de la tech et de la NSA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.numerama.com/cyberguerre/2390739-on-nous-a-briefes-le-gotha-de-la-tech-appelle-a-migrer-durgence-vers-un-chiffrement-post-ia.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html"&gt;01net&lt;/a&gt; · &lt;a href="https://next.ink/271829/les-etats-unis-sonnent-lalerte-generale-sur-le-chiffrement-sans-dire-pourquoi/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] WhatsApp alerte sur des attaques visant les iPhone non mis à jour&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/whatsapp-tire-la-sonnette-dalarme-ces-iphone-sont-la-cible-dune-cyberattaque.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Des codes QR sur des imprimantes Xerox mènent vers un site pour adultes&lt;/b&gt; — &lt;a href="https://next.ink/271799/des-codes-qr-sur-des-imprimantes-xerox-redirigent-vers-un-site-porno/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Windows 11 : des mises à jour provoquent des problèmes de démarrage et de synchronisation&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Gemini 4 Live : Google vise la traduction quasi instantanée&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/moins-2-secondes-pour-traduire-gemini-4-live-translate-google-passe-cap.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Snowflake investit plusieurs milliards de dollars dans Azure&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Cisco et Thales Alenia Space veulent étendre l'informatique dans l'espace&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/it-direction/cisco-et-thales-alenia-space-veulent-etendre-les-infrastructures-it-dans-l-espace"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Tesla discute avec Intel pour fabriquer ses puces d'IA&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/tesla-discute-avec-intel-pour-fabriquer-ses-puces-dia-si-terafab-prend-du-retard-509182.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Microsoft 365 : une version open source des applications compagnons&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/microsoft-365-obligatoires-puis-abandonnees-les-applications-compagnons-reviennent-dune-maniere-inattendue.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] LineageOS 24 arrive sur PC&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/lineageos-24-arrive-sur-pc-le-chrome-os-sans-google-devient-une-realite.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] PC et smartphones : IDC prévoit deux années noires&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/vous-trouvez-smartphones-pc-trop-chers-vous-netes-pas-pret-pour-ce-qui-arrive.html"&gt;01net&lt;/a&gt; · &lt;a href="https://next.ink/271809/la-crise-de-la-memoire-pousse-les-marches-pc-et-smartphone-vers-une-deuxieme-annee-noire/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
