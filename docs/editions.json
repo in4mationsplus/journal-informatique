@@ -1,5 +1,179 @@
 [
  {
+  "titre": "Journal du vendredi 11 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-11-midi.mp3",
+  "date": "Fri, 11 Dec 2026 11:05:38 +0000",
+  "taille": 3542400,
+  "duree": 590,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "GitHub : 4 300 dépôts internes compromis en mai",
+    "rubrique": "Sécurité",
+    "debut": 17.64,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+     }
+    ]
+   },
+   {
+    "titre": "F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA",
+    "rubrique": "Sécurité",
+    "debut": 58.68,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+     }
+    ]
+   },
+   {
+    "titre": "US Cyber Command aurait été piraté",
+    "rubrique": "Sécurité",
+    "debut": 97.39,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+     }
+    ]
+   },
+   {
+    "titre": "Home Assistant : mise à jour urgente à cause de la bibliothèque orjson",
+    "rubrique": "Sécurité",
+    "debut": 136.56,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/"
+     }
+    ]
+   },
+   {
+    "titre": "Windows Hello : problèmes de connexion après la mise à jour de décembre",
+    "rubrique": "Sécurité",
+    "debut": 175.46,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+     }
+    ]
+   },
+   {
+    "titre": "Télémétrie industrielle : des milliers d'équipements exposés sans authentification",
+    "rubrique": "Sécurité",
+    "debut": 216.14,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque",
+    "rubrique": "IA",
+    "debut": 258.62,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html"
+     },
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/"
+     }
+    ]
+   },
+   {
+    "titre": "Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe",
+    "rubrique": "IA",
+    "debut": 300.1,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html"
+     }
+    ]
+   },
+   {
+    "titre": "Google arrête le développement actif de TensorFlow",
+    "rubrique": "Développement",
+    "debut": 341.14,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans"
+     }
+    ]
+   },
+   {
+    "titre": "Nscale suspend un mégaprojet de datacenter pour Anthropic",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 384.94,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic"
+     }
+    ]
+   },
+   {
+    "titre": "Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 426.67,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers"
+     }
+    ]
+   },
+   {
+    "titre": "Le réseau électrique texan écarte 18 projets de centres de données",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 468.05,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/"
+     }
+    ]
+   },
+   {
+    "titre": "Accord parlementaire sur NIS 2 et DORA",
+    "rubrique": "Business et régulation",
+    "debut": 508.25,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Databricks lance Genie pour la banque et l'assurance",
+    "rubrique": "Business et régulation",
+    "debut": 548.71,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-11-midi.mp3"
+ },
+ {
   "titre": "Journal du vendredi 11 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-11-matin.mp3",
   "date": "Fri, 11 Dec 2026 05:05:10 +0000",
@@ -2651,177 +2825,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-04-matin.mp3"
- },
- {
-  "titre": "Journal du jeudi 3 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-03-soir.mp3",
-  "date": "Thu, 03 Dec 2026 17:05:44 +0000",
-  "taille": 3247200,
-  "duree": 541,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cryptographie post-quantique : la course s'accélère",
-    "rubrique": "Sécurité",
-    "debut": 19.03,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html"
-     },
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/389736/L-Agence-US-de-securite-nationale-NSA-exhorte-les-proprietaires-et-les-exploitants-de-systemes-de-securite-nationale-a-accelerer-sans-delai-leur-transition-vers-la-cryptographie-post-quantique/"
-     }
-    ]
-   },
-   {
-    "titre": "Com Network : les données de 488 000 lycéens et enseignants dérobées",
-    "rubrique": "Sécurité",
-    "debut": 83.64,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia : le groupe INC Ransom revendique 650 Go de données",
-    "rubrique": "Sécurité",
-    "debut": 128.26,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees"
-     }
-    ]
-   },
-   {
-    "titre": "Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID",
-    "rubrique": "Sécurité",
-    "debut": 171.41,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-     }
-    ]
-   },
-   {
-    "titre": "ReLeak : trois attaques sans clic contre Microsoft 365 Copilot",
-    "rubrique": "Sécurité",
-    "debut": 214.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-     }
-    ]
-   },
-   {
-    "titre": "Bernie Sanders veut déclarer l'IA urgence nationale",
-    "rubrique": "IA",
-    "debut": 255.77,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389735/Bernie-Sanders-qualifie-l-IA-d-urgence-nationale-et-appelle-a-une-action-audacieuse-il-plaide-en-faveur-de-mesures-de-regulation-de-l-IA-face-aux-avertissements-concernant-les-risques-pour-l-humanite/"
-     }
-    ]
-   },
-   {
-    "titre": "Laravel Rust : une première bêta",
-    "rubrique": "Développement",
-    "debut": 303.72,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/"
-     }
-    ]
-   },
-   {
-    "titre": "Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes",
-    "rubrique": "Développement",
-    "debut": 346.75,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/"
-     },
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/windows-11-microsoft-continue-de-faire-le-menage-dans-les-composants-logiciels-obsoletes.html"
-     }
-    ]
-   },
-   {
-    "titre": "AWS adopte DuckDB pour les requêtes des agents d'IA",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 382.42,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA"
-     }
-    ]
-   },
-   {
-    "titre": "Revolut : neuf millions de clients français migrés en moins de six heures",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 421.03,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html"
-     }
-    ]
-   },
-   {
-    "titre": "Royaume-Uni : interdiction de payer les rançons pour le secteur public",
-    "rubrique": "Business et régulation",
-    "debut": 461.74,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-     }
-    ]
-   },
-   {
-    "titre": "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
-    "rubrique": "Business et régulation",
-    "debut": 492.46,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/trop-risque-pour-les-donnees-cette-universite-francaise-tourne-le-dos-a-microsoft-teams.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-03-soir.mp3"
  }
 ]

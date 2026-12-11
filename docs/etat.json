@@ -1969,7 +1969,60 @@
   "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/": 1796965510.7248142,
   "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/": 1796965510.7248142,
   "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/": 1796965510.7248142,
-  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/": 1796965510.7248142
+  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/": 1796965510.7248142,
+  "https://www.numerama.com/vroom/2399131-la-filiale-electrique-de-harley-davidson-esperait-tenir-un-an-elle-aura-coule-en-6-semaines.html": 1796987138.2615197,
+  "https://www.numerama.com/vroom/2398979-lallemagne-reforme-sa-loi-sur-la-conduite-autonome-mais-leurope-reste-le-vrai-obstacle.html": 1796987138.2615197,
+  "https://www.numerama.com/tech/2399029-muse-sinstalle-en-tete-des-app-store-de-lue-meta-tient-il-son-grand-succes-dans-lia.html": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2399043-fallout-saison-3-le-robot-geant-liberty-prime-debarque-enfin-dans-un-premier-trailer-sur-prime-video.html": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2398989-it-takes-another-two-la-suite-du-meilleur-jeu-cooperatif-de-ces-dernieres-annees-annoncee-aux-game-awards.html": 1796987138.2615197,
+  "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html": 1796987138.2615197,
+  "https://www.numerama.com/vroom/2391545-60-000-km-au-compteur-dun-vehicule-revise-que-peut-on-verifier-avant-daller-voir-une-voiture-doccasion.html": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2398871-joe-russo-parle-enfin-de-la-grosse-incoherence-davengers-endgame-extended.html": 1796987138.2615197,
+  "https://www.numerama.com/cyberguerre/2398915-bis-repetita-microsoft-corrige-en-urgence-une-nouvelle-faille-de-son-serveur-web-iis-deja-exploitee-par-des-hackers.html": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2398913-le-seigneur-des-anneaux-un-mysterieux-jeu-centre-sur-legolas-devoile-aux-game-awards.html": 1796987138.2615197,
+  "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html": 1796987138.2615197,
+  "https://www.numerama.com/vroom/2398857-pratiquement-zero-lancien-patron-de-vw-predit-une-chute-brutale-de-la-valeur-des-electriques-chinoises.html": 1796987138.2615197,
+  "https://www.numerama.com/tech/2398893-lecran-apple-homeview-parle-desormais-francais-et-siri-ai-marche-en-europe.html": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2398883-le-meilleur-jeu-simpson-a-droit-a-un-remake-devoile-aux-game-awards.html": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2398869-knights-of-the-old-republic-le-remake-du-jeu-star-wars-culte-se-montre-enfin-aux-game-awards.html": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/fibre-optique-957-du-territoire-couvert-et-286-millions-dabonnes-509982.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/zdnet-morning-11-12-2026-la-caisse-des-depots-inaugure-le-label-indice-de-resilience-numerique-agents-ia-et-telco-a-risque-openai-accelere-la-modelisation-moleculaire-509977.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/publicite/mission-aux-etats-unis-gomoworld-propose-9-go-a-prix-reduit-509842.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/resilience-numerique-la-caisse-des-depots-decroche-le-premier-label-irn-509955.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/6g-lessor-des-agents-ia-va-obliger-les-operateurs-a-revoir-leurs-reseaux-509964.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/openai-veut-accelerer-la-recherche-en-sciences-de-la-vie-avec-une-ia-qui-analyse-des-molecules-509965.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/zd-tech-stephan-hadinger-aws-les-agents-ia-ecrivent-du-code-jetable-pour-remplacer-powerpoint-509913.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://www.zdnet.fr/actualites/350-clients-97-de-disponibilite-ibm-devoile-lampleur-de-son-activite-quantique-509960.htm#xtor=RSS-1": 1796987138.2615197,
+  "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/": 1796987138.2615197,
+  "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/": 1796987138.2615197,
+  "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/": 1796987138.2615197,
+  "https://next.ink/273650/on-a-demonte-le-thermostat-connecte-ikea-liljebagge-et-les-choses-ont-derape/": 1796987138.2615197,
+  "https://next.ink/273643/feu-vert-politique-a-leuro-numerique/": 1796987138.2615197,
+  "https://next.ink/brief-article/la-distribution-linux-specialisee-dans-les-jeux-video-glf-os-deploie-sa-version-rising/": 1796987138.2615197,
+  "https://next.ink/273532/six-pays-ont-expose-les-donnees-de-millions-de-passeports-et-visa/": 1796987138.2615197,
+  "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/": 1796987138.2615197,
+  "https://www.lemagit.fr/actualites/366655669/La-reponse-a-incident-face-a-lIA-noyes-entre-adversaires-augmentes-et-incidents-auto-infliges": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/cloudflare-suspend-son-dns-1-1-1-1-en-belgique-sur-fond-de-blocage-judiciaire": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/donnees-ia/ia-medicale-les-brevets-progressent-de-22-par-an-la-france-se-distingue": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/it-direction/ia-budgets-cybersecurite-tech-rocks-decrypte-les-defis-des-cto-pour-2027": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif": 1796987138.2615197,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic": 1796987138.2615197,
+  "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/": 1796987138.2615197,
+  "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/": 1796987138.2615197,
+  "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/": 1796987138.2615197,
+  "https://quantique.developpez.com/actu/390023/Google-mettra-en-service-un-ordinateur-quantique-au-MIT-en-2028-L-entreprise-percoit-une-somme-dont-le-montant-n-a-pas-ete-divulgue-pour-construire-et-exploiter-cet-ordinateur-pour-le-compte-du-MIT/": 1796987138.2615197,
+  "https://intelligence-artificielle.developpez.com/actu/390019/Un-ingenieur-de-Google-demissionne-en-raison-du-rythme-effrene-du-developpement-de-l-IA-et-de-la-decision-de-l-entreprise-de-lever-l-interdiction-de-developpement-d-armes-basees-sur-l-IA/": 1796987138.2615197,
+  "https://hardware.developpez.com/actu/390013/Jensen-Huang-s-engage-a-reorganiser-son-activite-de-fabrication-de-puces-d-IA-pour-empecher-la-contrebande-vers-la-Chine-les-clients-non-americains-se-verraient-imposer-l-installation-d-un-logiciel-de-suivi/": 1796987138.2615197,
+  "https://embarque.developpez.com/actu/390011/La-Chambre-des-representants-adopte-un-projet-de-loi-visant-a-interdire-les-vehicules-chinois-aux-Etats-Unis-jusqu-a-2042-a-minima-car-ce-sont-des-smartphones-geants-qui-transferent-des-donnees-vers-la-Chine/": 1796987138.2615197,
+  "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": 1796987138.2615197,
+  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": 1796987138.2615197,
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": 1796987138.2615197,
+  "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": 1796987138.2615197
  },
  "sujets_recents": [
   {
@@ -2719,9 +2772,239 @@
   {
    "titre": "Nvidia corrige des erreurs dans ses dépôts auprès de la SEC",
    "t": 1796965510.7248142
+  },
+  {
+   "titre": "GitHub : 4 300 dépôts internes compromis en mai",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "US Cyber Command aurait été piraté",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Home Assistant : mise à jour urgente à cause de la bibliothèque orjson",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Windows Hello : problèmes de connexion après la mise à jour de décembre",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Nscale suspend un mégaprojet de datacenter pour Anthropic",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Le réseau électrique texan écarte 18 projets de centres de données",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Télémétrie industrielle : des milliers d'équipements exposés sans authentification",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Google arrête le développement actif de TensorFlow",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Accord parlementaire sur NIS 2 et DORA",
+   "t": 1796987138.2615197
+  },
+  {
+   "titre": "Databricks lance Genie pour la banque et l'assurance",
+   "t": 1796987138.2615197
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du vendredi 11 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-11-midi.mp3",
+   "date": "Fri, 11 Dec 2026 11:05:38 +0000",
+   "taille": 3542400,
+   "duree": 590,
+   "notes": "<p><b>[Sécurité] GitHub : 4 300 dépôts internes compromis en mai</b> — <a href=\"https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/\">BleepingComputer</a></p>\n<p><b>[Sécurité] F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA</b> — <a href=\"https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/\">BleepingComputer</a></p>\n<p><b>[Sécurité] US Cyber Command aurait été piraté</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Home Assistant : mise à jour urgente à cause de la bibliothèque orjson</b> — <a href=\"https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/\">Next</a></p>\n<p><b>[Sécurité] Windows Hello : problèmes de connexion après la mise à jour de décembre</b> — <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/\">BleepingComputer</a></p>\n<p><b>[IA] Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque</b> — <a href=\"https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html\">Numerama</a> · <a href=\"https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/\">ActuIA</a></p>\n<p><b>[IA] Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe</b> — <a href=\"https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html\">Numerama</a></p>\n<p><b>[Cloud et infrastructure] Nscale suspend un mégaprojet de datacenter pour Anthropic</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Le réseau électrique texan écarte 18 projets de centres de données</b> — <a href=\"https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/\">ActuIA</a></p>\n<p><b>[Sécurité] Télémétrie industrielle : des milliers d'équipements exposés sans authentification</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet\">Le Monde Informatique</a></p>\n<p><b>[Développement] Google arrête le développement actif de TensorFlow</b> — <a href=\"https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Accord parlementaire sur NIS 2 et DORA</b> — <a href=\"https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Databricks lance Genie pour la banque et l'assurance</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance\">Le Monde Informatique</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "GitHub : 4 300 dépôts internes compromis en mai",
+     "rubrique": "Sécurité",
+     "debut": 17.64,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+      }
+     ]
+    },
+    {
+     "titre": "F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA",
+     "rubrique": "Sécurité",
+     "debut": 58.68,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+      }
+     ]
+    },
+    {
+     "titre": "US Cyber Command aurait été piraté",
+     "rubrique": "Sécurité",
+     "debut": 97.39,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+      }
+     ]
+    },
+    {
+     "titre": "Home Assistant : mise à jour urgente à cause de la bibliothèque orjson",
+     "rubrique": "Sécurité",
+     "debut": 136.56,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/"
+      }
+     ]
+    },
+    {
+     "titre": "Windows Hello : problèmes de connexion après la mise à jour de décembre",
+     "rubrique": "Sécurité",
+     "debut": 175.46,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+      }
+     ]
+    },
+    {
+     "titre": "Télémétrie industrielle : des milliers d'équipements exposés sans authentification",
+     "rubrique": "Sécurité",
+     "debut": 216.14,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque",
+     "rubrique": "IA",
+     "debut": 258.62,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html"
+      },
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/"
+      }
+     ]
+    },
+    {
+     "titre": "Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe",
+     "rubrique": "IA",
+     "debut": 300.1,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html"
+      }
+     ]
+    },
+    {
+     "titre": "Google arrête le développement actif de TensorFlow",
+     "rubrique": "Développement",
+     "debut": 341.14,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans"
+      }
+     ]
+    },
+    {
+     "titre": "Nscale suspend un mégaprojet de datacenter pour Anthropic",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 384.94,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic"
+      }
+     ]
+    },
+    {
+     "titre": "Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 426.67,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers"
+      }
+     ]
+    },
+    {
+     "titre": "Le réseau électrique texan écarte 18 projets de centres de données",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 468.05,
+     "liens": [
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/"
+      }
+     ]
+    },
+    {
+     "titre": "Accord parlementaire sur NIS 2 et DORA",
+     "rubrique": "Business et régulation",
+     "debut": 508.25,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Databricks lance Genie pour la banque et l'assurance",
+     "rubrique": "Business et régulation",
+     "debut": 548.71,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du vendredi 11 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-11-matin.mp3",
@@ -5370,178 +5653,6 @@
       {
        "source": "LeMagIT",
        "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du jeudi 3 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-03-soir.mp3",
-   "date": "Thu, 03 Dec 2026 17:05:44 +0000",
-   "taille": 3247200,
-   "duree": 541,
-   "notes": "<p><b>[Sécurité] Cryptographie post-quantique : la course s'accélère</b> — <a href=\"https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html\">Numerama</a> · <a href=\"https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration\">Le Monde Informatique</a> · <a href=\"https://securite.developpez.com/actu/389736/L-Agence-US-de-securite-nationale-NSA-exhorte-les-proprietaires-et-les-exploitants-de-systemes-de-securite-nationale-a-accelerer-sans-delai-leur-transition-vers-la-cryptographie-post-quantique/\">Developpez.com</a></p>\n<p><b>[Sécurité] Com Network : les données de 488 000 lycéens et enseignants dérobées</b> — <a href=\"https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html\">01net</a></p>\n<p><b>[Sécurité] Nvidia : le groupe INC Ransom revendique 650 Go de données</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID</b> — <a href=\"https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/\">BleepingComputer</a></p>\n<p><b>[Sécurité] ReLeak : trois attaques sans clic contre Microsoft 365 Copilot</b> — <a href=\"https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Royaume-Uni : interdiction de payer les rançons pour le secteur public</b> — <a href=\"https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/\">BleepingComputer</a></p>\n<p><b>[IA] Bernie Sanders veut déclarer l'IA urgence nationale</b> — <a href=\"https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/\">Developpez.com</a> · <a href=\"https://intelligence-artificielle.developpez.com/actu/389735/Bernie-Sanders-qualifie-l-IA-d-urgence-nationale-et-appelle-a-une-action-audacieuse-il-plaide-en-faveur-de-mesures-de-regulation-de-l-IA-face-aux-avertissements-concernant-les-risques-pour-l-humanite/\">Developpez.com</a></p>\n<p><b>[Développement] Laravel Rust : une première bêta</b> — <a href=\"https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/\">Developpez.com</a></p>\n<p><b>[Développement] Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes</b> — <a href=\"https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/\">Developpez.com</a> · <a href=\"https://www.01net.com/actualites/windows-11-microsoft-continue-de-faire-le-menage-dans-les-composants-logiciels-obsoletes.html\">01net</a></p>\n<p><b>[Cloud et infrastructure] AWS adopte DuckDB pour les requêtes des agents d'IA</b> — <a href=\"https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA\">LeMagIT</a></p>\n<p><b>[Cloud et infrastructure] Revolut : neuf millions de clients français migrés en moins de six heures</b> — <a href=\"https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html\">Numerama</a></p>\n<p><b>[Business et régulation] Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace</b> — <a href=\"https://www.01net.com/actualites/trop-risque-pour-les-donnees-cette-universite-francaise-tourne-le-dos-a-microsoft-teams.html\">01net</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace\">Le Monde Informatique</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Cryptographie post-quantique : la course s'accélère",
-     "rubrique": "Sécurité",
-     "debut": 19.03,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2391479-vagueposting-et-chute-du-bitcoin-comment-le-patron-de-cloudflare-est-devenu-lennemi-public-numero-un-sur-x.html"
-      },
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://securite.developpez.com/actu/389736/L-Agence-US-de-securite-nationale-NSA-exhorte-les-proprietaires-et-les-exploitants-de-systemes-de-securite-nationale-a-accelerer-sans-delai-leur-transition-vers-la-cryptographie-post-quantique/"
-      }
-     ]
-    },
-    {
-     "titre": "Com Network : les données de 488 000 lycéens et enseignants dérobées",
-     "rubrique": "Sécurité",
-     "debut": 83.64,
-     "liens": [
-      {
-       "source": "01net",
-       "lien": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
-      }
-     ]
-    },
-    {
-     "titre": "Nvidia : le groupe INC Ransom revendique 650 Go de données",
-     "rubrique": "Sécurité",
-     "debut": 128.26,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees"
-      }
-     ]
-    },
-    {
-     "titre": "Hameçonnage par code d'appareil : plus de 400 appareils piégés dans Entra ID",
-     "rubrique": "Sécurité",
-     "debut": 171.41,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-      }
-     ]
-    },
-    {
-     "titre": "ReLeak : trois attaques sans clic contre Microsoft 365 Copilot",
-     "rubrique": "Sécurité",
-     "debut": 214.7,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-      }
-     ]
-    },
-    {
-     "titre": "Bernie Sanders veut déclarer l'IA urgence nationale",
-     "rubrique": "IA",
-     "debut": 255.77,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389735/Bernie-Sanders-qualifie-l-IA-d-urgence-nationale-et-appelle-a-une-action-audacieuse-il-plaide-en-faveur-de-mesures-de-regulation-de-l-IA-face-aux-avertissements-concernant-les-risques-pour-l-humanite/"
-      }
-     ]
-    },
-    {
-     "titre": "Laravel Rust : une première bêta",
-     "rubrique": "Développement",
-     "debut": 303.72,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/"
-      }
-     ]
-    },
-    {
-     "titre": "Windows : la qualité avant Windows 12, et le ménage dans les composants obsolètes",
-     "rubrique": "Développement",
-     "debut": 346.75,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/"
-      },
-      {
-       "source": "01net",
-       "lien": "https://www.01net.com/actualites/windows-11-microsoft-continue-de-faire-le-menage-dans-les-composants-logiciels-obsoletes.html"
-      }
-     ]
-    },
-    {
-     "titre": "AWS adopte DuckDB pour les requêtes des agents d'IA",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 382.42,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA"
-      }
-     ]
-    },
-    {
-     "titre": "Revolut : neuf millions de clients français migrés en moins de six heures",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 421.03,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html"
-      }
-     ]
-    },
-    {
-     "titre": "Royaume-Uni : interdiction de payer les rançons pour le secteur public",
-     "rubrique": "Business et régulation",
-     "debut": 461.74,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-      }
-     ]
-    },
-    {
-     "titre": "Souveraineté numérique : l'Université de Lorraine quitte Teams, 70 acteurs européens visent Google Workspace",
-     "rubrique": "Business et régulation",
-     "debut": 492.46,
-     "liens": [
-      {
-       "source": "01net",
-       "lien": "https://www.01net.com/actualites/trop-risque-pour-les-donnees-cette-universite-francaise-tourne-le-dos-a-microsoft-teams.html"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/70-acteurs-europeens-veulent-batir-une-alternative-a-google-workspace"
       }
      ]
     }

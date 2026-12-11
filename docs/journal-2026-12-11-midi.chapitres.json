@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.64,
+   "title": "GitHub : 4 300 dépôts internes compromis en mai",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+  },
+  {
+   "startTime": 58.68,
+   "title": "F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  {
+   "startTime": 97.39,
+   "title": "US Cyber Command aurait été piraté",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+  },
+  {
+   "startTime": 136.56,
+   "title": "Home Assistant : mise à jour urgente à cause de la bibliothèque orjson",
+   "url": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/"
+  },
+  {
+   "startTime": 175.46,
+   "title": "Windows Hello : problèmes de connexion après la mise à jour de décembre",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  {
+   "startTime": 216.14,
+   "title": "Télémétrie industrielle : des milliers d'équipements exposés sans authentification",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet"
+  },
+  {
+   "startTime": 258.62,
+   "title": "Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque",
+   "url": "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html"
+  },
+  {
+   "startTime": 300.1,
+   "title": "Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe",
+   "url": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html"
+  },
+  {
+   "startTime": 341.14,
+   "title": "Google arrête le développement actif de TensorFlow",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans"
+  },
+  {
+   "startTime": 384.94,
+   "title": "Nscale suspend un mégaprojet de datacenter pour Anthropic",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic"
+  },
+  {
+   "startTime": 426.67,
+   "title": "Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers"
+  },
+  {
+   "startTime": 468.05,
+   "title": "Le réseau électrique texan écarte 18 projets de centres de données",
+   "url": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/"
+  },
+  {
+   "startTime": 508.25,
+   "title": "Accord parlementaire sur NIS 2 et DORA",
+   "url": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 548.71,
+   "title": "Databricks lance Genie pour la banque et l'assurance",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance"
+  }
+ ]
+}
