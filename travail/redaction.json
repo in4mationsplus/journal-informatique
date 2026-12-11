@@ -1,0 +1,79 @@
+{
+ "introduction": "Bonjour, nous sommes le vendredi 11 décembre 2026, voici votre journal informatique du matin. Au programme : des alertes sur les pare-feu Fortinet et Palo Alto, un correctif d'urgence pour le serveur web IIS de Microsoft, une fuite au FBI, puis la programmation dans l'espace des poids et le vérificateur Anneal pour Rust.",
+ "sujets": [
+  {
+   "titre": "Fortinet : des pare-feu compromis et une faille exploitée",
+   "rubrique": "Sécurité",
+   "articles": [
+    19,
+    25
+   ],
+   "texte": "Deux alertes touchent aujourd'hui Fortinet, le fabricant de pare-feu. D'abord, un serveur de préparation d'attaques par rançongiciel a été laissé exposé sur Internet, et il a révélé le travail d'un groupe de pirates : deux cent trente-huit pare-feu FortiGate ont été compromis, dans vingt-sept pays. L'objectif de la campagne est de voler des identifiants pour pénétrer dans les réseaux d'entreprise, puis d'y déployer des rançongiciels. Ensuite, Fortinet prévient ses clients qu'une faille critique de contournement d'authentification est exploitée dans FortiManager et FortiAnalyzer, les outils qui servent à administrer les équipements et à analyser leurs journaux. Pour un informaticien, le message est clair : si vous gérez des FortiGate ou ces consoles d'administration, vérifiez vos versions, appliquez les correctifs publiés et contrôlez que vos accès d'administration ne sont pas exposés inutilement."
+  },
+  {
+   "titre": "Microsoft publie un correctif d'urgence pour IIS",
+   "rubrique": "Sécurité",
+   "articles": [
+    22
+   ],
+   "texte": "Microsoft a publié des mises à jour de sécurité d'urgence, hors du calendrier habituel, pour corriger une nouvelle faille critique dans Internet Information Services, le serveur web de Windows. Cette vulnérabilité était déjà exploitée par des attaquants avant la sortie du correctif : on parle donc d'une faille zero-day. Ce correctif fait suite aux alertes de ces derniers jours sur les serveurs IIS, qui visent des machines très répandues dans les entreprises et souvent exposées directement à Internet. Si vous administrez des serveurs IIS, la priorité du jour est simple : identifier les machines concernées, installer ces mises à jour sans attendre le prochain cycle mensuel, puis surveiller les journaux à la recherche de comportements inhabituels, puisque des attaques ont eu lieu avant la correction."
+  },
+  {
+   "titre": "Palo Alto Networks : une faille PAN-OS visée par des attaques",
+   "rubrique": "Sécurité",
+   "articles": [
+    20
+   ],
+   "texte": "Palo Alto Networks avertit que des pirates cherchent activement à exploiter une vulnérabilité de gravité élevée dans PAN-OS, le système d'exploitation de ses pare-feu. Le constructeur parle de tentatives d'exploitation en cours, ce qui signifie que la faille n'est plus théorique : des attaquants la testent déjà sur des équipements réels. Comme toujours avec les pare-feu, le risque est particulier, car ces appareils se trouvent à la frontière du réseau et voient passer l'essentiel du trafic. Si vous gérez des pare-feu Palo Alto, consultez l'avis de sécurité du constructeur, appliquez le correctif ou les mesures de contournement recommandées, et limitez l'accès aux interfaces d'administration aux seuls réseaux de confiance."
+  },
+  {
+   "titre": "TurnTag : un logiciel malveillant industriel contre l'eau potable américaine",
+   "rubrique": "Sécurité",
+   "articles": [
+    21
+   ],
+   "texte": "Un nouveau logiciel malveillant destiné aux systèmes de contrôle industriels, baptisé TurnTag, a été utilisé dans des attaques contre le secteur de l'eau aux États-Unis. Il s'en prend aux automates programmables Rockwell Automation, des gammes CompactLogix et ControlLogix, et il modifie les valeurs et les réglages dans ces contrôleurs. C'est précisément ce qui rend ce type d'attaque inquiétant : au lieu de simplement voler des données, il touche des équipements qui pilotent des processus physiques. Pour les informaticiens qui travaillent près de l'industrie ou des services publics, c'est un rappel que les réseaux industriels doivent être séparés du réseau bureautique, que leur accès à Internet doit être évité, et que les changements de configuration des automates méritent une surveillance dédiée."
+  },
+  {
+   "titre": "Le FBI reconnaît une fuite touchant au moins 100 000 personnes",
+   "rubrique": "Sécurité",
+   "articles": [
+    23
+   ],
+   "texte": "Le FBI a informé le Congrès américain que les données personnelles d'au moins cent mille personnes ont été compromises lors d'une cyberattaque menée en septembre par le groupe d'extorsion ShinyHunters. L'agence prévient que le nombre réel de personnes touchées sera très probablement nettement plus élevé. Le fait qu'une institution chargée de lutter contre la cybercriminalité soit elle-même victime en dit long sur la capacité de ces groupes à atteindre des cibles de premier plan. Pour les équipes sécurité, l'enseignement est classique mais toujours utile : on ne connaît souvent l'ampleur réelle d'une intrusion que bien après les premières constatations, et il faut donc prévoir une communication évolutive plutôt qu'un bilan définitif."
+  },
+  {
+   "titre": "Visas et passeports : un chercheur ouvre l'accès à des millions de dossiers",
+   "rubrique": "Sécurité",
+   "articles": [
+    2
+   ],
+   "texte": "Un chercheur indépendant a présenté hier, à la conférence Black Hat Europe, de graves failles dans les systèmes de délivrance de visas et de passeports de six pays, dont le Nigeria et l'Éthiopie. Tout est parti d'une simple recherche sur Bing. Selon ses explications, ces failles lui auraient donné accès à des millions de dossiers, et même la possibilité de décider qui obtenait un passeport. L'affaire illustre le danger des applications publiques qui gèrent des données d'identité : une seule faiblesse peut ouvrir à la fois la lecture de données très sensibles et la modification de décisions administratives. C'est un bon rappel pour tout développeur de portails publics : référencement involontaire, contrôle d'accès strict et audits indépendants ne sont pas des options."
+  },
+  {
+   "titre": "WSP-Harness : corriger un modèle d'IA en réécrivant ses poids",
+   "rubrique": "IA",
+   "articles": [
+    14
+   ],
+   "texte": "Une technique intéressante gagne du terrain : la programmation dans l'espace des poids. Décrite le deux novembre par le laboratoire d'informatique et d'intelligence artificielle du MIT, elle consiste à demander à un agent d'IA de corriger un autre modèle en réécrivant directement quelques-uns de ses poids, sans le réentraîner. Plusieurs équipes ont repris l'idée depuis : une étude systématique, un rapport de Keyvan point AI, un optimiseur pour DSPy et un benchmark. Le dix décembre, Jonathan Pacifico, de Cellenza, a publié WSP-Harness, un harnais open source. Il donne à l'agent des outils pour inspecter le modèle et un cadre de mesure strict pour évaluer les corrections. Pour les équipes qui exploitent des modèles, c'est une piste pour corriger un comportement précis sans relancer un entraînement complet."
+  },
+  {
+   "titre": "Anneal : Google annonce un vérificateur formel pour Rust",
+   "rubrique": "Développement",
+   "articles": [
+    18
+   ],
+   "texte": "Google annonce Anneal, un vérificateur formel pour le langage Rust. On connaît l'adage des développeurs Rust : si ça compile, ça marche. Anneal cherche à étendre cette promesse bien plus loin. D'une part, il vise le Rust dit non sûr, c'est-à-dire les portions de code où le développeur doit lui-même garantir des règles que le compilateur ne peut pas vérifier. D'autre part, il ne se limite pas à la sécurité de la mémoire : il veut aussi prouver d'autres propriétés de sécurité ou de correction. Un vérificateur formel démontre mathématiquement qu'un programme respecte certaines règles, au lieu de se contenter de tests. Pour les équipes qui écrivent du code système ou critique en Rust, c'est un outil à suivre de près."
+  },
+  {
+   "titre": "Nvidia corrige des erreurs dans ses dépôts auprès de la SEC",
+   "rubrique": "Business et régulation",
+   "articles": [
+    15
+   ],
+   "texte": "Nvidia a reconnu des erreurs dans des documents transmis à la SEC, le gendarme américain des marchés financiers, au sujet des actions détenues par son patron, Jensen Huang. Ces formulaires officiels attribuaient par erreur à une fiducie révocable la propriété de plusieurs sociétés à responsabilité limitée, qui détiennent des milliards de dollars de titres. Le montage fiscal en question est évalué à vingt-six milliards de dollars. Nvidia a rectifié ces erreurs administratives et se trouve confrontée à plusieurs lacunes internes, selon les articles. L'affaire s'ajoute aux questions déjà posées ces derniers jours sur la gouvernance du fabricant de puces d'IA, devenu un acteur central de l'informatique mondiale."
+  }
+ ],
+ "conclusion": "Voilà pour ce matin, bonne route et bonne journée."
+}
