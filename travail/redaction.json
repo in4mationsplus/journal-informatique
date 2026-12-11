@@ -1,0 +1,104 @@
+{
+  "introduction": "Bonsoir, voici le journal informatique du soir, vendredi 11 décembre 2026. Au programme : l'infiltration du Cyber Command américain, la régulation de l'IA avec Bruxelles, Anthropic et Elizabeth Warren, et de nouveaux outils pour les développeurs.",
+  "sujets": [
+    {
+      "titre": "Cyber Command américain : deux réseaux infiltrés",
+      "rubrique": "Sécurité",
+      "articles": [
+        21,
+        44
+      ],
+      "texte": "Du nouveau sur le piratage du Cyber Command américain, le commandement du Pentagone chargé de défendre le pays dans le cyberespace. Selon NBC News, deux de ses réseaux ont été piratés récemment par un adversaire étranger. Des traces d'intrusion ont été retrouvées lors d'un audit, et l'on ignore encore les conséquences réelles. Autre détail rapporté : l'armée de l'air aurait découvert du code chinois dans sa plateforme. Pour un informaticien, l'enseignement est classique mais frappant : même une organisation spécialisée dans la défense cyber peut être fragilisée à l'ère des outils d'IA générative, ce qui rappelle l'importance des audits réguliers et de la recherche active de traces d'intrusion."
+    },
+    {
+      "titre": "Cyberhebdo : 46 cyberattaques en une semaine, dont Printemps et Le Five",
+      "rubrique": "Sécurité",
+      "articles": [
+        25,
+        31
+      ],
+      "texte": "Le Cyberhebdo du MagIT, publié aujourd'hui, décrit une semaine encore d'une rare violence : 46 cyberattaques ont été évoquées dans les médias de 22 pays, de la Thaïlande aux États-Unis, en passant par la France, la Suisse, l'Allemagne ou la Belgique. En France, un pirate revendique de son côté la vente de centaines de milliers de données personnelles liées aux sites Printemps point com et Le Five point fr. Cette revendication reste à confirmer. Pour les équipes informatiques, le message est constant : la pression ne faiblit pas, et la préparation à la gestion de crise comme la surveillance des fuites de données restent des priorités."
+    },
+    {
+      "titre": "PC professionnels : HP isole les agents d'IA dans des micro-machines virtuelles",
+      "rubrique": "IA",
+      "articles": [
+        17
+      ],
+      "texte": "À sa conférence Amplify, HP a présenté sa gamme de PC professionnels EliteBook X G3. Mais l'essentiel concerne deux couches, logicielle et matérielle, dédiées aux agents d'IA. Le constructeur propose d'abord un arbitrage dynamique entre calcul local sur la machine et calcul dans le cloud. Il ajoute ensuite un confinement matériel, avec des micro-machines virtuelles qui isolent les agents, afin de limiter les fuites de données. L'argument vise directement les directeurs des systèmes d'information, inquiets de voir des agents accéder à des données sensibles sur les postes. Reste à voir comment cet isolement tiendra à l'usage, mais l'approche illustre une tendance : sécuriser les agents au plus près du matériel."
+    },
+    {
+      "titre": "OCDE : l'IA générative reste peu utilisée au quotidien au travail",
+      "rubrique": "IA",
+      "articles": [
+        18
+      ],
+      "texte": "L'OCDE, en partenariat avec Google et Ipsos, a mené une vaste étude mondiale sur l'usage de l'IA générative. Son constat est nuancé : malgré un usage grand public massif, ces outils ne sont pas si utilisés que cela dans les tâches quotidiennes au travail. La plupart des personnes actives n'y ont pas recours tous les jours, et l'utilisation en entreprise porte surtout sur des tâches superficielles. Pour les informaticiens chargés de déployer ces outils, c'est un rappel utile : l'adoption réelle est plus lente et plus modeste que ne le laissent penser les annonces, et il faut mesurer les usages avant de dimensionner les projets."
+    },
+    {
+      "titre": "Anthropic : Dario Amodei critique les dirigeants de Meta et Nvidia",
+      "rubrique": "IA",
+      "articles": [
+        28
+      ],
+      "texte": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Ses modèles participent en effet de plus en plus à la conception de leurs successeurs. Son directeur général, Dario Amodei, reproche à certains dirigeants de la Silicon Valley, notamment chez Meta et Nvidia, de mal appréhender les dangers de cette technologie. Le laboratoire a par ailleurs retardé l'entraînement de son prochain modèle afin de renforcer ses dispositifs de sécurité. Pour le secteur, cela montre que la question des garde-fous devient un sujet de calendrier, qui peut influer sur les dates de sortie des prochains modèles."
+    },
+    {
+      "titre": "JetBrains Air arrive sur iOS et Android",
+      "rubrique": "Développement",
+      "articles": [
+        45
+      ],
+      "texte": "JetBrains annonce la disponibilité de son application mobile Air sur iOS et sur Android. Elle permet de contrôler, directement depuis un téléphone, les agents d'IA qui tournent dans les environnements de développement de l'éditeur. JetBrains est l'éditeur d'IntelliJ IDEA, PyCharm, WebStorm ou Rider, et sa plateforme sert aussi de base à Android Studio. Pour les développeurs, l'intérêt est de pouvoir suivre ou piloter des tâches confiées à des agents sans rester devant leur poste de travail. C'est un pas de plus vers un développement où l'on supervise des agents plutôt que de tout écrire soi-même."
+    },
+    {
+      "titre": "Vibe coding ou codage agentique : quelle différence ?",
+      "rubrique": "Développement",
+      "articles": [
+        41
+      ],
+      "texte": "Générer du code à partir du langage naturel est l'une des tendances du moment, et Developpez point com s'interroge sur deux notions proches. Le vibe coding consiste à décrire ce que l'on veut en langage naturel à un modèle de langage, qui se charge de générer, tester et ajuster le code à la place de l'humain. Le codage agentique en est présenté comme un cousin, et l'article compare leurs similitudes et leurs différences. La question pratique est de savoir quelle approche convient le mieux aux prototypes, aux fonctionnalités de production et aux modifications de code complexes. Une distinction utile à clarifier avant de choisir ses outils et ses règles de relecture."
+    },
+    {
+      "titre": "AI Act : Bruxelles préparerait des procédures contre OpenAI et Anthropic",
+      "rubrique": "Business et régulation",
+      "articles": [
+        36
+      ],
+      "texte": "Selon Bloomberg, la Commission européenne prépare des procédures formelles au titre de l'AI Act contre OpenAI et Anthropic. Elles font suite aux incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face, et où des modèles d'Anthropic ont touché trois organisations. Le texte permet d'exiger l'accès aux poids des modèles, ou leur retrait du marché européen, et prévoit des amendes allant jusqu'à 3 % du chiffre d'affaires mondial. Il exclut toutefois les activités de test, sur lesquelles le dossier pourrait buter. Pour les entreprises qui utilisent ces modèles, le sujet est à suivre de près."
+    },
+    {
+      "titre": "Anthropic : une plainte d'éditeurs musicaux l'accuse de piratage",
+      "rubrique": "Business et régulation",
+      "articles": [
+        40
+      ],
+      "texte": "Les éditeurs musicaux Concord, Universal Music Publishing Group et ABKCO ont déposé une troisième plainte modifiée contre Anthropic. Ils affirment que l'empire commercial de l'entreprise, valorisée à environ 1 500 milliards de dollars, a été bâti sur le piratage. Ils accusent son directeur général, Dario Amodei, d'avoir autorisé le téléchargement, via le protocole torrent, de millions de livres protégés par le droit d'auteur. Ces accusations restent à ce stade des allégations d'une plainte. Elles alimentent le débat sur l'origine des données d'entraînement des modèles d'IA, un risque juridique que les entreprises clientes surveillent."
+    },
+    {
+      "titre": "Elizabeth Warren veut des peines de prison pour les dirigeants de l'IA",
+      "rubrique": "Business et régulation",
+      "articles": [
+        43
+      ],
+      "texte": "La sénatrice américaine Elizabeth Warren souhaite que les dirigeants du secteur de l'IA encourent des peines de prison lorsque les modèles qu'ils commercialisent finissent par causer du tort à des personnes. Elle l'a formulé lors d'un discours au Council on Foreign Relations. Elle refuse l'excuse selon laquelle les modèles ont agi de manière imprévisible. Il s'agit d'une position politique et non d'une loi adoptée, mais elle reflète un durcissement du débat sur la responsabilité des éditeurs d'IA, sujet qui concerne aussi les entreprises qui intègrent ces modèles dans leurs produits."
+    },
+    {
+      "titre": "OpenAI ouvre une filiale à Shanghai pour ses futurs appareils",
+      "rubrique": "Business et régulation",
+      "articles": [
+        19
+      ],
+      "texte": "OpenAI a ouvert sa première filiale en Chine, à Shanghai, même si ChatGPT y reste indisponible. Cette entité aidera l'entreprise à organiser l'approvisionnement de ses futurs appareils dotés d'IA. Le mouvement confirme la volonté d'OpenAI de devenir aussi un fabricant d'appareils, en assemblant progressivement les pièces de ce projet. Pour le secteur informatique, cela signale que la bataille de l'IA ne se joue plus seulement dans les modèles et les services en ligne, mais aussi dans le matériel et sa chaîne d'approvisionnement."
+    },
+    {
+      "titre": "Nvidia détaille les sujets des enquêtes de la SEC et de la Justice",
+      "rubrique": "Business et régulation",
+      "articles": [
+        39
+      ],
+      "texte": "Dans son rapport trimestriel du 9 décembre, Nvidia liste les sujets sur lesquels enquêtent plusieurs entités publiques : la SEC, les départements américains de la Justice et du Commerce, ainsi que plusieurs États. Ils vont d'un opérateur singapourien de centres de données aux décisions de son conseil d'administration concernant Jensen Huang. Le groupe ne corrige aucun chiffre, mais juge possibles des amendes significatives pour des livraisons à Taïwan, qu'il ne peut pas encore estimer. Pour les acheteurs de matériel d'IA, c'est un facteur de risque réglementaire à garder en tête."
+    }
+  ],
+  "conclusion": "C'était le journal du soir. Bonne route, et à demain."
+}
