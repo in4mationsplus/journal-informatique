@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 16.34,
+   "title": "Cyber Command américain : deux réseaux infiltrés",
+   "url": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/"
+  },
+  {
+   "startTime": 58.15,
+   "title": "Cyberhebdo : 46 cyberattaques en une semaine, dont Printemps et Le Five",
+   "url": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026"
+  },
+  {
+   "startTime": 94.56,
+   "title": "PC professionnels : HP isole les agents d'IA dans des micro-machines virtuelles",
+   "url": "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 139.2,
+   "title": "OCDE : l'IA générative reste peu utilisée au quotidien au travail",
+   "url": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/"
+  },
+  {
+   "startTime": 174.62,
+   "title": "Anthropic : Dario Amodei critique les dirigeants de Meta et Nvidia",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia"
+  },
+  {
+   "startTime": 213.07,
+   "title": "JetBrains Air arrive sur iOS et Android",
+   "url": "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/"
+  },
+  {
+   "startTime": 250.85,
+   "title": "Vibe coding ou codage agentique : quelle différence ?",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/"
+  },
+  {
+   "startTime": 288.17,
+   "title": "AI Act : Bruxelles préparerait des procédures contre OpenAI et Anthropic",
+   "url": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
+  },
+  {
+   "startTime": 326.9,
+   "title": "Anthropic : une plainte d'éditeurs musicaux l'accuse de piratage",
+   "url": "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/"
+  },
+  {
+   "startTime": 365.59,
+   "title": "Elizabeth Warren veut des peines de prison pour les dirigeants de l'IA",
+   "url": "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/"
+  },
+  {
+   "startTime": 396.72,
+   "title": "OpenAI ouvre une filiale à Shanghai pour ses futurs appareils",
+   "url": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/"
+  },
+  {
+   "startTime": 427.2,
+   "title": "Nvidia détaille les sujets des enquêtes de la SEC et de la Justice",
+   "url": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
+  }
+ ]
+}

@@ -2022,45 +2022,56 @@
   "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": 1796987138.2615197,
   "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": 1796987138.2615197,
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": 1796987138.2615197,
-  "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": 1796987138.2615197
+  "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": 1796987138.2615197,
+  "https://www.numerama.com/pop-culture/2399315-en-attendant-avengers-doomsday-on-vous-resume-black-panther-wakanda-forever.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2399559-precommande-the-duskbloods-le-nouveau-fromsoftware-et-sa-switch-2-edition-limitee-peuvent-deja-etre-reserves.html": 1797008746.48157,
+  "https://www.numerama.com/tech/2399155-lenceinte-reveil-connectee-amazon-echo-spot-est-a-4499-e-son-prix-le-plus-bas-sur-amazon.html": 1797008746.48157,
+  "https://www.numerama.com/tech/662779-euro-numerique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2399417-the-witcher-4-15-ans-plus-tard-lelfe-iorveth-est-de-retour-apres-avoir-ete-absent-dans-le-3.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2399221-game-awards-2026-quels-sont-les-grands-absents-de-la-ceremonie.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2342729-god-of-war-laufey-voila-ou-precommander-la-prochaine-grosse-exclusivite-ps5-au-meilleur-prix.html": 1797008746.48157,
+  "https://www.numerama.com/vroom/2399103-voyager-dos-a-la-route-pour-gagner-en-autonomie-letrange-prototype-de-prism.html": 1797008746.48157,
+  "https://www.numerama.com/vroom/2399385-un-velo-de-ville-tout-suspendu-a-2-149-e-au-lieu-de-5-755-e-les-5-velos-electriques-reconditionnes-a-saisir-aujourdhui.html": 1797008746.48157,
+  "https://www.numerama.com/sciences/2396295-cest-quoi-ce-laser-vert-tire-entre-meudon-et-paris-qui-va-traverser-le-ciel-ce-dimanche.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2399171-coup-de-tonnerre-a-hollywood-james-cameron-tourne-la-page-avatar-et-signe-un-deal-historique-avec-skydance.html": 1797008746.48157,
+  "https://www.numerama.com/sciences/2399071-un-projet-de-retour-en-france-quest-ce-que-le-reacteur-a-neutrons-rapides.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2398983-toutes-les-scenes-post-generique-importantes-avant-de-voir-avengers-doomsday.html": 1797008746.48157,
+  "https://www.numerama.com/pop-culture/2399077-secret-level-saison-2-date-jeux-episodes-tout-ce-quon-sait.html": 1797008746.48157,
+  "https://www.numerama.com/vroom/2394965-la-tierlist-des-voitures-electriques-de-2026-est-a-decouvrir-a-15h-dans-notre-live-vroom-x-survoltes.html": 1797008746.48157,
+  "https://www.zdnet.fr/publicite/hebergement-web-ionos-plus-passe-a-120-e-mois-mais-a-quel-prix-ensuite-509850.htm#xtor=RSS-1": 1797008746.48157,
+  "https://www.zdnet.fr/guide-achat/esim-de-voyage-comment-recevoir-vos-codes-de-connexion-par-sms-a-letranger-509435.htm#xtor=RSS-1": 1797008746.48157,
+  "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1": 1797008746.48157,
+  "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/": 1797008746.48157,
+  "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/": 1797008746.48157,
+  "https://next.ink/brief-article/apple-lance-un-programme-de-credit-pour-liphone-un-impaye-peut-bloquer-des-apps/": 1797008746.48157,
+  "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/": 1797008746.48157,
+  "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/": 1797008746.48157,
+  "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/": 1797008746.48157,
+  "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions": 1797008746.48157,
+  "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026": 1797008746.48157,
+  "https://www.lemagit.fr/conseil/Infrastructures-IA-augmentez-vos-travaux-dinference-sans-payer-plus": 1797008746.48157,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise": 1797008746.48157,
+  "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia": 1797008746.48157,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis": 1797008746.48157,
+  "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia": 1797008746.48157,
+  "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/": 1797008746.48157,
+  "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/": 1797008746.48157,
+  "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/": 1797008746.48157,
+  "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/": 1797008746.48157,
+  "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/": 1797008746.48157,
+  "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/": 1797008746.48157,
+  "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/": 1797008746.48157,
+  "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/": 1797008746.48157,
+  "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/": 1797008746.48157,
+  "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/": 1797008746.48157,
+  "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/": 1797008746.48157,
+  "https://securite.developpez.com/actu/390022/-NemesIIS-une-faille-critique-touchant-les-plateformes-IIS-et-ASP-NET-de-Microsoft-fait-l-objet-d-une-exploitation-massive-par-les-pirates-pour-voler-des-secrets-d-acces-et-deployer-des-rancongiciels/": 1797008746.48157,
+  "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/": 1797008746.48157,
+  "https://securite.developpez.com/actu/390014/Le-Cyber-Command-americain-un-commandement-operationnel-du-Pentagone-charge-de-defendre-le-pays-dans-le-cyberespace-a-ete-pirate-l-armee-de-l-air-a-decouvert-du-code-chinois-dans-sa-plateforme/": 1797008746.48157,
+  "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/": 1797008746.48157,
+  "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/": 1797008746.48157
  },
  "sujets_recents": [
-  {
-   "titre": "Veeam : deux failles critiques désormais exploitées",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Acronis : une faille de sauvegarde exploitée dans la nature",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Woolworths : jusqu'à 14 millions d'Australiens concernés par une fuite",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Chrome retire sa confiance à la courbe P-256 en mars 2027",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Qwen4-35B-A3B : Alibaba publie un modèle plus compact, aux poids ouverts",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "OneDrive deviendra l'emplacement par défaut de vos documents Office",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Bouygues Telecom et Ericsson : l'IA augmente de 13 % les débits 5G",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Datacenters d'IA : menace iranienne et plainte contre Microsoft",
-   "t": 1796382376.107021
-  },
-  {
-   "titre": "Intuit cède Mailchimp à Bending Spoons",
-   "t": 1796382376.107021
-  },
   {
    "titre": "La NSA demande à OpenAI et Anthropic de suspendre leurs recherches en cryptographie",
    "t": 1796403950.3850505
@@ -2828,9 +2839,213 @@
   {
    "titre": "Databricks lance Genie pour la banque et l'assurance",
    "t": 1796987138.2615197
+  },
+  {
+   "titre": "Cyber Command américain : deux réseaux infiltrés",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "Cyberhebdo : 46 cyberattaques en une semaine, dont Printemps et Le Five",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "PC professionnels : HP isole les agents d'IA dans des micro-machines virtuelles",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "OCDE : l'IA générative reste peu utilisée au quotidien au travail",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "Anthropic : Dario Amodei critique les dirigeants de Meta et Nvidia",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "JetBrains Air arrive sur iOS et Android",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "Vibe coding ou codage agentique : quelle différence ?",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "AI Act : Bruxelles préparerait des procédures contre OpenAI et Anthropic",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "Anthropic : une plainte d'éditeurs musicaux l'accuse de piratage",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "Elizabeth Warren veut des peines de prison pour les dirigeants de l'IA",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "OpenAI ouvre une filiale à Shanghai pour ses futurs appareils",
+   "t": 1797008746.48157
+  },
+  {
+   "titre": "Nvidia détaille les sujets des enquêtes de la SEC et de la Justice",
+   "t": 1797008746.48157
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du vendredi 11 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-11-soir.mp3",
+   "date": "Fri, 11 Dec 2026 17:05:46 +0000",
+   "taille": 2793744,
+   "duree": 466,
+   "notes": "<p><b>[Sécurité] Cyber Command américain : deux réseaux infiltrés</b> — <a href=\"https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/\">Next</a> · <a href=\"https://securite.developpez.com/actu/390014/Le-Cyber-Command-americain-un-commandement-operationnel-du-Pentagone-charge-de-defendre-le-pays-dans-le-cyberespace-a-ete-pirate-l-armee-de-l-air-a-decouvert-du-code-chinois-dans-sa-plateforme/\">Developpez.com</a></p>\n<p><b>[Sécurité] Cyberhebdo : 46 cyberattaques en une semaine, dont Printemps et Le Five</b> — <a href=\"https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026\">LeMagIT</a> · <a href=\"https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/\">ZATAZ</a></p>\n<p><b>[IA] PC professionnels : HP isole les agents d'IA dans des micro-machines virtuelles</b> — <a href=\"https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] OCDE : l'IA générative reste peu utilisée au quotidien au travail</b> — <a href=\"https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/\">Next</a></p>\n<p><b>[IA] Anthropic : Dario Amodei critique les dirigeants de Meta et Nvidia</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia\">Le Monde Informatique</a></p>\n<p><b>[Développement] JetBrains Air arrive sur iOS et Android</b> — <a href=\"https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/\">Developpez.com</a></p>\n<p><b>[Développement] Vibe coding ou codage agentique : quelle différence ?</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/\">Developpez.com</a></p>\n<p><b>[Business et régulation] AI Act : Bruxelles préparerait des procédures contre OpenAI et Anthropic</b> — <a href=\"https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/\">ActuIA</a></p>\n<p><b>[Business et régulation] Anthropic : une plainte d'éditeurs musicaux l'accuse de piratage</b> — <a href=\"https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Elizabeth Warren veut des peines de prison pour les dirigeants de l'IA</b> — <a href=\"https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/\">Developpez.com</a></p>\n<p><b>[Business et régulation] OpenAI ouvre une filiale à Shanghai pour ses futurs appareils</b> — <a href=\"https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/\">Next</a></p>\n<p><b>[Business et régulation] Nvidia détaille les sujets des enquêtes de la SEC et de la Justice</b> — <a href=\"https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/\">ActuIA</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Cyber Command américain : deux réseaux infiltrés",
+     "rubrique": "Sécurité",
+     "debut": 16.34,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://securite.developpez.com/actu/390014/Le-Cyber-Command-americain-un-commandement-operationnel-du-Pentagone-charge-de-defendre-le-pays-dans-le-cyberespace-a-ete-pirate-l-armee-de-l-air-a-decouvert-du-code-chinois-dans-sa-plateforme/"
+      }
+     ]
+    },
+    {
+     "titre": "Cyberhebdo : 46 cyberattaques en une semaine, dont Printemps et Le Five",
+     "rubrique": "Sécurité",
+     "debut": 58.15,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/"
+      }
+     ]
+    },
+    {
+     "titre": "PC professionnels : HP isole les agents d'IA dans des micro-machines virtuelles",
+     "rubrique": "IA",
+     "debut": 94.56,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "OCDE : l'IA générative reste peu utilisée au quotidien au travail",
+     "rubrique": "IA",
+     "debut": 139.2,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic : Dario Amodei critique les dirigeants de Meta et Nvidia",
+     "rubrique": "IA",
+     "debut": 174.62,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia"
+      }
+     ]
+    },
+    {
+     "titre": "JetBrains Air arrive sur iOS et Android",
+     "rubrique": "Développement",
+     "debut": 213.07,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/"
+      }
+     ]
+    },
+    {
+     "titre": "Vibe coding ou codage agentique : quelle différence ?",
+     "rubrique": "Développement",
+     "debut": 250.85,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/"
+      }
+     ]
+    },
+    {
+     "titre": "AI Act : Bruxelles préparerait des procédures contre OpenAI et Anthropic",
+     "rubrique": "Business et régulation",
+     "debut": 288.17,
+     "liens": [
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic : une plainte d'éditeurs musicaux l'accuse de piratage",
+     "rubrique": "Business et régulation",
+     "debut": 326.9,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/"
+      }
+     ]
+    },
+    {
+     "titre": "Elizabeth Warren veut des peines de prison pour les dirigeants de l'IA",
+     "rubrique": "Business et régulation",
+     "debut": 365.59,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI ouvre une filiale à Shanghai pour ses futurs appareils",
+     "rubrique": "Business et régulation",
+     "debut": 396.72,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/"
+      }
+     ]
+    },
+    {
+     "titre": "Nvidia détaille les sujets des enquêtes de la SEC et de la Justice",
+     "rubrique": "Business et régulation",
+     "debut": 427.2,
+     "liens": [
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du vendredi 11 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-11-midi.mp3",
@@ -5545,114 +5760,6 @@
       {
        "source": "ZDNet",
        "lien": "https://www.zdnet.fr/actualites/zd-tech-intuit-brade-mailchimp-a-bending-spoons-vos-tarifs-menaces-des-2027-508545.htm#xtor=RSS-1"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du vendredi 4 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-04-matin.mp3",
-   "date": "Fri, 04 Dec 2026 05:04:25 +0000",
-   "taille": 2138688,
-   "duree": 356,
-   "notes": "<p><b>[Sécurité] vBulletin : une faille critique sans authentification</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Linux : une faille vieille de 21 ans contourne le pare-feu IPv6</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés</b> — <a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Macompta.fr coupe son logiciel de comptabilité après une cyberattaque</b> — <a href=\"https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html\">01net</a></p>\n<p><b>[Sécurité] De fausses applications Meta Ads Manager sur l'App Store</b> — <a href=\"https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires</b> — <a href=\"https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Salesforce : monétiser les agents IA et les serveurs MCP</b> — <a href=\"https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis\">LeMagIT</a></p>\n<p><b>[IA] Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "vBulletin : une faille critique sans authentification",
-     "rubrique": "Sécurité",
-     "debut": 17.81,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
-      }
-     ]
-    },
-    {
-     "titre": "Linux : une faille vieille de 21 ans contourne le pare-feu IPv6",
-     "rubrique": "Sécurité",
-     "debut": 59.11,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
-      }
-     ]
-    },
-    {
-     "titre": "Cyberattaques assistées par IA : DoorDash et l'American Bar Association touchés",
-     "rubrique": "Sécurité",
-     "debut": 101.35,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
-      }
-     ]
-    },
-    {
-     "titre": "Macompta.fr coupe son logiciel de comptabilité après une cyberattaque",
-     "rubrique": "Sécurité",
-     "debut": 145.94,
-     "liens": [
-      {
-       "source": "01net",
-       "lien": "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html"
-      }
-     ]
-    },
-    {
-     "titre": "De fausses applications Meta Ads Manager sur l'App Store",
-     "rubrique": "Sécurité",
-     "debut": 187.68,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
-      }
-     ]
-    },
-    {
-     "titre": "Nvidia Kyber Galaxy : du calcul d'IA en orbite avec SpaceX",
-     "rubrique": "IA",
-     "debut": 227.33,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/"
-      }
-     ]
-    },
-    {
-     "titre": "Meta accusé par Bruxelles de laisser proliférer les arnaques publicitaires",
-     "rubrique": "Business et régulation",
-     "debut": 273.36,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/dsa-bruxelles-accuse-meta-de-laisser-proliferer-les-arnaques-publicitaires-sur-facebook-et-instagram-509227.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Salesforce : monétiser les agents IA et les serveurs MCP",
-     "rubrique": "Business et régulation",
-     "debut": 313.15,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis"
       }
      ]
     }
