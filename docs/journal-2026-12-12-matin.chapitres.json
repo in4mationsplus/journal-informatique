@@ -1,0 +1,39 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 20.93,
+   "title": "Chaos : la police saisit les sites du rançongiciel",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+  },
+  {
+   "startTime": 66.46,
+   "title": "République tchèque : le ministère de l'Intérieur coupe ses systèmes",
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+  },
+  {
+   "startTime": 103.27,
+   "title": "Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+  },
+  {
+   "startTime": 141.12,
+   "title": "orjson : des failles critiques non corrigées dans la bibliothèque Python",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+  },
+  {
+   "startTime": 178.8,
+   "title": "GitLab : des consignes invisibles destinées aux agents d'IA",
+   "url": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html"
+  },
+  {
+   "startTime": 219.62,
+   "title": "Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts",
+   "url": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/"
+  }
+ ]
+}

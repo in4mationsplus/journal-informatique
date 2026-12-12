@@ -7,6 +7,19 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 12 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-12-matin.mp3</guid>
+<pubDate>Sat, 12 Dec 2026 05:04:42 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-matin.mp3" length="1611072" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-12-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Chaos : la police saisit les sites du rançongiciel&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] République tchèque : le ministère de l'Intérieur coupe ses systèmes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] orjson : des failles critiques non corrigées dans la bibliothèque Python&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] GitLab : des consignes invisibles destinées aux agents d'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du vendredi 11 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-11-soir.mp3</guid>
 <pubDate>Fri, 11 Dec 2026 17:05:46 +0000</pubDate>
@@ -349,22 +362,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] IBM et S3NS portent Maximo sur le cloud de confiance&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Goldman Sachs voit les premiers effets de l'IA sur l'emploi&lt;/b&gt; — &lt;a href="https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Free actualise ses conditions sur l'entraînement de ses IA&lt;/b&gt; — &lt;a href="https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du vendredi 4 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-04-midi.mp3</guid>
-<pubDate>Fri, 04 Dec 2026 11:06:16 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-04-midi.mp3" length="2340144" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-04-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Veeam : deux failles critiques désormais exploitées&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Acronis : une faille de sauvegarde exploitée dans la nature&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Woolworths : jusqu'à 14 millions d'Australiens concernés par une fuite&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Chrome retire sa confiance à la courbe P-256 en mars 2027&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2391759-le-web-a-trois-mois-pour-sadapter-google-chrome-va-lacher-une-partie-des-certificats-https-apres-lalerte-de-la-nsa.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.01net.com/actualites/une-raison-daller-plus-vite-apres-lalerte-de-la-nsa-cloudflare-nordvpn-et-wireguard-accelerent-sur-le-chiffrement-post-quantique.html"&gt;01net&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/chiffrement-post-quantique-les-6-actions-recommandees-par-la-nsa-et-lalerte-de-werner-vogels-amazon-sur-vos-donnees-509257.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/le-bitcoin-plonge-a-51-000-dollars-sur-fond-de-panique-quantique-509279.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Qwen4-35B-A3B : Alibaba publie un modèle plus compact, aux poids ouverts&lt;/b&gt; — &lt;a href="https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] OneDrive deviendra l'emplacement par défaut de vos documents Office&lt;/b&gt; — &lt;a href="https://www.01net.com/actualites/microsoft-va-sauvegarder-tous-vos-documents-office-sur-onedrive.html"&gt;01net&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Bouygues Telecom et Ericsson : l'IA augmente de 13 % les débits 5G&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/bouygues-telecom-et-ericsson-dopent-les-debits-5g-grace-a-l-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Datacenters d'IA : menace iranienne et plainte contre Microsoft&lt;/b&gt; — &lt;a href="https://cloud-computing.developpez.com/actu/389770/L-Iran-menace-d-attaquer-les-centres-de-donnees-d-IA-des-Etats-Unis-des-internautes-americains-n-y-voient-aucun-inconvenient-et-suggerent-des-cibles-au-Texas-en-Arizona-dans-l-Ohio-et-en-Louisiane/"&gt;Developpez.com&lt;/a&gt; · &lt;a href="https://droit.developpez.com/actu/389768/Microsoft-poursuivi-en-justice-par-des-familles-excedees-par-le-bruit-incessant-et-les-grincements-aigus-provenant-d-un-centre-de-donnees-les-datacenters-opposent-ecologistes-et-partisans-de-l-innovation/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Intuit cède Mailchimp à Bending Spoons&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/zd-tech-intuit-brade-mailchimp-a-bending-spoons-vos-tarifs-menaces-des-2027-508545.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

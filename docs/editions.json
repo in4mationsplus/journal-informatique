@@ -1,5 +1,87 @@
 [
  {
+  "titre": "Journal du samedi 12 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-12-matin.mp3",
+  "date": "Sat, 12 Dec 2026 05:04:42 +0000",
+  "taille": 1611072,
+  "duree": 269,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Chaos : la police saisit les sites du rançongiciel",
+    "rubrique": "Sécurité",
+    "debut": 20.93,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+     }
+    ]
+   },
+   {
+    "titre": "République tchèque : le ministère de l'Intérieur coupe ses systèmes",
+    "rubrique": "Sécurité",
+    "debut": 66.46,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+     }
+    ]
+   },
+   {
+    "titre": "Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement",
+    "rubrique": "Sécurité",
+    "debut": 103.27,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+     }
+    ]
+   },
+   {
+    "titre": "orjson : des failles critiques non corrigées dans la bibliothèque Python",
+    "rubrique": "Sécurité",
+    "debut": 141.12,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+     }
+    ]
+   },
+   {
+    "titre": "GitLab : des consignes invisibles destinées aux agents d'IA",
+    "rubrique": "IA",
+    "debut": 178.8,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html"
+     }
+    ]
+   },
+   {
+    "titre": "Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts",
+    "rubrique": "Business et régulation",
+    "debut": 219.62,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-matin.mp3"
+ },
+ {
   "titre": "Journal du vendredi 11 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-11-soir.mp3",
   "date": "Fri, 11 Dec 2026 17:05:46 +0000",
@@ -2738,140 +2820,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-04-soir.mp3"
- },
- {
-  "titre": "Journal du vendredi 4 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-04-midi.mp3",
-  "date": "Fri, 04 Dec 2026 11:06:16 +0000",
-  "taille": 2340144,
-  "duree": 390,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Veeam : deux failles critiques désormais exploitées",
-    "rubrique": "Sécurité",
-    "debut": 15.31,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
-     }
-    ]
-   },
-   {
-    "titre": "Acronis : une faille de sauvegarde exploitée dans la nature",
-    "rubrique": "Sécurité",
-    "debut": 56.9,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "Woolworths : jusqu'à 14 millions d'Australiens concernés par une fuite",
-    "rubrique": "Sécurité",
-    "debut": 93.17,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-     }
-    ]
-   },
-   {
-    "titre": "Chrome retire sa confiance à la courbe P-256 en mars 2027",
-    "rubrique": "Sécurité",
-    "debut": 131.9,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2391759-le-web-a-trois-mois-pour-sadapter-google-chrome-va-lacher-une-partie-des-certificats-https-apres-lalerte-de-la-nsa.html"
-     },
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/une-raison-daller-plus-vite-apres-lalerte-de-la-nsa-cloudflare-nordvpn-et-wireguard-accelerent-sur-le-chiffrement-post-quantique.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/chiffrement-post-quantique-les-6-actions-recommandees-par-la-nsa-et-lalerte-de-werner-vogels-amazon-sur-vos-donnees-509257.htm#xtor=RSS-1"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/le-bitcoin-plonge-a-51-000-dollars-sur-fond-de-panique-quantique-509279.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers"
-     }
-    ]
-   },
-   {
-    "titre": "Qwen4-35B-A3B : Alibaba publie un modèle plus compact, aux poids ouverts",
-    "rubrique": "IA",
-    "debut": 194.71,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/"
-     }
-    ]
-   },
-   {
-    "titre": "OneDrive deviendra l'emplacement par défaut de vos documents Office",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 235.46,
-    "liens": [
-     {
-      "source": "01net",
-      "lien": "https://www.01net.com/actualites/microsoft-va-sauvegarder-tous-vos-documents-office-sur-onedrive.html"
-     }
-    ]
-   },
-   {
-    "titre": "Bouygues Telecom et Ericsson : l'IA augmente de 13 % les débits 5G",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 276.82,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bouygues-telecom-et-ericsson-dopent-les-debits-5g-grace-a-l-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Datacenters d'IA : menace iranienne et plainte contre Microsoft",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 313.75,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://cloud-computing.developpez.com/actu/389770/L-Iran-menace-d-attaquer-les-centres-de-donnees-d-IA-des-Etats-Unis-des-internautes-americains-n-y-voient-aucun-inconvenient-et-suggerent-des-cibles-au-Texas-en-Arizona-dans-l-Ohio-et-en-Louisiane/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/389768/Microsoft-poursuivi-en-justice-par-des-familles-excedees-par-le-bruit-incessant-et-les-grincements-aigus-provenant-d-un-centre-de-donnees-les-datacenters-opposent-ecologistes-et-partisans-de-l-innovation/"
-     }
-    ]
-   },
-   {
-    "titre": "Intuit cède Mailchimp à Bending Spoons",
-    "rubrique": "Business et régulation",
-    "debut": 350.64,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/zd-tech-intuit-brade-mailchimp-a-bending-spoons-vos-tarifs-menaces-des-2027-508545.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-04-midi.mp3"
  }
 ]
