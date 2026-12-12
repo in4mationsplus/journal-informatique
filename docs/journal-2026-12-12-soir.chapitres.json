@@ -1,0 +1,19 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.74,
+   "title": "Des jeux vidéo pour distraire les agents d'IA attaquants",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+  },
+  {
+   "startTime": 56.54,
+   "title": "Applications mobiles et fraude financière",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+  }
+ ]
+}

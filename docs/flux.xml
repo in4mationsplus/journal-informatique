@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 12 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-12-soir.mp3</guid>
+<pubDate>Sat, 12 Dec 2026 17:04:28 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-soir.mp3" length="602352" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-12-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Des jeux vidéo pour distraire les agents d'IA attaquants&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Applications mobiles et fraude financière&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 12 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-12-midi.mp3</guid>
 <pubDate>Sat, 12 Dec 2026 11:04:33 +0000</pubDate>
@@ -338,20 +347,6 @@
 <enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-midi.mp3" length="333936" type="audio/mpeg"/>
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-05-midi.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] BrixHub : trois mises en examen pour des données volées&lt;/b&gt; — &lt;a href="https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 5 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-05-matin.mp3</guid>
-<pubDate>Sat, 05 Dec 2026 05:04:50 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-matin.mp3" length="1957392" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-05-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] TeamCity : une faille critique exploitée pour détourner des agents de build&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Next.js 16.5 : des builds plus rapides et un support expérimental de Go&lt;/b&gt; — &lt;a href="https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

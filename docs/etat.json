@@ -2093,7 +2093,20 @@
   "https://www.numerama.com/sciences/2399593-tir-de-laser-vert-dans-paris-ce-dimanche-spacex-enchaine-les-missions-fonds-decran-gratuits-de-la-nasa-le-recap-sciences-de-la-semaine.html": 1797073473.2774355,
   "https://www.zdnet.fr/guide-achat/les-nouveaux-ecouteurs-de-bose-a-99-dollars-me-permettent-de-rester-connecte-sans-renoncer-a-la-reduction-active-du-bruit-anc-509770.htm#xtor=RSS-1": 1797073473.2774355,
   "https://www.zdnet.fr/publicite/pc-portables-professionnels-quel-modele-choisir-selon-le-profil-du-salarie-510020.htm#xtor=RSS-1": 1797073473.2774355,
-  "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/": 1797073473.2774355
+  "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/": 1797073473.2774355,
+  "https://www.numerama.com/pop-culture/2399357-en-attendant-avengers-doomsday-on-vous-resume-deadpool-wolverine.html": 1797095068.3343194,
+  "https://www.numerama.com/pop-culture/2396025-test-de-dawn-of-war-iv-lempereur-protege-linterface-un-peu-moins.html": 1797095068.3343194,
+  "https://www.numerama.com/pop-culture/2399625-spyro-a-realm-beyond-ou-precommander-le-retour-du-dragon-le-plus-mignon-du-jeu-video.html": 1797095068.3343194,
+  "https://www.numerama.com/pop-culture/2399683-game-awards-2026-avengers-endgame-extended-gratuit-le-recap-pop-culture-de-la-semaine.html": 1797095068.3343194,
+  "https://www.numerama.com/vroom/2399695-recharge-en-36-secondes-lex-patron-de-vw-dezingue-les-electriques-chinoises-et-ferrari-admet-setre-trompe-sur-la-luce-le-recap-vroom-de-la-semaine.html": 1797095068.3343194,
+  "https://www.numerama.com/tech/2398001-pourquoi-une-main-robotique-est-si-difficile-a-faire-les-3-verrous-qui-bloquent-encore.html": 1797095068.3343194,
+  "https://www.numerama.com/tech/2390299-we-suivant-ces-geeks-qui-incarnent-le-virage-tech-de-lindustrie-de-defense.html": 1797095068.3343194,
+  "https://www.numerama.com/pop-culture/2399917-disney-va-diffuser-un-documentaire-sur-le-back-to-back-du-psg-voici-la-date-de-sortie.html": 1797095068.3343194,
+  "https://www.numerama.com/pop-culture/2399481-un-projet-abandonne-puis-une-classe-dans-trois-jeux-la-drole-de-trajectoire-de-welsh-shedar-la-nouvelle-serie-dankama.html": 1797095068.3343194,
+  "https://next.ink/273832/flock-en-attendant-liapocalypse/": 1797095068.3343194,
+  "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/": 1797095068.3343194,
+  "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": 1797095068.3343194,
+  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": 1797095068.3343194
  },
  "sujets_recents": [
   {
@@ -2863,9 +2876,55 @@
   {
    "titre": "OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo",
    "t": 1797073473.2774355
+  },
+  {
+   "titre": "Des jeux vidéo pour distraire les agents d'IA attaquants",
+   "t": 1797095068.3343194
+  },
+  {
+   "titre": "Applications mobiles et fraude financière",
+   "t": 1797095068.3343194
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 12 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-12-soir.mp3",
+   "date": "Sat, 12 Dec 2026 17:04:28 +0000",
+   "taille": 602352,
+   "duree": 100,
+   "notes": "<p><b>[Sécurité] Des jeux vidéo pour distraire les agents d'IA attaquants</b> — <a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Applications mobiles et fraude financière</b> — <a href=\"https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/\">BleepingComputer</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Des jeux vidéo pour distraire les agents d'IA attaquants",
+     "rubrique": "Sécurité",
+     "debut": 15.74,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+      }
+     ]
+    },
+    {
+     "titre": "Applications mobiles et fraude financière",
+     "rubrique": "Sécurité",
+     "debut": 56.54,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 12 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-12-midi.mp3",
@@ -5448,103 +5507,6 @@
       {
        "source": "ZATAZ",
        "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 5 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-05-matin.mp3",
-   "date": "Sat, 05 Dec 2026 05:04:50 +0000",
-   "taille": 1957392,
-   "duree": 326,
-   "notes": "<p><b>[Sécurité] TeamCity : une faille critique exploitée pour détourner des agents de build</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/\">BleepingComputer</a></p>\n<p><b>[Sécurité] G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant</b> — <a href=\"https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/\">BleepingComputer</a></p>\n<p><b>[Sécurité] IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier</b> — <a href=\"https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030\">Le Monde Informatique</a></p>\n<p><b>[IA] OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/\">Developpez.com</a></p>\n<p><b>[IA] Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux</b> — <a href=\"https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Développement] Next.js 16.5 : des builds plus rapides et un support expérimental de Go</b> — <a href=\"https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint</b> — <a href=\"https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "TeamCity : une faille critique exploitée pour détourner des agents de build",
-     "rubrique": "Sécurité",
-     "debut": 19.63,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
-      }
-     ]
-    },
-    {
-     "titre": "G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant",
-     "rubrique": "Sécurité",
-     "debut": 67.82,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
-      }
-     ]
-    },
-    {
-     "titre": "IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier",
-     "rubrique": "Sécurité",
-     "debut": 107.81,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"
-      }
-     ]
-    },
-    {
-     "titre": "OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2",
-     "rubrique": "IA",
-     "debut": 151.01,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"
-      }
-     ]
-    },
-    {
-     "titre": "Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux",
-     "rubrique": "IA",
-     "debut": 195.98,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/pratique/ia-pratique-42-des-publications-sur-linkedin-seraient-generees-par-lintelligence-artificielle-et-voici-comment-vous-pouvez-le-detecter-vous-meme-509253.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Next.js 16.5 : des builds plus rapides et un support expérimental de Go",
-     "rubrique": "Développement",
-     "debut": 237.05,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"
-      }
-     ]
-    },
-    {
-     "titre": "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
-     "rubrique": "Business et régulation",
-     "debut": 281.35,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1"
       }
      ]
     }
