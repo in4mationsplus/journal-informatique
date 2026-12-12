@@ -2083,41 +2083,19 @@
   "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/": 1797051882.337031,
   "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": 1797051882.337031,
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": 1797051882.337031,
-  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": 1797051882.337031
+  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": 1797051882.337031,
+  "https://www.numerama.com/tech/2399905-mosimann-a-compose-un-morceau-pour-le-patron-dapple-et-cest-tres-cool.html": 1797073473.2774355,
+  "https://www.numerama.com/pop-culture/1205756-imax-dolby-cinema-infinity-vision-quelle-est-la-meilleure-technologie-pour-avengers-doomsday-et-dune-3.html": 1797073473.2774355,
+  "https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html": 1797073473.2774355,
+  "https://www.numerama.com/pop-culture/2399867-cest-historique-netflix-est-sur-le-point-de-diffuser-la-coupe-du-monde-de-football-pour-38-milliards-de-dollars.html": 1797073473.2774355,
+  "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html": 1797073473.2774355,
+  "https://www.numerama.com/tech/2399435-grosbill-retire-70-e-au-ssd-portable-lenovo-ps6s-de-1-to-apres-une-annee-de-flambee-de-la-memoire-flash.html": 1797073473.2774355,
+  "https://www.numerama.com/sciences/2399593-tir-de-laser-vert-dans-paris-ce-dimanche-spacex-enchaine-les-missions-fonds-decran-gratuits-de-la-nasa-le-recap-sciences-de-la-semaine.html": 1797073473.2774355,
+  "https://www.zdnet.fr/guide-achat/les-nouveaux-ecouteurs-de-bose-a-99-dollars-me-permettent-de-rester-connecte-sans-renoncer-a-la-reduction-active-du-bruit-anc-509770.htm#xtor=RSS-1": 1797073473.2774355,
+  "https://www.zdnet.fr/publicite/pc-portables-professionnels-quel-modele-choisir-selon-le-profil-du-salarie-510020.htm#xtor=RSS-1": 1797073473.2774355,
+  "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/": 1797073473.2774355
  },
  "sujets_recents": [
-  {
-   "titre": "TeamCity : une faille critique exploitée pour détourner des agents de build",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "G.SKILL : le site du fabricant piraté pour diffuser un logiciel malveillant",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "IA et chiffrement : l'Anssi écarte le risque immédiat mais fixe un calendrier",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "OpenAI : des difficultés à lever des fonds et une demande décevante pour GPT-6.2",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "Détecter les contenus générés par IA : GPTZero analyse les réseaux sociaux",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "Next.js 16.5 : des builds plus rapides et un support expérimental de Go",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "Microsoft 365 : l'enregistrement dans le cloud par défaut s'étend à Excel et PowerPoint",
-   "t": 1796447090.3113534
-  },
-  {
-   "titre": "BrixHub : trois mises en examen pour des données volées",
-   "t": 1796468629.8849654
-  },
   {
    "titre": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
    "t": 1796490277.4328053
@@ -2877,9 +2855,55 @@
   {
    "titre": "Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts",
    "t": 1797051882.337031
+  },
+  {
+   "titre": "Une agence de communication piratée pour piéger des journalistes",
+   "t": 1797073473.2774355
+  },
+  {
+   "titre": "OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo",
+   "t": 1797073473.2774355
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 12 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-12-midi.mp3",
+   "date": "Sat, 12 Dec 2026 11:04:33 +0000",
+   "taille": 696384,
+   "duree": 116,
+   "notes": "<p><b>[Sécurité] Une agence de communication piratée pour piéger des journalistes</b> — <a href=\"https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/\">ZATAZ</a></p>\n<p><b>[IA] OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo</b> — <a href=\"https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html\">Numerama</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Une agence de communication piratée pour piéger des journalistes",
+     "rubrique": "Sécurité",
+     "debut": 17.64,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo",
+     "rubrique": "IA",
+     "debut": 61.61,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 12 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-12-matin.mp3",
@@ -5521,182 +5545,6 @@
       {
        "source": "ZDNet",
        "lien": "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du vendredi 4 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-04-soir.mp3",
-   "date": "Fri, 04 Dec 2026 17:05:50 +0000",
-   "taille": 3280032,
-   "duree": 547,
-   "notes": "<p><b>[Sécurité] La NSA demande à OpenAI et Anthropic de suspendre leurs recherches en cryptographie</b> — <a href=\"https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet\">Le Monde Informatique</a> · <a href=\"https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/\">ZATAZ</a> · <a href=\"https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/\">Developpez.com</a></p>\n<p><b>[Sécurité] Des failles d'OpenEMR exploitées en moins de vingt-quatre heures</b> — <a href=\"https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Roblox : 820 vidéos YouTube pour diffuser des extensions Chrome piégées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Fuites de données : AstraZeneca, Kubii et le champagne</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients\">Le Monde Informatique</a> · <a href=\"https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/\">Next</a> · <a href=\"https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/\">ZATAZ</a> · <a href=\"https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/\">ZATAZ</a></p>\n<p><b>[IA] Gemini 3.8 Flash en tête d'un classement de la triche</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/\">Developpez.com</a></p>\n<p><b>[IA] Les coûts des agents d'IA dérapent en entreprise</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois\">Le Monde Informatique</a> · <a href=\"https://www.lemondeinformatique.fr/it-direction/julien-kopp-deloitte-l-ere-du-tokenmaxxing-c-est-fini\">Le Monde Informatique</a></p>\n<p><b>[Développement] Laravel Go : un framework web pour Go en bêta</b> — <a href=\"https://go.developpez.com/actu/389774/Actuellement-en-version-beta-Laravel-Go-integre-le-routage-la-validation-les-modeles-les-files-d-attente-les-workflows-et-Inertia-de-Laravel-aux-bibliotheques-net-http-et-aux-goroutines-de-Go/\">Developpez.com</a></p>\n<p><b>[Développement] Terminal Intelligent 0.3.33 et la norme OSC 7501</b> — <a href=\"https://microsoft.developpez.com/actu/389775/Microsoft-publie-Terminal-Intelligent-0-3-33-avec-la-prise-en-charge-de-la-norme-OSC-7501-et-des-ameliorations-en-termes-de-qualite-au-niveau-des-agents-IA-de-la-barre-laterale-et-des-sessions/\">Developpez.com</a></p>\n<p><b>[Développement] Bluesky : le protocole AT accueille des Spaces privés</b> — <a href=\"https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/\">Next</a></p>\n<p><b>[Cloud et infrastructure] IBM et S3NS portent Maximo sur le cloud de confiance</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Goldman Sachs voit les premiers effets de l'IA sur l'emploi</b> — <a href=\"https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Free actualise ses conditions sur l'entraînement de ses IA</b> — <a href=\"https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "La NSA demande à OpenAI et Anthropic de suspendre leurs recherches en cryptographie",
-     "rubrique": "Sécurité",
-     "debut": 15.82,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet"
-      },
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/"
-      }
-     ]
-    },
-    {
-     "titre": "Des failles d'OpenEMR exploitées en moins de vingt-quatre heures",
-     "rubrique": "Sécurité",
-     "debut": 72.1,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-      }
-     ]
-    },
-    {
-     "titre": "Roblox : 820 vidéos YouTube pour diffuser des extensions Chrome piégées",
-     "rubrique": "Sécurité",
-     "debut": 112.22,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
-      }
-     ]
-    },
-    {
-     "titre": "Fuites de données : AstraZeneca, Kubii et le champagne",
-     "rubrique": "Sécurité",
-     "debut": 153.86,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/"
-      },
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/"
-      },
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/"
-      }
-     ]
-    },
-    {
-     "titre": "Gemini 3.8 Flash en tête d'un classement de la triche",
-     "rubrique": "IA",
-     "debut": 201.05,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/"
-      }
-     ]
-    },
-    {
-     "titre": "Les coûts des agents d'IA dérapent en entreprise",
-     "rubrique": "IA",
-     "debut": 243.1,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/it-direction/julien-kopp-deloitte-l-ere-du-tokenmaxxing-c-est-fini"
-      }
-     ]
-    },
-    {
-     "titre": "Laravel Go : un framework web pour Go en bêta",
-     "rubrique": "Développement",
-     "debut": 287.83,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://go.developpez.com/actu/389774/Actuellement-en-version-beta-Laravel-Go-integre-le-routage-la-validation-les-modeles-les-files-d-attente-les-workflows-et-Inertia-de-Laravel-aux-bibliotheques-net-http-et-aux-goroutines-de-Go/"
-      }
-     ]
-    },
-    {
-     "titre": "Terminal Intelligent 0.3.33 et la norme OSC 7501",
-     "rubrique": "Développement",
-     "debut": 332.93,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://microsoft.developpez.com/actu/389775/Microsoft-publie-Terminal-Intelligent-0-3-33-avec-la-prise-en-charge-de-la-norme-OSC-7501-et-des-ameliorations-en-termes-de-qualite-au-niveau-des-agents-IA-de-la-barre-laterale-et-des-sessions/"
-      }
-     ]
-    },
-    {
-     "titre": "Bluesky : le protocole AT accueille des Spaces privés",
-     "rubrique": "Développement",
-     "debut": 377.35,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/272308/bluesky-co-le-protocole-at-a-maintenant-ses-spaces-prives/"
-      }
-     ]
-    },
-    {
-     "titre": "IBM et S3NS portent Maximo sur le cloud de confiance",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 417.74,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/adopt-ai-ibm-et-s3ns-renforcent-leur-partenariat-autour-du-cloud-de-confiance"
-      }
-     ]
-    },
-    {
-     "titre": "Goldman Sachs voit les premiers effets de l'IA sur l'emploi",
-     "rubrique": "Business et régulation",
-     "debut": 460.99,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/"
-      }
-     ]
-    },
-    {
-     "titre": "Free actualise ses conditions sur l'entraînement de ses IA",
-     "rubrique": "Business et régulation",
-     "debut": 500.57,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/"
       }
      ]
     }

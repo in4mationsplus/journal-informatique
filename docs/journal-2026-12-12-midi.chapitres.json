@@ -1,0 +1,19 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.64,
+   "title": "Une agence de communication piratée pour piéger des journalistes",
+   "url": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/"
+  },
+  {
+   "startTime": 61.61,
+   "title": "OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo",
+   "url": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html"
+  }
+ ]
+}
