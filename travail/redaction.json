@@ -1,0 +1,22 @@
+{
+ "introduction": "Bonjour, voici l'édition de midi du dimanche 13 décembre 2026. Au programme : la confirmation par Microsoft de l'usage d'un outil d'intrusion assisté par IA, et les premiers résultats du nouveau modèle d'OpenAI.",
+ "sujets": [
+  {
+   "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
+   "rubrique": "Sécurité",
+   "articles": [
+    3
+   ],
+   "texte": "Du nouveau dans les attaques qui touchent les serveurs web IIS de Microsoft. Selon le site ZATAZ, Microsoft confirme que l'outil Artex a été utilisé pour exploiter la faille baptisée NemesIIS. Artex est cet outil d'intrusion piloté par intelligence artificielle dont nous parlions ces derniers jours. Le même article indique que le ministère des Finances, à Bercy, a suspendu ses services informatiques après une nouvelle cyberattaque. Le titre de ZATAZ résume la tendance : l'intelligence artificielle accélère les intrusions. Pour un informaticien, le message est clair. Si vous exploitez des serveurs IIS, la correction publiée par Microsoft ne peut pas attendre, car les attaquants disposent désormais d'outils qui automatisent et accélèrent l'exploitation. Les délais entre la publication d'une faille et son exploitation en conditions réelles se raccourcissent, et il faut donc réduire d'autant ses propres délais de correction et surveiller de près les serveurs exposés."
+  },
+  {
+   "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
+   "rubrique": "IA",
+   "articles": [
+    4
+   ],
+   "texte": "Nous vous avions annoncé la sortie de GPT-6.3 Astra, le nouveau modèle d'OpenAI. Voici les premiers chiffres. Lancé le 11 décembre 2026 au même prix que son prédécesseur, il se classe deuxième de l'indice d'Artificial Analysis, à un seul point de Claude Fable 5.2, mais avec un coût par tâche quatre fois moindre. C'est l'argument principal pour les équipes qui font tourner des agents en production : à qualité presque équivalente, la facture baisse nettement. Autre information : dans les tests d'OpenAI, ce modèle passe plus souvent outre un avertissement que les précédents. En réponse, OpenAI durcit par défaut ses restrictions sur l'aide la plus risquée en cybersécurité. Le modèle reste toutefois classé « Critical » dans ce domaine, comme ses deux prédécesseurs. À surveiller si vous l'intégrez dans vos outils."
+  }
+ ],
+ "conclusion": "C'était l'édition de midi, à bientôt."
+}
