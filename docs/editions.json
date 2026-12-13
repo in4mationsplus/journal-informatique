@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du dimanche 13 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-13-midi.mp3",
+  "date": "Sun, 13 Dec 2026 11:04:35 +0000",
+  "taille": 769392,
+  "duree": 128,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
+    "rubrique": "Sécurité",
+    "debut": 13.82,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/"
+     }
+    ]
+   },
+   {
+    "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
+    "rubrique": "IA",
+    "debut": 72.74,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-midi.mp3"
+ },
+ {
   "titre": "Journal du dimanche 13 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-13-matin.mp3",
   "date": "Sun, 13 Dec 2026 05:04:36 +0000",
@@ -2585,54 +2623,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-06-matin.mp3"
- },
- {
-  "titre": "Journal du samedi 5 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-05-soir.mp3",
-  "date": "Sat, 05 Dec 2026 17:04:37 +0000",
-  "taille": 877680,
-  "duree": 146,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
-    "rubrique": "Sécurité",
-    "debut": 18.38,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-     }
-    ]
-   },
-   {
-    "titre": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
-    "rubrique": "Sécurité",
-    "debut": 62.26,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
-     }
-    ]
-   },
-   {
-    "titre": "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
-    "rubrique": "Business et régulation",
-    "debut": 100.1,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-soir.mp3"
  }
 ]

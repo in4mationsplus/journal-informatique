@@ -2109,7 +2109,12 @@
   "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": 1797095068.3343194,
   "https://www.numerama.com/pop-culture/2399545-et-si-gta-6-etait-finalement-un-excellent-jeu-dhorreur.html": 1797138276.351944,
   "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/": 1797138276.351944,
-  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": 1797138276.351944
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": 1797138276.351944,
+  "https://www.numerama.com/tech/2399639-muse-en-france-kit-5g-pour-freebox-et-mozart-des-maths-le-recap-tech-de-la-semaine.html": 1797159875.526068,
+  "https://www.numerama.com/pop-culture/2399283-pourquoi-je-vais-recommencer-gta-6-depuis-le-debut.html": 1797159875.526068,
+  "https://www.numerama.com/vroom/2398253-la-meilleure-voiture-electrique-nest-pas-toujours-la-derniere-sortie.html": 1797159875.526068,
+  "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/": 1797159875.526068,
+  "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/": 1797159875.526068
  },
  "sujets_recents": [
   {
@@ -2875,9 +2880,55 @@
   {
    "titre": "EVE Online : une fuite de données révèle l'identité réelle de joueurs",
    "t": 1797138276.351944
+  },
+  {
+   "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
+   "t": 1797159875.526068
+  },
+  {
+   "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
+   "t": 1797159875.526068
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 13 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-13-midi.mp3",
+   "date": "Sun, 13 Dec 2026 11:04:35 +0000",
+   "taille": 769392,
+   "duree": 128,
+   "notes": "<p><b>[Sécurité] Microsoft confirme l'usage d'Artex contre la faille NemesIIS</b> — <a href=\"https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/\">ZATAZ</a></p>\n<p><b>[IA] GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche</b> — <a href=\"https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/\">ActuIA</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
+     "rubrique": "Sécurité",
+     "debut": 13.82,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/"
+      }
+     ]
+    },
+    {
+     "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
+     "rubrique": "IA",
+     "debut": 72.74,
+     "liens": [
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 13 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-13-matin.mp3",
@@ -5460,55 +5511,6 @@
       {
        "source": "BleepingComputer",
        "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 5 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-05-soir.mp3",
-   "date": "Sat, 05 Dec 2026 17:04:37 +0000",
-   "taille": 877680,
-   "duree": 146,
-   "notes": "<p><b>[Sécurité] GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients</b> — <a href=\"https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès</b> — <a href=\"https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/\">Developpez.com</a></p>\n<p><b>[Sécurité] Un site volontairement vulnérable pour empoisonner le marché des données volées</b> — <a href=\"https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients",
-     "rubrique": "Sécurité",
-     "debut": 18.38,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-      }
-     ]
-    },
-    {
-     "titre": "Un site volontairement vulnérable pour empoisonner le marché des données volées",
-     "rubrique": "Sécurité",
-     "debut": 62.26,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
-      }
-     ]
-    },
-    {
-     "titre": "Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès",
-     "rubrique": "Business et régulation",
-     "debut": 100.1,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"
       }
      ]
     }
