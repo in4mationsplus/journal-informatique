@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 13 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-13-matin.mp3</guid>
+<pubDate>Sun, 13 Dec 2026 05:04:36 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-matin.mp3" length="593136" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Cyberattaque à la direction générale du Trésor&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] EVE Online : une fuite de données révèle l'identité réelle de joueurs&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 12 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-12-soir.mp3</guid>
 <pubDate>Sat, 12 Dec 2026 17:04:28 +0000</pubDate>
@@ -339,14 +348,6 @@
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] GL.iNet admet avoir utilisé des shells inversés sur des routeurs de clients&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Elizabeth Warren accuse Jensen Huang d'avoir menti au Congrès&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Sécurité] Un site volontairement vulnérable pour empoisonner le marché des données volées&lt;/b&gt; — &lt;a href="https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 5 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-05-midi.mp3</guid>
-<pubDate>Sat, 05 Dec 2026 11:03:49 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-midi.mp3" length="333936" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-05-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] BrixHub : trois mises en examen pour des données volées&lt;/b&gt; — &lt;a href="https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

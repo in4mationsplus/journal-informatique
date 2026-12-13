@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du dimanche 13 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-13-matin.mp3",
+  "date": "Sun, 13 Dec 2026 05:04:36 +0000",
+  "taille": 593136,
+  "duree": 99,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Cyberattaque à la direction générale du Trésor",
+    "rubrique": "Sécurité",
+    "debut": 13.61,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"
+     }
+    ]
+   },
+   {
+    "titre": "EVE Online : une fuite de données révèle l'identité réelle de joueurs",
+    "rubrique": "Sécurité",
+    "debut": 60.1,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-matin.mp3"
+ },
+ {
   "titre": "Journal du samedi 12 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-12-soir.mp3",
   "date": "Sat, 12 Dec 2026 17:04:28 +0000",
@@ -2596,32 +2634,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-soir.mp3"
- },
- {
-  "titre": "Journal du samedi 5 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-05-midi.mp3",
-  "date": "Sat, 05 Dec 2026 11:03:49 +0000",
-  "taille": 333936,
-  "duree": 56,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "BrixHub : trois mises en examen pour des données volées",
-    "rubrique": "Sécurité",
-    "debut": 12.07,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-05-midi.mp3"
  }
 ]
