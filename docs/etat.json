@@ -2114,7 +2114,15 @@
   "https://www.numerama.com/pop-culture/2399283-pourquoi-je-vais-recommencer-gta-6-depuis-le-debut.html": 1797159875.526068,
   "https://www.numerama.com/vroom/2398253-la-meilleure-voiture-electrique-nest-pas-toujours-la-derniere-sortie.html": 1797159875.526068,
   "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/": 1797159875.526068,
-  "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/": 1797159875.526068
+  "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/": 1797159875.526068,
+  "https://www.numerama.com/pop-culture/2399343-en-attendant-avengers-doomsday-on-vous-resume-captain-america-brave-new-world.html": 1797181425.0415285,
+  "https://www.numerama.com/pop-culture/2397249-harry-potter-poche-ebook-audio-ou-illustre-comment-choisir-ledition-ideale-pour-vous.html": 1797181425.0415285,
+  "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html": 1797181425.0415285,
+  "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html": 1797181425.0415285,
+  "https://www.numerama.com/sciences/2397841-le-jour-ou-des-employes-de-la-nasa-ont-derobe-pour-21-millions-de-dollars-de-roches-lunaires.html": 1797181425.0415285,
+  "https://www.numerama.com/pop-culture/2392659-pour-la-sortie-de-dune-lego-lance-un-nouveau-set-impressionnant-avec-le-ver-des-sables-darrakis-en-precommande.html": 1797181425.0415285,
+  "https://www.numerama.com/pop-culture/2399561-guerre-froide-chez-dc-james-gunn-voulait-absorber-le-batman-de-robert-pattinson-matt-reeves-a-vu-rouge.html": 1797181425.0415285,
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": 1797181425.0415285
  },
  "sujets_recents": [
   {
@@ -2888,9 +2896,40 @@
   {
    "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
    "t": 1797159875.526068
+  },
+  {
+   "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
+   "t": 1797181425.0415285
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 13 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-13-soir.mp3",
+   "date": "Sun, 13 Dec 2026 17:03:45 +0000",
+   "taille": 347472,
+   "duree": 58,
+   "notes": "<p><b>[Sécurité] AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA</b> — <a href=\"https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html\">Numerama</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
+     "rubrique": "Sécurité",
+     "debut": 12.55,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 13 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-13-midi.mp3",
@@ -5473,44 +5512,6 @@
       {
        "source": "ZDNet",
        "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du dimanche 6 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-06-matin.mp3",
-   "date": "Sun, 06 Dec 2026 05:04:20 +0000",
-   "taille": 566496,
-   "duree": 94,
-   "notes": "<p><b>[Sécurité] Mixpanel : une nouvelle intrusion</b> — <a href=\"https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet</b> — <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/\">BleepingComputer</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Mixpanel : une nouvelle intrusion",
-     "rubrique": "Sécurité",
-     "debut": 15.82,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-      }
-     ]
-    },
-    {
-     "titre": "Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet",
-     "rubrique": "Sécurité",
-     "debut": 55.73,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
       }
      ]
     }

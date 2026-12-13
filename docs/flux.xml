@@ -7,6 +7,14 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 13 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-13-soir.mp3</guid>
+<pubDate>Sun, 13 Dec 2026 17:03:45 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-soir.mp3" length="347472" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du dimanche 13 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-13-midi.mp3</guid>
 <pubDate>Sun, 13 Dec 2026 11:04:35 +0000</pubDate>
@@ -338,15 +346,6 @@
 &lt;p&gt;&lt;b&gt;[IA] Mixture of experts : comment faire grossir un modèle sans exploser les coûts&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] HPE propose les baies d'IA d'AMD face à Dell et Nvidia&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] L'Anssi évalue la maturité des organisations face à l'open source&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 6 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-06-matin.mp3</guid>
-<pubDate>Sun, 06 Dec 2026 05:04:20 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-06-matin.mp3" length="566496" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-06-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Mixpanel : une nouvelle intrusion&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

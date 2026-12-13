@@ -1,5 +1,32 @@
 [
  {
+  "titre": "Journal du dimanche 13 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-13-soir.mp3",
+  "date": "Sun, 13 Dec 2026 17:03:45 +0000",
+  "taille": 347472,
+  "duree": 58,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
+    "rubrique": "Sécurité",
+    "debut": 12.55,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-soir.mp3"
+ },
+ {
   "titre": "Journal du dimanche 13 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-13-midi.mp3",
   "date": "Sun, 13 Dec 2026 11:04:35 +0000",
@@ -2585,43 +2612,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-07-matin.mp3"
- },
- {
-  "titre": "Journal du dimanche 6 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-06-matin.mp3",
-  "date": "Sun, 06 Dec 2026 05:04:20 +0000",
-  "taille": 566496,
-  "duree": 94,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Mixpanel : une nouvelle intrusion",
-    "rubrique": "Sécurité",
-    "debut": 15.82,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic et OpenAI confirment des faiblesses dans la cryptographie d'Internet",
-    "rubrique": "Sécurité",
-    "debut": 55.73,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-06-matin.mp3"
  }
 ]
