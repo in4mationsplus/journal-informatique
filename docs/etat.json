@@ -2122,7 +2122,14 @@
   "https://www.numerama.com/sciences/2397841-le-jour-ou-des-employes-de-la-nasa-ont-derobe-pour-21-millions-de-dollars-de-roches-lunaires.html": 1797181425.0415285,
   "https://www.numerama.com/pop-culture/2392659-pour-la-sortie-de-dune-lego-lance-un-nouveau-set-impressionnant-avec-le-ver-des-sables-darrakis-en-precommande.html": 1797181425.0415285,
   "https://www.numerama.com/pop-culture/2399561-guerre-froide-chez-dc-james-gunn-voulait-absorber-le-batman-de-robert-pattinson-matt-reeves-a-vu-rouge.html": 1797181425.0415285,
-  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": 1797181425.0415285
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": 1797181425.0415285,
+  "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html": 1797224687.6310625,
+  "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/": 1797224687.6310625,
+  "https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/": 1797224687.6310625,
+  "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/": 1797224687.6310625,
+  "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/": 1797224687.6310625,
+  "https://intelligence-artificielle.developpez.com/actu/390054/L-ancien-president-US-Barack-Obama-affirme-que-des-dirigeants-de-l-IA-l-avaient-averti-il-y-a-des-annees-des-dangers-de-l-IA-Ce-n-est-pas-une-ruse-Sam-Altman-craint-que-l-IA-ne-detruise-l-humanite/": 1797224687.6310625,
+  "https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/": 1797224687.6310625
  },
  "sujets_recents": [
   {
@@ -2900,9 +2907,85 @@
   {
    "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
    "t": 1797181425.0415285
+  },
+  {
+   "titre": "Meta : Muse Ember 1.1",
+   "t": 1797224687.6310625
+  },
+  {
+   "titre": "WordPress 7.2 « Vince »",
+   "t": 1797224687.6310625
+  },
+  {
+   "titre": "Californie : divulguer le rôle de l'IA dans les licenciements",
+   "t": 1797224687.6310625
+  },
+  {
+   "titre": "L'IA fait grimper le prix des voitures",
+   "t": 1797224687.6310625
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 14 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-14-matin.mp3",
+   "date": "Mon, 14 Dec 2026 05:04:47 +0000",
+   "taille": 1035072,
+   "duree": 173,
+   "notes": "<p><b>[IA] Meta : Muse Ember 1.1</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/\">Developpez.com</a></p>\n<p><b>[Développement] WordPress 7.2 « Vince »</b> — <a href=\"https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Californie : divulguer le rôle de l'IA dans les licenciements</b> — <a href=\"https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/\">Developpez.com</a></p>\n<p><b>[Business et régulation] L'IA fait grimper le prix des voitures</b> — <a href=\"https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Meta : Muse Ember 1.1",
+     "rubrique": "IA",
+     "debut": 16.34,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/"
+      }
+     ]
+    },
+    {
+     "titre": "WordPress 7.2 « Vince »",
+     "rubrique": "Développement",
+     "debut": 56.33,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/"
+      }
+     ]
+    },
+    {
+     "titre": "Californie : divulguer le rôle de l'IA dans les licenciements",
+     "rubrique": "Business et régulation",
+     "debut": 95.83,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/"
+      }
+     ]
+    },
+    {
+     "titre": "L'IA fait grimper le prix des voitures",
+     "rubrique": "Business et régulation",
+     "debut": 136.3,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 13 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-13-soir.mp3",
@@ -5408,110 +5491,6 @@
       {
        "source": "ZDNet",
        "lien": "https://www.zdnet.fr/actualites/200-millions-deuros-pour-la-cybersecurite-on-connait-enfin-les-grandes-lignes-du-plan-de-letat-509316.htm#xtor=RSS-1"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du lundi 7 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-07-matin.mp3",
-   "date": "Mon, 07 Dec 2026 05:04:50 +0000",
-   "taille": 1857312,
-   "duree": 310,
-   "notes": "<p><b>[Sécurité] Le FBI appelle à automatiser la défense face aux attaques menées par IA</b> — <a href=\"https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] ArtexPot, un pot de miel qui retourne l'attaque contre les pirates</b> — <a href=\"https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Liberty Mutual enquête sur une fuite chez un prestataire</b> — <a href=\"https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Principal Financial Group met ses systèmes hors ligne après une cyberattaque</b> — <a href=\"https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Monash IVF : des données de santé et de fertilité volées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/\">BleepingComputer</a></p>\n<p><b>[IA] Mixture of experts : comment faire grossir un modèle sans exploser les coûts</b> — <a href=\"https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html\">Numerama</a></p>\n<p><b>[Cloud et infrastructure] HPE propose les baies d'IA d'AMD face à Dell et Nvidia</b> — <a href=\"https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia\">LeMagIT</a></p>\n<p><b>[Business et régulation] L'Anssi évalue la maturité des organisations face à l'open source</b> — <a href=\"https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Le FBI appelle à automatiser la défense face aux attaques menées par IA",
-     "rubrique": "Sécurité",
-     "debut": 19.25,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-      }
-     ]
-    },
-    {
-     "titre": "ArtexPot, un pot de miel qui retourne l'attaque contre les pirates",
-     "rubrique": "Sécurité",
-     "debut": 59.83,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
-      }
-     ]
-    },
-    {
-     "titre": "Liberty Mutual enquête sur une fuite chez un prestataire",
-     "rubrique": "Sécurité",
-     "debut": 96.36,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-      }
-     ]
-    },
-    {
-     "titre": "Principal Financial Group met ses systèmes hors ligne après une cyberattaque",
-     "rubrique": "Sécurité",
-     "debut": 129.77,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-      }
-     ]
-    },
-    {
-     "titre": "Monash IVF : des données de santé et de fertilité volées",
-     "rubrique": "Sécurité",
-     "debut": 165.22,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-      }
-     ]
-    },
-    {
-     "titre": "Mixture of experts : comment faire grossir un modèle sans exploser les coûts",
-     "rubrique": "IA",
-     "debut": 198.1,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html"
-      }
-     ]
-    },
-    {
-     "titre": "HPE propose les baies d'IA d'AMD face à Dell et Nvidia",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 234.31,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia"
-      }
-     ]
-    },
-    {
-     "titre": "L'Anssi évalue la maturité des organisations face à l'open source",
-     "rubrique": "Business et régulation",
-     "debut": 270.86,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/open-source-lanssi-evalue-la-maturite-de-ses-beneficiaires-509345.htm#xtor=RSS-1"
       }
      ]
     }
