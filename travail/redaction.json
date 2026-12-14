@@ -1,0 +1,129 @@
+{
+ "introduction": "Bonjour, nous sommes lundi quatorze décembre deux mille vingt-six, voici l'édition de midi. Au programme : des ministères français piratés, la panne d'Azure et celle de Meta, et la confirmation par GitHub d'une fuite de données clients.",
+ "sujets": [
+  {
+   "titre": "Ministères piratés : Bercy, Santé et Travail",
+   "rubrique": "Sécurité",
+   "articles": [
+    7,
+    37
+   ],
+   "texte": "Le week-end du douze et treize décembre a été chargé pour les équipes de sécurité des administrations françaises. Outre la direction générale du Trésor, dont nous avons déjà parlé, les ministères de la Santé et du Travail ont révélé à leur tour avoir été victimes de cyberattaques. Dans un autre article, Bercy reconnaît une intrusion dans le réseau de l'administration chargée des prévisions économiques de l'État. Selon cette source, les pirates auraient exploité une faille de Microsoft. Plusieurs services ont été coupés le temps de l'enquête, mais Bercy ne dit pas ce que l'attaquant a pu consulter. Pour un informaticien, le message est double : les failles dans les produits Microsoft restent une porte d'entrée privilégiée, et la communication des victimes reste partielle les premiers jours. Si vous administrez des serveurs Microsoft exposés, c'est le bon moment pour vérifier que les derniers correctifs sont bien appliqués."
+  },
+  {
+   "titre": "GitHub confirme l'exfiltration de données clients",
+   "rubrique": "Sécurité",
+   "articles": [
+    19
+   ],
+   "texte": "Sept mois après l'incident de mai, GitHub a publié le compte rendu détaillé de l'attaque, ce que l'on appelle un post-mortem. La nouveauté est une confirmation : des données de clients ont bien été exfiltrées. En mai 2026, la plateforme, utilisée par des millions de développeurs, avait annoncé avoir été piratée. Nous avions déjà évoqué la compromission de milliers de dépôts internes ; ce nouveau document ajoute que des informations appartenant à des clients ont aussi quitté les systèmes de l'entreprise. GitHub explique ce long délai par l'ampleur de l'enquête nécessaire pour comprendre ce qui avait été touché. Pour les équipes qui hébergent leur code ou leurs secrets sur la plateforme, l'épisode rappelle qu'un fournisseur de confiance peut lui-même être compromis, et qu'il faut garder la capacité de renouveler rapidement jetons, clés et accès."
+  },
+  {
+   "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
+   "rubrique": "Sécurité",
+   "articles": [
+    20
+   ],
+   "texte": "Le Premier ministre britannique, Andy Burnham, a révélé que son pays avait été victime d'une cyberattaque russe contre son secteur énergétique. L'annonce a été faite alors qu'il se rend au sommet du G20, qui doit réunir les dirigeants de ses membres à Miami. Les extraits dont nous disposons ne détaillent pas la nature de l'intrusion ni ses conséquences. Ce qu'il faut retenir, c'est le niveau politique de l'accusation : un chef de gouvernement désigne publiquement un État comme responsable d'une attaque contre une infrastructure énergétique. Pour les informaticiens qui travaillent dans l'énergie, les transports ou l'eau, c'est un rappel que ces secteurs sont des cibles stratégiques, et que la segmentation des réseaux industriels et la surveillance des accès restent des priorités."
+  },
+  {
+   "titre": "Look-up : les moteurs de recherche de fuites de données résistent",
+   "rubrique": "Sécurité",
+   "articles": [
+    16
+   ],
+   "texte": "Malgré le coup de filet récent contre Brixhub, les arrestations n'ont pas mis fin au problème des moteurs de recherche illégaux alimentés par des fuites de données, que l'on appelle des look-up. Ces services permettent de retrouver, à partir d'un nom, d'une adresse électronique ou d'un numéro, les informations issues de fuites passées. Selon l'analyse de ZDNet, ils pullulent toujours en ligne, même après les récentes interpellations. L'enseignement pour les professionnels est simple : une fois qu'une donnée a fuité, elle circule durablement et peut être réutilisée pour de l'hameçonnage ou du vol de comptes. Mieux vaut donc limiter les données collectées, imposer l'authentification forte et partir du principe que les mots de passe et identifiants déjà fuités sont connus des attaquants."
+  },
+  {
+   "titre": "Deloitte : les données de paie d'employés accédées",
+   "rubrique": "Sécurité",
+   "articles": [
+    49
+   ],
+   "texte": "Le géant du conseil et de la comptabilité Deloitte informe ses employés qu'une intrusion a permis à des attaquants d'accéder à leurs dossiers de paie et à des informations personnelles. L'accès date de septembre, ce qui signifie que la notification arrive plusieurs mois après les faits. Les données de paie sont particulièrement sensibles : elles regroupent en général l'identité, les coordonnées et des informations financières. Pour les responsables informatiques, deux leçons ressortent. D'abord, les systèmes de ressources humaines et de paie, souvent externalisés ou moins surveillés, sont des cibles de choix. Ensuite, le délai entre l'intrusion et l'information des personnes concernées reste long, ce qui plaide pour des journaux de sécurité conservés assez longtemps afin de reconstituer ce qui a été consulté."
+  },
+  {
+   "titre": "Piratage de l'OM et du RN : un suspect déjà en prison",
+   "rubrique": "Sécurité",
+   "articles": [
+    40
+   ],
+   "texte": "Dans l'affaire dite 84city, un suspect a été interpellé après les piratages visant l'Olympique de Marseille et le Rassemblement national. Selon ZATAZ, le pirate présumé se trouvait déjà en prison. L'enquête met en jeu un agent d'intelligence artificielle, au cœur des investigations, ainsi que des ventes de données qui ont été revendiquées. Les éléments disponibles sont limités, mais l'affaire illustre deux tendances : d'un côté, des fuites de données revendiquées et mises en vente après des piratages d'organisations très exposées ; de l'autre, l'usage d'agents d'IA, qui entre désormais dans le déroulement des enquêtes comme dans celui des attaques. Pour les organisations, cela justifie de surveiller les places de marché de données volées pour détecter rapidement une revendication."
+  },
+  {
+   "titre": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
+   "rubrique": "Sécurité",
+   "articles": [
+    36
+   ],
+   "texte": "Selon une étude du Capgemini Research Institute, seules vingt-six pour cent des organisations s'estiment capables de corriger une faille critique en moins de vingt-quatre heures. Dans le même temps, quatre-vingt-cinq pour cent craignent d'être submergées par la gestion des vulnérabilités. La cause avancée est l'intelligence artificielle, qui accélère à la fois la découverte et l'exploitation des failles, et oblige à revoir les stratégies de cyberdéfense. Les modèles d'IA les plus avancés offrent aussi de nouvelles capacités de défense, mais leur déploiement se heurte à des contraintes techniques, économiques et humaines. Pour un informaticien, le message est de réduire le délai entre la publication d'un correctif et son déploiement, en automatisant l'inventaire des systèmes et en priorisant les failles réellement exploitées."
+  },
+  {
+   "titre": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
+   "rubrique": "IA",
+   "articles": [
+    30
+   ],
+   "texte": "Le dix décembre, Palantir et Thinking Machines Lab ont annoncé un partenariat qui permettra aux entreprises clientes de spécialiser des modèles d'intelligence artificielle à partir de leurs données opérationnelles. Au-delà du rapprochement entre ces deux acteurs, Le Monde Informatique y voit un enseignement pour les directions informatiques : avant le modèle, c'est le socle de données qui compte. Autrement dit, la capacité à transformer les décisions métiers en données exploitables par l'IA conditionne la valeur que l'on peut en tirer. Pour les équipes techniques, cela veut dire investir d'abord dans la qualité, la gouvernance et l'accessibilité des données, plutôt que de courir derrière chaque nouveau modèle."
+  },
+  {
+   "titre": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
+   "rubrique": "Développement",
+   "articles": [
+    47
+   ],
+   "texte": "D'après le rapport State of CMS 2026, quatre-vingt-douze pour cent des développeurs web ont utilisé l'intelligence artificielle dans leur travail avec un système de gestion de contenu. L'enquête a été menée du deux novembre au deux décembre auprès de deux cent quatre-vingt-onze professionnels du web, dont soixante-sept virgule sept pour cent de développeurs, majoritairement expérimentés. Le rapport est controversé en raison de ce faible échantillon, ce qui invite à relativiser le chiffre. Il reste un indice de la place prise par l'IA dans les outils quotidiens des développeurs. Le rapport est consultable en ligne, avec ses jeux de données brutes, ce qui permet à chacun de vérifier la méthode avant d'en tirer des conclusions."
+  },
+  {
+   "titre": "Azure : une panne de stockage touche une douzaine de services",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    23,
+    48,
+    37
+   ],
+   "texte": "Microsoft Azure a subi une panne généralisée dimanche treize décembre, en soirée. L'incident, lié à la couche de stockage Azure Storage, a empêché les clients d'accéder à au moins une douzaine de services dans trente-sept régions, des machines virtuelles aux bases de données. Certaines conséquences se sont fait sentir jusque tard dans la nuit. Selon la page de statut d'Azure, l'incident est attribué à un dysfonctionnement de l'hôte RDAgent, un composant logiciel, et Developpez.com parle d'une mise à jour défectueuse. Par ailleurs, Microsoft 365 a connu des perturbations touchant notamment Outlook, Word et Excel. Pour les architectes, la leçon est connue : une panne de stockage se propage vite à tout ce qui en dépend, et la redondance entre régions ne suffit pas si le défaut vient d'une mise à jour déployée partout."
+  },
+  {
+   "titre": "Meta : panne mondiale dans la nuit de dimanche à lundi",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    32
+   ],
+   "texte": "Instagram, Facebook, WhatsApp et Messenger ont subi des perturbations dans la nuit du treize au quatorze décembre, touchant des utilisateurs dans plusieurs pays, dont la France. La panne a aussi affecté les services professionnels de Meta, notamment WhatsApp Business Platform et Facebook Ads Manager. Pour les entreprises, les conséquences possibles concernent la relation client, passée par WhatsApp, et la gestion des campagnes publicitaires. Les extraits disponibles ne donnent pas la cause. Pour les équipes qui dépendent de ces plateformes, c'est un rappel de prévoir un canal de secours pour joindre les clients, et de ne pas faire reposer un processus critique sur un seul fournisseur externe."
+  },
+  {
+   "titre": "Wikipédia : la facture matérielle triple",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    27
+   ],
+   "texte": "La Wikimedia Foundation voit son budget annuel d'achats de matériel passer de quatre ou cinq millions de dollars à treize millions, à cause de la flambée des prix des composants informatiques. L'organisation exploite environ deux mille cinq cents serveurs. Elle subit aussi une hausse du trafic des robots automatisés, ce qui augmente la charge sur son infrastructure. Pour contenir ses dépenses, elle revoit ses achats et allonge la durée d'exploitation de ses équipements, alors que ses besoins en capacité continuent de progresser. L'exemple est parlant pour tous ceux qui gèrent des serveurs : la hausse du prix des composants se répercute directement sur les budgets, et le trafic des robots devient un poste de coût à part entière."
+  },
+  {
+   "titre": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
+   "rubrique": "Business et régulation",
+   "articles": [
+    44
+   ],
+   "texte": "À partir du douze janvier 2027, le Data Act européen interdit les frais de changement de fournisseur de services en ligne. Selon ActuIA, ce règlement peut s'appliquer aux abonnements d'IA générative des entreprises. Mistral AI l'applique déjà à ses produits d'IA, alors que les conditions d'OpenAI, d'Anthropic, de Microsoft et de Google ne nomment pas leurs offres d'IA générative. Si ces abonnements relèvent bien du règlement, le client obtient un préavis de deux mois au plus et l'export de ses données, mais les pénalités de résiliation anticipée subsistent. Pour les acheteurs informatiques, c'est le moment de relire les contrats d'IA et de vérifier les conditions de sortie et de portabilité des données."
+  },
+  {
+   "titre": "Bill Gates soutient l'encadrement de l'IA avancée",
+   "rubrique": "Business et régulation",
+   "articles": [
+    35
+   ],
+   "texte": "Bill Gates renouvelle son soutien aux propositions des dirigeants d'OpenAI et d'Anthropic visant à encadrer le développement des modèles d'intelligence artificielle les plus avancés. Parmi les mesures défendues figurent le ralentissement de la course aux capacités, des évaluations indépendantes et le maintien du contrôle humain. Ce positionnement d'une figure historique de l'informatique s'ajoute au débat réglementaire en cours, où fournisseurs et pouvoirs publics cherchent un équilibre entre innovation et sécurité. Pour les entreprises qui intègrent ces modèles, il annonce probablement davantage d'exigences d'évaluation et de transparence, ce qui justifie de documenter dès maintenant les usages de l'IA et les choix de fournisseurs."
+  },
+  {
+   "titre": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
+   "rubrique": "Business et régulation",
+   "articles": [
+    38
+   ],
+   "texte": "IBM veut faire de l'informatique quantique une activité industrielle à part entière. Le groupe américain prévoit d'investir plus de dix milliards de dollars sur cinq ans, et vise un carnet de commandes annuel de près de cinq milliards de dollars d'ici 2030. À l'horizon 2036, il estime que cette activité pourrait générer jusqu'à trente milliards de dollars de chiffre d'affaires annuel. Ce sont des objectifs, pas des résultats, et il faut les lire comme tels. Ils montrent néanmoins que les grands acteurs misent sur le quantique comme futur marché, ce qui intéresse les informaticiens, notamment pour la cryptographie et la préparation aux algorithmes résistants au quantique."
+  }
+ ],
+ "conclusion": "Voilà pour l'édition de midi, à ce soir pour la suite."
+}
