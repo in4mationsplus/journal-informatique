@@ -2129,89 +2129,60 @@
   "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/": 1797224687.6310625,
   "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/": 1797224687.6310625,
   "https://intelligence-artificielle.developpez.com/actu/390054/L-ancien-president-US-Barack-Obama-affirme-que-des-dirigeants-de-l-IA-l-avaient-averti-il-y-a-des-annees-des-dangers-de-l-IA-Ce-n-est-pas-une-ruse-Sam-Altman-craint-que-l-IA-ne-detruise-l-humanite/": 1797224687.6310625,
-  "https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/": 1797224687.6310625
+  "https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/": 1797224687.6310625,
+  "https://www.numerama.com/pop-culture/2400817-avengers-doomsday-suivez-le-lancement-en-direct-des-films-a-revoir-aux-premieres-critiques.html": 1797246358.0465338,
+  "https://www.numerama.com/tech/2400869-sony-a-ressuscite-le-casque-du-premier-walkman-et-il-tombe-deja-en-promotion.html": 1797246358.0465338,
+  "https://www.numerama.com/vroom/2400803-volkswagen-concoit-ses-propres-puces-a-dresde-mais-ne-pourra-toujours-pas-se-passer-de-taiwan.html": 1797246358.0465338,
+  "https://www.numerama.com/tech/2400801-un-gta-a-marseille-un-simulateur-du-metro-parisien-les-jeux-video-crees-avec-chatgpt-sont-bluffants.html": 1797246358.0465338,
+  "https://www.numerama.com/pop-culture/2376217-marvels-wolverine-sur-ps5-est-deja-a-moitie-prix-moins-de-trois-mois-apres-sa-sortie.html": 1797246358.0465338,
+  "https://www.numerama.com/pop-culture/2400819-sonic-4-sa-premiere-bande-annonce-pulverise-un-record-historique-avant-meme-sa-sortie-au-cinema.html": 1797246358.0465338,
+  "https://www.numerama.com/tech/2400809-numerama-lance-mode-expert-ecoutez-notre-nouveau-podcast-avec-un-premier-episode-dans-les-coulisses-dapple.html": 1797246358.0465338,
+  "https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html": 1797246358.0465338,
+  "https://www.numerama.com/vroom/2400813-cette-marque-devait-etre-un-tesla-killer-cest-surtout-un-fiasco-avere.html": 1797246358.0465338,
+  "https://www.numerama.com/pop-culture/2400775-clair-obscur-expedition-33-une-mysterieuse-image-cachee-pourrait-etre-un-indice-sur-lavenir-de-la-saga.html": 1797246358.0465338,
+  "https://www.numerama.com/pop-culture/2400773-nichons-cul-et-argent-sale-attention-ce-succes-gta-6-peut-vous-bannir-sur-xbox.html": 1797246358.0465338,
+  "https://www.numerama.com/pop-culture/2400759-geralt-sera-t-il-jouable-dans-the-witcher-4.html": 1797246358.0465338,
+  "https://www.zdnet.fr/actualites/zdnet-morning-14-12-2026-le-fleau-des-look-up-ecran-anti-espion-sur-liphone-21-pro-bose-lance-des-ecouteurs-filaires-anc-510076.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://www.zdnet.fr/actualites/zd-tech-spacex-detruit-1-000-satellites-starlink-le-revers-ecologique-de-loperation-509915.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://www.zdnet.fr/guide-achat/test-baseus-x1-pro-faut-il-acheter-cette-camera-solaire-3k-sans-abonnement-509557.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://www.zdnet.fr/actualites/liphone-21-pro-pourrait-emprunter-au-galaxy-s26-ultra-sa-fonction-phare-510052.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://www.zdnet.fr/actualites/motorola-serait-sur-le-point-de-lancer-des-ecouteurs-a-cameras-avant-les-airpods-510059.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://www.zdnet.fr/actualites/lg-display-veut-donner-un-visage-plus-humain-aux-robots-avec-un-ecran-3d-510048.htm#xtor=RSS-1": 1797246358.0465338,
+  "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/": 1797246358.0465338,
+  "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/": 1797246358.0465338,
+  "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/": 1797246358.0465338,
+  "https://next.ink/273840/les-ssd-vont-ils-enfin-couter-moins-cher/": 1797246358.0465338,
+  "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/": 1797246358.0465338,
+  "https://next.ink/brief-article/le-bresil-taxe-les-geants-du-numerique/": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/l-otan-teste-de-nouvelles-solutions-d-ia-avec-oracle-et-palantir": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/l-armee-de-l-air-teste-une-ia-embarquee-a-bord-d-un-mirage-2000d": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/it-direction/inria-veut-reduire-la-dependance-technologique-de-l-europe-grace-a-la-r-d-industrielle": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/google-etend-mondialement-son-agent-gemini-aux-entreprises": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/it-direction/godefroy-de-bentzmann-devoteam-on-n-est-plus-a-ameliorer-les-processus-on-bouleverse-les-modeles": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036": 1797246358.0465338,
+  "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer": 1797246358.0465338,
+  "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/": 1797246358.0465338,
+  "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/": 1797246358.0465338,
+  "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/": 1797246358.0465338,
+  "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/": 1797246358.0465338,
+  "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/": 1797246358.0465338,
+  "https://jeux.developpez.com/actu/390086/Les-developpeurs-de-GTA-6-expliquent-leur-vote-contre-l-accord-syndical-de-Rockstar-ils-veulent-preserver-leurs-primes-liees-a-GTA-6-et-une-negociation-salariale-individuelle-plutot-que-collective/": 1797246358.0465338,
+  "https://hardware.developpez.com/actu/390083/Seagate-a-ecoule-l-integralite-de-son-stock-de-disques-durs-pour-2027-continue-d-augmenter-ses-prix-pour-tester-la-demande-et-n-a-toujours-pas-atteint-de-plafond-tarifaire-dans-un-contexte-de-penurie/": 1797246358.0465338,
+  "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/": 1797246358.0465338,
+  "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/": 1797246358.0465338,
+  "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": 1797246358.0465338,
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": 1797246358.0465338
  },
  "sujets_recents": [
-  {
-   "titre": "Le FBI appelle à automatiser la défense face aux attaques menées par IA",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "ArtexPot, un pot de miel qui retourne l'attaque contre les pirates",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "Liberty Mutual enquête sur une fuite chez un prestataire",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "Principal Financial Group met ses systèmes hors ligne après une cyberattaque",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "Monash IVF : des données de santé et de fertilité volées",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "Mixture of experts : comment faire grossir un modèle sans exploser les coûts",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "HPE propose les baies d'IA d'AMD face à Dell et Nvidia",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "L'Anssi évalue la maturité des organisations face à l'open source",
-   "t": 1796619890.4525068
-  },
-  {
-   "titre": "Exchange : une faille zero-day exploitée dans Outlook Web Access",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Azure API Management : une faille exploitée pour voler des identifiants d'API",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Artex : un outil d'IA de test d'intrusion détourné contre des administrations américaines",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Standard Chartered coupe ses services bancaires en ligne",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "DeepSeek pourrait fermer l'accès aux poids de ses futurs modèles",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Bruxelles pourrait enquêter sur OpenAI et Anthropic",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "SQLite : l'IA entre dans le processus de développement",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Wireshark 5.0 associe chaque paquet à son processus",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Android 18 : première bêta, deux mois plus tôt que l'an dernier",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "AWS : Trainium3SR, une mémoire 58 fois plus rapide pour les agents d'IA",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "WhatsApp ouvre ses groupes aux messageries tierces en Europe",
-   "t": 1796641513.3319943
-  },
-  {
-   "titre": "Cybersécurité : le plan de 200 millions d'euros de l'État se précise",
-   "t": 1796641513.3319943
-  },
   {
    "titre": "TeamViewer : une chaîne de failles à corriger sans attendre",
    "t": 1796663179.805474
@@ -2923,9 +2894,262 @@
   {
    "titre": "L'IA fait grimper le prix des voitures",
    "t": 1797224687.6310625
+  },
+  {
+   "titre": "Ministères piratés : Bercy, Santé et Travail",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "GitHub confirme l'exfiltration de données clients",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Look-up : les moteurs de recherche de fuites de données résistent",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Deloitte : les données de paie d'employés accédées",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Piratage de l'OM et du RN : un suspect déjà en prison",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Azure : une panne de stockage touche une douzaine de services",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Meta : panne mondiale dans la nuit de dimanche à lundi",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Wikipédia : la facture matérielle triple",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "Bill Gates soutient l'encadrement de l'IA avancée",
+   "t": 1797246358.0465338
+  },
+  {
+   "titre": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
+   "t": 1797246358.0465338
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 14 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-14-midi.mp3",
+   "date": "Mon, 14 Dec 2026 11:05:58 +0000",
+   "taille": 4042224,
+   "duree": 674,
+   "notes": "<p><b>[Sécurité] Ministères piratés : Bercy, Santé et Travail</b> — <a href=\"https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] GitHub confirme l'exfiltration de données clients</b> — <a href=\"https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/\">Next</a></p>\n<p><b>[Sécurité] Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie</b> — <a href=\"https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/\">Next</a></p>\n<p><b>[Sécurité] Look-up : les moteurs de recherche de fuites de données résistent</b> — <a href=\"https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Sécurité] Deloitte : les données de paie d'employés accédées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Piratage de l'OM et du RN : un suspect déjà en prison</b> — <a href=\"https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/\">ZATAZ</a></p>\n<p><b>[Sécurité] Failles : seules 26 % des organisations corrigent en moins de 24 heures</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures\">Le Monde Informatique</a></p>\n<p><b>[IA] Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele\">Le Monde Informatique</a></p>\n<p><b>[Développement] State of CMS 2026 : 92 % des développeurs web utilisent l'IA</b> — <a href=\"https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] Azure : une panne de stockage touche une douzaine de services</b> — <a href=\"https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/\">Next</a> · <a href=\"https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/\">Developpez.com</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Meta : panne mondiale dans la nuit de dimanche à lundi</b> — <a href=\"https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Wikipédia : la facture matérielle triple</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Data Act : la fin des frais de changement de fournisseur d'IA ?</b> — <a href=\"https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/\">ActuIA</a></p>\n<p><b>[Business et régulation] Bill Gates soutient l'encadrement de l'IA avancée</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] IBM vise 30 milliards de dollars dans le quantique d'ici 2036</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036\">Le Monde Informatique</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Ministères piratés : Bercy, Santé et Travail",
+     "rubrique": "Sécurité",
+     "debut": 14.59,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension"
+      }
+     ]
+    },
+    {
+     "titre": "GitHub confirme l'exfiltration de données clients",
+     "rubrique": "Sécurité",
+     "debut": 68.33,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/"
+      }
+     ]
+    },
+    {
+     "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
+     "rubrique": "Sécurité",
+     "debut": 116.76,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/"
+      }
+     ]
+    },
+    {
+     "titre": "Look-up : les moteurs de recherche de fuites de données résistent",
+     "rubrique": "Sécurité",
+     "debut": 158.66,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Deloitte : les données de paie d'employés accédées",
+     "rubrique": "Sécurité",
+     "debut": 200.57,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+      }
+     ]
+    },
+    {
+     "titre": "Piratage de l'OM et du RN : un suspect déjà en prison",
+     "rubrique": "Sécurité",
+     "debut": 245.9,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/"
+      }
+     ]
+    },
+    {
+     "titre": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
+     "rubrique": "Sécurité",
+     "debut": 290.33,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures"
+      }
+     ]
+    },
+    {
+     "titre": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
+     "rubrique": "IA",
+     "debut": 334.51,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele"
+      }
+     ]
+    },
+    {
+     "titre": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
+     "rubrique": "Développement",
+     "debut": 374.54,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/"
+      }
+     ]
+    },
+    {
+     "titre": "Azure : une panne de stockage touche une douzaine de services",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 416.81,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension"
+      }
+     ]
+    },
+    {
+     "titre": "Meta : panne mondiale dans la nuit de dimanche à lundi",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 467.66,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches"
+      }
+     ]
+    },
+    {
+     "titre": "Wikipédia : la facture matérielle triple",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 508.01,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia"
+      }
+     ]
+    },
+    {
+     "titre": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
+     "rubrique": "Business et régulation",
+     "debut": 548.45,
+     "liens": [
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/"
+      }
+     ]
+    },
+    {
+     "titre": "Bill Gates soutient l'encadrement de l'IA avancée",
+     "rubrique": "Business et régulation",
+     "debut": 591.62,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia"
+      }
+     ]
+    },
+    {
+     "titre": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
+     "rubrique": "Business et régulation",
+     "debut": 630.86,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du lundi 14 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-14-matin.mp3",
@@ -5327,170 +5551,6 @@
       {
        "source": "Le Monde Informatique",
        "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du lundi 7 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-07-midi.mp3",
-   "date": "Mon, 07 Dec 2026 11:05:13 +0000",
-   "taille": 2773152,
-   "duree": 462,
-   "notes": "<p><b>[Sécurité] Exchange : une faille zero-day exploitée dans Outlook Web Access</b> — <a href=\"https://www.numerama.com/cyberguerre/2394129-93-de-gravite-des-hackers-exploitent-une-faille-exchange-et-obligent-microsoft-a-reactiver-une-protection-bannie-en-juillet.html\">Numerama</a> · <a href=\"https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee\">Le Monde Informatique</a> · <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Azure API Management : une faille exploitée pour voler des identifiants d'API</b> — <a href=\"https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Artex : un outil d'IA de test d'intrusion détourné contre des administrations américaines</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] Standard Chartered coupe ses services bancaires en ligne</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite\">Le Monde Informatique</a></p>\n<p><b>[IA] DeepSeek pourrait fermer l'accès aux poids de ses futurs modèles</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/deepseek-pourrait-restreindre-l-ouverture-de-ses-modeles-d-ia-les-plus-puissants\">Le Monde Informatique</a></p>\n<p><b>[IA] Bruxelles pourrait enquêter sur OpenAI et Anthropic</b> — <a href=\"https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/\">Next</a></p>\n<p><b>[Développement] SQLite : l'IA entre dans le processus de développement</b> — <a href=\"https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/\">Developpez.com</a></p>\n<p><b>[Développement] Wireshark 5.0 associe chaque paquet à son processus</b> — <a href=\"https://next.ink/272444/wireshark-5-0-relie-enfin-chaque-paquet-recu-ou-envoye-a-son-processus/\">Next</a></p>\n<p><b>[Développement] Android 18 : première bêta, deux mois plus tôt que l'an dernier</b> — <a href=\"https://www.numerama.com/tech/2394199-android-18-nouveautes-date-de-sortie-compatibilite-comment-linstaller.html\">Numerama</a></p>\n<p><b>[Cloud et infrastructure] AWS : Trainium3SR, une mémoire 58 fois plus rapide pour les agents d'IA</b> — <a href=\"https://www.lemagit.fr/actualites/366655663/Puces-IA-avec-Trainium3SR-AWS-se-dote-dune-memoire-58-fois-plus-rapide\">LeMagIT</a></p>\n<p><b>[Business et régulation] WhatsApp ouvre ses groupes aux messageries tierces en Europe</b> — <a href=\"https://www.numerama.com/tech/2394169-des-annees-plus-tard-whatsapp-ouvre-enfin-ses-groupes-aux-applis-tierces-mais-un-seul-rival-repond-a-lappel.html\">Numerama</a> · <a href=\"https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/\">Next</a></p>\n<p><b>[Business et régulation] Cybersécurité : le plan de 200 millions d'euros de l'État se précise</b> — <a href=\"https://www.zdnet.fr/actualites/200-millions-deuros-pour-la-cybersecurite-on-connait-enfin-les-grandes-lignes-du-plan-de-letat-509316.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Exchange : une faille zero-day exploitée dans Outlook Web Access",
-     "rubrique": "Sécurité",
-     "debut": 17.35,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2394129-93-de-gravite-des-hackers-exploitent-une-faille-exchange-et-obligent-microsoft-a-reactiver-une-protection-bannie-en-juillet.html"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-      }
-     ]
-    },
-    {
-     "titre": "Azure API Management : une faille exploitée pour voler des identifiants d'API",
-     "rubrique": "Sécurité",
-     "debut": 65.38,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-      }
-     ]
-    },
-    {
-     "titre": "Artex : un outil d'IA de test d'intrusion détourné contre des administrations américaines",
-     "rubrique": "Sécurité",
-     "debut": 102.46,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi"
-      }
-     ]
-    },
-    {
-     "titre": "Standard Chartered coupe ses services bancaires en ligne",
-     "rubrique": "Sécurité",
-     "debut": 144.05,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite"
-      }
-     ]
-    },
-    {
-     "titre": "DeepSeek pourrait fermer l'accès aux poids de ses futurs modèles",
-     "rubrique": "IA",
-     "debut": 179.16,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-pourrait-restreindre-l-ouverture-de-ses-modeles-d-ia-les-plus-puissants"
-      }
-     ]
-    },
-    {
-     "titre": "Bruxelles pourrait enquêter sur OpenAI et Anthropic",
-     "rubrique": "IA",
-     "debut": 215.45,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/"
-      }
-     ]
-    },
-    {
-     "titre": "SQLite : l'IA entre dans le processus de développement",
-     "rubrique": "Développement",
-     "debut": 250.39,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/"
-      }
-     ]
-    },
-    {
-     "titre": "Wireshark 5.0 associe chaque paquet à son processus",
-     "rubrique": "Développement",
-     "debut": 286.63,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/272444/wireshark-5-0-relie-enfin-chaque-paquet-recu-ou-envoye-a-son-processus/"
-      }
-     ]
-    },
-    {
-     "titre": "Android 18 : première bêta, deux mois plus tôt que l'an dernier",
-     "rubrique": "Développement",
-     "debut": 318.67,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2394199-android-18-nouveautes-date-de-sortie-compatibilite-comment-linstaller.html"
-      }
-     ]
-    },
-    {
-     "titre": "AWS : Trainium3SR, une mémoire 58 fois plus rapide pour les agents d'IA",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 354.0,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655663/Puces-IA-avec-Trainium3SR-AWS-se-dote-dune-memoire-58-fois-plus-rapide"
-      }
-     ]
-    },
-    {
-     "titre": "WhatsApp ouvre ses groupes aux messageries tierces en Europe",
-     "rubrique": "Business et régulation",
-     "debut": 391.13,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2394169-des-annees-plus-tard-whatsapp-ouvre-enfin-ses-groupes-aux-applis-tierces-mais-un-seul-rival-repond-a-lappel.html"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue/"
-      }
-     ]
-    },
-    {
-     "titre": "Cybersécurité : le plan de 200 millions d'euros de l'État se précise",
-     "rubrique": "Business et régulation",
-     "debut": 425.59,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/200-millions-deuros-pour-la-cybersecurite-on-connait-enfin-les-grandes-lignes-du-plan-de-letat-509316.htm#xtor=RSS-1"
       }
      ]
     }

@@ -1,0 +1,84 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 14.59,
+   "title": "Ministères piratés : Bercy, Santé et Travail",
+   "url": "https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html"
+  },
+  {
+   "startTime": 68.33,
+   "title": "GitHub confirme l'exfiltration de données clients",
+   "url": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/"
+  },
+  {
+   "startTime": 116.76,
+   "title": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
+   "url": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/"
+  },
+  {
+   "startTime": 158.66,
+   "title": "Look-up : les moteurs de recherche de fuites de données résistent",
+   "url": "https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 200.57,
+   "title": "Deloitte : les données de paie d'employés accédées",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+  },
+  {
+   "startTime": 245.9,
+   "title": "Piratage de l'OM et du RN : un suspect déjà en prison",
+   "url": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/"
+  },
+  {
+   "startTime": 290.33,
+   "title": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures"
+  },
+  {
+   "startTime": 334.51,
+   "title": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele"
+  },
+  {
+   "startTime": 374.54,
+   "title": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
+   "url": "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/"
+  },
+  {
+   "startTime": 416.81,
+   "title": "Azure : une panne de stockage touche une douzaine de services",
+   "url": "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/"
+  },
+  {
+   "startTime": 467.66,
+   "title": "Meta : panne mondiale dans la nuit de dimanche à lundi",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches"
+  },
+  {
+   "startTime": 508.01,
+   "title": "Wikipédia : la facture matérielle triple",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia"
+  },
+  {
+   "startTime": 548.45,
+   "title": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
+   "url": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/"
+  },
+  {
+   "startTime": 591.62,
+   "title": "Bill Gates soutient l'encadrement de l'IA avancée",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia"
+  },
+  {
+   "startTime": 630.86,
+   "title": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036"
+  }
+ ]
+}
