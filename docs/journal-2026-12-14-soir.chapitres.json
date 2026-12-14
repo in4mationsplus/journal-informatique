@@ -1,0 +1,94 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 20.4,
+   "title": "Akira : le rançongiciel frappé par une opération internationale",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+  },
+  {
+   "startTime": 59.83,
+   "title": "SoftSeal : une faille de Microsoft 365 a servi à usurper plus de cent marques",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+  },
+  {
+   "startTime": 99.38,
+   "title": "HDCP : des clés secrètes retrouvées dans les mises à jour de moniteurs",
+   "url": "https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html"
+  },
+  {
+   "startTime": 137.3,
+   "title": "Cyberattaques assistées par IA : près de quatre-vingts agences américaines visées",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines"
+  },
+  {
+   "startTime": 178.03,
+   "title": "ClickFix puis Rhysida : cinq semaines d'occasions manquées",
+   "url": "https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees"
+  },
+  {
+   "startTime": 216.31,
+   "title": "iLovePDF : un accès non autorisé à ses systèmes",
+   "url": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html"
+  },
+  {
+   "startTime": 251.33,
+   "title": "Magnitude : un modèle de 66 gigaoctets sur une carte graphique de 24",
+   "url": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/"
+  },
+  {
+   "startTime": 293.38,
+   "title": "Anthropic cherche l'origine de comportements hostiles dans les données d'entraînement",
+   "url": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/"
+  },
+  {
+   "startTime": 331.1,
+   "title": "JEPA : un doctorant affirme avoir tout résolu",
+   "url": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html"
+  },
+  {
+   "startTime": 360.82,
+   "title": "CMA CGM : quatre-vingt mille licences d'IA, mais l'adoption suit-elle ?",
+   "url": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM"
+  },
+  {
+   "startTime": 397.78,
+   "title": "Visual Studio Code 1.150 et TypeScript 7.1 en version candidate",
+   "url": "https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/"
+  },
+  {
+   "startTime": 439.92,
+   "title": "Stag lève 10,2 millions de dollars pour simuler les changements avant déploiement",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia"
+  },
+  {
+   "startTime": 475.68,
+   "title": "Microsoft 365 : un problème réseau dégrade Teams et SharePoint",
+   "url": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html"
+  },
+  {
+   "startTime": 516.1,
+   "title": "Windows Server 2016 : fin du support le mois prochain",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
+  },
+  {
+   "startTime": 551.64,
+   "title": "Cubixion : un nouveau stockage de sauvegardes européen",
+   "url": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen"
+  },
+  {
+   "startTime": 588.1,
+   "title": "Atlassian : la fin de l'on-premise en 2029 pousse vers l'open source",
+   "url": "https://www.zdnet.fr/actualites/fin-du-on-prem-atlassian-comment-les-dsi-francaises-preparent-la-sortie-avec-lopen-source-510082.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 624.5,
+   "title": "Meta accusée d'avoir scanné des livres pour entraîner ses IA",
+   "url": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/"
+  }
+ ]
+}

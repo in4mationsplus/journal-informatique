@@ -1,5 +1,232 @@
 [
  {
+  "titre": "Journal du lundi 14 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-14-soir.mp3",
+  "date": "Mon, 14 Dec 2026 17:05:39 +0000",
+  "taille": 3975552,
+  "duree": 663,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Akira : le rançongiciel frappé par une opération internationale",
+    "rubrique": "Sécurité",
+    "debut": 20.4,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+     },
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale"
+     }
+    ]
+   },
+   {
+    "titre": "SoftSeal : une faille de Microsoft 365 a servi à usurper plus de cent marques",
+    "rubrique": "Sécurité",
+    "debut": 59.83,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+     }
+    ]
+   },
+   {
+    "titre": "HDCP : des clés secrètes retrouvées dans les mises à jour de moniteurs",
+    "rubrique": "Sécurité",
+    "debut": 99.38,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390089/Un-chercheur-aide-d-un-agent-IA-decouvre-dans-les-micrologiciels-de-303-modeles-de-moniteurs-des-cles-secretes-HDCP-2-x-qui-lui-ont-permis-de-dechiffrer-des-flux-HDMI-proteges/"
+     }
+    ]
+   },
+   {
+    "titre": "Cyberattaques assistées par IA : près de quatre-vingts agences américaines visées",
+    "rubrique": "Sécurité",
+    "debut": 137.3,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/390085/Le-president-americain-Trump-ordonne-aux-agences-federales-d-utiliser-des-outils-d-IA-pour-accelerer-le-processus-de-protection-de-leurs-systemes-face-a-une-vague-de-cyberattaques-basees-sur-l-IA/"
+     }
+    ]
+   },
+   {
+    "titre": "ClickFix puis Rhysida : cinq semaines d'occasions manquées",
+    "rubrique": "Sécurité",
+    "debut": 178.03,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees"
+     }
+    ]
+   },
+   {
+    "titre": "iLovePDF : un accès non autorisé à ses systèmes",
+    "rubrique": "Sécurité",
+    "debut": 216.31,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html"
+     }
+    ]
+   },
+   {
+    "titre": "Magnitude : un modèle de 66 gigaoctets sur une carte graphique de 24",
+    "rubrique": "IA",
+    "debut": 251.33,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic cherche l'origine de comportements hostiles dans les données d'entraînement",
+    "rubrique": "IA",
+    "debut": 293.38,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/"
+     }
+    ]
+   },
+   {
+    "titre": "JEPA : un doctorant affirme avoir tout résolu",
+    "rubrique": "IA",
+    "debut": 331.1,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html"
+     }
+    ]
+   },
+   {
+    "titre": "CMA CGM : quatre-vingt mille licences d'IA, mais l'adoption suit-elle ?",
+    "rubrique": "IA",
+    "debut": 360.82,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM"
+     }
+    ]
+   },
+   {
+    "titre": "Visual Studio Code 1.150 et TypeScript 7.1 en version candidate",
+    "rubrique": "Développement",
+    "debut": 397.78,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://typescript.developpez.com/actu/390111/Microsoft-publie-la-version-Release-Candidate-de-TypeScript-7-1-avec-des-ameliorations-de-l-API-et-un-paquet-WebAssembly-experimental-qui-facilite-l-execution-de-TypeScript-dans-les-navigateurs/"
+     }
+    ]
+   },
+   {
+    "titre": "Stag lève 10,2 millions de dollars pour simuler les changements avant déploiement",
+    "rubrique": "Développement",
+    "debut": 439.92,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft 365 : un problème réseau dégrade Teams et SharePoint",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 475.68,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/"
+     }
+    ]
+   },
+   {
+    "titre": "Windows Server 2016 : fin du support le mois prochain",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 516.1,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+     }
+    ]
+   },
+   {
+    "titre": "Cubixion : un nouveau stockage de sauvegardes européen",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 551.64,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen"
+     }
+    ]
+   },
+   {
+    "titre": "Atlassian : la fin de l'on-premise en 2029 pousse vers l'open source",
+    "rubrique": "Business et régulation",
+    "debut": 588.1,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/fin-du-on-prem-atlassian-comment-les-dsi-francaises-preparent-la-sortie-avec-lopen-source-510082.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Meta accusée d'avoir scanné des livres pour entraîner ses IA",
+    "rubrique": "Business et régulation",
+    "debut": 624.5,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-soir.mp3"
+ },
+ {
   "titre": "Journal du lundi 14 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-14-midi.mp3",
   "date": "Mon, 14 Dec 2026 11:05:58 +0000",
@@ -2381,221 +2608,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-08-matin.mp3"
- },
- {
-  "titre": "Journal du lundi 7 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-07-soir.mp3",
-  "date": "Mon, 07 Dec 2026 17:06:19 +0000",
-  "taille": 4817952,
-  "duree": 803,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "TeamViewer : une chaîne de failles à corriger sans attendre",
-    "rubrique": "Sécurité",
-    "debut": 19.42,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-     }
-    ]
-   },
-   {
-    "titre": "DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned",
-    "rubrique": "Sécurité",
-    "debut": 69.91,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
-     }
-    ]
-   },
-   {
-    "titre": "Asie : des cyberattaques paralysent des usines et pèsent sur la finance",
-    "rubrique": "Sécurité",
-    "debut": 125.4,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie"
-     }
-    ]
-   },
-   {
-    "titre": "NRG Energy : des données de clients volées",
-    "rubrique": "Sécurité",
-    "debut": 173.33,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
-     }
-    ]
-   },
-   {
-    "titre": "Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran",
-    "rubrique": "Sécurité",
-    "debut": 218.54,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Meta lance Muse, son agent d'IA, en France et en Europe",
-    "rubrique": "IA",
-    "debut": 269.54,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
-     }
-    ]
-   },
-   {
-    "titre": "Terence Tao lit en direct une preuve mathématique écrite par Claude",
-    "rubrique": "IA",
-    "debut": 324.36,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html"
-     }
-    ]
-   },
-   {
-    "titre": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
-    "rubrique": "IA",
-    "debut": 370.49,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés",
-    "rubrique": "IA",
-    "debut": 416.18,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/"
-     }
-    ]
-   },
-   {
-    "titre": "YouTube réduit la monétisation des clips musicaux générés par IA",
-    "rubrique": "IA",
-    "debut": 464.95,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/"
-     }
-    ]
-   },
-   {
-    "titre": "IBM se rapproche de Probabl, l'entreprise de scikit-learn",
-    "rubrique": "Développement",
-    "debut": 508.2,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl"
-     }
-    ]
-   },
-   {
-    "titre": "Ibou lance un moteur de recherche présenté comme entièrement français",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 561.02,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/"
-     }
-    ]
-   },
-   {
-    "titre": "Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 610.82,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/83-des-entreprises-suppriment-des-donnees-pour-reduire-leurs-couts-et-la-plupart-le-regrettent-509425.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Jensen Huang devant le Congrès : de nouvelles révélations",
-    "rubrique": "Business et régulation",
-    "debut": 652.73,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/"
-     }
-    ]
-   },
-   {
-    "titre": "Tesla et SpaceX abandonnent leur projet de fusion",
-    "rubrique": "Business et régulation",
-    "debut": 708.48,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/272602/entre-tesla-et-spacex-la-fusion-capote/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/tesla-et-spacex-abandonnent-leur-projet-de-fusion-faute-d-accord-financier"
-     }
-    ]
-   },
-   {
-    "titre": "DiversifyEU : Bruxelles veut réduire ses dépendances technologiques",
-    "rubrique": "Business et régulation",
-    "debut": 753.86,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/l-ue-prepare-de-nouvelles-restrictions-contre-ses-dependances-technologiques"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-07-soir.mp3"
  }
 ]
