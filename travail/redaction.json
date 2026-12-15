@@ -1,0 +1,70 @@
+{
+  "introduction": "Bonjour, nous sommes le mardi 15 décembre 2026, voici le journal du matin. Au programme : deux attaques sur la chaîne d'approvisionnement logicielle, une faille Python toujours non corrigée, Gemini qui se branche sur Salesforce, et les nouvelles restrictions américaines sur le quantique.",
+  "sujets": [
+    {
+      "titre": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
+      "rubrique": "Sécurité",
+      "articles": [
+        13
+      ],
+      "texte": "Des pirates ont détourné le flux de notifications officiel du plugin WordPress Popup Maker pour distribuer du code JavaScript malveillant. Il s'agit d'une attaque dite de chaîne d'approvisionnement : au lieu de s'en prendre directement aux sites, les attaquants passent par un canal que le plugin considère comme fiable. Le but de l'opération est d'installer une porte dérobée sur les sites WordPress qui utilisent cette extension. Pour un informaticien, la leçon est classique mais toujours d'actualité : même les canaux de mise à jour et d'information d'un éditeur légitime peuvent devenir un vecteur d'attaque. Si vous administrez des sites WordPress avec ce plugin, c'est le moment de vérifier ce qui y est chargé et de surveiller l'apparition de scripts inattendus."
+    },
+    {
+      "titre": "Mailbird : l'installateur officiel compromis",
+      "rubrique": "Sécurité",
+      "articles": [
+        14
+      ],
+      "texte": "Autre attaque sur la chaîne d'approvisionnement : l'installateur officiel de Mailbird, un client de messagerie pour Windows, ainsi que ses paquets de mise à jour, ont été modifiés pour diffuser un logiciel malveillant. Ce code donnait aux attaquants un accès aux machines Windows concernées. Le cas est particulièrement délicat, car les victimes ont téléchargé ou mis à jour leur logiciel depuis la source officielle, sans commettre d'imprudence apparente. Pour les équipes informatiques, cela rappelle l'intérêt de vérifier les signatures et les empreintes des installateurs quand c'est possible, et de surveiller le comportement des postes juste après l'installation ou la mise à jour d'un logiciel, même réputé sûr."
+    },
+    {
+      "titre": "fastcore : une faille critique toujours sans correctif cinq mois après",
+      "rubrique": "Sécurité",
+      "articles": [
+        15
+      ],
+      "texte": "Une vulnérabilité critique touche fastcore, une bibliothèque Python très répandue. Elle a été signalée de façon responsable au mainteneur il y a cinq mois, mais elle n'est toujours pas corrigée. Pire, un code d'exploitation de démonstration est désormais disponible, ce qui facilite son utilisation par des attaquants. Pour les développeurs Python, c'est un rappel que les dépendances open source reposent parfois sur un seul mainteneur et que l'absence de correctif peut durer. En attendant une réponse, il est prudent de savoir quels projets embarquent fastcore, y compris indirectement, et d'évaluer l'exposition de chacun."
+    },
+    {
+      "titre": "Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau",
+      "rubrique": "IA",
+      "articles": [
+        9
+      ],
+      "texte": "Google et Salesforce ont annoncé une intégration baptisée Geminiforce. Concrètement, l'agent Gemini pourra consulter les données de Salesforce et interagir avec ses workflows. Les commerciaux sont les premiers visés : ils pourront chercher des informations dans Slack et y envoyer des messages depuis Gemini, ou interroger Tableau en langage naturel pour générer des graphiques, sans quitter l'agent de Google. C'est un nouvel exemple de la bataille des agents d'IA en entreprise, où l'enjeu est d'être l'interface unique devant les outils métiers existants. Pour les équipes informatiques, cela pose les questions habituelles de gouvernance : quelles données l'agent peut lire, et avec quels droits."
+    },
+    {
+      "titre": "Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe",
+      "rubrique": "IA",
+      "articles": [
+        8
+      ],
+      "texte": "Dario Amodei, cofondateur et directeur général d'Anthropic, enchaîne les distinctions en cette fin d'année : personnalité de l'année pour le magazine Time, surnommé empereur de l'IA par l'émission 60 Minutes, et une introduction en Bourse réussie. Interrogé par la chaîne CBS, il promet que l'IA aidera à trouver des traitements médicaux, tout en reconnaissant des risques, et plaide pour ralentir le rythme de développement avant que la technologie ne devienne incontrôlable. Pour le secteur, ce discours venant du dirigeant d'un des principaux laboratoires, désormais coté en Bourse, alimente le débat sur l'encadrement de l'IA avancée."
+    },
+    {
+      "titre": "Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME",
+      "rubrique": "Business et régulation",
+      "articles": [
+        5
+      ],
+      "texte": "La Direction générale des Entreprises, rattachée à Bercy, ouvre jusqu'au 15 janvier 2027 un appel à manifestation d'intérêt pour renouveler son réseau de plus de 600 ambassadeurs de l'IA, pour les années 2027 et 2028. L'objectif affiché est de passer de la simple sensibilisation au déploiement concret de projets, alors que les entreprises françaises hésitent encore à financer leurs initiatives en intelligence artificielle. Pour les prestataires et les équipes informatiques qui accompagnent des PME, c'est un signal : les pouvoirs publics attendent désormais des projets réels plutôt que des démonstrations."
+    },
+    {
+      "titre": "VMware : l'accès aux articles d'assistance réservé aux comptes avec droits",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        11
+      ],
+      "texte": "VMware exige désormais une connexion avec vérification des droits d'accès pour consulter ses articles d'assistance. Broadcom, propriétaire de VMware, justifie cette mesure par la nécessité de se protéger des intrusions d'agents d'IA. Selon l'article, il n'y a pas eu de communiqué de presse dédié : l'information repose sur une déclaration d'un porte-parole transmise à la presse spécialisée et sur des notes techniques publiées sur les portails de support. Pour les administrateurs, cela signifie que la documentation de dépannage ne sera plus librement consultable, et qu'il faut s'assurer que les bons comptes ont les droits nécessaires."
+    },
+    {
+      "titre": "Quantique : nouvelles restrictions américaines à l'exportation",
+      "rubrique": "Business et régulation",
+      "articles": [
+        12
+      ],
+      "texte": "Le gouvernement américain a imposé des restrictions mondiales à l'exportation sur des semi-conducteurs critiques, des équipements de refroidissement et des logiciels spécialisés utilisés dans l'informatique quantique. Washington invoque des risques pour la sécurité nationale et la crainte croissante que les futures machines quantiques ne puissent contourner le chiffrement. Pour les informaticiens, c'est un signal supplémentaire, venu des autorités elles-mêmes, que la cryptographie résistante au quantique devient un sujet d'actualité, et que la chaîne d'approvisionnement du matériel quantique relève désormais aussi de la géopolitique."
+    }
+  ],
+  "conclusion": "Voilà pour ce matin, bonne route et bonne journée."
+}
