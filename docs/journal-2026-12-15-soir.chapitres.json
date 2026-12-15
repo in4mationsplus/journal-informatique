@@ -1,0 +1,89 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.83,
+   "title": "Cyberattaques contre 700 supermarchés : l'Union européenne sanctionne l'Iran",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne"
+  },
+  {
+   "startTime": 62.21,
+   "title": "Hostile Harbor : un kit de phishing automatise le vol de comptes Microsoft 365",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+  },
+  {
+   "startTime": 99.67,
+   "title": "Trend Micro victime d'une fuite de données après NemesIIS",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+  },
+  {
+   "startTime": 136.27,
+   "title": "Apple publie ses systèmes 27.3, avec des centaines de correctifs de sécurité",
+   "url": "https://next.ink/274146/les-os-27-3-dapple-sont-la-siri-ai-veut-faire-la-preuve-de-son-utilite/"
+  },
+  {
+   "startTime": 173.35,
+   "title": "OpenAI affirme qu'un de ses modèles a démontré la conjecture de Beal",
+   "url": "https://www.numerama.com/tech/2401977-un-milliardaire-texan-a-promis-un-million-de-dollars-a-qui-resoudrait-son-probleme-de-maths-devinez-qui-y-est-parvenu.html"
+  },
+  {
+   "startTime": 213.77,
+   "title": "OpenAI prend ses distances avec l'auto-amélioration récursive de l'IA",
+   "url": "https://www.numerama.com/tech/2401927-en-quete-dun-avenir-comprehensible-openai-prend-ses-distances-avec-l-auto-amelioration-recursive-de-lia-et-sinterroge-sur-lavenir-des-chercheurs.html"
+  },
+  {
+   "startTime": 246.07,
+   "title": "Proton lance Lumo Code, un agent de programmation open source",
+   "url": "https://www.zdnet.fr/actualites/proton-lance-lumo-code-un-agent-de-programmation-open-source-et-peut-on-lui-faire-confiance-510183.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 281.38,
+   "title": "Des chatbots égarent des randonneurs avec des itinéraires erronés",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390136/Des-chatbots-d-IA-suggerent-avec-une-assurance-trompeuse-des-itineraires-errones-qui-menent-des-randonneurs-au-sommet-de-montagnes-dont-ils-ne-peuvent-plus-redescendre-les-secours-alertent-sur-le-danger/"
+  },
+  {
+   "startTime": 316.78,
+   "title": "Godot 4.8 : un nœud Trail3D et le streaming de textures",
+   "url": "https://jeux.developpez.com/actu/390134/Le-moteur-de-jeu-multiplateforme-gratuit-et-open-source-Godot-4-8-est-disponible-avec-un-nouveau-noeud-Trail3D-integre-le-streaming-de-textures-et-une-prise-en-charge-etendue-du-developpement-XR/"
+  },
+  {
+   "startTime": 352.15,
+   "title": "Cloudflare Everywhere : exécuter la plateforme chez ses clients",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia"
+  },
+  {
+   "startTime": 389.83,
+   "title": "Les puces mémoire attendues en baisse à partir de 2028",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/les-puces-memoire-attendues-en-baisse-a-partir-de-2028"
+  },
+  {
+   "startTime": 423.6,
+   "title": "Infrastructures critiques européennes : une dépendance aux satellites sous-estimée",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-dependance-aux-satellites-fragilise-la-resilience-des-infrastructures-critiques-europeennes"
+  },
+  {
+   "startTime": 459.31,
+   "title": "Fin de la 2G en France",
+   "url": "https://www.zdnet.fr/actualites/fin-de-la-2g-vos-anciens-smartphones-definitivement-hors-dusage-ce-mardi-510163.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 494.81,
+   "title": "Tweed : un nouveau réseau maillé sans fil pour le bâtiment professionnel",
+   "url": "https://next.ink/274078/le-consortium-thread-devoile-tweed-pense-pour-le-batiment-connecte/"
+  },
+  {
+   "startTime": 529.54,
+   "title": "Meta condamnée à 275 millions d'euros d'amende en France pour pratiques abusives en publicité",
+   "url": "https://next.ink/brief-article/publicite-meta-ecope-dune-amende-de-275-millions-deuros-pour-pratiques-abusives/"
+  },
+  {
+   "startTime": 566.11,
+   "title": "Perplexity lève des fonds sur une valorisation de 35 milliards de dollars",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390129/L-entreprise-de-recherches-Web-basee-sur-l-IA-Perplexity-boucle-un-tour-de-table-sur-la-base-d-une-valorisation-de-35-milliards-avec-un-nouvel-investissement-circulaire-de-Nvidia/"
+  }
+ ]
+}
