@@ -7,6 +7,21 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du mardi 15 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-15-matin.mp3</guid>
+<pubDate>Tue, 15 Dec 2026 05:05:02 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-15-matin.mp3" length="1953936" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-15-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Popup Maker : le flux de notifications du plugin WordPress empoisonné&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Mailbird : l'installateur officiel compromis&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] fastcore : une faille critique toujours sans correctif cinq mois après&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe&lt;/b&gt; — &lt;a href="https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] VMware : l'accès aux articles d'assistance réservé aux comptes avec droits&lt;/b&gt; — &lt;a href="https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Quantique : nouvelles restrictions américaines à l'exportation&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 14 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-14-soir.mp3</guid>
 <pubDate>Mon, 14 Dec 2026 17:05:39 +0000</pubDate>
@@ -328,24 +343,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] DMA : AWS et Azure désignés contrôleurs d'accès&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Datacenters d'IA en Europe : la fronde menace la facture cloud&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/zd-tech-data-centers-ia-en-europe-comment-la-fronde-contre-google-menace-votre-cloud-509261.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia : un actionnaire attaque le conseil, et un accord secret avec Pékin fait débat&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/nvidia-un-actionnaire-poursuit-le-conseil-pour-avoir-reintegre-jensen-huang"&gt;Le Monde Informatique&lt;/a&gt; · &lt;a href="https://intelligence-artificielle.developpez.com/actu/389861/Un-accord-secret-conclu-entre-Nvidia-et-les-autorites-de-regulation-de-Pekin-aurait-permis-aux-laboratoires-d-IA-chinois-de-rattraper-leur-retard-le-Congres-scrute-desormais-cet-arrangement/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du mardi 8 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-08-matin.mp3</guid>
-<pubDate>Tue, 08 Dec 2026 05:04:43 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-08-matin.mp3" length="2706336" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-08-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] HashiCorp : des comptes robots piratés sur GitHub&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Azure API Management : la CISA ordonne de corriger une faille exploitée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Fausses applications Windows sur GitHub : des centaines de dépôts piégés&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] LG Energy Solution : production suspendue dans le monde après une cyberattaque&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] AARP met des systèmes hors ligne par prudence face à l'IA&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] SEVA : un service de blanchiment de cryptomonnaies démantelé&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] NHN Cloud : des pilotes graphiques Nvidia exploités pour entrer dans l'hyperviseur&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] L'IA arrive sur le poste de travail : la station de travail IA&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Agents IA en entreprise : passer de l'assistant individuel à l'équipe&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Visual Studio Code 1.149 : défilement, coloration et aperçu PDF&lt;/b&gt; — &lt;a href="https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] ESN : l'IA bouscule le modèle économique&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

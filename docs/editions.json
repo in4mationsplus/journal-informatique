@@ -1,5 +1,109 @@
 [
  {
+  "titre": "Journal du mardi 15 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-15-matin.mp3",
+  "date": "Tue, 15 Dec 2026 05:05:02 +0000",
+  "taille": 1953936,
+  "duree": 326,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
+    "rubrique": "Sécurité",
+    "debut": 17.59,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+     }
+    ]
+   },
+   {
+    "titre": "Mailbird : l'installateur officiel compromis",
+    "rubrique": "Sécurité",
+    "debut": 61.97,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+     }
+    ]
+   },
+   {
+    "titre": "fastcore : une faille critique toujours sans correctif cinq mois après",
+    "rubrique": "Sécurité",
+    "debut": 99.98,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+     }
+    ]
+   },
+   {
+    "titre": "Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau",
+    "rubrique": "IA",
+    "debut": 136.2,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau"
+     }
+    ]
+   },
+   {
+    "titre": "Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe",
+    "rubrique": "IA",
+    "debut": 176.78,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/"
+     }
+    ]
+   },
+   {
+    "titre": "VMware : l'accès aux articles d'assistance réservé aux comptes avec droits",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 213.0,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"
+     }
+    ]
+   },
+   {
+    "titre": "Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME",
+    "rubrique": "Business et régulation",
+    "debut": 251.4,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Quantique : nouvelles restrictions américaines à l'exportation",
+    "rubrique": "Business et régulation",
+    "debut": 288.82,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-15-matin.mp3"
+ },
+ {
   "titre": "Journal du lundi 14 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-14-soir.mp3",
   "date": "Mon, 14 Dec 2026 17:05:39 +0000",
@@ -2471,142 +2575,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-08-midi.mp3"
- },
- {
-  "titre": "Journal du mardi 8 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-08-matin.mp3",
-  "date": "Tue, 08 Dec 2026 05:04:43 +0000",
-  "taille": 2706336,
-  "duree": 451,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "HashiCorp : des comptes robots piratés sur GitHub",
-    "rubrique": "Sécurité",
-    "debut": 17.38,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
-     }
-    ]
-   },
-   {
-    "titre": "Azure API Management : la CISA ordonne de corriger une faille exploitée",
-    "rubrique": "Sécurité",
-    "debut": 63.67,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "Fausses applications Windows sur GitHub : des centaines de dépôts piégés",
-    "rubrique": "Sécurité",
-    "debut": 104.98,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "LG Energy Solution : production suspendue dans le monde après une cyberattaque",
-    "rubrique": "Sécurité",
-    "debut": 143.3,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-     }
-    ]
-   },
-   {
-    "titre": "AARP met des systèmes hors ligne par prudence face à l'IA",
-    "rubrique": "Sécurité",
-    "debut": 179.18,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
-     }
-    ]
-   },
-   {
-    "titre": "SEVA : un service de blanchiment de cryptomonnaies démantelé",
-    "rubrique": "Sécurité",
-    "debut": 217.75,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs"
-     }
-    ]
-   },
-   {
-    "titre": "L'IA arrive sur le poste de travail : la station de travail IA",
-    "rubrique": "IA",
-    "debut": 254.78,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA"
-     }
-    ]
-   },
-   {
-    "titre": "Agents IA en entreprise : passer de l'assistant individuel à l'équipe",
-    "rubrique": "IA",
-    "debut": 294.62,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus"
-     }
-    ]
-   },
-   {
-    "titre": "Visual Studio Code 1.149 : défilement, coloration et aperçu PDF",
-    "rubrique": "Développement",
-    "debut": 333.29,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/"
-     }
-    ]
-   },
-   {
-    "titre": "NHN Cloud : des pilotes graphiques Nvidia exploités pour entrer dans l'hyperviseur",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 370.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
-     }
-    ]
-   },
-   {
-    "titre": "ESN : l'IA bouscule le modèle économique",
-    "rubrique": "Business et régulation",
-    "debut": 408.12,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-08-matin.mp3"
  }
 ]

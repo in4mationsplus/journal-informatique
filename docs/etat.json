@@ -2240,117 +2240,25 @@
   "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": 1797267939.9038475,
   "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": 1797267939.9038475,
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": 1797267939.9038475,
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": 1797267939.9038475
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": 1797267939.9038475,
+  "https://www.numerama.com/tech/2401449-ios-27-3-est-disponible-quelles-sont-les-nouveautes-sur-iphone.html": 1797311102.039803,
+  "https://www.numerama.com/politique/2401607-martin-pecheur-cigogne-blanche-decouvrez-les-oiseaux-qui-orneront-les-prochains-billets-en-euros.html": 1797311102.039803,
+  "https://www.numerama.com/pop-culture/2401591-voici-le-tout-premier-teaser-de-the-lord-of-the-rings-the-hunt-for-gollum.html": 1797311102.039803,
+  "https://www.zdnet.fr/actualites/cette-alternative-open-source-a-facebook-a-attire-98-000-utilisateurs-en-seulement-3-jours-voici-pourquoi-510100.htm#xtor=RSS-1": 1797311102.039803,
+  "https://www.zdnet.fr/actualites/voici-les-gagnants-et-les-perdants-de-lia-en-2026-du-tres-utile-au-tout-simplement-malefique-510096.htm#xtor=RSS-1": 1797311102.039803,
+  "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1": 1797311102.039803,
+  "https://www.zdnet.fr/informatique/analyse-des-sentiments-sans-recours-au-cloud-la-demo-de-hp-sur-un-mini-pc-a-8-300-e-510021.htm#xtor=RSS-1": 1797311102.039803,
+  "https://www.zdnet.fr/pratique/supernova-launcher-le-digne-heritier-de-nova-sur-android-gratuit-et-sans-pistage-509790.htm#xtor=RSS-1": 1797311102.039803,
+  "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/": 1797311102.039803,
+  "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau": 1797311102.039803,
+  "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/": 1797311102.039803,
+  "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/": 1797311102.039803,
+  "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/": 1797311102.039803,
+  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": 1797311102.039803,
+  "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": 1797311102.039803,
+  "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": 1797311102.039803
  },
  "sujets_recents": [
-  {
-   "titre": "TeamViewer : une chaîne de failles à corriger sans attendre",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "DoorDash : 274 millions d'adresses électroniques dans le service Have I Been Pwned",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Asie : des cyberattaques paralysent des usines et pèsent sur la finance",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "NRG Energy : des données de clients volées",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Cyberattaque des frigos : Paris dément avoir riposté contre l'Iran",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Meta lance Muse, son agent d'IA, en France et en Europe",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Terence Tao lit en direct une preuve mathématique écrite par Claude",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Yang-Mills : les physiciens publient la preuve d'OpenAI sans la valider",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "OpenAI : des objectifs de chiffre d'affaires manqués font reculer les marchés",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "YouTube réduit la monétisation des clips musicaux générés par IA",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "IBM se rapproche de Probabl, l'entreprise de scikit-learn",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Jensen Huang devant le Congrès : de nouvelles révélations",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Tesla et SpaceX abandonnent leur projet de fusion",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "DiversifyEU : Bruxelles veut réduire ses dépendances technologiques",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Ibou lance un moteur de recherche présenté comme entièrement français",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "Seagate : 83 % des entreprises suppriment des données pour réduire leurs coûts",
-   "t": 1796663179.805474
-  },
-  {
-   "titre": "HashiCorp : des comptes robots piratés sur GitHub",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "Azure API Management : la CISA ordonne de corriger une faille exploitée",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "Fausses applications Windows sur GitHub : des centaines de dépôts piégés",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "LG Energy Solution : production suspendue dans le monde après une cyberattaque",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "AARP met des systèmes hors ligne par prudence face à l'IA",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "SEVA : un service de blanchiment de cryptomonnaies démantelé",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "NHN Cloud : des pilotes graphiques Nvidia exploités pour entrer dans l'hyperviseur",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "L'IA arrive sur le poste de travail : la station de travail IA",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "Agents IA en entreprise : passer de l'assistant individuel à l'équipe",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "Visual Studio Code 1.149 : défilement, coloration et aperçu PDF",
-   "t": 1796706283.2319245
-  },
-  {
-   "titre": "ESN : l'IA bouscule le modèle économique",
-   "t": 1796706283.2319245
-  },
   {
    "titre": "Australie : Australia Post et Woolworths touchés",
    "t": 1796727944.8799949
@@ -3082,9 +2990,145 @@
   {
    "titre": "Meta accusée d'avoir scanné des livres pour entraîner ses IA",
    "t": 1797267939.9038475
+  },
+  {
+   "titre": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "Mailbird : l'installateur officiel compromis",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "fastcore : une faille critique toujours sans correctif cinq mois après",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "VMware : l'accès aux articles d'assistance réservé aux comptes avec droits",
+   "t": 1797311102.039803
+  },
+  {
+   "titre": "Quantique : nouvelles restrictions américaines à l'exportation",
+   "t": 1797311102.039803
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du mardi 15 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-15-matin.mp3",
+   "date": "Tue, 15 Dec 2026 05:05:02 +0000",
+   "taille": 1953936,
+   "duree": 326,
+   "notes": "<p><b>[Sécurité] Popup Maker : le flux de notifications du plugin WordPress empoisonné</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Mailbird : l'installateur officiel compromis</b> — <a href=\"https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/\">BleepingComputer</a></p>\n<p><b>[Sécurité] fastcore : une faille critique toujours sans correctif cinq mois après</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/\">BleepingComputer</a></p>\n<p><b>[IA] Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau</b> — <a href=\"https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau\">LeMagIT</a></p>\n<p><b>[IA] Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe</b> — <a href=\"https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/\">Next</a></p>\n<p><b>[Business et régulation] Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME</b> — <a href=\"https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Cloud et infrastructure] VMware : l'accès aux articles d'assistance réservé aux comptes avec droits</b> — <a href=\"https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Quantique : nouvelles restrictions américaines à l'exportation</b> — <a href=\"https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
+     "rubrique": "Sécurité",
+     "debut": 17.59,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+      }
+     ]
+    },
+    {
+     "titre": "Mailbird : l'installateur officiel compromis",
+     "rubrique": "Sécurité",
+     "debut": 61.97,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+      }
+     ]
+    },
+    {
+     "titre": "fastcore : une faille critique toujours sans correctif cinq mois après",
+     "rubrique": "Sécurité",
+     "debut": 99.98,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+      }
+     ]
+    },
+    {
+     "titre": "Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau",
+     "rubrique": "IA",
+     "debut": 136.2,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau"
+      }
+     ]
+    },
+    {
+     "titre": "Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe",
+     "rubrique": "IA",
+     "debut": 176.78,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/"
+      }
+     ]
+    },
+    {
+     "titre": "VMware : l'accès aux articles d'assistance réservé aux comptes avec droits",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 213.0,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"
+      }
+     ]
+    },
+    {
+     "titre": "Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME",
+     "rubrique": "Business et régulation",
+     "debut": 251.4,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Quantique : nouvelles restrictions américaines à l'exportation",
+     "rubrique": "Business et régulation",
+     "debut": 288.82,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du lundi 14 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-14-soir.mp3",
@@ -5553,143 +5597,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://intelligence-artificielle.developpez.com/actu/389861/Un-accord-secret-conclu-entre-Nvidia-et-les-autorites-de-regulation-de-Pekin-aurait-permis-aux-laboratoires-d-IA-chinois-de-rattraper-leur-retard-le-Congres-scrute-desormais-cet-arrangement/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du mardi 8 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-08-matin.mp3",
-   "date": "Tue, 08 Dec 2026 05:04:43 +0000",
-   "taille": 2706336,
-   "duree": 451,
-   "notes": "<p><b>[Sécurité] HashiCorp : des comptes robots piratés sur GitHub</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Azure API Management : la CISA ordonne de corriger une faille exploitée</b> — <a href=\"https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Fausses applications Windows sur GitHub : des centaines de dépôts piégés</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] LG Energy Solution : production suspendue dans le monde après une cyberattaque</b> — <a href=\"https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/\">BleepingComputer</a></p>\n<p><b>[Sécurité] AARP met des systèmes hors ligne par prudence face à l'IA</b> — <a href=\"https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/\">BleepingComputer</a></p>\n<p><b>[Sécurité] SEVA : un service de blanchiment de cryptomonnaies démantelé</b> — <a href=\"https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs\">LeMagIT</a></p>\n<p><b>[Cloud et infrastructure] NHN Cloud : des pilotes graphiques Nvidia exploités pour entrer dans l'hyperviseur</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/\">BleepingComputer</a></p>\n<p><b>[IA] L'IA arrive sur le poste de travail : la station de travail IA</b> — <a href=\"https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA\">LeMagIT</a></p>\n<p><b>[IA] Agents IA en entreprise : passer de l'assistant individuel à l'équipe</b> — <a href=\"https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus\">LeMagIT</a></p>\n<p><b>[Développement] Visual Studio Code 1.149 : défilement, coloration et aperçu PDF</b> — <a href=\"https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/\">Developpez.com</a></p>\n<p><b>[Business et régulation] ESN : l'IA bouscule le modèle économique</b> — <a href=\"https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "HashiCorp : des comptes robots piratés sur GitHub",
-     "rubrique": "Sécurité",
-     "debut": 17.38,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
-      }
-     ]
-    },
-    {
-     "titre": "Azure API Management : la CISA ordonne de corriger une faille exploitée",
-     "rubrique": "Sécurité",
-     "debut": 63.67,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-      }
-     ]
-    },
-    {
-     "titre": "Fausses applications Windows sur GitHub : des centaines de dépôts piégés",
-     "rubrique": "Sécurité",
-     "debut": 104.98,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
-      }
-     ]
-    },
-    {
-     "titre": "LG Energy Solution : production suspendue dans le monde après une cyberattaque",
-     "rubrique": "Sécurité",
-     "debut": 143.3,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-      }
-     ]
-    },
-    {
-     "titre": "AARP met des systèmes hors ligne par prudence face à l'IA",
-     "rubrique": "Sécurité",
-     "debut": 179.18,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
-      }
-     ]
-    },
-    {
-     "titre": "SEVA : un service de blanchiment de cryptomonnaies démantelé",
-     "rubrique": "Sécurité",
-     "debut": 217.75,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655705/SEVA-Demantelement-dun-service-de-blanchiment-de-crypto-actifs"
-      }
-     ]
-    },
-    {
-     "titre": "L'IA arrive sur le poste de travail : la station de travail IA",
-     "rubrique": "IA",
-     "debut": 254.78,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA"
-      }
-     ]
-    },
-    {
-     "titre": "Agents IA en entreprise : passer de l'assistant individuel à l'équipe",
-     "rubrique": "IA",
-     "debut": 294.62,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus"
-      }
-     ]
-    },
-    {
-     "titre": "Visual Studio Code 1.149 : défilement, coloration et aperçu PDF",
-     "rubrique": "Développement",
-     "debut": 333.29,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/"
-      }
-     ]
-    },
-    {
-     "titre": "NHN Cloud : des pilotes graphiques Nvidia exploités pour entrer dans l'hyperviseur",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 370.7,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
-      }
-     ]
-    },
-    {
-     "titre": "ESN : l'IA bouscule le modèle économique",
-     "rubrique": "Business et régulation",
-     "debut": 408.12,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1"
       }
      ]
     }

@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.59,
+   "title": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+  },
+  {
+   "startTime": 61.97,
+   "title": "Mailbird : l'installateur officiel compromis",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+  },
+  {
+   "startTime": 99.98,
+   "title": "fastcore : une faille critique toujours sans correctif cinq mois après",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+  },
+  {
+   "startTime": 136.2,
+   "title": "Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau",
+   "url": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau"
+  },
+  {
+   "startTime": 176.78,
+   "title": "Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe",
+   "url": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/"
+  },
+  {
+   "startTime": 213.0,
+   "title": "VMware : l'accès aux articles d'assistance réservé aux comptes avec droits",
+   "url": "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"
+  },
+  {
+   "startTime": 251.4,
+   "title": "Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME",
+   "url": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 288.82,
+   "title": "Quantique : nouvelles restrictions américaines à l'exportation",
+   "url": "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/"
+  }
+ ]
+}
