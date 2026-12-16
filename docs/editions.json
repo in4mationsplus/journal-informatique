@@ -1,5 +1,154 @@
 [
  {
+  "titre": "Journal du mercredi 16 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-16-midi.mp3",
+  "date": "Wed, 16 Dec 2026 11:05:22 +0000",
+  "taille": 2834928,
+  "duree": 472,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "VMware Tools : des rançongiciels exploitent une faille d'authentification",
+    "rubrique": "Sécurité",
+    "debut": 18.82,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "iOS : un chercheur publie une faille non corrigée par Apple",
+    "rubrique": "Sécurité",
+    "debut": 59.28,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/390173/Sans-reponse-d-Apple-144-jours-apres-son-signalement-un-chercheur-divulgue-une-faille-zero-day-qui-permet-de-contourner-le-mecanisme-d-isolation-des-applications-sur-iOS-et-d-acceder-aux-donnees-privees/"
+     }
+    ]
+   },
+   {
+    "titre": "Cdiscount : des mots de passe saisis ont pu être captés",
+    "rubrique": "Sécurité",
+    "debut": 104.86,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/des-mots-de-passe-saisis-sur-cdiscount-ont-pu-etre-captes-par-un-tiers/"
+     }
+    ]
+   },
+   {
+    "titre": "Floa : une fuite interne expose des IBAN",
+    "rubrique": "Sécurité",
+    "debut": 144.17,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients"
+     }
+    ]
+   },
+   {
+    "titre": "Deux assureurs américains touchés : MetLife et Allstate",
+    "rubrique": "Sécurité",
+    "debut": 183.53,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI demande une agence fédérale pour les IA les plus puissantes",
+    "rubrique": "IA",
+    "debut": 226.61,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants"
+     }
+    ]
+   },
+   {
+    "titre": "Copilot : plus de 80 millions d'utilisateurs professionnels par semaine",
+    "rubrique": "IA",
+    "debut": 268.56,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/copilot-va-beaucoup-mieux-selon-microsoft/"
+     }
+    ]
+   },
+   {
+    "titre": "Un agent d'IA obtient un diplôme à la place d'un étudiant",
+    "rubrique": "IA",
+    "debut": 309.24,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390170/Un-agent-d-intelligence-artificielle-obtient-l-equivalent-d-un-DEUG-au-nom-d-un-etudiant-et-jette-le-doute-sur-les-titres-universitaires-obtenus-via-des-des-examens-en-ligne/"
+     }
+    ]
+   },
+   {
+    "titre": "Oracle : 30,8 milliards de dollars investis en un trimestre dans l'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 349.39,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/oracle-engloutit-30-8-md-dans-ses-infrastructures-ia-en-un-trimestre"
+     }
+    ]
+   },
+   {
+    "titre": "NIS 2 : le Parlement français adopte définitivement la loi",
+    "rubrique": "Business et régulation",
+    "debut": 394.27,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite"
+     }
+    ]
+   },
+   {
+    "titre": "Virements : la BCE ferme ses infrastructures pendant les fêtes",
+    "rubrique": "Business et régulation",
+    "debut": 434.81,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/zd-tech-salaires-factures-comment-eviter-le-blocage-de-vos-virements-a-noel-509917.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-16-midi.mp3"
+ },
+ {
   "titre": "Journal du mercredi 16 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-16-matin.mp3",
   "date": "Wed, 16 Dec 2026 05:04:19 +0000",
@@ -2411,187 +2560,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-09-soir.mp3"
- },
- {
-  "titre": "Journal du mercredi 9 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-09-midi.mp3",
-  "date": "Wed, 09 Dec 2026 11:05:52 +0000",
-  "taille": 3290400,
-  "duree": 548,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Ivanti : une faille de gravité maximale dans son outil de gestion des services informatiques",
-    "rubrique": "Sécurité",
-    "debut": 20.42,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-     }
-    ]
-   },
-   {
-    "titre": "NemesIIS : une faille critique dans le serveur web IIS de Microsoft",
-    "rubrique": "Sécurité",
-    "debut": 68.9,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "SAP : deux failles de gravité maximale dans Commerce Cloud et Kyma",
-    "rubrique": "Sécurité",
-    "debut": 117.84,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI lance dotmail, une adresse e-mail pour ses agents",
-    "rubrique": "IA",
-    "debut": 154.58,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html"
-     }
-    ]
-   },
-   {
-    "titre": "Nano Banana 3 : le nouveau modèle d'image de Google se rapproche de Photoshop",
-    "rubrique": "IA",
-    "debut": 192.65,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2396153-la-fin-de-photoshop-google-frappe-fort-avec-nano-banana-3-son-nouveau-modele-dimage.html"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/le-nouveau-nano-banana-3-de-google-pourrait-bien-detroner-photoshop-509570.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Microsoft alerte sur le « neuralese », un langage illisible entre agents",
-    "rubrique": "IA",
-    "debut": 228.48,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html"
-     }
-    ]
-   },
-   {
-    "titre": "La BCE : des gains de productivité réels mais limités avec l'IA",
-    "rubrique": "IA",
-    "debut": 263.28,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite"
-     }
-    ]
-   },
-   {
-    "titre": "Mollie et Nvidia : un modèle d'IA pour détecter les fraudes aux paiements",
-    "rubrique": "IA",
-    "debut": 295.56,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-chopper-mollie-affine-la-detection-des-fraudes-aux-paiements"
-     }
-    ]
-   },
-   {
-    "titre": "Cohesity : Photon, une appliance de sauvegarde plus dense et plus rapide",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 329.14,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655721/Sauvegardes-Cohesity-en-stocke-davantage-plus-vite-avec-lappliance-Photon"
-     }
-    ]
-   },
-   {
-    "titre": "Nextcloud intègre Tchap et Visio de l'État français",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 366.55,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/273020/nextcloud-va-integrer-tchap-et-visio-dariane-dans-sa-suite/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/poste-travail/nextcloud-integre-tchap-et-visio-a-sa-plateforme-collaborative"
-     }
-    ]
-   },
-   {
-    "titre": "Windows 11 : Microsoft corrige les problèmes de démarrage",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 402.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
-     }
-    ]
-   },
-   {
-    "titre": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-    "rubrique": "Business et régulation",
-    "debut": 437.95,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma"
-     }
-    ]
-   },
-   {
-    "titre": "Air France : dix euros gagnés par euro investi dans l'IA",
-    "rubrique": "Business et régulation",
-    "debut": 471.82,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi"
-     }
-    ]
-   },
-   {
-    "titre": "Puces Nvidia : la contrebande vers la Chine passe de plus en plus par l'Europe",
-    "rubrique": "Business et régulation",
-    "debut": 509.26,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-09-midi.mp3"
  }
 ]
