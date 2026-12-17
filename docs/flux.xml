@@ -7,6 +7,23 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du jeudi 17 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-17-matin.mp3</guid>
+<pubDate>Thu, 17 Dec 2026 05:05:08 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-matin.mp3" length="2849904" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-17-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Cisco : une faille de sévérité maximale exploitée dans ses pare-feu ASA et FTD&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] FortiWeb : des comptes administrateurs fantômes créés par les attaquants&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Le ministère américain de la Justice touché via la faille NemesIIS&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Attaque par IA autonome : l'autopsie de Stormshield tempère le récit&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Fuites de données : Linxo, OMEGA, Hostelworld et Resy&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] SOC : si l'IA prend le travail des débutants, qui formera les seniors ?&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Dust 9B : un modèle ouvert qui génère des objets 3D sous forme de code&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Project Vellum : Meta voulait détruire jusqu'à vingt millions de livres&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390216/C-est-du-vol-Des-documents-judiciaires-revelent-le-plan-de-Meta-visant-a-numeriser-et-a-detruire-des-millions-de-livres-pour-entrainer-son-intelligence-artificielle/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Vsora : une puce d'IA française face à Nvidia et AMD&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia : l'action perd près de moitié en deux mois&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du mercredi 16 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-16-soir.mp3</guid>
 <pubDate>Wed, 16 Dec 2026 17:06:14 +0000</pubDate>
@@ -333,19 +350,6 @@
 &lt;p&gt;&lt;b&gt;[Business et régulation] L'euro numérique : l'accord européen est conclu&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2397063-lue-officialise-leuro-numerique-gratuit-utilisable-hors-ligne-et-plafonne-a-3-000-euros.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] France : cinq ans de prison pour les utilisateurs de Monero ?&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/389955/France-un-projet-de-loi-prevoit-jusqu-a-cinq-ans-de-prison-pour-les-utilisateurs-de-Monero-et-de-services-de-mixage-de-cryptomonnaies/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia : Jensen Huang réduit sa rémunération à un dollar&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du jeudi 10 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-10-matin.mp3</guid>
-<pubDate>Thu, 10 Dec 2026 05:04:41 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-10-matin.mp3" length="1667664" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-10-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] NemesIIS : l'exploitation s'étend&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse"&gt;LeMagIT&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] ClickFix : un agent d'IA légitime détourné&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] HashiCorp suspend HCP Terraform après une intrusion&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Latitude.sh : une attaque conduit au piratage de serveurs clients&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Gemini agent : disponibilité générale en 2027&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655781/Google-prepare-la-disponibilite-generale-de-Gemini-agent-pour-2027"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Les centres de données polluent, jusque depuis l'espace&lt;/b&gt; — &lt;a href="https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

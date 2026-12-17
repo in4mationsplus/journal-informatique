@@ -1,0 +1,59 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.73,
+   "title": "Cisco : une faille de sévérité maximale exploitée dans ses pare-feu ASA et FTD",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+  },
+  {
+   "startTime": 67.85,
+   "title": "FortiWeb : des comptes administrateurs fantômes créés par les attaquants",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  {
+   "startTime": 113.69,
+   "title": "Le ministère américain de la Justice touché via la faille NemesIIS",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  {
+   "startTime": 157.42,
+   "title": "Attaque par IA autonome : l'autopsie de Stormshield tempère le récit",
+   "url": "https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 202.15,
+   "title": "Fuites de données : Linxo, OMEGA, Hostelworld et Resy",
+   "url": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/"
+  },
+  {
+   "startTime": 249.82,
+   "title": "SOC : si l'IA prend le travail des débutants, qui formera les seniors ?",
+   "url": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior"
+  },
+  {
+   "startTime": 291.7,
+   "title": "Dust 9B : un modèle ouvert qui génère des objets 3D sous forme de code",
+   "url": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/"
+  },
+  {
+   "startTime": 339.91,
+   "title": "Project Vellum : Meta voulait détruire jusqu'à vingt millions de livres",
+   "url": "https://droit.developpez.com/actu/390216/C-est-du-vol-Des-documents-judiciaires-revelent-le-plan-de-Meta-visant-a-numeriser-et-a-detruire-des-millions-de-livres-pour-entrainer-son-intelligence-artificielle/"
+  },
+  {
+   "startTime": 382.51,
+   "title": "Vsora : une puce d'IA française face à Nvidia et AMD",
+   "url": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais"
+  },
+  {
+   "startTime": 429.07,
+   "title": "Nvidia : l'action perd près de moitié en deux mois",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/"
+  }
+ ]
+}
