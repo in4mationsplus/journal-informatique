@@ -1,0 +1,122 @@
+{
+ "introduction": "Bonjour, voici le journal informatique de midi, ce jeudi 17 décembre 2026. Au programme : Gemini Titanium, le modèle de cybersécurité de Google, de nouveaux correctifs PHP, le rachat de Cline par Replit, et quatre États américains qui veulent freiner les IA les plus dangereuses.",
+ "sujets": [
+  {
+   "titre": "Gemini Titanium : un modèle de Google dédié à la cybersécurité",
+   "rubrique": "Sécurité",
+   "articles": [
+    21,
+    39
+   ],
+   "texte": "Google DeepMind dévoile Gemini Titanium, un modèle d'intelligence artificielle conçu spécialement pour la cybersécurité. Il est capable de découvrir des vulnérabilités inédites, de générer des correctifs et d'automatiser des tests d'intrusion. D'après Google, il détecte cinq fois plus de vulnérabilités vérifiées que des modèles comparables. Son accès reste réservé à des organisations triées sur le volet, en raison de ses capacités offensives. Pour un informaticien, c'est un nouveau signe que la recherche de failles devient un terrain où les modèles d'IA prennent une place centrale, aussi bien pour défendre que, potentiellement, pour attaquer. Reste à voir qui obtiendra l'accès, et à quelles conditions."
+  },
+  {
+   "titre": "PHP : une troisième vague de correctifs critiques",
+   "rubrique": "Sécurité",
+   "articles": [
+    27
+   ],
+   "texte": "L'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Après les alertes d'octobre et de novembre, c'est la troisième vague de mises à jour en moins de deux mois. Elle concerne toutes les versions encore sous support du langage, et vise des failles décrites comme critiques. L'article souligne que l'intelligence artificielle accentue la pression sur les capacités de remédiation des entreprises. Si vous hébergez des applications PHP, c'est donc le moment de vérifier votre version et de prévoir l'application des correctifs dès leur publication."
+  },
+  {
+   "titre": "GhostBroker : un logiciel malveillant Android qui embarque 133 failles",
+   "rubrique": "Sécurité",
+   "articles": [
+    45
+   ],
+   "texte": "Un nouveau logiciel malveillant pour Android, baptisé GhostBroker, embarque plus d'une centaine d'exploits, 133 exactement, pour obtenir les droits administrateur sur les appareils, ce que l'on appelle le rootage. Il est diffusé par l'intermédiaire d'une fausse plateforme d'investissement. Pour les équipes qui gèrent des flottes de téléphones professionnels, l'enseignement est classique mais important : n'installer des applications que depuis des sources fiables, et garder les appareils à jour, puisque chaque exploit embarqué cible une faille que les correctifs peuvent combler."
+  },
+  {
+   "titre": "Un réseau de recrutement militaire russe exploitait l'IA",
+   "rubrique": "Sécurité",
+   "articles": [
+    41
+   ],
+   "texte": "Anthropic, OpenAI et Meta ont mis au jour un réseau de recrutement militaire russe qui exploitait leurs outils d'intelligence artificielle générative. Une société informatique basée à Moscou aurait détourné ces outils pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations des trois groupes décrivent une infrastructure numérique qui associe automatisation du recrutement, désinformation et surveillance des candidats. L'affaire montre que les éditeurs de modèles surveillent désormais les usages détournés de leurs services, et que ces détournements prennent la forme de chaînes entières de processus automatisés."
+  },
+  {
+   "titre": "Cloudflare : le web est désormais dominé à 60 % par les robots",
+   "rubrique": "IA",
+   "articles": [
+    15,
+    11
+   ],
+   "texte": "Dans son rapport de fin d'année 2026, Cloudflare observe que le web est désormais dominé à 60 % par les robots, avec des requêtes automatisées en hausse de 94 % en un an. Au quatrième trimestre, Anthropic a pris l'ascendant sur OpenAI pour le trafic des agents d'intelligence artificielle. Le bilan contient aussi une curiosité : pendant l'éclipse solaire totale du 12 août, le trafic internet a chuté de 46,7 % en Islande, de 35,7 % en Espagne et de 24,3 % en France. Pour les équipes qui exploitent des sites, la part grandissante des agents change la façon de dimensionner, de mesurer et de protéger le trafic."
+  },
+  {
+   "titre": "Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
+   "rubrique": "IA",
+   "articles": [
+    38
+   ],
+   "texte": "Microsoft poursuit la diversification des modèles intégrés à sa suite de productivité. Mistral Large 4 rejoint Copilot Cowork, tandis que Grok devient accessible à davantage d'entreprises. Les deux fournisseurs sont toutefois soumis à des règles différentes en matière de traitement et de localisation des données. Pour un responsable informatique, c'est le point à vérifier avant d'activer ces modèles : où les données transitent-elles, et sous quelles conditions contractuelles ? Le choix du modèle dans un outil de bureautique devient aussi une décision de conformité."
+  },
+  {
+   "titre": "Meta lance Muse Video 2 et Muse Image 2",
+   "rubrique": "IA",
+   "articles": [
+    32
+   ],
+   "texte": "Meta lance deux modèles d'intelligence artificielle dédiés à la génération et à la retouche d'images et de vidéos : Muse Video 2 et Muse Image 2. Ils sont accessibles par API. Ils permettent notamment de produire des séquences vidéo sonorisées de trente secondes et d'automatiser certaines étapes de la production audiovisuelle. Le groupe américain entend également intégrer ces technologies à ses outils publicitaires. Pour les développeurs, l'accès par API ouvre la possibilité d'intégrer ces capacités dans leurs propres applications. Meta compte aussi les utiliser dans ses propres outils publicitaires."
+  },
+  {
+   "titre": "Replit rachète Cline, l'agent de programmation open source",
+   "rubrique": "Développement",
+   "articles": [
+    28
+   ],
+   "texte": "Replit a annoncé le rachat de Cline, l'éditeur d'un agent de programmation open source utilisé par de nombreux développeurs. L'opération doit renforcer les capacités de déploiement en entreprise de Replit, notamment grâce aux technologies permettant d'exécuter des agents d'IA sur des infrastructures locales. Pour les développeurs qui utilisent Cline, la question à suivre est celle de l'avenir du projet open source au sein d'une plateforme commerciale. Pour les entreprises, c'est un signe que les agents de codage sont de plus en plus attendus sur leur propre infrastructure."
+  },
+  {
+   "titre": "Outlook classique : Microsoft prolonge le support jusqu'en 2035",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    33
+   ],
+   "texte": "Microsoft revoit le calendrier de migration vers le nouvel Outlook sous Windows. L'éditeur prolonge d'au moins six ans le support de la version classique de son client de messagerie, jusqu'en 2035, et renonce au basculement automatique qui était prévu en mars 2027. Les directions informatiques disposent ainsi de davantage de temps pour résoudre les problèmes de compatibilité avec leurs applications métiers. C'est un répit bienvenu pour les parcs de postes qui dépendent de modules complémentaires spécifiques. Cela ne dispense pas de préparer la migration, mais le calendrier devient beaucoup moins pressant."
+  },
+  {
+   "titre": "Oracle regroupe cloud et IA dans ses Cloud Universal Credits",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    31
+   ],
+   "texte": "Oracle élargit ses Cloud Universal Credits, un dispositif contractuel destiné à simplifier l'accès à ses services cloud, à ses bases de données et à ses applications intégrant de l'IA. Concrètement, l'éditeur propose de regrouper ces achats sous un même mécanisme. Il promet aux entreprises une plus grande flexibilité dans la gestion de leurs coûts informatiques et dans le déploiement de leurs projets d'intelligence artificielle. Pour les équipes qui négocient leurs contrats cloud, c'est un modèle à comparer avec celui de leurs autres fournisseurs."
+  },
+  {
+   "titre": "Google Cloud publie une architecture pour les agents vocaux et vidéo",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    36
+   ],
+   "texte": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Elle repose sur Gemini 3.8 Live et apporte des réponses aux problèmes de latence, d'orchestration, de sécurité et de maîtrise des coûts. Pour les équipes qui veulent passer d'un prototype à la production, ces quatre points sont précisément ceux qui font échouer les projets. Même si l'on n'utilise pas Google, ce type de document donne une bonne idée des questions à se poser."
+  },
+  {
+   "titre": "Quatre États américains veulent faire suspendre les IA les plus dangereuses",
+   "rubrique": "Business et régulation",
+   "articles": [
+    24,
+    18
+   ],
+   "texte": "Quatre États américains demandent à la justice de suspendre le développement des modèles d'IA à haut risque, le temps d'imposer des garde-fous contraignants. Ils prennent ainsi au mot les géants du secteur, qui alertent eux-mêmes sur les dangers de leurs technologies. Par ailleurs, plusieurs grands acteurs, dont OpenAI, Google et Meta, sont poursuivis en justice pour leurs pratiques de sécurité : les plaignants réclament des audits indépendants obligatoires et veulent encadrer le recours à l'IA pour concevoir les prochaines générations de modèles. Donald Trump a répété qu'il privilégiait l'autorégulation du secteur."
+  },
+  {
+   "titre": "Databricks lève 4 milliards de dollars",
+   "rubrique": "Business et régulation",
+   "articles": [
+    35
+   ],
+   "texte": "Databricks lève quatre milliards de dollars et atteint une valorisation de 236 milliards de dollars. L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à donner aux agents d'IA une compréhension des processus métier. Pour les équipes données, c'est un signe que les investisseurs misent sur la couche qui relie les agents aux données de l'entreprise. Genie et Unity Ontology sont les deux produits à suivre si vous travaillez sur des agents en contexte professionnel."
+  },
+  {
+   "titre": "Anna's Archive annonce sa fermeture",
+   "rubrique": "Business et régulation",
+   "articles": [
+    10,
+    25
+   ],
+   "texte": "Anna's Archive, l'une des plus grandes bibliothèques clandestines du web, a cessé de fonctionner le mercredi 16 décembre. Ses administrateurs expliquent avoir perdu l'accès à leurs serveurs, à cause de ce qui semble être une mesure coercitive, sans que l'on sache qui est derrière cette coupure. Ils disent que « c'est probablement la fin », tout en laissant entendre que tout n'est peut-être pas perdu. L'affaire rappelle que l'hébergement et les serveurs restent le point faible des projets contestés juridiquement."
+  }
+ ],
+ "conclusion": "Voilà pour ce journal de midi, bonne route et à ce soir."
+}
