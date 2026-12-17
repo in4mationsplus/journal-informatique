@@ -1,0 +1,89 @@
+{
+  "introduction": "Bonjour, nous sommes le jeudi 17 décembre 2026, voici le journal informatique du matin. Au programme : de nouvelles failles exploitées dans les pare-feu Cisco et Fortinet, le ministère américain de la Justice touché par NemesIIS, un modèle ouvert qui génère des objets 3D en code, et la chute de l'action Nvidia.",
+  "sujets": [
+    {
+      "titre": "Cisco : une faille de sévérité maximale exploitée dans ses pare-feu ASA et FTD",
+      "rubrique": "Sécurité",
+      "articles": [
+        20
+      ],
+      "texte": "Cisco met en garde contre une vulnérabilité de sévérité maximale dans les logiciels de ses pare-feu Secure Firewall, c'est-à-dire ASA et FTD. Il s'agit d'une faille d'exécution de code à distance, et elle est déjà exploitée dans des attaques réelles. Selon l'éditeur, un attaquant qui l'exploite peut prendre le contrôle complet des équipements touchés. Pour un informaticien, c'est exactement le scénario le plus redouté : un pare-feu placé en bordure du réseau, donc exposé, et qui devient la porte d'entrée vers tout le reste. Si vous administrez de tels équipements, ou si vous en avez chez des clients, c'est une priorité immédiate : consultez l'avis de sécurité de Cisco, vérifiez les versions déployées, et cherchez d'éventuels signes de compromission sans attendre la prochaine fenêtre de maintenance."
+    },
+    {
+      "titre": "FortiWeb : des comptes administrateurs fantômes créés par les attaquants",
+      "rubrique": "Sécurité",
+      "articles": [
+        19
+      ],
+      "texte": "Autre équipement de sécurité, autre alerte : des pirates exploitent une faille critique de contournement d'authentification dans FortiWeb, le pare-feu applicatif de Fortinet. Grâce à elle, ils créent des comptes administrateurs de secours, des portes dérobées qui leur permettent de revenir à volonté. Ils en profitent aussi pour voler les configurations des appareils et pour accéder aux applications internes que ces pare-feu sont censés protéger. Le danger est double : la configuration volée peut révéler la topologie du réseau et des secrets, et un compte administrateur créé par l'attaquant peut survivre à un simple correctif. Après la mise à jour, il faut donc aussi auditer la liste des comptes administrateurs, repérer ceux que personne ne reconnaît, et examiner les accès aux applications situées derrière l'appareil."
+    },
+    {
+      "titre": "Le ministère américain de la Justice touché via la faille NemesIIS",
+      "rubrique": "Sécurité",
+      "articles": [
+        15
+      ],
+      "texte": "La faille NemesIIS, dont nous parlons depuis plusieurs jours, a une nouvelle victime de poids. Le ministère américain de la Justice confirme enquêter sur une fuite de données : des pirates ont compromis son système de communications d'urgence. Selon BleepingComputer, l'attaque a été menée avec l'aide de l'intelligence artificielle et exploite cette vulnérabilité critique. Le point notable est la méthode : l'attaque assistée par IA est désormais un fait établi, qui touche des institutions parmi les mieux équipées du monde. Pour les équipes qui exploitent des serveurs IIS, le message reste le même : si le correctif n'est pas appliqué partout, y compris sur les serveurs oubliés ou secondaires, le risque est concret, et la vitesse des attaquants ne laisse plus beaucoup de marge."
+    },
+    {
+      "titre": "Attaque par IA autonome : l'autopsie de Stormshield tempère le récit",
+      "rubrique": "Sécurité",
+      "articles": [
+        4
+      ],
+      "texte": "L'équipe de renseignement sur les menaces de Stormshield a analysé deux gigaoctets de données brutes issues d'un serveur d'attaque piloté par intelligence artificielle. Résultat : près de 60 % des 67 000 sessions visaient des domaines français. Mais côté efficacité, le bilan est bien plus modeste que le discours ambiant sur les attaques entièrement autonomes : sans intervention humaine, l'agent n'a généré que dix failles exploitables. Ce que cela nous dit, c'est que ces outils fonctionnent d'abord par volume et par automatisation du balayage, pas par une ingéniosité surhumaine. Pour les défenseurs, c'est plutôt rassurant sur le fond, mais cela rappelle que le bruit de fond va augmenter : l'hygiène de base, correctifs et surface d'exposition réduite, reste la meilleure réponse."
+    },
+    {
+      "titre": "Fuites de données : Linxo, OMEGA, Hostelworld et Resy",
+      "rubrique": "Sécurité",
+      "articles": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "texte": "Série de fuites et d'incidents du jour. Linxo, filiale du Crédit agricole spécialisée dans l'agrégation de comptes bancaires, a alerté ses clients d'une intrusion malveillante ayant permis à un attaquant d'obtenir des données. L'horloger suisse OMEGA indique que des pirates ont exploité une vulnérabilité dans un composant tiers pour accéder aux données personnelles de ses clients. La plateforme de réservation Hostelworld prévient ses clients que des attaquants ont exploité une faille de ses systèmes pour accéder aux réservations et aux coordonnées des voyageurs. Enfin, le service de réservation de restaurants Resy a été mis hors ligne pendant plus de sept heures mercredi, après une activité suspecte sur ses systèmes. Deux enseignements : les composants tiers restent un maillon faible, et il vaut mieux préparer sa communication d'incident avant d'en avoir besoin."
+    },
+    {
+      "titre": "SOC : si l'IA prend le travail des débutants, qui formera les seniors ?",
+      "rubrique": "Sécurité",
+      "articles": [
+        9
+      ],
+      "texte": "Dans les centres opérationnels de sécurité, les SOC, les agents d'intelligence artificielle absorbent de plus en plus le travail des analystes de premier niveau. L'IA promet d'alléger les problèmes chroniques d'effectifs et de libérer les opérateurs humains pour des tâches plus intéressantes. Mais elle pourrait aussi priver la prochaine génération d'un terrain d'entraînement essentiel : c'est en traitant des milliers d'alertes simples qu'on devient un analyste senior. Les responsables de la sécurité des systèmes d'information se retrouvent donc devant un dilemme : profiter des gains d'efficacité sans casser la filière de formation. La question dépasse la sécurité : elle se pose dans tous les métiers où les tâches de débutant sont automatisées, développement compris."
+    },
+    {
+      "titre": "Dust 9B : un modèle ouvert qui génère des objets 3D sous forme de code",
+      "rubrique": "IA",
+      "articles": [
+        11
+      ],
+      "texte": "Le laboratoire français Sandflow publie Dust 9B, un modèle à poids ouverts, réservé aux usages non commerciaux. Son originalité : il ne produit pas un maillage 3D opaque, mais des objets sous forme de programmes Python. Pour modifier l'objet, il suffit de changer un nombre dans le code. C'est une approche intéressante pour les développeurs, car le résultat est lisible, versionnable et paramétrable. Sur 3DCodeBench, une épreuve de reconstruction d'objets à partir de quatre vues, Sandflow mesure son modèle à un centième de Claude Opus 5.5 réglé au minimum de réflexion, et derrière GPT-6.2 Sol. Les performances restent donc à relativiser, mais l'idée de faire écrire du code plutôt que des pixels ou des polygones mérite d'être suivie."
+    },
+    {
+      "titre": "Project Vellum : Meta voulait détruire jusqu'à vingt millions de livres",
+      "rubrique": "IA",
+      "articles": [
+        12
+      ],
+      "texte": "Des documents judiciaires déclassifiés révèlent un projet secret de Meta, baptisé Project Vellum. L'entreprise avait planifié d'acheter jusqu'à vingt millions de livres papier, de les massicoter et de les numériser de façon destructrice, pour entraîner ses modèles d'intelligence artificielle. Selon l'article, ce stratagème n'est pas nouveau dans la filière technologique. L'affaire s'ajoute à l'accusation, évoquée ces derniers jours, selon laquelle Meta aurait scanné des livres pour entraîner ses IA. Pour les informaticiens, l'enjeu est celui de la provenance des données d'entraînement : les contentieux autour du droit d'auteur peuvent peser sur les modèles que l'on intègre dans ses produits, et il devient prudent de s'intéresser à l'origine de ce qu'on utilise."
+    },
+    {
+      "titre": "Vsora : une puce d'IA française face à Nvidia et AMD",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        7
+      ],
+      "texte": "Une puce d'intelligence artificielle française, de la même catégorie que les GPU B300 de Nvidia et MI355X d'AMD, arrivera sur le marché dès le début de l'année 2027. Elle vient de Vsora, un concepteur de semiconducteurs basé en région parisienne, qui a fait fabriquer son composant. LeMagIT estime que l'entreprise est en bonne voie pour devenir une sorte de Nvidia français. Pour les équipes d'infrastructure, c'est une piste de diversification dans un marché des accélérateurs dominé par un seul fournisseur, avec les tensions de prix et de disponibilité que l'on connaît. Reste à voir ce que la puce vaudra à l'usage, en performances comme en logiciels disponibles, car c'est souvent l'écosystème qui décide."
+    },
+    {
+      "titre": "Nvidia : l'action perd près de moitié en deux mois",
+      "rubrique": "Business et régulation",
+      "articles": [
+        13
+      ],
+      "texte": "L'action Nvidia a chuté de près de 50 % par rapport à son sommet d'octobre 2026. Environ 3 000 milliards de dollars de capitalisation boursière ont disparu, et le titre atteint son plus bas niveau depuis mai 2025. Cette baisse est nourrie par une incertitude croissante des investisseurs, sur fond de scandale visant le patron, Jensen Huang, et d'inquiétudes autour d'une bulle de l'intelligence artificielle. Pour le monde informatique, Nvidia est le fournisseur central des infrastructures d'IA : ce qui l'affecte influe sur les investissements en centres de données, sur les prix du matériel et sur les feuilles de route de tous ceux qui construisent sur ces puces. À suivre de près."
+    }
+  ],
+  "conclusion": "Voilà pour ce matin, bonne route et à ce midi."
+}
