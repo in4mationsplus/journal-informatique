@@ -2536,69 +2536,79 @@
   "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/": 1797505526.5780454,
   "https://jeux.developpez.com/actu/390222/Electronic-Arts-fusionne-avec-le-groupe-saoudien-Savvy-Games-pour-creer-Savvy-Entertainment-les-Etats-Unis-considerent-cette-fusion-comme-une-menace-pour-leur-securite-nationale/": 1797505526.5780454,
   "https://intelligence-artificielle.developpez.com/actu/390220/Ce-chauffe-eau-a-15-000-utilise-des-processeurs-graphiques-Nvidia-pour-l-inference-d-IA-et-pour-chauffer-l-eau-de-votre-douche-mais-son-modele-economique-fait-l-objet-de-controverses/": 1797505526.5780454,
-  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": 1797505526.5780454
+  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": 1797505526.5780454,
+  "https://www.numerama.com/pop-culture/2403803-bridgerton-saison-5-qui-est-le-mysterieux-inconnu-qui-accompagnera-lady-danbury.html": 1797527128.943714,
+  "https://www.numerama.com/sciences/2403615-il-faut-que-ca-cesse-apres-lhypothese-de-riemann-plus-de-300-signataires-appellent-a-boycotter-le-mathematicien-danthropic.html": 1797527128.943714,
+  "https://www.numerama.com/tech/2391311-cdiscount-remet-en-vente-la-ps5-slim-a-son-prix-officiel-mais-il-faut-faire-vite.html": 1797527128.943714,
+  "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html": 1797527128.943714,
+  "https://www.numerama.com/pop-culture/2403619-amazon-fait-chuter-le-prix-de-dragon-quest-vii-reimagined-sur-ps5.html": 1797527128.943714,
+  "https://www.numerama.com/pop-culture/2403583-arretez-tout-squadron-42-le-mode-solo-de-star-citizen-tient-enfin-sa-date-de-sortie-14-ans-apres-son-annonce.html": 1797527128.943714,
+  "https://www.numerama.com/sciences/2403451-en-charente-ces-ossements-suggerent-que-les-neandertaliens-netaient-pas-forcement-cannibales.html": 1797527128.943714,
+  "https://www.numerama.com/tech/2403439-lenceinte-cmf-speaker-s-au-design-improbable-passe-sous-les-50-e-sur-amazon.html": 1797527128.943714,
+  "https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html": 1797527128.943714,
+  "https://www.numerama.com/pop-culture/2403469-harry-potter-la-serie-a-surpasse-le-film-les-premieres-critiques-sont-excellentes.html": 1797527128.943714,
+  "https://www.numerama.com/vroom/2403341-oubliez-la-porsche-taycan-la-denza-z-racing-de-byd-pulverise-le-record-au-nurburgring.html": 1797527128.943714,
+  "https://www.numerama.com/tech/2403453-meta-deploie-muse-sur-ses-lunettes-connectees-mais-la-france-est-etrangement-bloquee.html": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/ecarte-de-proqcima-c12-riposte-avec-trois-avancees-sur-les-nanotubes-de-carbone-510457.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/regulation-algorithmique-lamende-de-19-milliard-deuros-contre-tiktok-impose-le-safety-by-design-510450.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/tribune/emma-pariente-ai-sisters-dirigeants-lia-nest-pas-une-raison-darreter-dembaucher-des-juniors-509564.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/reseau-radio-du-futur-rrf-un-an-de-decalage-sur-le-calendrier-mais-85-000-utilisateurs-vises-fin-2026-510431.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/php-publie-un-3e-correctif-critique-en-deux-mois-attention-a-la-confusion-sur-les-cve-et-a-la-fin-de-php-8-2-510444.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/le-gestionnaire-de-fenetres-en-mosaique-de-fedora-miracle-est-enfin-lun-des-meilleurs-510426.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/macos-27-3-necessite-20-go-despace-de-stockage-voici-pourquoi-et-comment-liberer-de-lespace-510423.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/gmail-ne-vous-permet-plus-d-envoyer-en-tant-que-une-autre-adresse-e-mail-mais-il-existe-une-solution-de-contournement-510418.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/starlink-capte-deja-50-du-trafic-a-wallis-et-futuna-le-satellite-delon-musk-talonne-orange-en-territoire-francais-510401.htm#xtor=RSS-1": 1797527128.943714,
+  "https://www.zdnet.fr/actualites/telmi-et-helloiz-les-assistants-ia-de-bnp-paribas-augmentes-au-transactionnel-510414.htm#xtor=RSS-1": 1797527128.943714,
+  "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/": 1797527128.943714,
+  "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/": 1797527128.943714,
+  "https://next.ink/brief-article/le-nouvel-outlook-recule-la-version-classique-supportee-jusquen-2035/": 1797527128.943714,
+  "https://next.ink/brief-article/applovin-propose-15-milliard-de-dollars-pour-racheter-criteo/": 1797527128.943714,
+  "https://next.ink/265416/airzone-withings-quand-des-fonctions-connectees-gratuites-deviennent-payantes/": 1797527128.943714,
+  "https://next.ink/274433/conquete-de-la-fusion-nucleaire-deux-tokamaks-deux-records-du-monde-zero-electricite/": 1797527128.943714,
+  "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/": 1797527128.943714,
+  "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs/": 1797527128.943714,
+  "https://next.ink/274344/lia-generative-utilisee-dans-une-majorite-de-theses-quebecoises-change-le-vocabulaire/": 1797527128.943714,
+  "https://next.ink/274287/bouilloire-ampoule-ou-mur-lumineux-une-seule-cle-ouvrait-37-millions-dobjets-govee/": 1797527128.943714,
+  "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/": 1797527128.943714,
+  "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/": 1797527128.943714,
+  "https://www.lemagit.fr/etude/GIPHAR-ou-les-surprises-dun-deploiement-S-4": 1797527128.943714,
+  "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie": 1797527128.943714,
+  "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/it-direction/penurie-de-memoire-50-millions-de-smartphones-pourraient-integrer-des-puces-recyclees-en-2027": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee": 1797527128.943714,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque": 1797527128.943714,
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/": 1797527128.943714,
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/": 1797527128.943714,
+  "https://www.zataz.com/nis2-victimes-cyberattaques/": 1797527128.943714,
+  "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/": 1797527128.943714,
+  "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/": 1797527128.943714,
+  "https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/": 1797527128.943714,
+  "https://intelligence-artificielle.developpez.com/actu/390247/-Charte-des-droits-en-matiere-d-IA-les-democrates-devoilent-un-plan-pour-encadrer-le-developpement-de-l-IA-et-conditionner-la-construction-de-centre-de-donnees-a-l-accord-des-collectivites-locales/": 1797527128.943714,
+  "https://intelligence-artificielle.developpez.com/actu/390228/L-IA-a-detecte-des-erreurs-ou-des-fraudes-potentielles-dans-des-centaines-d-articles-scientifiques-dont-celui-d-un-laureat-du-prix-Nobel-qui-aurait-presente-des-chiffres-aleatoires-comme-des-donnees-reelles/": 1797527128.943714,
+  "https://droit.developpez.com/actu/390227/La-FTC-oblige-Google-a-payer-la-somme-record-de-1-milliard-pour-regler-les-accusations-de-violation-de-la-loi-protegeant-la-vie-privee-des-enfants-en-activant-par-defaut-Gemini-pour-les-enfants/": 1797527128.943714,
+  "https://intelligence-artificielle.developpez.com/actu/390226/Nourriture-papier-toilette-et-argent-liquide-les-Neo-Zelandais-sont-invites-a-faire-des-reserves-de-produits-de-premiere-necessite-face-a-une-vague-de-cyberattaques-menee-a-l-aide-de-l-IA/": 1797527128.943714,
+  "https://hardware.developpez.com/actu/390225/La-Chine-affirme-que-Donald-Trump-et-Xi-Jinping-ont-convenu-de-cooperer-sur-les-puces-electroniques-Trump-propose-d-exporter-plus-de-semi-conducteurs-malgre-le-scandale-Nvidia/": 1797527128.943714,
+  "https://droit.developpez.com/actu/390224/Quatre-Etats-americains-demandent-a-la-justice-de-bloquer-le-developpement-d-IA-dangereuses-par-les-geants-de-la-tech-invoquant-des-risques-catastrophiques-et-appelant-la-Cour-a-agir-sans-attendre/": 1797527128.943714,
+  "https://intelligence-artificielle.developpez.com/actu/390219/Google-DeepMind-devoile-Gemini-Titanium-un-modele-d-IA-dedie-a-la-cybersecurite-qui-a-detecte-100-vulnerabilites-critiques-inconnues-dans-des-logiciels-largement-utilises-en-48-heures/": 1797527128.943714,
+  "https://intelligence-artificielle.developpez.com/actu/390218/OpenAI-annonce-que-l-un-de-ses-modeles-d-IA-a-resolu-la-conjecture-de-Beal-un-celebre-probleme-mathematique-dote-d-une-recompense-d-un-million/": 1797527128.943714,
+  "https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/": 1797527128.943714,
+  "https://jeux.developpez.com/actu/390212/La-version-5-9-du-moteur-de-jeux-video-Unreal-Engine-est-disponible-avec-beaucoup-de-possibilites-de-creation-assiste-par-IA/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": 1797527128.943714,
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": 1797527128.943714
  },
  "sujets_recents": [
-  {
-   "titre": "Cisco : une faille zero-day exploitée dans ses passerelles de messagerie",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Kimi K3.1 Pro : un modèle ouvert aussi offensif que Claude Mythos 5",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "La CNIL met en demeure la DGFIP après des vols de données",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Cryptographie : treize ordinateurs quantiques pour casser une clé bitcoin ?",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Google lance les minis, des employés IA pour les entreprises",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "OpenAI publie la consommation d'eau et d'électricité de ChatGPT et Codex",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "DeepSeek vise une introduction en Bourse à 250 milliards de dollars",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Anthropic lance Explore pour partager les créations de Claude",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Meta veut chasser l'assistant français Twin de WhatsApp",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Un développeur quitte le métier à cause de l'IA",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Windows 11 : le Bluetooth perturbé par la mise à jour de décembre",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Google installera un ordinateur quantique commercial au MIT",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "L'euro numérique : l'accord européen est conclu",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "France : cinq ans de prison pour les utilisateurs de Monero ?",
-   "t": 1796900780.5661879
-  },
-  {
-   "titre": "Nvidia : Jensen Huang réduit sa rémunération à un dollar",
-   "t": 1796900780.5661879
-  },
   {
    "titre": "Apache 2.4.72 : une faille critique dans mod_http2",
    "t": 1796922378.72272
@@ -3386,9 +3396,220 @@
   {
    "titre": "Anna's Archive annonce sa fermeture",
    "t": 1797505526.5780454
+  },
+  {
+   "titre": "Dirty Wrap : une faille du noyau Linux donne les droits root",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "PHP : cinq failles critiques corrigées",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "Pare-feu Cisco : l'Anssi rappelle que les correctifs de septembre ne suffisent pas",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "SAP NetWeaver et Windows : deux failles désormais exploitées",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "Mistral et Perplexity publient de nouveaux modèles",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "Anthropic et Arm veulent standardiser le pilotage d'équipements par les agents IA",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "Agents de développement : Cohere lance North Code, JetBrains lance Kite",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "TikTok : 1,91 milliard d'euros d'amende de Bruxelles pour conception addictive",
+   "t": 1797527128.943714
+  },
+  {
+   "titre": "Gemini pour les enfants : Google paierait un milliard de dollars à la FTC",
+   "t": 1797527128.943714
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du jeudi 17 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-17-soir.mp3",
+   "date": "Thu, 17 Dec 2026 17:05:28 +0000",
+   "taille": 2322432,
+   "duree": 387,
+   "notes": "<p><b>[Sécurité] Dirty Wrap : une faille du noyau Linux donne les droits root</b> — <a href=\"https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html\">Numerama</a> · <a href=\"https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/\">Next</a> · <a href=\"https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/\">Developpez.com</a></p>\n<p><b>[Sécurité] PHP : cinq failles critiques corrigées</b> — <a href=\"https://www.zdnet.fr/actualites/php-publie-un-3e-correctif-critique-en-deux-mois-attention-a-la-confusion-sur-les-cve-et-a-la-fin-de-php-8-2-510444.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6\">Le Monde Informatique</a> · <a href=\"https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Pare-feu Cisco : l'Anssi rappelle que les correctifs de septembre ne suffisent pas</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee\">Le Monde Informatique</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee\">Le Monde Informatique</a> · <a href=\"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/\">CERT-FR alertes</a></p>\n<p><b>[Sécurité] SAP NetWeaver et Windows : deux failles désormais exploitées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/\">BleepingComputer</a></p>\n<p><b>[IA] Mistral et Perplexity publient de nouveaux modèles</b> — <a href=\"https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents\">Le Monde Informatique</a></p>\n<p><b>[IA] Anthropic et Arm veulent standardiser le pilotage d'équipements par les agents IA</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques\">Le Monde Informatique</a></p>\n<p><b>[Développement] Agents de développement : Cohere lance North Code, JetBrains lance Kite</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises\">Le Monde Informatique</a> · <a href=\"https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/\">Developpez.com</a></p>\n<p><b>[Business et régulation] TikTok : 1,91 milliard d'euros d'amende de Bruxelles pour conception addictive</b> — <a href=\"https://www.zdnet.fr/actualites/regulation-algorithmique-lamende-de-19-milliard-deuros-contre-tiktok-impose-le-safety-by-design-510450.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive\">Le Monde Informatique</a> · <a href=\"https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Gemini pour les enfants : Google paierait un milliard de dollars à la FTC</b> — <a href=\"https://droit.developpez.com/actu/390227/La-FTC-oblige-Google-a-payer-la-somme-record-de-1-milliard-pour-regler-les-accusations-de-violation-de-la-loi-protegeant-la-vie-privee-des-enfants-en-activant-par-defaut-Gemini-pour-les-enfants/\">Developpez.com</a> · <a href=\"https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/\">BleepingComputer</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Dirty Wrap : une faille du noyau Linux donne les droits root",
+     "rubrique": "Sécurité",
+     "debut": 19.8,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html"
+      },
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/"
+      }
+     ]
+    },
+    {
+     "titre": "PHP : cinq failles critiques corrigées",
+     "rubrique": "Sécurité",
+     "debut": 72.77,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/php-publie-un-3e-correctif-critique-en-deux-mois-attention-a-la-confusion-sur-les-cve-et-a-la-fin-de-php-8-2-510444.htm#xtor=RSS-1"
+      },
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+      }
+     ]
+    },
+    {
+     "titre": "Pare-feu Cisco : l'Anssi rappelle que les correctifs de septembre ne suffisent pas",
+     "rubrique": "Sécurité",
+     "debut": 126.02,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee"
+      },
+      {
+       "source": "CERT-FR alertes",
+       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+      }
+     ]
+    },
+    {
+     "titre": "SAP NetWeaver et Windows : deux failles désormais exploitées",
+     "rubrique": "Sécurité",
+     "debut": 163.2,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+      }
+     ]
+    },
+    {
+     "titre": "Mistral et Perplexity publient de nouveaux modèles",
+     "rubrique": "IA",
+     "debut": 210.55,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic et Arm veulent standardiser le pilotage d'équipements par les agents IA",
+     "rubrique": "IA",
+     "debut": 253.78,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques"
+      }
+     ]
+    },
+    {
+     "titre": "Agents de développement : Cohere lance North Code, JetBrains lance Kite",
+     "rubrique": "Développement",
+     "debut": 288.5,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/"
+      }
+     ]
+    },
+    {
+     "titre": "TikTok : 1,91 milliard d'euros d'amende de Bruxelles pour conception addictive",
+     "rubrique": "Business et régulation",
+     "debut": 323.18,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/regulation-algorithmique-lamende-de-19-milliard-deuros-contre-tiktok-impose-le-safety-by-design-510450.htm#xtor=RSS-1"
+      },
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+      }
+     ]
+    },
+    {
+     "titre": "Gemini pour les enfants : Google paierait un milliard de dollars à la FTC",
+     "rubrique": "Business et régulation",
+     "debut": 360.24,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390227/La-FTC-oblige-Google-a-payer-la-somme-record-de-1-milliard-pour-regler-les-accusations-de-violation-de-la-loi-protegeant-la-vie-privee-des-enfants-en-activant-par-defaut-Gemini-pour-les-enfants/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du jeudi 17 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-17-midi.mp3",
@@ -5879,162 +6100,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://hardware.developpez.com/actu/390000/Nvidia-admet-des-erreurs-dans-ses-depots-aupres-de-la-SEC-concernant-le-montage-fiscal-de-Jensen-Huang-evalue-a-26-milliards-de-dollars-L-entreprise-est-confrontee-a-plusieurs-lacunes-internes/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du jeudi 10 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-10-soir.mp3",
-   "date": "Thu, 10 Dec 2026 17:06:18 +0000",
-   "taille": 3018960,
-   "duree": 503,
-   "notes": "<p><b>[Sécurité] Apache 2.4.72 : une faille critique dans mod_http2</b> — <a href=\"https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/\">Next</a></p>\n<p><b>[Sécurité] NemesIIS : plus de 2 000 serveurs déjà touchés</b> — <a href=\"https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html\">Numerama</a></p>\n<p><b>[Sécurité] Nestlé confirme une cyberattaque</b> — <a href=\"https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/\">BleepingComputer</a></p>\n<p><b>[IA] OpenRouter : les agents consomment 24 fois plus de jetons</b> — <a href=\"https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter\">Le Monde Informatique</a></p>\n<p><b>[IA] GitHub Copilot Fusion : un agent de codage à un tiers du coût</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/\">Developpez.com</a></p>\n<p><b>[Développement] Spring AI Agent : JetBrains et Spring s'attaquent aux agents</b> — <a href=\"https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/\">Developpez.com</a></p>\n<p><b>[Développement] Space Grade Linux : une fondation pour les systèmes spatiaux</b> — <a href=\"https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/\">Developpez.com</a></p>\n<p><b>[Développement] Windows 11 : une barre de recherche enfin plus rapide</b> — <a href=\"https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] Cloudflare quitte la Belgique avec son DNS public 1.1.1.1</b> — <a href=\"https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html\">Numerama</a> · <a href=\"https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/\">Next</a></p>\n<p><b>[Cloud et infrastructure] Devoteam et AWS : cinq ans pour déployer des agents en entreprise</b> — <a href=\"https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS\">LeMagIT</a></p>\n<p><b>[Business et régulation] Chat Control 2.0 : l'UE tenterait de le faire passer par la bande</b> — <a href=\"https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Quality Jobs Act : personne ne devrait être licencié par une IA</b> — <a href=\"https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Apache 2.4.72 : une faille critique dans mod_http2",
-     "rubrique": "Sécurité",
-     "debut": 19.7,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/"
-      }
-     ]
-    },
-    {
-     "titre": "NemesIIS : plus de 2 000 serveurs déjà touchés",
-     "rubrique": "Sécurité",
-     "debut": 68.4,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html"
-      }
-     ]
-    },
-    {
-     "titre": "Nestlé confirme une cyberattaque",
-     "rubrique": "Sécurité",
-     "debut": 107.21,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
-      }
-     ]
-    },
-    {
-     "titre": "OpenRouter : les agents consomment 24 fois plus de jetons",
-     "rubrique": "IA",
-     "debut": 142.68,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/en-2026-les-agents-ont-utilise-24-fois-plus-de-jetons-que-nous-et-9-autres-conclusions-tirees-du-rapport-state-of-ai-509905.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter"
-      }
-     ]
-    },
-    {
-     "titre": "GitHub Copilot Fusion : un agent de codage à un tiers du coût",
-     "rubrique": "IA",
-     "debut": 186.36,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/"
-      }
-     ]
-    },
-    {
-     "titre": "Spring AI Agent : JetBrains et Spring s'attaquent aux agents",
-     "rubrique": "Développement",
-     "debut": 225.67,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/"
-      }
-     ]
-    },
-    {
-     "titre": "Space Grade Linux : une fondation pour les systèmes spatiaux",
-     "rubrique": "Développement",
-     "debut": 268.68,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/"
-      }
-     ]
-    },
-    {
-     "titre": "Windows 11 : une barre de recherche enfin plus rapide",
-     "rubrique": "Développement",
-     "debut": 307.01,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/"
-      }
-     ]
-    },
-    {
-     "titre": "Cloudflare quitte la Belgique avec son DNS public 1.1.1.1",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 341.38,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/politique/2397829-apres-opendns-et-quad9-en-france-cloudflare-quitte-la-belgique-lexode-des-dns-se-poursuit.html"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/"
-      }
-     ]
-    },
-    {
-     "titre": "Devoteam et AWS : cinq ans pour déployer des agents en entreprise",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 381.36,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655783/Accompagnement-IA-Devoteam-formera-300-ingenieurs-FDE-avec-AWS"
-      }
-     ]
-    },
-    {
-     "titre": "Chat Control 2.0 : l'UE tenterait de le faire passer par la bande",
-     "rubrique": "Business et régulation",
-     "debut": 420.98,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/"
-      }
-     ]
-    },
-    {
-     "titre": "Quality Jobs Act : personne ne devrait être licencié par une IA",
-     "rubrique": "Business et régulation",
-     "debut": 461.3,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/"
       }
      ]
     }
