@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.43,
+   "title": "Gemini Titanium : un modèle de Google dédié à la cybersécurité",
+   "url": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 62.74,
+   "title": "PHP : une troisième vague de correctifs critiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques"
+  },
+  {
+   "startTime": 95.81,
+   "title": "GhostBroker : un logiciel malveillant Android qui embarque 133 failles",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+  },
+  {
+   "startTime": 127.8,
+   "title": "Un réseau de recrutement militaire russe exploitait l'IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia"
+  },
+  {
+   "startTime": 163.34,
+   "title": "Cloudflare : le web est désormais dominé à 60 % par les robots",
+   "url": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 205.9,
+   "title": "Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok"
+  },
+  {
+   "startTime": 239.21,
+   "title": "Meta lance Muse Video 2 et Muse Image 2",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia"
+  },
+  {
+   "startTime": 274.44,
+   "title": "Replit rachète Cline, l'agent de programmation open source",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia"
+  },
+  {
+   "startTime": 309.19,
+   "title": "Outlook classique : Microsoft prolonge le support jusqu'en 2035",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/microsoft-prolonge-le-support-d-outlook-classique-jusqu-en-2035"
+  },
+  {
+   "startTime": 347.38,
+   "title": "Oracle regroupe cloud et IA dans ses Cloud Universal Credits",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia"
+  },
+  {
+   "startTime": 378.41,
+   "title": "Google Cloud publie une architecture pour les agents vocaux et vidéo",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux"
+  },
+  {
+   "startTime": 407.11,
+   "title": "Quatre États américains veulent faire suspendre les IA les plus dangereuses",
+   "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/"
+  },
+  {
+   "startTime": 443.76,
+   "title": "Databricks lève 4 milliards de dollars",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md"
+  },
+  {
+   "startTime": 475.99,
+   "title": "Anna's Archive annonce sa fermeture",
+   "url": "https://www.numerama.com/cyberguerre/2403185-cest-probablement-la-fin-annas-archive-perd-lacces-a-ses-serveurs-et-annonce-sa-fermeture-mais-tout-nest-peut-etre-pas-perdu.html"
+  }
+ ]
+}
