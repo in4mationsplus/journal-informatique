@@ -2620,101 +2620,49 @@
   "https://windows.developpez.com/actu/390259/Microsoft-previent-que-la-prochaine-version-de-Windows-11-disponible-a-partir-de-janvier-ne-prendra-plus-en-charge-l-ancien-BIOS-et-ne-prendra-en-charge-que-le-micrologiciel-UEFI/": 1797570259.3426912,
   "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": 1797570259.3426912,
   "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": 1797570259.3426912,
-  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": 1797570259.3426912
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": 1797570259.3426912,
+  "https://www.numerama.com/tech/2404095-app-apple-watch-acces-a-rappels-maison-et-alarmes-chatgpt-declare-la-guerre-a-siri.html": 1797591950.059582,
+  "https://www.numerama.com/tech/2391311-cdiscount-remet-en-stock-la-ps5-slim-a-son-prix-officiel-une-semaine-avant-noel.html": 1797591950.059582,
+  "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html": 1797591950.059582,
+  "https://www.numerama.com/vroom/2403997-tesla-sort-un-model-y-toutes-les-58-secondes-mais-lusine-de-berlin-touche-deja-le-plafond.html": 1797591950.059582,
+  "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html": 1797591950.059582,
+  "https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html": 1797591950.059582,
+  "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-la-peluche-officielle-est-disponible-comment-lacheter.html": 1797591950.059582,
+  "https://www.numerama.com/tech/2403759-la-plus-petite-manette-de-microsoft-la-xbox-nano-na-jamais-ete-aussi-peu-chere.html": 1797591950.059582,
+  "https://www.numerama.com/pop-culture/2403961-lattaque-des-titans-ladaptation-hollywoodienne-du-manga-a-trouve-son-nouveau-realisateur-et-il-vous-dit-surement-quelque-chose.html": 1797591950.059582,
+  "https://www.numerama.com/tech/1209008-un-bon-smartphone-pas-cher-cest-possible-notre-selection-a-moins-de-300-euros.html": 1797591950.059582,
+  "https://www.numerama.com/pop-culture/2403683-lun-des-plus-grands-scenarios-de-final-fantasy-a-moitie-prix-sur-ps5.html": 1797591950.059582,
+  "https://www.numerama.com/pop-culture/2403951-ca-va-etre-un-carnage-le-mode-hardcore-de-wow-forever-inquiete-deja-les-joueurs.html": 1797591950.059582,
+  "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1": 1797591950.059582,
+  "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1": 1797591950.059582,
+  "https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1": 1797591950.059582,
+  "https://www.zdnet.fr/actualites/claude-se-met-a-loral-dictee-traduction-en-50-langues-et-taches-lancees-a-la-voix-510496.htm#xtor=RSS-1": 1797591950.059582,
+  "https://www.zdnet.fr/actualites/zd-tech-chez-burger-king-il-parle-comme-un-robot-pour-survivre-a-lia-509919.htm#xtor=RSS-1": 1797591950.059582,
+  "https://www.zdnet.fr/actualites/lue-simplifie-les-aides-publiques-aux-jeux-video-plus-daccord-prealable-de-bruxelles-des-janvier-510488.htm#xtor=RSS-1": 1797591950.059582,
+  "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/": 1797591950.059582,
+  "https://next.ink/274516/exploration-spatiale-leurope-veut-renforcer-son-independance-sans-lacher-ses-allies/": 1797591950.059582,
+  "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/": 1797591950.059582,
+  "https://next.ink/274688/nintendo-ne-veut-plus-de-nimporte-quoi-dans-son-eshop/": 1797591950.059582,
+  "https://next.ink/brief-article/larabie-saoudite-cree-un-geant-du-jeu-video-autour-delectronic-arts/": 1797591950.059582,
+  "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/": 1797591950.059582,
+  "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/applications-developpement/linkedin-enrichit-ses-abonnements-premium-pour-les-entreprises": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/it-direction/amazon-adapte-sa-logistique-pour-livrer-des-produits-frais-le-jour-meme-en-ile-de-france": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles": 1797591950.059582,
+  "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia": 1797591950.059582,
+  "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/": 1797591950.059582,
+  "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/": 1797591950.059582,
+  "https://embarque.developpez.com/actu/390276/Tesla-s-est-discretement-retire-du-secteur-automobile-en-2026-au-profit-de-projets-incertains-comme-le-robotaxi-Cybercab-et-le-robot-Optimus-Elon-Musk-mise-sur-une-entreprise-de-robotique-intelligente/": 1797591950.059582,
+  "https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/": 1797591950.059582,
+  "https://droit.developpez.com/actu/390267/Alice-Huang-impliquee-dans-le-scandale-Nvidia-devrait-tres-bientot-etre-mise-en-examen-selon-le-secretaire-au-Commerce-Lutnick-lors-d-une-audition-au-Senat/": 1797591950.059582,
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": 1797591950.059582,
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": 1797591950.059582,
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": 1797591950.059582
  },
  "sujets_recents": [
-  {
-   "titre": "Fortinet : des pare-feu compromis et une faille exploitée",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "Microsoft publie un correctif d'urgence pour IIS",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "Palo Alto Networks : une faille PAN-OS visée par des attaques",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "TurnTag : un logiciel malveillant industriel contre l'eau potable américaine",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "Le FBI reconnaît une fuite touchant au moins 100 000 personnes",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "Visas et passeports : un chercheur ouvre l'accès à des millions de dossiers",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "WSP-Harness : corriger un modèle d'IA en réécrivant ses poids",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "Anneal : Google annonce un vérificateur formel pour Rust",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "Nvidia corrige des erreurs dans ses dépôts auprès de la SEC",
-   "t": 1796965510.7248142
-  },
-  {
-   "titre": "GitHub : 4 300 dépôts internes compromis en mai",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "US Cyber Command aurait été piraté",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Home Assistant : mise à jour urgente à cause de la bibliothèque orjson",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Windows Hello : problèmes de connexion après la mise à jour de décembre",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Nscale suspend un mégaprojet de datacenter pour Anthropic",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Le réseau électrique texan écarte 18 projets de centres de données",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Télémétrie industrielle : des milliers d'équipements exposés sans authentification",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Google arrête le développement actif de TensorFlow",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Accord parlementaire sur NIS 2 et DORA",
-   "t": 1796987138.2615197
-  },
-  {
-   "titre": "Databricks lance Genie pour la banque et l'assurance",
-   "t": 1796987138.2615197
-  },
   {
    "titre": "Cyber Command américain : deux réseaux infiltrés",
    "t": 1797008746.48157
@@ -3422,9 +3370,304 @@
   {
    "titre": "Herizon Linux : une distribution avec une IA locale sans carte graphique",
    "t": 1797570259.3426912
+  },
+  {
+   "titre": "SonicWall : une faille critique des appliances SMA1000 déjà visée",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "1Password : une intrusion partie d'un faux entretien d'embauche",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "VMware : trois failles permettent de s'échapper d'une machine virtuelle",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Deloitte : les données de paie de près de 390 000 employés volées",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Présidentielle 2027 : le phishing vise déjà les équipes de campagne",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Claude apprend à dicter et à traduire à la voix",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Mistral 5 Nano et Flash : des modèles ouverts pour rivaliser avec la Chine",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Anthropic : des agents Claude explorent 2,3 millions de pistes en biologie",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "ChatGPT arrive sur l'Apple Watch et pilote davantage l'iPhone",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Salesforce : des agents qui améliorent leurs propres modèles",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Agents d'IA : des coûts imprévus dans trois grandes entreprises sur quatre",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Windows 11 : le correctif de décembre peut obliger à réinstaller",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Micron : toute la mémoire HBM de 2027 est déjà vendue",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Centres de données : des émissions supérieures à celles du Canada",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Nvidia envisage de louer ses puces plutôt que de les vendre",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Nvidia : la mise en examen d'Alice Huang annoncée, puis nuancée",
+   "t": 1797591950.059582
+  },
+  {
+   "titre": "Huawei vise plus de deux millions de puces Ascend en 2027",
+   "t": 1797591950.059582
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du vendredi 18 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-18-midi.mp3",
+   "date": "Fri, 18 Dec 2026 11:05:50 +0000",
+   "taille": 4185504,
+   "duree": 698,
+   "notes": "<p><b>[Sécurité] SonicWall : une faille critique des appliances SMA1000 déjà visée</b> — <a href=\"https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] 1Password : une intrusion partie d'un faux entretien d'embauche</b> — <a href=\"https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html\">Numerama</a> · <a href=\"https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/\">BleepingComputer</a></p>\n<p><b>[Sécurité] VMware : trois failles permettent de s'échapper d'une machine virtuelle</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] Deloitte : les données de paie de près de 390 000 employés volées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Présidentielle 2027 : le phishing vise déjà les équipes de campagne</b> — <a href=\"https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] Claude apprend à dicter et à traduire à la voix</b> — <a href=\"https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html\">Numerama</a> · <a href=\"https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.zdnet.fr/actualites/claude-se-met-a-loral-dictee-traduction-en-50-langues-et-taches-lancees-a-la-voix-510496.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude\">Le Monde Informatique</a></p>\n<p><b>[IA] Mistral 5 Nano et Flash : des modèles ouverts pour rivaliser avec la Chine</b> — <a href=\"https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia\">Le Monde Informatique</a></p>\n<p><b>[IA] Anthropic : des agents Claude explorent 2,3 millions de pistes en biologie</b> — <a href=\"https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html\">Numerama</a></p>\n<p><b>[IA] ChatGPT arrive sur l'Apple Watch et pilote davantage l'iPhone</b> — <a href=\"https://www.numerama.com/tech/2404095-app-apple-watch-acces-a-rappels-maison-et-alarmes-chatgpt-declare-la-guerre-a-siri.html\">Numerama</a></p>\n<p><b>[IA] Salesforce : des agents qui améliorent leurs propres modèles</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles\">Le Monde Informatique</a></p>\n<p><b>[IA] Agents d'IA : des coûts imprévus dans trois grandes entreprises sur quatre</b> — <a href=\"https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/\">ActuIA</a></p>\n<p><b>[Cloud et infrastructure] Windows 11 : le correctif de décembre peut obliger à réinstaller</b> — <a href=\"https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/\">Next</a></p>\n<p><b>[Cloud et infrastructure] Micron : toute la mémoire HBM de 2027 est déjà vendue</b> — <a href=\"https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Cloud et infrastructure] Centres de données : des émissions supérieures à celles du Canada</b> — <a href=\"https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Nvidia envisage de louer ses puces plutôt que de les vendre</b> — <a href=\"https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/\">Next</a></p>\n<p><b>[Business et régulation] Nvidia : la mise en examen d'Alice Huang annoncée, puis nuancée</b> — <a href=\"https://droit.developpez.com/actu/390267/Alice-Huang-impliquee-dans-le-scandale-Nvidia-devrait-tres-bientot-etre-mise-en-examen-selon-le-secretaire-au-Commerce-Lutnick-lors-d-une-audition-au-Senat/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Huawei vise plus de deux millions de puces Ascend en 2027</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm\">Le Monde Informatique</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "SonicWall : une faille critique des appliances SMA1000 déjà visée",
+     "rubrique": "Sécurité",
+     "debut": 17.09,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+      }
+     ]
+    },
+    {
+     "titre": "1Password : une intrusion partie d'un faux entretien d'embauche",
+     "rubrique": "Sécurité",
+     "debut": 58.87,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+      }
+     ]
+    },
+    {
+     "titre": "VMware : trois failles permettent de s'échapper d'une machine virtuelle",
+     "rubrique": "Sécurité",
+     "debut": 99.77,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle"
+      }
+     ]
+    },
+    {
+     "titre": "Deloitte : les données de paie de près de 390 000 employés volées",
+     "rubrique": "Sécurité",
+     "debut": 139.2,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+      }
+     ]
+    },
+    {
+     "titre": "Présidentielle 2027 : le phishing vise déjà les équipes de campagne",
+     "rubrique": "Sécurité",
+     "debut": 174.34,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Claude apprend à dicter et à traduire à la voix",
+     "rubrique": "IA",
+     "debut": 215.42,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html"
+      },
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1"
+      },
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/claude-se-met-a-loral-dictee-traduction-en-50-langues-et-taches-lancees-a-la-voix-510496.htm#xtor=RSS-1"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude"
+      }
+     ]
+    },
+    {
+     "titre": "Mistral 5 Nano et Flash : des modèles ouverts pour rivaliser avec la Chine",
+     "rubrique": "IA",
+     "debut": 260.14,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic : des agents Claude explorent 2,3 millions de pistes en biologie",
+     "rubrique": "IA",
+     "debut": 300.19,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html"
+      }
+     ]
+    },
+    {
+     "titre": "ChatGPT arrive sur l'Apple Watch et pilote davantage l'iPhone",
+     "rubrique": "IA",
+     "debut": 339.98,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2404095-app-apple-watch-acces-a-rappels-maison-et-alarmes-chatgpt-declare-la-guerre-a-siri.html"
+      }
+     ]
+    },
+    {
+     "titre": "Salesforce : des agents qui améliorent leurs propres modèles",
+     "rubrique": "IA",
+     "debut": 380.69,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles"
+      }
+     ]
+    },
+    {
+     "titre": "Agents d'IA : des coûts imprévus dans trois grandes entreprises sur quatre",
+     "rubrique": "IA",
+     "debut": 419.5,
+     "liens": [
+      {
+       "source": "ActuIA",
+       "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"
+      }
+     ]
+    },
+    {
+     "titre": "Windows 11 : le correctif de décembre peut obliger à réinstaller",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 458.23,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/"
+      }
+     ]
+    },
+    {
+     "titre": "Micron : toute la mémoire HBM de 2027 est déjà vendue",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 499.78,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-deploiement-rrf-penurie-de-memoire-et-de-ssd-jusquen-2028-anthropic-enrichit-ses-applications-avec-la-dictee-contextuelle-510504.htm#xtor=RSS-1"
+      },
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/la-penurie-de-memoire-vive-et-de-ssd-pourrait-durer-jusquen-2028-previent-micron-510490.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Centres de données : des émissions supérieures à celles du Canada",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 540.72,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://cloud-computing.developpez.com/actu/390270/Les-centres-de-donnees-americains-en-projet-devraient-polluer-davantage-que-l-ensemble-du-Canada-selon-les-estimations-d-une-association-environnementale/"
+      }
+     ]
+    },
+    {
+     "titre": "Nvidia envisage de louer ses puces plutôt que de les vendre",
+     "rubrique": "Business et régulation",
+     "debut": 581.47,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/"
+      }
+     ]
+    },
+    {
+     "titre": "Nvidia : la mise en examen d'Alice Huang annoncée, puis nuancée",
+     "rubrique": "Business et régulation",
+     "debut": 621.17,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390267/Alice-Huang-impliquee-dans-le-scandale-Nvidia-devrait-tres-bientot-etre-mise-en-examen-selon-le-secretaire-au-Commerce-Lutnick-lors-d-une-audition-au-Senat/"
+      }
+     ]
+    },
+    {
+     "titre": "Huawei vise plus de deux millions de puces Ascend en 2027",
+     "rubrique": "Business et régulation",
+     "debut": 657.29,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du vendredi 18 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-18-matin.mp3",
@@ -5879,180 +6122,6 @@
       {
        "source": "ActuIA",
        "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du vendredi 11 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-11-midi.mp3",
-   "date": "Fri, 11 Dec 2026 11:05:38 +0000",
-   "taille": 3542400,
-   "duree": 590,
-   "notes": "<p><b>[Sécurité] GitHub : 4 300 dépôts internes compromis en mai</b> — <a href=\"https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/\">BleepingComputer</a></p>\n<p><b>[Sécurité] F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA</b> — <a href=\"https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/\">BleepingComputer</a></p>\n<p><b>[Sécurité] US Cyber Command aurait été piraté</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Home Assistant : mise à jour urgente à cause de la bibliothèque orjson</b> — <a href=\"https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/\">Next</a></p>\n<p><b>[Sécurité] Windows Hello : problèmes de connexion après la mise à jour de décembre</b> — <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/\">BleepingComputer</a></p>\n<p><b>[IA] Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque</b> — <a href=\"https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html\">Numerama</a> · <a href=\"https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/\">ActuIA</a></p>\n<p><b>[IA] Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe</b> — <a href=\"https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html\">Numerama</a></p>\n<p><b>[Cloud et infrastructure] Nscale suspend un mégaprojet de datacenter pour Anthropic</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Le réseau électrique texan écarte 18 projets de centres de données</b> — <a href=\"https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/\">ActuIA</a></p>\n<p><b>[Sécurité] Télémétrie industrielle : des milliers d'équipements exposés sans authentification</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet\">Le Monde Informatique</a></p>\n<p><b>[Développement] Google arrête le développement actif de TensorFlow</b> — <a href=\"https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Accord parlementaire sur NIS 2 et DORA</b> — <a href=\"https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Databricks lance Genie pour la banque et l'assurance</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance\">Le Monde Informatique</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "GitHub : 4 300 dépôts internes compromis en mai",
-     "rubrique": "Sécurité",
-     "debut": 17.64,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
-      }
-     ]
-    },
-    {
-     "titre": "F5 : des failles zéro jour exploitées dans BIG-IP APM et les outils d'IA",
-     "rubrique": "Sécurité",
-     "debut": 58.68,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
-      }
-     ]
-    },
-    {
-     "titre": "US Cyber Command aurait été piraté",
-     "rubrique": "Sécurité",
-     "debut": 97.39,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
-      }
-     ]
-    },
-    {
-     "titre": "Home Assistant : mise à jour urgente à cause de la bibliothèque orjson",
-     "rubrique": "Sécurité",
-     "debut": 136.56,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/une-bibliotheque-python-vulnerable-pousse-home-assistant-a-publier-un-correctif-urgent/"
-      }
-     ]
-    },
-    {
-     "titre": "Windows Hello : problèmes de connexion après la mise à jour de décembre",
-     "rubrique": "Sécurité",
-     "debut": 175.46,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
-      }
-     ]
-    },
-    {
-     "titre": "Télémétrie industrielle : des milliers d'équipements exposés sans authentification",
-     "rubrique": "Sécurité",
-     "debut": 216.14,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet"
-      }
-     ]
-    },
-    {
-     "titre": "Anthropic repousse l'entraînement de son prochain modèle et relève ses niveaux de risque",
-     "rubrique": "IA",
-     "debut": 258.62,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html"
-      },
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/"
-      }
-     ]
-    },
-    {
-     "titre": "Claude Duet : l'agent d'Anthropic arrive dans 150 pays, sauf en Europe",
-     "rubrique": "IA",
-     "debut": 300.1,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html"
-      }
-     ]
-    },
-    {
-     "titre": "Google arrête le développement actif de TensorFlow",
-     "rubrique": "Développement",
-     "debut": 341.14,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans"
-      }
-     ]
-    },
-    {
-     "titre": "Nscale suspend un mégaprojet de datacenter pour Anthropic",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 384.94,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/faute-de-financement-nscale-suspend-un-megaprojet-de-datacenter-ia-pour-anthropic"
-      }
-     ]
-    },
-    {
-     "titre": "Samsung rachète Modexus pour 14,5 milliards de dollars dans le refroidissement",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 426.67,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers"
-      }
-     ]
-    },
-    {
-     "titre": "Le réseau électrique texan écarte 18 projets de centres de données",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 468.05,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/le-reseau-texan-ecarte-18-grands-projets-apres-laudit-des-centres-de-donnees/"
-      }
-     ]
-    },
-    {
-     "titre": "Accord parlementaire sur NIS 2 et DORA",
-     "rubrique": "Business et régulation",
-     "debut": 508.25,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Databricks lance Genie pour la banque et l'assurance",
-     "rubrique": "Business et régulation",
-     "debut": 548.71,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance"
       }
      ]
     }
