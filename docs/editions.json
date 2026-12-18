@@ -1,5 +1,191 @@
 [
  {
+  "titre": "Journal du vendredi 18 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-18-soir.mp3",
+  "date": "Fri, 18 Dec 2026 17:06:20 +0000",
+  "taille": 3834432,
+  "duree": 639,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Barracuda et Wallix : deux failles critiques côté sécurité",
+    "rubrique": "Sécurité",
+    "debut": 18.14,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Cyberhebdo : 99 cyberattaques, l'énergie polonaise dans la tourmente",
+    "rubrique": "Sécurité",
+    "debut": 74.83,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026"
+     }
+    ]
+   },
+   {
+    "titre": "L'Anssi renforce ses recommandations sur RSA et courbes elliptiques",
+    "rubrique": "Sécurité",
+    "debut": 121.13,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc"
+     }
+    ]
+   },
+   {
+    "titre": "GPT-6.3 Astra : un test de référence retiré, des démonstrations exagérées",
+    "rubrique": "IA",
+    "debut": 170.28,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic offre jusqu'à 100 millions de dollars aux biologistes",
+    "rubrique": "IA",
+    "debut": 224.57,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/"
+     }
+    ]
+   },
+   {
+    "titre": "Meta prépare Muse for Enterprise pour les grands comptes",
+    "rubrique": "IA",
+    "debut": 267.5,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes"
+     }
+    ]
+   },
+   {
+    "titre": "Excel : annuler une à une les modifications de Copilot",
+    "rubrique": "IA",
+    "debut": 308.81,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/excel-vous-permet-desormais-dannuler-les-modifications-apportees-individuellement-par-copilot-mais-avec-des-limites-510558.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Opencode Desktop abandonne Electron pour une architecture native en Rust",
+    "rubrique": "Développement",
+    "debut": 347.02,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/"
+     }
+    ]
+   },
+   {
+    "titre": "Firefox sur Linux : installer la version de son choix",
+    "rubrique": "Développement",
+    "debut": 392.14,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/"
+     }
+    ]
+   },
+   {
+    "titre": "Pourquoi l'IA qui code rend les testeurs indispensables",
+    "rubrique": "Développement",
+    "debut": 431.95,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/tribune/ingo-philipp-uipath-pourquoi-lia-qui-code-rend-les-testeurs-indispensables-509745.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Électricité : les centres de données menacent la stabilité du réseau américain",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 470.09,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia : le contrôle des exportations de puces vers la Chine se durcit",
+    "rubrique": "Business et régulation",
+    "debut": 513.89,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud"
+     }
+    ]
+   },
+   {
+    "titre": "Meta perd son recours contre Ofcom, Windscribe quitte le Canada",
+    "rubrique": "Business et régulation",
+    "debut": 558.72,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390280/Le-fournisseur-de-VPN-Windscribe-demenage-son-siege-social-hors-du-Canada-apres-11-ans-d-activite-a-la-suite-de-l-adoption-du-projet-de-loi-C-22-qui-impose-la-conservation-des-metadonnees-des-utilisateurs/"
+     }
+    ]
+   },
+   {
+    "titre": "Qualcomm supprime des postes dans le monde et chez Alphawave",
+    "rubrique": "Business et régulation",
+    "debut": 600.19,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/qualcomm-confirme-des-suppressions-de-postes-dans-le-monde-et-chez-alphawave"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-18-soir.mp3"
+ },
+ {
   "titre": "Journal du vendredi 18 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-18-midi.mp3",
   "date": "Fri, 18 Dec 2026 11:05:50 +0000",
@@ -2528,161 +2714,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-matin.mp3"
- },
- {
-  "titre": "Journal du vendredi 11 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-11-soir.mp3",
-  "date": "Fri, 11 Dec 2026 17:05:46 +0000",
-  "taille": 2793744,
-  "duree": 466,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cyber Command américain : deux réseaux infiltrés",
-    "rubrique": "Sécurité",
-    "debut": 16.34,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390014/Le-Cyber-Command-americain-un-commandement-operationnel-du-Pentagone-charge-de-defendre-le-pays-dans-le-cyberespace-a-ete-pirate-l-armee-de-l-air-a-decouvert-du-code-chinois-dans-sa-plateforme/"
-     }
-    ]
-   },
-   {
-    "titre": "Cyberhebdo : 46 cyberattaques en une semaine, dont Printemps et Le Five",
-    "rubrique": "Sécurité",
-    "debut": 58.15,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/"
-     }
-    ]
-   },
-   {
-    "titre": "PC professionnels : HP isole les agents d'IA dans des micro-machines virtuelles",
-    "rubrique": "IA",
-    "debut": 94.56,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "OCDE : l'IA générative reste peu utilisée au quotidien au travail",
-    "rubrique": "IA",
-    "debut": 139.2,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic : Dario Amodei critique les dirigeants de Meta et Nvidia",
-    "rubrique": "IA",
-    "debut": 174.62,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia"
-     }
-    ]
-   },
-   {
-    "titre": "JetBrains Air arrive sur iOS et Android",
-    "rubrique": "Développement",
-    "debut": 213.07,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/"
-     }
-    ]
-   },
-   {
-    "titre": "Vibe coding ou codage agentique : quelle différence ?",
-    "rubrique": "Développement",
-    "debut": 250.85,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/"
-     }
-    ]
-   },
-   {
-    "titre": "AI Act : Bruxelles préparerait des procédures contre OpenAI et Anthropic",
-    "rubrique": "Business et régulation",
-    "debut": 288.17,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic : une plainte d'éditeurs musicaux l'accuse de piratage",
-    "rubrique": "Business et régulation",
-    "debut": 326.9,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/"
-     }
-    ]
-   },
-   {
-    "titre": "Elizabeth Warren veut des peines de prison pour les dirigeants de l'IA",
-    "rubrique": "Business et régulation",
-    "debut": 365.59,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI ouvre une filiale à Shanghai pour ses futurs appareils",
-    "rubrique": "Business et régulation",
-    "debut": 396.72,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia détaille les sujets des enquêtes de la SEC et de la Justice",
-    "rubrique": "Business et régulation",
-    "debut": 427.2,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-11-soir.mp3"
  }
 ]
