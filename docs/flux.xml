@@ -7,6 +7,19 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du vendredi 18 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-18-matin.mp3</guid>
+<pubDate>Fri, 18 Dec 2026 05:04:19 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-18-matin.mp3" length="1554624" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-18-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Redis : une intrusion dans l'infrastructure de développement&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Booking.com : fuite chez un prestataire de vérification d'identité&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Keenadu : l'Allemagne alerte les victimes d'une porte dérobée Android&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] CERT-EU : les attaques pilotées par l'IA sont là&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Anciens chercheurs : OpenAI et Anthropic auraient contourné leurs normes de sécurité&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390261/D-anciens-chercheurs-d-OpenAI-et-d-Anthropic-affirment-que-les-deux-entreprises-ont-contourne-leurs-normes-de-securite-internes-afin-de-rester-competitives-remettant-en-cause-leur-capacite-d-autoregulation/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Herizon Linux : une distribution avec une IA locale sans carte graphique&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/pratique/vous-souhaitez-utiliser-une-ia-locale-legere-cette-distribution-linux-ne-necessite-pas-de-carte-graphique-510463.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du jeudi 17 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-17-soir.mp3</guid>
 <pubDate>Thu, 17 Dec 2026 17:05:28 +0000</pubDate>
@@ -330,22 +343,6 @@
 &lt;p&gt;&lt;b&gt;[Développement] Google arrête le développement actif de TensorFlow&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Accord parlementaire sur NIS 2 et DORA&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Databricks lance Genie pour la banque et l'assurance&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du vendredi 11 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-11-matin.mp3</guid>
-<pubDate>Fri, 11 Dec 2026 05:05:10 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-11-matin.mp3" length="2546064" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-11-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Fortinet : des pare-feu compromis et une faille exploitée&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Microsoft publie un correctif d'urgence pour IIS&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Palo Alto Networks : une faille PAN-OS visée par des attaques&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] TurnTag : un logiciel malveillant industriel contre l'eau potable américaine&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Le FBI reconnaît une fuite touchant au moins 100 000 personnes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Visas et passeports : un chercheur ouvre l'accès à des millions de dossiers&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] WSP-Harness : corriger un modèle d'IA en réécrivant ses poids&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Anneal : Google annonce un vérificateur formel pour Rust&lt;/b&gt; — &lt;a href="https://rust.developpez.com/actu/389994/Anneal-un-verificateur-formel-pour-Rust-a-ete-concu-pour-etendre-l-aphorisme-Si-ca-compile-ca-marche-au-dela-du-Rust-sur-au-Rust-non-sur-et-au-dela-de-la-securite-memoire/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia corrige des erreurs dans ses dépôts auprès de la SEC&lt;/b&gt; — &lt;a href="https://hardware.developpez.com/actu/390000/Nvidia-admet-des-erreurs-dans-ses-depots-aupres-de-la-SEC-concernant-le-montage-fiscal-de-Jensen-Huang-evalue-a-26-milliards-de-dollars-L-entreprise-est-confrontee-a-plusieurs-lacunes-internes/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
