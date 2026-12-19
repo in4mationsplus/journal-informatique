@@ -1,0 +1,34 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 16.32,
+   "title": "Anthropic bride davantage Claude en recherche sur l'IA",
+   "url": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html"
+  },
+  {
+   "startTime": 58.87,
+   "title": "Levent Alpöge, d'Anthropic, s'excuse après un appel au boycott",
+   "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html"
+  },
+  {
+   "startTime": 94.78,
+   "title": "Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA",
+   "url": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html"
+  },
+  {
+   "startTime": 127.61,
+   "title": "OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct",
+   "url": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html"
+  },
+  {
+   "startTime": 161.38,
+   "title": "Rachat de SFR : les accords sont signés",
+   "url": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"
+  }
+ ]
+}

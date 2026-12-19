@@ -2722,41 +2722,19 @@
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": 1797656678.7890904,
   "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": 1797656678.7890904,
   "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": 1797656678.7890904,
-  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": 1797656678.7890904
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": 1797656678.7890904,
+  "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html": 1797678279.5899818,
+  "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html": 1797678279.5899818,
+  "https://www.numerama.com/pop-culture/2401055-sciences-histoire-cinema-voici-5-bd-documentaires-incontournables-a-glisser-sous-le-sapin.html": 1797678279.5899818,
+  "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html": 1797678279.5899818,
+  "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html": 1797678279.5899818,
+  "https://www.zdnet.fr/pratique/long-trajet-pour-les-vacances-les-10-reglages-google-maps-a-modifier-des-maintenant-509644.htm#xtor=RSS-1": 1797678279.5899818,
+  "https://www.zdnet.fr/publicite/hebergement-web-ionos-propose-12-mois-a-1-e-ht-avec-son-pack-plus-510342.htm#xtor=RSS-1": 1797678279.5899818,
+  "https://www.zdnet.fr/actualites/le-nouveau-televiseur-rgbc-de-116-pouces-de-lg-ajoute-une-quatrieme-teinte-mais-je-reste-sceptique-510392.htm#xtor=RSS-1": 1797678279.5899818,
+  "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/": 1797678279.5899818,
+  "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/": 1797678279.5899818
  },
  "sujets_recents": [
-  {
-   "titre": "Chaos : la police saisit les sites du rançongiciel",
-   "t": 1797051882.337031
-  },
-  {
-   "titre": "République tchèque : le ministère de l'Intérieur coupe ses systèmes",
-   "t": 1797051882.337031
-  },
-  {
-   "titre": "Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement",
-   "t": 1797051882.337031
-  },
-  {
-   "titre": "orjson : des failles critiques non corrigées dans la bibliothèque Python",
-   "t": 1797051882.337031
-  },
-  {
-   "titre": "GitLab : des consignes invisibles destinées aux agents d'IA",
-   "t": 1797051882.337031
-  },
-  {
-   "titre": "Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts",
-   "t": 1797051882.337031
-  },
-  {
-   "titre": "Une agence de communication piratée pour piéger des journalistes",
-   "t": 1797073473.2774355
-  },
-  {
-   "titre": "OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo",
-   "t": 1797073473.2774355
-  },
   {
    "titre": "Des jeux vidéo pour distraire les agents d'IA attaquants",
    "t": 1797095068.3343194
@@ -3540,9 +3518,100 @@
   {
    "titre": "Linux Mint 27 « Adrien » est disponible",
    "t": 1797656678.7890904
+  },
+  {
+   "titre": "Anthropic bride davantage Claude en recherche sur l'IA",
+   "t": 1797678279.5899818
+  },
+  {
+   "titre": "Levent Alpöge, d'Anthropic, s'excuse après un appel au boycott",
+   "t": 1797678279.5899818
+  },
+  {
+   "titre": "Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA",
+   "t": 1797678279.5899818
+  },
+  {
+   "titre": "OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct",
+   "t": 1797678279.5899818
+  },
+  {
+   "titre": "Rachat de SFR : les accords sont signés",
+   "t": 1797678279.5899818
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 19 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-19-midi.mp3",
+   "date": "Sat, 19 Dec 2026 11:04:39 +0000",
+   "taille": 1229040,
+   "duree": 205,
+   "notes": "<p><b>[IA] Anthropic bride davantage Claude en recherche sur l'IA</b> — <a href=\"https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html\">Numerama</a></p>\n<p><b>[IA] Levent Alpöge, d'Anthropic, s'excuse après un appel au boycott</b> — <a href=\"https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html\">Numerama</a></p>\n<p><b>[IA] Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA</b> — <a href=\"https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html\">Numerama</a></p>\n<p><b>[IA] OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct</b> — <a href=\"https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html\">Numerama</a></p>\n<p><b>[Business et régulation] Rachat de SFR : les accords sont signés</b> — <a href=\"https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/\">Next</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Anthropic bride davantage Claude en recherche sur l'IA",
+     "rubrique": "IA",
+     "debut": 16.32,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html"
+      }
+     ]
+    },
+    {
+     "titre": "Levent Alpöge, d'Anthropic, s'excuse après un appel au boycott",
+     "rubrique": "IA",
+     "debut": 58.87,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html"
+      }
+     ]
+    },
+    {
+     "titre": "Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA",
+     "rubrique": "IA",
+     "debut": 94.78,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct",
+     "rubrique": "IA",
+     "debut": 127.61,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html"
+      }
+     ]
+    },
+    {
+     "titre": "Rachat de SFR : les accords sont signés",
+     "rubrique": "Business et régulation",
+     "debut": 161.38,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 19 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-19-matin.mp3",
@@ -6238,44 +6307,6 @@
       {
        "source": "BleepingComputer",
        "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 12 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-12-midi.mp3",
-   "date": "Sat, 12 Dec 2026 11:04:33 +0000",
-   "taille": 696384,
-   "duree": 116,
-   "notes": "<p><b>[Sécurité] Une agence de communication piratée pour piéger des journalistes</b> — <a href=\"https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/\">ZATAZ</a></p>\n<p><b>[IA] OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo</b> — <a href=\"https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html\">Numerama</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Une agence de communication piratée pour piéger des journalistes",
-     "rubrique": "Sécurité",
-     "debut": 17.64,
-     "liens": [
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/"
-      }
-     ]
-    },
-    {
-     "titre": "OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo",
-     "rubrique": "IA",
-     "debut": 61.61,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html"
       }
      ]
     }
