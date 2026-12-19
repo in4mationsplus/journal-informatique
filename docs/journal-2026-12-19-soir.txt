@@ -1,0 +1,23 @@
+Bonsoir, voici le journal informatique du samedi 19 décembre 2026, édition du soir. Au programme : de faux correctifs piégés sur GitHub, une fuite de données chez Konami, une nouvelle série de piratages en France, les modèles vocaux de Google, le navigateur Ladybird et l'avenir des salariés de SFR.
+
+Rubrique sécurité.
+
+Des attaquants répondent à des rapports de bogue sur GitHub avec de faux correctifs sur mesure. Le principe est simple : le commentaire a l'air d'apporter la solution au problème décrit, mais il invite à copier et lancer une commande PowerShell, qui installe en réalité un logiciel malveillant. Ces commentaires piégés ont été repérés sur des tickets des dépôts d'OpenAI pour Codex et d'Anthropic pour Claude Code, ainsi que sur des dizaines d'autres projets. Pour un développeur, la leçon est classique mais utile : une commande trouvée dans un commentaire, même bien tournée et même adaptée à votre erreur, ne doit jamais être exécutée sans l'avoir comprise et relue.
+
+L'éditeur japonais Konami a révélé une intrusion dans des systèmes qui contiennent des données de comptes. Selon l'entreprise, les pirates ont eu accès à des informations liées à sa boutique en ligne, Konami Style, et ces données remontent jusqu'à 2003. Au total, jusqu'à 2,24 millions de comptes pourraient être touchés. Cette affaire rappelle un point de conception important : conserver pendant plus de vingt ans des données de clients augmente mécaniquement l'ampleur d'une fuite le jour où elle se produit. Pour les équipes techniques, la durée de conservation fait partie de la sécurité, au même titre que le chiffrement ou le contrôle des accès.
+
+Plusieurs fuites de données ont été signalées aujourd'hui par le site spécialisé Zataz. L'assureur Leocare a été piraté : des données personnelles, des IBAN et des immatriculations de véhicules ont été dérobés. Le site Jacquie et Michel fait l'objet de deux fuites revendiquées, avec un risque de sextorsion pour les personnes concernées. Auchan et Waltio voient leurs données ressurgir, dans ce qui ressemble à un règlement de comptes d'un pirate. Une boîte mystère vendue par des cybercriminels, baptisée Magic Box, expose elle aussi des données personnelles. Enfin, une fuite présumée toucherait des données personnelles et sociales de bénéficiaires de la Banque alimentaire. Pour la plupart, il s'agit de revendications à confirmer.
+
+Rubrique ia.
+
+Google a annoncé deux modèles d'intelligence artificielle vocale en temps réel : Gemini Live 1 et Gemini Live Duplex 1. Tous deux reposent sur une version améliorée de Gemini 4 Live. Ils peuvent voir, entendre et parler en même temps. Gemini Live 1 prend en charge plus de 70 langues et plus de 2 000 voix, avec des progrès annoncés sur l'exécution de tâches multilingues, le naturel de la voix et la fluidité de la conversation. Le second modèle propose un mode duplex intégral, c'est-à-dire qu'il peut écouter et répondre simultanément, comme dans une vraie conversation. Pour les développeurs, c'est un signe de plus que la voix devient une interface centrale pour les assistants.
+
+Rubrique développement.
+
+Le navigateur web Ladybird, développé en Rust, a publié une nouvelle version alpha qui marque l'une des étapes les plus importantes du projet : la prise en charge des extensions de navigateur. Les utilisateurs peuvent installer des modules complémentaires au format xpi ou zip directement depuis le panneau des extensions. Cette version ajoute aussi la prise en charge des service workers, ces scripts qui tournent en arrière-plan pour les applications web, et du DNS sur HTTPS, qui chiffre la résolution des noms de domaine. Pour les développeurs web, c'est un pas de plus vers un moteur indépendant des grands acteurs, capable d'exécuter des applications modernes.
+
+Rubrique business et régulation.
+
+Après six mois de négociations, Bouygues Telecom, Free et Orange ont trouvé un accord avec les syndicats de SFR au sujet du rachat de l'opérateur. Cet accord précise le sort des 8 000 salariés concernés. Environ 5 000 d'entre eux devraient se voir proposer un contrat à durée indéterminée chez l'un des trois concurrents. Les 3 000 autres resteront chez SFR pendant plusieurs années. Pour le secteur des télécoms, y compris pour les équipes techniques et réseau, c'est une étape importante de cette opération de rachat à trois, dont les accords ont été signés récemment.
+
+Voilà pour ce journal du soir. Bonne soirée et à demain.

@@ -1,5 +1,103 @@
 [
  {
+  "titre": "Journal du samedi 19 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-19-soir.mp3",
+  "date": "Sat, 19 Dec 2026 17:05:48 +0000",
+  "taille": 1581120,
+  "duree": 264,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "De faux correctifs piégés sur GitHub",
+    "rubrique": "Sécurité",
+    "debut": 19.7,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+     }
+    ]
+   },
+   {
+    "titre": "Konami : jusqu'à 2,24 millions de comptes concernés",
+    "rubrique": "Sécurité",
+    "debut": 58.56,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+     }
+    ]
+   },
+   {
+    "titre": "Nouvelle série de fuites de données en France",
+    "rubrique": "Sécurité",
+    "debut": 95.47,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/banque-alimentaire-pirate/"
+     }
+    ]
+   },
+   {
+    "titre": "Google lance Gemini Live 1 et Duplex 1",
+    "rubrique": "IA",
+    "debut": 139.56,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/"
+     }
+    ]
+   },
+   {
+    "titre": "Ladybird gère désormais les extensions",
+    "rubrique": "Développement",
+    "debut": 182.33,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"
+     }
+    ]
+   },
+   {
+    "titre": "SFR : l'avenir des 8 000 salariés se précise",
+    "rubrique": "Business et régulation",
+    "debut": 222.72,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-soir.mp3"
+ },
+ {
   "titre": "Journal du samedi 19 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-19-midi.mp3",
   "date": "Sat, 19 Dec 2026 11:04:39 +0000",
@@ -2731,43 +2829,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-matin.mp3"
- },
- {
-  "titre": "Journal du samedi 12 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-12-soir.mp3",
-  "date": "Sat, 12 Dec 2026 17:04:28 +0000",
-  "taille": 602352,
-  "duree": 100,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Des jeux vidéo pour distraire les agents d'IA attaquants",
-    "rubrique": "Sécurité",
-    "debut": 15.74,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-     }
-    ]
-   },
-   {
-    "titre": "Applications mobiles et fraude financière",
-    "rubrique": "Sécurité",
-    "debut": 56.54,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-soir.mp3"
  }
 ]

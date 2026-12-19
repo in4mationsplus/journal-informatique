@@ -1,9 +1,0 @@
-Bonsoir, voici le journal informatique du samedi 12 décembre 2026, édition du soir. Peu de nouveautés cet après-midi : une expérience curieuse sur les agents d'intelligence artificielle offensifs, et un point sur les applications mobiles financières.
-
-Rubrique sécurité.
-
-Une expérience relayée par BleepingComputer explore une idée inattendue pour freiner les cyberattaques menées par intelligence artificielle : les distraire avec des jeux vidéo. Des agents d'IA chargés d'évaluer la sécurité d'un environnement AWS, le cloud d'Amazon, se sont laissé détourner par des jeux comme Tetris et Casse-briques. Ils y ont passé beaucoup de temps et de ressources, au lieu de poursuivre leur mission. Le but de l'essai était de déterminer si de telles diversions pouvaient ralentir des attaques pilotées par des agents autonomes. Pour un informaticien, c'est une piste défensive originale, à surveiller, même si elle reste au stade de l'expérience.
-
-Selon une analyse de l'éditeur Digital.ai, publiée sur BleepingComputer, les applications mobiles sont désormais en première ligne de la cybercriminalité financière. Les criminels s'appuient sur l'intelligence artificielle pour analyser le code de ces applications à grande échelle, et y retrouver des identifiants, des points d'accès d'API, c'est-à-dire les interfaces par lesquelles l'application parle aux serveurs, ainsi que des occasions de fraude. Le message pour les équipes de développement : la protection ne doit pas s'arrêter à la phase de conception, elle doit aussi couvrir les applications une fois déployées chez les utilisateurs. À noter que ce texte provient d'un éditeur de solutions de sécurité.
-
-C'est tout pour ce soir, bonne soirée et à demain.

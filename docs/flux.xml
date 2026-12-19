@@ -7,6 +7,19 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 19 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-19-soir.mp3</guid>
+<pubDate>Sat, 19 Dec 2026 17:05:48 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-soir.mp3" length="1581120" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-19-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] De faux correctifs piégés sur GitHub&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Konami : jusqu'à 2,24 millions de comptes concernés&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Nouvelle série de fuites de données en France&lt;/b&gt; — &lt;a href="https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/pirate-informatique-waltio-auchan/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/banque-alimentaire-pirate/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Google lance Gemini Live 1 et Duplex 1&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Ladybird gère désormais les extensions&lt;/b&gt; — &lt;a href="https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] SFR : l'avenir des 8 000 salariés se précise&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 19 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-19-midi.mp3</guid>
 <pubDate>Sat, 19 Dec 2026 11:04:39 +0000</pubDate>
@@ -344,15 +357,6 @@
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-matin.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Cyberattaque à la direction générale du Trésor&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Sécurité] EVE Online : une fuite de données révèle l'identité réelle de joueurs&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 12 décembre 2026, édition du soir</title>
-<guid isPermaLink="false">journal-2026-12-12-soir.mp3</guid>
-<pubDate>Sat, 12 Dec 2026 17:04:28 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-soir.mp3" length="602352" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-12-soir.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Des jeux vidéo pour distraire les agents d'IA attaquants&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Applications mobiles et fraude financière&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

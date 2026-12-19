@@ -1,0 +1,39 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.7,
+   "title": "De faux correctifs piégés sur GitHub",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+  },
+  {
+   "startTime": 58.56,
+   "title": "Konami : jusqu'à 2,24 millions de comptes concernés",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+  },
+  {
+   "startTime": 95.47,
+   "title": "Nouvelle série de fuites de données en France",
+   "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"
+  },
+  {
+   "startTime": 139.56,
+   "title": "Google lance Gemini Live 1 et Duplex 1",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/"
+  },
+  {
+   "startTime": 182.33,
+   "title": "Ladybird gère désormais les extensions",
+   "url": "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"
+  },
+  {
+   "startTime": 222.72,
+   "title": "SFR : l'avenir des 8 000 salariés se précise",
+   "url": "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"
+  }
+ ]
+}
