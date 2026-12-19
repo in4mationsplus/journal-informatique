@@ -2708,7 +2708,21 @@
   "https://intelligence-artificielle.developpez.com/actu/390273/La-start-up-francaise-specialisee-dans-l-IA-Mistral-presente-ses-modeles-5-Nano-et-Flash-plus-performants-et-1-11-a-2-5-plus-petits-que-ses-precedents-modeles-phares-Nano-tournant-sur-un-seul-GPU/": 1797613580.2669842,
   "https://jetbrains.developpez.com/actu/390260/Redefinir-l-EDI-l-intelligence-accessible-partout-JetBrains-devoile-sa-strategie-pour-le-cycle-de-vie-du-developpement-logiciel-agentique/": 1797613580.2669842,
   "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": 1797613580.2669842,
-  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": 1797613580.2669842
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": 1797613580.2669842,
+  "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-dimanche-voici-comment-suivre-ce-16e-vol-en-direct.html": 1797656678.7890904,
+  "https://www.zdnet.fr/pratique/tests-ssd-externes-pourquoi-les-modeles-usb4-ne-sont-pas-toujours-les-plus-reactifs-en-ecriture-510580.htm#xtor=RSS-1": 1797656678.7890904,
+  "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm#xtor=RSS-1": 1797656678.7890904,
+  "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive": 1797656678.7890904,
+  "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware": 1797656678.7890904,
+  "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027": 1797656678.7890904,
+  "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents": 1797656678.7890904,
+  "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/": 1797656678.7890904,
+  "https://embarque.developpez.com/actu/390301/-C-est-le-plus-genial-que-j-aie-jamais-mis-sur-pied-declare-un-createur-independant-a-propos-de-son-projet-de-transformation-d-Amazon-Echo-en-robot-animatronique-denomme-Alexatron/": 1797656678.7890904,
+  "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/": 1797656678.7890904,
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": 1797656678.7890904,
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": 1797656678.7890904,
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": 1797656678.7890904,
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": 1797656678.7890904
  },
  "sujets_recents": [
   {
@@ -3494,9 +3508,145 @@
   {
    "titre": "Qualcomm supprime des postes dans le monde et chez Alphawave",
    "t": 1797613580.2669842
+  },
+  {
+   "titre": "Quest Diagnostics : 2,45 millions de patients concernés",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "FreshBooks hors ligne après une menace de sécurité",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "Orlen et Tauron visés par des cyberattaques en Pologne",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "1Password : une faille d'extension de navigateur pourrait divulguer des données",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "Gemini Helium : Google vise les architectures multi-agents",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "IAM : six tendances pour 2027",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "CetraFS : un stockage partagé pour Proxmox, façon VMFS",
+   "t": 1797656678.7890904
+  },
+  {
+   "titre": "Linux Mint 27 « Adrien » est disponible",
+   "t": 1797656678.7890904
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 19 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-19-matin.mp3",
+   "date": "Sat, 19 Dec 2026 05:04:38 +0000",
+   "taille": 2180016,
+   "duree": 363,
+   "notes": "<p><b>[Sécurité] Quest Diagnostics : 2,45 millions de patients concernés</b> — <a href=\"https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/\">BleepingComputer</a></p>\n<p><b>[Sécurité] FreshBooks hors ligne après une menace de sécurité</b> — <a href=\"https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Orlen et Tauron visés par des cyberattaques en Pologne</b> — <a href=\"https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/\">BleepingComputer</a></p>\n<p><b>[Sécurité] 1Password : une faille d'extension de navigateur pourrait divulguer des données</b> — <a href=\"https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/\">BleepingComputer</a></p>\n<p><b>[IA] Gemini Helium : Google vise les architectures multi-agents</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents\">Le Monde Informatique</a></p>\n<p><b>[IA] IAM : six tendances pour 2027</b> — <a href=\"https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027\">LeMagIT</a></p>\n<p><b>[Cloud et infrastructure] CetraFS : un stockage partagé pour Proxmox, façon VMFS</b> — <a href=\"https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware\">LeMagIT</a></p>\n<p><b>[Développement] Linux Mint 27 « Adrien » est disponible</b> — <a href=\"https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Quest Diagnostics : 2,45 millions de patients concernés",
+     "rubrique": "Sécurité",
+     "debut": 19.7,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      }
+     ]
+    },
+    {
+     "titre": "FreshBooks hors ligne après une menace de sécurité",
+     "rubrique": "Sécurité",
+     "debut": 63.29,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+      }
+     ]
+    },
+    {
+     "titre": "Orlen et Tauron visés par des cyberattaques en Pologne",
+     "rubrique": "Sécurité",
+     "debut": 105.55,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+      }
+     ]
+    },
+    {
+     "titre": "1Password : une faille d'extension de navigateur pourrait divulguer des données",
+     "rubrique": "Sécurité",
+     "debut": 143.16,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+      }
+     ]
+    },
+    {
+     "titre": "Gemini Helium : Google vise les architectures multi-agents",
+     "rubrique": "IA",
+     "debut": 183.31,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents"
+      }
+     ]
+    },
+    {
+     "titre": "IAM : six tendances pour 2027",
+     "rubrique": "IA",
+     "debut": 227.3,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027"
+      }
+     ]
+    },
+    {
+     "titre": "Linux Mint 27 « Adrien » est disponible",
+     "rubrique": "Développement",
+     "debut": 270.26,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/"
+      }
+     ]
+    },
+    {
+     "titre": "CetraFS : un stockage partagé pour Proxmox, façon VMFS",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 315.82,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du vendredi 18 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-18-soir.mp3",
@@ -6126,88 +6276,6 @@
       {
        "source": "Numerama",
        "lien": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du samedi 12 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-12-matin.mp3",
-   "date": "Sat, 12 Dec 2026 05:04:42 +0000",
-   "taille": 1611072,
-   "duree": 269,
-   "notes": "<p><b>[Sécurité] Chaos : la police saisit les sites du rançongiciel</b> — <a href=\"https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/\">BleepingComputer</a></p>\n<p><b>[Sécurité] République tchèque : le ministère de l'Intérieur coupe ses systèmes</b> — <a href=\"https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement</b> — <a href=\"https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/\">BleepingComputer</a></p>\n<p><b>[Sécurité] orjson : des failles critiques non corrigées dans la bibliothèque Python</b> — <a href=\"https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/\">BleepingComputer</a></p>\n<p><b>[IA] GitLab : des consignes invisibles destinées aux agents d'IA</b> — <a href=\"https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html\">Numerama</a></p>\n<p><b>[Business et régulation] Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts</b> — <a href=\"https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Chaos : la police saisit les sites du rançongiciel",
-     "rubrique": "Sécurité",
-     "debut": 20.93,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
-      }
-     ]
-    },
-    {
-     "titre": "République tchèque : le ministère de l'Intérieur coupe ses systèmes",
-     "rubrique": "Sécurité",
-     "debut": 66.46,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-      }
-     ]
-    },
-    {
-     "titre": "Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement",
-     "rubrique": "Sécurité",
-     "debut": 103.27,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-      }
-     ]
-    },
-    {
-     "titre": "orjson : des failles critiques non corrigées dans la bibliothèque Python",
-     "rubrique": "Sécurité",
-     "debut": 141.12,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
-      }
-     ]
-    },
-    {
-     "titre": "GitLab : des consignes invisibles destinées aux agents d'IA",
-     "rubrique": "IA",
-     "debut": 178.8,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html"
-      }
-     ]
-    },
-    {
-     "titre": "Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts",
-     "rubrique": "Business et régulation",
-     "debut": 219.62,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/"
       }
      ]
     }

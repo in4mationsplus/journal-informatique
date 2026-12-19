@@ -7,6 +7,21 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 19 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-19-matin.mp3</guid>
+<pubDate>Sat, 19 Dec 2026 05:04:38 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-matin.mp3" length="2180016" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-19-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Quest Diagnostics : 2,45 millions de patients concernés&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] FreshBooks hors ligne après une menace de sécurité&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Orlen et Tauron visés par des cyberattaques en Pologne&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] 1Password : une faille d'extension de navigateur pourrait divulguer des données&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Gemini Helium : Google vise les architectures multi-agents&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] IAM : six tendances pour 2027&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] CetraFS : un stockage partagé pour Proxmox, façon VMFS&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Linux Mint 27 « Adrien » est disponible&lt;/b&gt; — &lt;a href="https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du vendredi 18 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-18-soir.mp3</guid>
 <pubDate>Fri, 18 Dec 2026 17:06:20 +0000</pubDate>
@@ -335,19 +350,6 @@
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-12-midi.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Une agence de communication piratée pour piéger des journalistes&lt;/b&gt; — &lt;a href="https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[IA] OpenAI dévoile GPT-6.3 Astra, un modèle qui comprend le son et la vidéo&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 12 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-12-matin.mp3</guid>
-<pubDate>Sat, 12 Dec 2026 05:04:42 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-12-matin.mp3" length="1611072" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-12-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Chaos : la police saisit les sites du rançongiciel&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] République tchèque : le ministère de l'Intérieur coupe ses systèmes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Ryanair : 500 000 passagers touchés par une fuite chez un prestataire de paiement&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] orjson : des failles critiques non corrigées dans la bibliothèque Python&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] GitLab : des consignes invisibles destinées aux agents d'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Loi TRACE : Anthropic accusé de viser les modèles à poids ouverts&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
