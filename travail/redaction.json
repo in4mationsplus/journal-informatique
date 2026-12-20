@@ -1,0 +1,30 @@
+{
+  "introduction": "Bonjour, voici le journal informatique de midi, ce dimanche 20 décembre 2026. Peu de nouveautés ce midi, et toutes en sécurité : une revendication de fuite chez Toyota France, une annonce cybercriminelle visant les comptes Leboncoin, et des documents du basketball professionnel dans le viseur de pirates.",
+  "sujets": [
+    {
+      "titre": "Toyota France : 15 000 données B2B revendiquées",
+      "rubrique": "Sécurité",
+      "articles": [
+        7
+      ],
+      "texte": "Toyota France est visé par une revendication de fuite de données. Un pirate affirme détenir environ quinze mille enregistrements de nature professionnelle, des données personnelles, commerciales et transactionnelles. Il s'agit pour l'instant d'une revendication, relayée par le site spécialisé Zataz, et non d'une fuite confirmée par le constructeur. Pour les équipes informatiques, l'épisode rappelle que les données échangées avec des clients professionnels, concessionnaires ou partenaires sont une cible à part entière : elles doivent être inventoriées, limitées au strict nécessaire et surveillées comme les données des particuliers."
+    },
+    {
+      "titre": "Leboncoin : une annonce cybercriminelle vise les comptes",
+      "rubrique": "Sécurité",
+      "articles": [
+        8
+      ],
+      "texte": "Le site Zataz a découvert une annonce cybercriminelle qui cible les utilisateurs de Leboncoin. Selon lui, c'est une raison de changer son mot de passe et de sécuriser son compte. Les détails techniques ne sont pas donnés dans l'article, mais la consigne est classique et valable pour tous : utiliser un mot de passe unique pour chaque service, de préférence géré par un gestionnaire de mots de passe, et activer la double authentification quand elle existe. C'est aussi un bon rappel à transmettre à ses proches en cette période de fêtes, très propice aux fraudes en ligne."
+    },
+    {
+      "titre": "NBA et LNB : des documents confidentiels revendiqués",
+      "rubrique": "Sécurité",
+      "articles": [
+        9
+      ],
+      "texte": "Des pirates revendiquent le vol de documents confidentiels appartenant à la NBA, la ligue américaine de basketball, et à la LNB, la ligue nationale de basket française. C'est ce que rapporte le site Zataz, qui parle de fuites de données visant le basketball professionnel. Là encore, il s'agit d'une revendication et le contenu exact des documents n'est pas précisé. Pour un informaticien, ce type d'affaire montre que les organisations sportives, avec leurs nombreux partenaires et prestataires, sont devenues des cibles régulières, et qu'elles doivent protéger leurs échanges de documents comme n'importe quelle entreprise."
+    }
+  ],
+  "conclusion": "C'était le journal de midi. Bonne fin de dimanche, et à ce soir."
+}
