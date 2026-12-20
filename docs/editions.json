@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du dimanche 20 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-20-soir.mp3",
+  "date": "Sun, 20 Dec 2026 17:05:16 +0000",
+  "taille": 573840,
+  "duree": 96,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Un pirate condamné pour des attaques sur l'énergie américaine",
+    "rubrique": "Sécurité",
+    "debut": 15.55,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+     }
+    ]
+   },
+   {
+    "titre": "Un guide du numérique pour les élus des collectivités",
+    "rubrique": "Business et régulation",
+    "debut": 53.26,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-soir.mp3"
+ },
+ {
   "titre": "Journal du dimanche 20 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-20-midi.mp3",
   "date": "Sun, 20 Dec 2026 11:04:37 +0000",
@@ -2802,32 +2840,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-matin.mp3"
- },
- {
-  "titre": "Journal du dimanche 13 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-13-soir.mp3",
-  "date": "Sun, 13 Dec 2026 17:03:45 +0000",
-  "taille": 347472,
-  "duree": 58,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
-    "rubrique": "Sécurité",
-    "debut": 12.55,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-soir.mp3"
  }
 ]

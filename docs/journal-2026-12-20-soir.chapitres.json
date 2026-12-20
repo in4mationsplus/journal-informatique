@@ -1,0 +1,19 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.55,
+   "title": "Un pirate condamné pour des attaques sur l'énergie américaine",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+  },
+  {
+   "startTime": 53.26,
+   "title": "Un guide du numérique pour les élus des collectivités",
+   "url": "https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1"
+  }
+ ]
+}

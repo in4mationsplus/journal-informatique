@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 20 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-20-soir.mp3</guid>
+<pubDate>Sun, 20 Dec 2026 17:05:16 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-soir.mp3" length="573840" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-20-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Un pirate condamné pour des attaques sur l'énergie américaine&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Un guide du numérique pour les élus des collectivités&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du dimanche 20 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-20-midi.mp3</guid>
 <pubDate>Sun, 20 Dec 2026 11:04:37 +0000</pubDate>
@@ -349,14 +358,6 @@
 &lt;p&gt;&lt;b&gt;[Développement] WordPress 7.2 « Vince »&lt;/b&gt; — &lt;a href="https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Californie : divulguer le rôle de l'IA dans les licenciements&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] L'IA fait grimper le prix des voitures&lt;/b&gt; — &lt;a href="https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 13 décembre 2026, édition du soir</title>
-<guid isPermaLink="false">journal-2026-12-13-soir.mp3</guid>
-<pubDate>Sun, 13 Dec 2026 17:03:45 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-soir.mp3" length="347472" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-soir.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

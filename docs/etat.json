@@ -2767,13 +2767,19 @@
   "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/": 1797764677.2665877,
   "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/": 1797764677.2665877,
   "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/": 1797764677.2665877,
-  "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/": 1797764677.2665877
+  "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/": 1797764677.2665877,
+  "https://www.numerama.com/pop-culture/2404641-scenes-post-generique-davengers-doomsday-premiers-retours-sur-la-serie-harry-potter-le-recap-pop-culture-de-la-semaine.html": 1797786316.9946463,
+  "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-soir-voici-comment-suivre-ce-16e-vol-en-direct.html": 1797786316.9946463,
+  "https://www.numerama.com/tech/2404363-jetais-naif-je-pensais-que-ca-allait-prendre-dix-jours-cet-etudiant-francais-a-grave-180-dvd-pour-mettre-a-jour-le-gps-dorigine-de-sa-volvo-de-2006.html": 1797786316.9946463,
+  "https://www.numerama.com/pop-culture/2404691-vous-allez-mourir-souvent-et-vous-allez-adorer-ca-mortal-shell-2-est-en-promo.html": 1797786316.9946463,
+  "https://www.numerama.com/pop-culture/2405053-je-suis-venu-mettre-un-terme-a-one-piece-eiichiro-oda-annonce-les-derniers-developpements-du-manga-et-confirme-que-la-fin-approche.html": 1797786316.9946463,
+  "https://www.numerama.com/pop-culture/2399279-6-episodes-de-series-cultes-a-regarder-absolument-a-noel-ne-pas-toucher.html": 1797786316.9946463,
+  "https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1": 1797786316.9946463,
+  "https://www.zdnet.fr/guide-achat/ce-routeur-dexterieur-pourrait-eviter-a-votre-petite-entreprise-sa-prochaine-panne-dinternet-510516.htm#xtor=RSS-1": 1797786316.9946463,
+  "https://www.zdnet.fr/pratique/android-auto-dans-une-vieille-voiture-le-cadeau-malin-a-moins-de-20-e-pour-moderniser-le-tableau-de-bord-de-vos-parents-509634.htm#xtor=RSS-1": 1797786316.9946463,
+  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": 1797786316.9946463
  },
  "sujets_recents": [
-  {
-   "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
-   "t": 1797181425.0415285
-  },
   {
    "titre": "Meta : Muse Ember 1.1",
    "t": 1797224687.6310625
@@ -3589,9 +3595,55 @@
   {
    "titre": "NBA et LNB : des documents confidentiels revendiqués",
    "t": 1797764677.2665877
+  },
+  {
+   "titre": "Un pirate condamné pour des attaques sur l'énergie américaine",
+   "t": 1797786316.9946463
+  },
+  {
+   "titre": "Un guide du numérique pour les élus des collectivités",
+   "t": 1797786316.9946463
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 20 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-20-soir.mp3",
+   "date": "Sun, 20 Dec 2026 17:05:16 +0000",
+   "taille": 573840,
+   "duree": 96,
+   "notes": "<p><b>[Sécurité] Un pirate condamné pour des attaques sur l'énergie américaine</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/\">BleepingComputer</a></p>\n<p><b>[Business et régulation] Un guide du numérique pour les élus des collectivités</b> — <a href=\"https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Un pirate condamné pour des attaques sur l'énergie américaine",
+     "rubrique": "Sécurité",
+     "debut": 15.55,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+      }
+     ]
+    },
+    {
+     "titre": "Un guide du numérique pour les élus des collectivités",
+     "rubrique": "Business et régulation",
+     "debut": 53.26,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 20 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-20-midi.mp3",
@@ -6391,33 +6443,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du dimanche 13 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-13-soir.mp3",
-   "date": "Sun, 13 Dec 2026 17:03:45 +0000",
-   "taille": 347472,
-   "duree": 58,
-   "notes": "<p><b>[Sécurité] AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA</b> — <a href=\"https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html\">Numerama</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
-     "rubrique": "Sécurité",
-     "debut": 12.55,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
       }
      ]
     }
