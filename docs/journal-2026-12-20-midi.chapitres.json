@@ -1,0 +1,24 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.22,
+   "title": "Toyota France : 15 000 données B2B revendiquées",
+   "url": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/"
+  },
+  {
+   "startTime": 56.33,
+   "title": "Leboncoin : une annonce cybercriminelle vise les comptes",
+   "url": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/"
+  },
+  {
+   "startTime": 87.22,
+   "title": "NBA et LNB : des documents confidentiels revendiqués",
+   "url": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/"
+  }
+ ]
+}

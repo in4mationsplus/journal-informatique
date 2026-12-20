@@ -1,5 +1,54 @@
 [
  {
+  "titre": "Journal du dimanche 20 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-20-midi.mp3",
+  "date": "Sun, 20 Dec 2026 11:04:37 +0000",
+  "taille": 767952,
+  "duree": 128,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Toyota France : 15 000 données B2B revendiquées",
+    "rubrique": "Sécurité",
+    "debut": 19.22,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/"
+     }
+    ]
+   },
+   {
+    "titre": "Leboncoin : une annonce cybercriminelle vise les comptes",
+    "rubrique": "Sécurité",
+    "debut": 56.33,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/"
+     }
+    ]
+   },
+   {
+    "titre": "NBA et LNB : des documents confidentiels revendiqués",
+    "rubrique": "Sécurité",
+    "debut": 87.22,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-midi.mp3"
+ },
+ {
   "titre": "Journal du dimanche 20 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-20-matin.mp3",
   "date": "Sun, 20 Dec 2026 05:04:52 +0000",
@@ -2780,43 +2829,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-soir.mp3"
- },
- {
-  "titre": "Journal du dimanche 13 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-13-midi.mp3",
-  "date": "Sun, 13 Dec 2026 11:04:35 +0000",
-  "taille": 769392,
-  "duree": 128,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
-    "rubrique": "Sécurité",
-    "debut": 13.82,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/"
-     }
-    ]
-   },
-   {
-    "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
-    "rubrique": "IA",
-    "debut": 72.74,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-midi.mp3"
  }
 ]

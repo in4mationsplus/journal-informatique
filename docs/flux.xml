@@ -7,6 +7,16 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 20 décembre 2026, édition de midi</title>
+<guid isPermaLink="false">journal-2026-12-20-midi.mp3</guid>
+<pubDate>Sun, 20 Dec 2026 11:04:37 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-midi.mp3" length="767952" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-20-midi.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Toyota France : 15 000 données B2B revendiquées&lt;/b&gt; — &lt;a href="https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Leboncoin : une annonce cybercriminelle vise les comptes&lt;/b&gt; — &lt;a href="https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] NBA et LNB : des documents confidentiels revendiqués&lt;/b&gt; — &lt;a href="https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du dimanche 20 décembre 2026, édition du matin</title>
 <guid isPermaLink="false">journal-2026-12-20-matin.mp3</guid>
 <pubDate>Sun, 20 Dec 2026 05:04:52 +0000</pubDate>
@@ -347,15 +357,6 @@
 <enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-soir.mp3" length="347472" type="audio/mpeg"/>
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-soir.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 13 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-13-midi.mp3</guid>
-<pubDate>Sun, 13 Dec 2026 11:04:35 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-midi.mp3" length="769392" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Microsoft confirme l'usage d'Artex contre la faille NemesIIS&lt;/b&gt; — &lt;a href="https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -2757,17 +2757,19 @@
   "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": 1797699948.8200507,
   "https://www.numerama.com/pop-culture/2403559-marathon-est-devenu-ce-quil-aurait-du-etre.html": 1797743092.5293102,
   "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html": 1797743092.5293102,
-  "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1": 1797743092.5293102
+  "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1": 1797743092.5293102,
+  "https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html": 1797764677.2665877,
+  "https://www.numerama.com/pop-culture/2402215-les-meilleurs-romans-de-science-fiction-et-de-fantasy-a-offrir-a-noel-2026.html": 1797764677.2665877,
+  "https://www.numerama.com/pop-culture/2404657-la-pepite-dexploration-hell-is-us-passe-a-prix-mini-sur-ps5.html": 1797764677.2665877,
+  "https://www.numerama.com/vroom/2403443-voiture-autonome-ca-ne-marchera-jamais-le-meme-refrain-que-pour-lelectrique-et-le-meme-deni.html": 1797764677.2665877,
+  "https://www.zdnet.fr/publicite/cadeaux-de-noel-avast-aide-a-reperer-les-faux-sites-avec-une-offre-a-prix-reduit-510335.htm#xtor=RSS-1": 1797764677.2665877,
+  "https://www.zdnet.fr/pratique/niri-sur-lumaos-la-mosaique-de-fenetres-enfin-accessible-aux-debutants-sous-linux-510525.htm#xtor=RSS-1": 1797764677.2665877,
+  "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/": 1797764677.2665877,
+  "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/": 1797764677.2665877,
+  "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/": 1797764677.2665877,
+  "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/": 1797764677.2665877
  },
  "sujets_recents": [
-  {
-   "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
-   "t": 1797159875.526068
-  },
-  {
-   "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
-   "t": 1797159875.526068
-  },
   {
    "titre": "AgentBaiting : des faux dépôts GitHub pour piéger les agents d'IA",
    "t": 1797181425.0415285
@@ -3575,9 +3577,70 @@
   {
    "titre": "Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés",
    "t": 1797743092.5293102
+  },
+  {
+   "titre": "Toyota France : 15 000 données B2B revendiquées",
+   "t": 1797764677.2665877
+  },
+  {
+   "titre": "Leboncoin : une annonce cybercriminelle vise les comptes",
+   "t": 1797764677.2665877
+  },
+  {
+   "titre": "NBA et LNB : des documents confidentiels revendiqués",
+   "t": 1797764677.2665877
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 20 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-20-midi.mp3",
+   "date": "Sun, 20 Dec 2026 11:04:37 +0000",
+   "taille": 767952,
+   "duree": 128,
+   "notes": "<p><b>[Sécurité] Toyota France : 15 000 données B2B revendiquées</b> — <a href=\"https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/\">ZATAZ</a></p>\n<p><b>[Sécurité] Leboncoin : une annonce cybercriminelle vise les comptes</b> — <a href=\"https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/\">ZATAZ</a></p>\n<p><b>[Sécurité] NBA et LNB : des documents confidentiels revendiqués</b> — <a href=\"https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/\">ZATAZ</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Toyota France : 15 000 données B2B revendiquées",
+     "rubrique": "Sécurité",
+     "debut": 19.22,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/"
+      }
+     ]
+    },
+    {
+     "titre": "Leboncoin : une annonce cybercriminelle vise les comptes",
+     "rubrique": "Sécurité",
+     "debut": 56.33,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/"
+      }
+     ]
+    },
+    {
+     "titre": "NBA et LNB : des documents confidentiels revendiqués",
+     "rubrique": "Sécurité",
+     "debut": 87.22,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 20 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-20-matin.mp3",
@@ -6355,44 +6418,6 @@
       {
        "source": "Numerama",
        "lien": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du dimanche 13 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-13-midi.mp3",
-   "date": "Sun, 13 Dec 2026 11:04:35 +0000",
-   "taille": 769392,
-   "duree": 128,
-   "notes": "<p><b>[Sécurité] Microsoft confirme l'usage d'Artex contre la faille NemesIIS</b> — <a href=\"https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/\">ZATAZ</a></p>\n<p><b>[IA] GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche</b> — <a href=\"https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/\">ActuIA</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
-     "rubrique": "Sécurité",
-     "debut": 13.82,
-     "liens": [
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/"
-      }
-     ]
-    },
-    {
-     "titre": "GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche",
-     "rubrique": "IA",
-     "debut": 72.74,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
       }
      ]
     }
