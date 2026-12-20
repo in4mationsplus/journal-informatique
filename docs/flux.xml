@@ -7,6 +7,14 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du dimanche 20 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-20-matin.mp3</guid>
+<pubDate>Sun, 20 Dec 2026 05:04:52 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-matin.mp3" length="360432" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-20-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 19 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-19-soir.mp3</guid>
 <pubDate>Sat, 19 Dec 2026 17:05:48 +0000</pubDate>
@@ -348,15 +356,6 @@
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-midi.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Microsoft confirme l'usage d'Artex contre la faille NemesIIS&lt;/b&gt; — &lt;a href="https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[IA] GPT-6.3 Astra : presque au niveau de Claude Fable 5.2, quatre fois moins cher par tâche&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 13 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-13-matin.mp3</guid>
-<pubDate>Sun, 13 Dec 2026 05:04:36 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-13-matin.mp3" length="593136" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-13-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Cyberattaque à la direction générale du Trésor&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] EVE Online : une fuite de données révèle l'identité réelle de joueurs&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

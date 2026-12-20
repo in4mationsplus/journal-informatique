@@ -2754,17 +2754,12 @@
   "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/": 1797699948.8200507,
   "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/": 1797699948.8200507,
   "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": 1797699948.8200507,
-  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": 1797699948.8200507
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": 1797699948.8200507,
+  "https://www.numerama.com/pop-culture/2403559-marathon-est-devenu-ce-quil-aurait-du-etre.html": 1797743092.5293102,
+  "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html": 1797743092.5293102,
+  "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1": 1797743092.5293102
  },
  "sujets_recents": [
-  {
-   "titre": "Cyberattaque à la direction générale du Trésor",
-   "t": 1797138276.351944
-  },
-  {
-   "titre": "EVE Online : une fuite de données révèle l'identité réelle de joueurs",
-   "t": 1797138276.351944
-  },
   {
    "titre": "Microsoft confirme l'usage d'Artex contre la faille NemesIIS",
    "t": 1797159875.526068
@@ -3576,9 +3571,40 @@
   {
    "titre": "SFR : l'avenir des 8 000 salariés se précise",
    "t": 1797699948.8200507
+  },
+  {
+   "titre": "Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés",
+   "t": 1797743092.5293102
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du dimanche 20 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-20-matin.mp3",
+   "date": "Sun, 20 Dec 2026 05:04:52 +0000",
+   "taille": 360432,
+   "duree": 60,
+   "notes": "<p><b>[Sécurité] Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés</b> — <a href=\"https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés",
+     "rubrique": "Sécurité",
+     "debut": 12.48,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du samedi 19 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-19-soir.mp3",
@@ -6367,44 +6393,6 @@
       {
        "source": "ActuIA",
        "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du dimanche 13 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-13-matin.mp3",
-   "date": "Sun, 13 Dec 2026 05:04:36 +0000",
-   "taille": 593136,
-   "duree": 99,
-   "notes": "<p><b>[Sécurité] Cyberattaque à la direction générale du Trésor</b> — <a href=\"https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/\">Next</a></p>\n<p><b>[Sécurité] EVE Online : une fuite de données révèle l'identité réelle de joueurs</b> — <a href=\"https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/\">BleepingComputer</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Cyberattaque à la direction générale du Trésor",
-     "rubrique": "Sécurité",
-     "debut": 13.61,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"
-      }
-     ]
-    },
-    {
-     "titre": "EVE Online : une fuite de données révèle l'identité réelle de joueurs",
-     "rubrique": "Sécurité",
-     "debut": 60.1,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
       }
      ]
     }
