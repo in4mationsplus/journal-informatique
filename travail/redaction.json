@@ -1,0 +1,22 @@
+{
+  "introduction": "Bonjour, voici le journal informatique du soir, dimanche 20 décembre 2026. Édition courte, car peu de nouveautés depuis ce matin : une condamnation à de la prison pour un pirate lié à la Russie, et un guide du numérique pour les collectivités.",
+  "sujets": [
+    {
+      "titre": "Un pirate condamné pour des attaques sur l'énergie américaine",
+      "rubrique": "Sécurité",
+      "articles": [
+        9
+      ],
+      "texte": "Un pirate informatique vient d'être condamné à cent mois de prison, soit un peu plus de huit ans. Selon le site spécialisé BleepingComputer, il avait travaillé avec un groupe d'attaquants soutenu par l'État russe. Ensemble, ils avaient pénétré puis perturbé les systèmes d'installations pétrolières et gazières aux États-Unis. Pour un informaticien, l'affaire rappelle que les infrastructures énergétiques restent des cibles privilégiées des groupes liés à des États, et que la justice américaine peut aboutir à des peines lourdes contre ceux qui collaborent avec eux. C'est aussi un rappel de l'importance de bien protéger les systèmes industriels."
+    },
+    {
+      "titre": "Un guide du numérique pour les élus des collectivités",
+      "rubrique": "Business et régulation",
+      "articles": [
+        6
+      ],
+      "texte": "L'Agence nationale de la cohésion des territoires, l'ANCT, publie un guide pratique du numérique destiné aux élus des collectivités. Il aborde l'amélioration du service public, la simplification des démarches, la cybersécurité, l'inclusion numérique et l'intelligence artificielle. Le site ZDNet le présente comme un outil pratique, tout en relevant un petit oubli. Pour les informaticiens qui travaillent avec les mairies, les intercommunalités ou leurs prestataires, c'est un document utile pour parler le même langage que les décideurs locaux, notamment sur la cybersécurité."
+    }
+  ],
+  "conclusion": "C'est tout pour ce soir. Bonne soirée et bonne route."
+}
