@@ -1,0 +1,12 @@
+{
+  "introduction": "Bonjour, nous sommes le dimanche 20 décembre 2026, voici le journal du matin. Une édition courte, car peu de nouveautés ce matin : une affaire de piratage au Crédit mutuel Arkéa.",
+  "sujets": [
+    {
+      "titre": "Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés",
+      "rubrique": "Sécurité",
+      "articles": [2],
+      "texte": "L'enquête judiciaire sur la cyberattaque visant le Crédit mutuel Arkéa livre de nouveaux éléments. Neuf personnes ont été mises en examen. Le préjudice atteint 220 millions d'euros, soit plus du double de la première estimation. Selon l'enquête, ces sommes ont été blanchies vers la cryptomonnaie Monero, réputée difficile à tracer. Autre élément marquant : la faille a été exploitée pendant cinq mois, avant que le signalement de ZachXBT, un enquêteur connu dans le monde de la cryptomonnaie, ne fasse éclater l'affaire. Pour un informaticien, c'est un rappel de ce qu'une intrusion non détectée pendant des mois peut coûter, et de l'importance de la surveillance et de la détection rapide des flux financiers anormaux."
+    }
+  ],
+  "conclusion": "Voilà pour ce journal du matin, bonne route et bonne journée."
+}
