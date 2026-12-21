@@ -1,0 +1,12 @@
+{
+  "introduction": "Bonjour, nous sommes le lundi 21 décembre 2026, voici le journal du matin. Une édition courte, avec une alerte de sécurité : une faille critique dans Keycloak serait exploitée.",
+  "sujets": [
+    {
+      "titre": "Keycloak : une faille critique exploitée pour prendre le contrôle de comptes",
+      "rubrique": "Sécurité",
+      "articles": [5],
+      "texte": "Une faille critique dans Keycloak, le logiciel libre de gestion des identités et des accès, serait activement exploitée, selon le site spécialisé BleepingComputer. Il s'agit d'un contournement de l'authentification. Concrètement, des attaquants peuvent prendre le contrôle de comptes d'utilisateurs, y compris ceux des administrateurs, sans connaître leur mot de passe et sans passer l'authentification multifacteur. Pour un informaticien, c'est une alerte sérieuse : Keycloak sert souvent de porte d'entrée centrale à de nombreuses applications, et un compte administrateur détourné donne accès à tout ce qui s'appuie dessus. Si vous exploitez une instance Keycloak, surveillez dès maintenant les connexions inhabituelles, en particulier sur les comptes à privilèges, et appliquez le correctif de l'éditeur dès qu'il est disponible."
+    }
+  ],
+  "conclusion": "C'était le journal de ce lundi matin. Bonne route et à ce midi."
+}
