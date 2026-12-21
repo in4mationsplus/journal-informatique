@@ -7,6 +7,14 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 21 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-21-matin.mp3</guid>
+<pubDate>Mon, 21 Dec 2026 05:04:32 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-matin.mp3" length="399888" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-21-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Keycloak : une faille critique exploitée pour prendre le contrôle de comptes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du dimanche 20 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-20-soir.mp3</guid>
 <pubDate>Sun, 20 Dec 2026 17:05:16 +0000</pubDate>
@@ -347,17 +355,6 @@
 &lt;p&gt;&lt;b&gt;[Business et régulation] Data Act : la fin des frais de changement de fournisseur d'IA ?&lt;/b&gt; — &lt;a href="https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/"&gt;ActuIA&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Bill Gates soutient l'encadrement de l'IA avancée&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] IBM vise 30 milliards de dollars dans le quantique d'ici 2036&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du lundi 14 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-14-matin.mp3</guid>
-<pubDate>Mon, 14 Dec 2026 05:04:47 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-matin.mp3" length="1035072" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-14-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[IA] Meta : Muse Ember 1.1&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] WordPress 7.2 « Vince »&lt;/b&gt; — &lt;a href="https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Californie : divulguer le rôle de l'IA dans les licenciements&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] L'IA fait grimper le prix des voitures&lt;/b&gt; — &lt;a href="https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

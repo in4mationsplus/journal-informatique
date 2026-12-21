@@ -1,5 +1,32 @@
 [
  {
+  "titre": "Journal du lundi 21 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-21-matin.mp3",
+  "date": "Mon, 21 Dec 2026 05:04:32 +0000",
+  "taille": 399888,
+  "duree": 67,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Keycloak : une faille critique exploitée pour prendre le contrôle de comptes",
+    "rubrique": "Sécurité",
+    "debut": 12.86,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-matin.mp3"
+ },
+ {
   "titre": "Journal du dimanche 20 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-20-soir.mp3",
   "date": "Sun, 20 Dec 2026 17:05:16 +0000",
@@ -2780,65 +2807,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-midi.mp3"
- },
- {
-  "titre": "Journal du lundi 14 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-14-matin.mp3",
-  "date": "Mon, 14 Dec 2026 05:04:47 +0000",
-  "taille": 1035072,
-  "duree": 173,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Meta : Muse Ember 1.1",
-    "rubrique": "IA",
-    "debut": 16.34,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/"
-     }
-    ]
-   },
-   {
-    "titre": "WordPress 7.2 « Vince »",
-    "rubrique": "Développement",
-    "debut": 56.33,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/"
-     }
-    ]
-   },
-   {
-    "titre": "Californie : divulguer le rôle de l'IA dans les licenciements",
-    "rubrique": "Business et régulation",
-    "debut": 95.83,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/"
-     }
-    ]
-   },
-   {
-    "titre": "L'IA fait grimper le prix des voitures",
-    "rubrique": "Business et régulation",
-    "debut": 136.3,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-matin.mp3"
  }
 ]

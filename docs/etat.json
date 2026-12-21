@@ -2777,7 +2777,13 @@
   "https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1": 1797786316.9946463,
   "https://www.zdnet.fr/guide-achat/ce-routeur-dexterieur-pourrait-eviter-a-votre-petite-entreprise-sa-prochaine-panne-dinternet-510516.htm#xtor=RSS-1": 1797786316.9946463,
   "https://www.zdnet.fr/pratique/android-auto-dans-une-vieille-voiture-le-cadeau-malin-a-moins-de-20-e-pour-moderniser-le-tableau-de-bord-de-vos-parents-509634.htm#xtor=RSS-1": 1797786316.9946463,
-  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": 1797786316.9946463
+  "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": 1797786316.9946463,
+  "https://www.numerama.com/sciences/2404513-on-ignore-comment-lelectron-lune-des-particules-les-plus-etudiees-au-monde-acquiert-sa-masse-un-collisionneur-franco-suisse-pourrait-y-remedier.html": 1797829472.3888085,
+  "https://www.numerama.com/cyberguerre/2404323-tout-serait-parti-dun-paquet-de-cereales-pourquoi-diable-ecrit-on-phishing-avec-un-ph.html": 1797829472.3888085,
+  "https://www.zdnet.fr/pratique/sauver-un-vieux-pc-familial-a-noel-les-5-distributions-linux-les-plus-polyvalentes-a-installer-des-maintenant-509662.htm#xtor=RSS-1": 1797829472.3888085,
+  "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm": 1797829472.3888085,
+  "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/": 1797829472.3888085,
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": 1797829472.3888085
  },
  "sujets_recents": [
   {
@@ -3603,9 +3609,40 @@
   {
    "titre": "Un guide du numérique pour les élus des collectivités",
    "t": 1797786316.9946463
+  },
+  {
+   "titre": "Keycloak : une faille critique exploitée pour prendre le contrôle de comptes",
+   "t": 1797829472.3888085
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 21 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-21-matin.mp3",
+   "date": "Mon, 21 Dec 2026 05:04:32 +0000",
+   "taille": 399888,
+   "duree": 67,
+   "notes": "<p><b>[Sécurité] Keycloak : une faille critique exploitée pour prendre le contrôle de comptes</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/\">BleepingComputer</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Keycloak : une faille critique exploitée pour prendre le contrôle de comptes",
+     "rubrique": "Sécurité",
+     "debut": 12.86,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du dimanche 20 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-20-soir.mp3",
@@ -6383,66 +6420,6 @@
       {
        "source": "Le Monde Informatique",
        "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du lundi 14 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-14-matin.mp3",
-   "date": "Mon, 14 Dec 2026 05:04:47 +0000",
-   "taille": 1035072,
-   "duree": 173,
-   "notes": "<p><b>[IA] Meta : Muse Ember 1.1</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/\">Developpez.com</a></p>\n<p><b>[Développement] WordPress 7.2 « Vince »</b> — <a href=\"https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Californie : divulguer le rôle de l'IA dans les licenciements</b> — <a href=\"https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/\">Developpez.com</a></p>\n<p><b>[Business et régulation] L'IA fait grimper le prix des voitures</b> — <a href=\"https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Meta : Muse Ember 1.1",
-     "rubrique": "IA",
-     "debut": 16.34,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/"
-      }
-     ]
-    },
-    {
-     "titre": "WordPress 7.2 « Vince »",
-     "rubrique": "Développement",
-     "debut": 56.33,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/"
-      }
-     ]
-    },
-    {
-     "titre": "Californie : divulguer le rôle de l'IA dans les licenciements",
-     "rubrique": "Business et régulation",
-     "debut": 95.83,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/"
-      }
-     ]
-    },
-    {
-     "titre": "L'IA fait grimper le prix des voitures",
-     "rubrique": "Business et régulation",
-     "debut": 136.3,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/"
       }
      ]
     }
