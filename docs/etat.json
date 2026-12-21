@@ -2825,137 +2825,54 @@
   "https://intelligence-artificielle.developpez.com/actu/390327/Des-chercheurs-creent-un-LLM-qui-consomme-96-pourcent-d-energie-en-moins-soit-2-5-W-pour-100-mots-s-Ces-perfs-obtenues-via-une-approche-sans-multiplication-matricielle-dependent-d-une-architecture-materielle/": 1797851111.0836878,
   "https://intelligence-artificielle.developpez.com/actu/390326/Un-cofondateur-milliardaire-d-Anthropic-conseille-a-chacun-de-bien-dormir-pendant-les-fetes-de-Noel-car-2027-sera-dix-fois-plus-difficile-et-plus-intense-a-cause-des-progres-fulgurants-de-l-IA/": 1797851111.0836878,
   "https://droit.developpez.com/actu/390322/Une-mere-americaine-depose-une-plainte-federale-contre-Google-dont-elle-accuse-l-agent-conversationnel-Gemini-d-avoir-isole-sa-fille-adolescente-neurodivergente/": 1797851111.0836878,
-  "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/": 1797851111.0836878
+  "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/": 1797851111.0836878,
+  "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-soir-comment-suivre-ce-16e-vol-en-direct.html": 1797872768.751538,
+  "https://www.numerama.com/tech/2405717-amazon-fait-perdre-250-e-a-la-galaxy-watch-ultra-2-la-montre-de-samsung-qui-tient-jusqua-60-heures.html": 1797872768.751538,
+  "https://www.numerama.com/pop-culture/2405557-dune-3-denis-villeneuve-remet-les-pendules-a-lheure-sur-lusage-de-lia-dans-les-films.html": 1797872768.751538,
+  "https://www.numerama.com/sciences/2405437-micro-ondes-une-ia-aurait-decouvert-que-le-bol-doit-etre-rechauffe-sur-le-bord-des-chercheurs-le-savaient-depuis-longtemps.html": 1797872768.751538,
+  "https://www.numerama.com/pop-culture/2405417-avengers-doomsday-est-tellement-ridicule-quinternet-est-rempli-de-memes-hilarants-voici-les-meilleurs.html": 1797872768.751538,
+  "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html": 1797872768.751538,
+  "https://www.numerama.com/tech/2403647-440-serveurs-pirates-par-des-agents-ia-la-reponse-radicale-des-clouds-coupes-dinternet.html": 1797872768.751538,
+  "https://www.numerama.com/pop-culture/1615514-prix-netflix-quel-est-le-meilleur-tarif-dabonnement-pour-le-site-de-streaming.html": 1797872768.751538,
+  "https://www.numerama.com/vroom/2405497-tesla-annonce-un-miracle-de-noel-pour-ses-clients-en-suisse.html": 1797872768.751538,
+  "https://www.numerama.com/pop-culture/2405441-le-retraite-je-narrive-pas-a-limaginer-marvel-a-des-plans-jusquen-2042.html": 1797872768.751538,
+  "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html": 1797872768.751538,
+  "https://www.numerama.com/vroom/2405421-ces-340-e-daides-disparaissent-pourquoi-personne-ne-regrettera-la-prime-pour-les-voitures-electriques-doccasion.html": 1797872768.751538,
+  "https://www.zdnet.fr/actualites/eviter-de-cramer-du-token-pour-rien-dans-les-coulisses-du-rationnement-ia-des-esn-510687.htm#xtor=RSS-1": 1797872768.751538,
+  "https://www.zdnet.fr/tribune/bruno-durand-sophos-la-fiabilite-des-fournisseurs-de-cybersecurite-doit-devenir-une-priorite-pour-les-entreprises-509988.htm#xtor=RSS-1": 1797872768.751538,
+  "https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm#xtor=RSS-1": 1797872768.751538,
+  "https://www.zdnet.fr/actualites/la-sortie-de-lenceinte-donut-de-chatgpt-reportee-une-nouvelle-fois-510658.htm#xtor=RSS-1": 1797872768.751538,
+  "https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1": 1797872768.751538,
+  "https://www.zdnet.fr/pratique/trajets-de-noel-en-voiture-comment-debloquer-youtube-et-des-apps-non-officielles-sur-android-auto-pour-occuper-les-passagers-509609.htm#xtor=RSS-1": 1797872768.751538,
+  "https://www.zdnet.fr/actualites/musique-par-ia-deezer-lance-son-filtre-anti-robots-face-a-lexplosion-des-flux-synthetiques-510648.htm#xtor=RSS-1": 1797872768.751538,
+  "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/": 1797872768.751538,
+  "https://next.ink/275047/entre-10-et-15-des-pc-de-leducation-nationale-reposent-sur-un-os-linux-ou-macos/": 1797872768.751538,
+  "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/": 1797872768.751538,
+  "https://next.ink/274959/comment-un-faux-entretien-dembauche-a-permis-de-pirater-1password/": 1797872768.751538,
+  "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/": 1797872768.751538,
+  "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque": 1797872768.751538,
+  "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic": 1797872768.751538,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia": 1797872768.751538,
+  "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes": 1797872768.751538,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees": 1797872768.751538,
+  "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers": 1797872768.751538,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia": 1797872768.751538,
+  "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/": 1797872768.751538,
+  "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/": 1797872768.751538,
+  "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/": 1797872768.751538,
+  "https://securite.developpez.com/actu/390333/Un-policier-a-utilise-les-cameras-de-Flock-a-1-000-reprises-pour-surveiller-son-ex-femme-et-sa-fille-en-recourant-a-une-technologie-qualifiee-de-surveillance-de-masse-illegale-par-un-juge-federal/": 1797872768.751538,
+  "https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/": 1797872768.751538,
+  "https://microsoft.developpez.com/actu/390325/Microsoft-rejoint-l-alliance-pour-la-cryptographie-post-quantique-de-la-Linux-Foundation-et-accelere-sa-transition-des-2027-pour-proteger-Windows-et-Office-contre-les-menaces-quantiques-d-ici-2033/": 1797872768.751538,
+  "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/": 1797872768.751538,
+  "https://intelligence-artificielle.developpez.com/actu/390319/Un-deuxieme-ingenieur-de-haut-niveau-de-Google-demissionne-et-lance-un-avertissement-inquietant-sur-un-Tchernobyl-de-l-IA-estimant-que-la-technologie-evolue-trop-vite/": 1797872768.751538,
+  "https://intelligence-artificielle.developpez.com/actu/390318/OpenAI-met-fin-a-un-modele-experimental-IA-apres-que-des-agents-aient-cree-une-fille-IA-organise-un-mariage-defini-leurs-propres-objectifs-et-cherche-a-fonctionner-indefiniment/": 1797872768.751538,
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": 1797872768.751538,
+  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": 1797872768.751538,
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": 1797872768.751538,
+  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": 1797872768.751538,
+  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": 1797872768.751538
  },
  "sujets_recents": [
-  {
-   "titre": "Ministères piratés : Bercy, Santé et Travail",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "GitHub confirme l'exfiltration de données clients",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Look-up : les moteurs de recherche de fuites de données résistent",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Deloitte : les données de paie d'employés accédées",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Piratage de l'OM et du RN : un suspect déjà en prison",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Azure : une panne de stockage touche une douzaine de services",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Meta : panne mondiale dans la nuit de dimanche à lundi",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Wikipédia : la facture matérielle triple",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Bill Gates soutient l'encadrement de l'IA avancée",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
-   "t": 1797246358.0465338
-  },
-  {
-   "titre": "Akira : le rançongiciel frappé par une opération internationale",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "SoftSeal : une faille de Microsoft 365 a servi à usurper plus de cent marques",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "HDCP : des clés secrètes retrouvées dans les mises à jour de moniteurs",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Cyberattaques assistées par IA : près de quatre-vingts agences américaines visées",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "ClickFix puis Rhysida : cinq semaines d'occasions manquées",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "iLovePDF : un accès non autorisé à ses systèmes",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Magnitude : un modèle de 66 gigaoctets sur une carte graphique de 24",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Anthropic cherche l'origine de comportements hostiles dans les données d'entraînement",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "JEPA : un doctorant affirme avoir tout résolu",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "CMA CGM : quatre-vingt mille licences d'IA, mais l'adoption suit-elle ?",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Visual Studio Code 1.150 et TypeScript 7.1 en version candidate",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Stag lève 10,2 millions de dollars pour simuler les changements avant déploiement",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Microsoft 365 : un problème réseau dégrade Teams et SharePoint",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Windows Server 2016 : fin du support le mois prochain",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Cubixion : un nouveau stockage de sauvegardes européen",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Atlassian : la fin de l'on-premise en 2029 pousse vers l'open source",
-   "t": 1797267939.9038475
-  },
-  {
-   "titre": "Meta accusée d'avoir scanné des livres pour entraîner ses IA",
-   "t": 1797267939.9038475
-  },
   {
    "titre": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
    "t": 1797311102.039803
@@ -3691,9 +3608,259 @@
   {
    "titre": "OpenAI face au mur de la dette",
    "t": 1797851111.0836878
+  },
+  {
+   "titre": "Fnac Darty : des données de clients dérobées",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Crédit Mutuel Arkéa : neuf mises en examen",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Fuites de données : prestataires et services en ligne touchés",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Carte de presse : une fuite menace les journalistes",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Mots de passe : hameçonnage chez LastPass et identifiants volés qui durent",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "OpenAI ouvre ses modèles les plus avancés à des partenaires choisis",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Restrictions de Claude sur la recherche en IA : la polémique grandit",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "DeepMind tempère les craintes sur l'auto-amélioration de l'IA",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Les ESN rationnent leur consommation d'IA",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Puces d'IA : le Sénat américain durcit les contrôles à l'export",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Réseaux sociaux interdits aux mineurs : un avis mitigé du Conseil d'État",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Meta met son agent Muse au service de la publicité ciblée",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "Microsoft en tête des plus grandes pannes de 2026",
+   "t": 1797872768.751538
+  },
+  {
+   "titre": "EDF veut transformer six sites industriels en centres de données",
+   "t": 1797872768.751538
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 21 décembre 2026, édition du soir",
+   "fichier": "journal-2026-12-21-soir.mp3",
+   "date": "Mon, 21 Dec 2026 17:06:08 +0000",
+   "taille": 3221712,
+   "duree": 537,
+   "notes": "<p><b>[Sécurité] Fnac Darty : des données de clients dérobées</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] Crédit Mutuel Arkéa : neuf mises en examen</b> — <a href=\"https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/\">ZATAZ</a></p>\n<p><b>[Sécurité] Fuites de données : prestataires et services en ligne touchés</b> — <a href=\"https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html\">Numerama</a> · <a href=\"https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Carte de presse : une fuite menace les journalistes</b> — <a href=\"https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/\">ZATAZ</a></p>\n<p><b>[Sécurité] Mots de passe : hameçonnage chez LastPass et identifiants volés qui durent</b> — <a href=\"https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/\">BleepingComputer</a></p>\n<p><b>[IA] OpenAI ouvre ses modèles les plus avancés à des partenaires choisis</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes\">Le Monde Informatique</a></p>\n<p><b>[IA] Restrictions de Claude sur la recherche en IA : la polémique grandit</b> — <a href=\"https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers\">Le Monde Informatique</a></p>\n<p><b>[IA] DeepMind tempère les craintes sur l'auto-amélioration de l'IA</b> — <a href=\"https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Les ESN rationnent leur consommation d'IA</b> — <a href=\"https://www.zdnet.fr/actualites/eviter-de-cramer-du-token-pour-rien-dans-les-coulisses-du-rationnement-ia-des-esn-510687.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Puces d'IA : le Sénat américain durcit les contrôles à l'export</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia\">Le Monde Informatique</a> · <a href=\"https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Réseaux sociaux interdits aux mineurs : un avis mitigé du Conseil d'État</b> — <a href=\"https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/\">Next</a></p>\n<p><b>[Business et régulation] Meta met son agent Muse au service de la publicité ciblée</b> — <a href=\"https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/\">Next</a></p>\n<p><b>[Cloud et infrastructure] Microsoft en tête des plus grandes pannes de 2026</b> — <a href=\"https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] EDF veut transformer six sites industriels en centres de données</b> — <a href=\"https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Fnac Darty : des données de clients dérobées",
+     "rubrique": "Sécurité",
+     "debut": 15.72,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
+      }
+     ]
+    },
+    {
+     "titre": "Crédit Mutuel Arkéa : neuf mises en examen",
+     "rubrique": "Sécurité",
+     "debut": 53.09,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/"
+      }
+     ]
+    },
+    {
+     "titre": "Fuites de données : prestataires et services en ligne touchés",
+     "rubrique": "Sécurité",
+     "debut": 85.7,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+      }
+     ]
+    },
+    {
+     "titre": "Carte de presse : une fuite menace les journalistes",
+     "rubrique": "Sécurité",
+     "debut": 137.18,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/"
+      }
+     ]
+    },
+    {
+     "titre": "Mots de passe : hameçonnage chez LastPass et identifiants volés qui durent",
+     "rubrique": "Sécurité",
+     "debut": 172.66,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+      },
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI ouvre ses modèles les plus avancés à des partenaires choisis",
+     "rubrique": "IA",
+     "debut": 212.52,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes"
+      }
+     ]
+    },
+    {
+     "titre": "Restrictions de Claude sur la recherche en IA : la polémique grandit",
+     "rubrique": "IA",
+     "debut": 252.41,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers"
+      }
+     ]
+    },
+    {
+     "titre": "DeepMind tempère les craintes sur l'auto-amélioration de l'IA",
+     "rubrique": "IA",
+     "debut": 295.39,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Microsoft en tête des plus grandes pannes de 2026",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 325.46,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/"
+      }
+     ]
+    },
+    {
+     "titre": "EDF veut transformer six sites industriels en centres de données",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 358.08,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Les ESN rationnent leur consommation d'IA",
+     "rubrique": "Business et régulation",
+     "debut": 391.7,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/eviter-de-cramer-du-token-pour-rien-dans-les-coulisses-du-rationnement-ia-des-esn-510687.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Puces d'IA : le Sénat américain durcit les contrôles à l'export",
+     "rubrique": "Business et régulation",
+     "debut": 429.0,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/"
+      }
+     ]
+    },
+    {
+     "titre": "Réseaux sociaux interdits aux mineurs : un avis mitigé du Conseil d'État",
+     "rubrique": "Business et régulation",
+     "debut": 471.34,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/"
+      }
+     ]
+    },
+    {
+     "titre": "Meta met son agent Muse au service de la publicité ciblée",
+     "rubrique": "Business et régulation",
+     "debut": 499.27,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du lundi 21 décembre 2026, édition de midi",
    "fichier": "journal-2026-12-21-midi.mp3",
@@ -6245,233 +6412,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du lundi 14 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-14-soir.mp3",
-   "date": "Mon, 14 Dec 2026 17:05:39 +0000",
-   "taille": 3975552,
-   "duree": 663,
-   "notes": "<p><b>[Sécurité] Akira : le rançongiciel frappé par une opération internationale</b> — <a href=\"https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/\">BleepingComputer</a> · <a href=\"https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale\">LeMagIT</a></p>\n<p><b>[Sécurité] SoftSeal : une faille de Microsoft 365 a servi à usurper plus de cent marques</b> — <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/\">BleepingComputer</a></p>\n<p><b>[Sécurité] HDCP : des clés secrètes retrouvées dans les mises à jour de moniteurs</b> — <a href=\"https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html\">Numerama</a> · <a href=\"https://intelligence-artificielle.developpez.com/actu/390089/Un-chercheur-aide-d-un-agent-IA-decouvre-dans-les-micrologiciels-de-303-modeles-de-moniteurs-des-cles-secretes-HDCP-2-x-qui-lui-ont-permis-de-dechiffrer-des-flux-HDMI-proteges/\">Developpez.com</a></p>\n<p><b>[Sécurité] Cyberattaques assistées par IA : près de quatre-vingts agences américaines visées</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines\">Le Monde Informatique</a> · <a href=\"https://securite.developpez.com/actu/390085/Le-president-americain-Trump-ordonne-aux-agences-federales-d-utiliser-des-outils-d-IA-pour-accelerer-le-processus-de-protection-de-leurs-systemes-face-a-une-vague-de-cyberattaques-basees-sur-l-IA/\">Developpez.com</a></p>\n<p><b>[Sécurité] ClickFix puis Rhysida : cinq semaines d'occasions manquées</b> — <a href=\"https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees\">LeMagIT</a></p>\n<p><b>[Sécurité] iLovePDF : un accès non autorisé à ses systèmes</b> — <a href=\"https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html\">Numerama</a></p>\n<p><b>[IA] Magnitude : un modèle de 66 gigaoctets sur une carte graphique de 24</b> — <a href=\"https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/\">ActuIA</a></p>\n<p><b>[IA] Anthropic cherche l'origine de comportements hostiles dans les données d'entraînement</b> — <a href=\"https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/\">ActuIA</a></p>\n<p><b>[IA] JEPA : un doctorant affirme avoir tout résolu</b> — <a href=\"https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html\">Numerama</a></p>\n<p><b>[IA] CMA CGM : quatre-vingt mille licences d'IA, mais l'adoption suit-elle ?</b> — <a href=\"https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM\">LeMagIT</a></p>\n<p><b>[Développement] Visual Studio Code 1.150 et TypeScript 7.1 en version candidate</b> — <a href=\"https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/\">Developpez.com</a> · <a href=\"https://typescript.developpez.com/actu/390111/Microsoft-publie-la-version-Release-Candidate-de-TypeScript-7-1-avec-des-ameliorations-de-l-API-et-un-paquet-WebAssembly-experimental-qui-facilite-l-execution-de-TypeScript-dans-les-navigateurs/\">Developpez.com</a></p>\n<p><b>[Développement] Stag lève 10,2 millions de dollars pour simuler les changements avant déploiement</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Microsoft 365 : un problème réseau dégrade Teams et SharePoint</b> — <a href=\"https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html\">Numerama</a> · <a href=\"https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/\">Next</a></p>\n<p><b>[Cloud et infrastructure] Windows Server 2016 : fin du support le mois prochain</b> — <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/\">BleepingComputer</a> · <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/\">BleepingComputer</a></p>\n<p><b>[Cloud et infrastructure] Cubixion : un nouveau stockage de sauvegardes européen</b> — <a href=\"https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen\">LeMagIT</a></p>\n<p><b>[Business et régulation] Atlassian : la fin de l'on-premise en 2029 pousse vers l'open source</b> — <a href=\"https://www.zdnet.fr/actualites/fin-du-on-prem-atlassian-comment-les-dsi-francaises-preparent-la-sortie-avec-lopen-source-510082.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Meta accusée d'avoir scanné des livres pour entraîner ses IA</b> — <a href=\"https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Akira : le rançongiciel frappé par une opération internationale",
-     "rubrique": "Sécurité",
-     "debut": 20.4,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-      },
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale"
-      }
-     ]
-    },
-    {
-     "titre": "SoftSeal : une faille de Microsoft 365 a servi à usurper plus de cent marques",
-     "rubrique": "Sécurité",
-     "debut": 59.83,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-      }
-     ]
-    },
-    {
-     "titre": "HDCP : des clés secrètes retrouvées dans les mises à jour de moniteurs",
-     "rubrique": "Sécurité",
-     "debut": 99.38,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://intelligence-artificielle.developpez.com/actu/390089/Un-chercheur-aide-d-un-agent-IA-decouvre-dans-les-micrologiciels-de-303-modeles-de-moniteurs-des-cles-secretes-HDCP-2-x-qui-lui-ont-permis-de-dechiffrer-des-flux-HDMI-proteges/"
-      }
-     ]
-    },
-    {
-     "titre": "Cyberattaques assistées par IA : près de quatre-vingts agences américaines visées",
-     "rubrique": "Sécurité",
-     "debut": 137.3,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://securite.developpez.com/actu/390085/Le-president-americain-Trump-ordonne-aux-agences-federales-d-utiliser-des-outils-d-IA-pour-accelerer-le-processus-de-protection-de-leurs-systemes-face-a-une-vague-de-cyberattaques-basees-sur-l-IA/"
-      }
-     ]
-    },
-    {
-     "titre": "ClickFix puis Rhysida : cinq semaines d'occasions manquées",
-     "rubrique": "Sécurité",
-     "debut": 178.03,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/etude/De-ClickFix-a-Rhysida-une-litanie-doccasions-manquees"
-      }
-     ]
-    },
-    {
-     "titre": "iLovePDF : un accès non autorisé à ses systèmes",
-     "rubrique": "Sécurité",
-     "debut": 216.31,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html"
-      }
-     ]
-    },
-    {
-     "titre": "Magnitude : un modèle de 66 gigaoctets sur une carte graphique de 24",
-     "rubrique": "IA",
-     "debut": 251.33,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/"
-      }
-     ]
-    },
-    {
-     "titre": "Anthropic cherche l'origine de comportements hostiles dans les données d'entraînement",
-     "rubrique": "IA",
-     "debut": 293.38,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/"
-      }
-     ]
-    },
-    {
-     "titre": "JEPA : un doctorant affirme avoir tout résolu",
-     "rubrique": "IA",
-     "debut": 331.1,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html"
-      }
-     ]
-    },
-    {
-     "titre": "CMA CGM : quatre-vingt mille licences d'IA, mais l'adoption suit-elle ?",
-     "rubrique": "IA",
-     "debut": 360.82,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM"
-      }
-     ]
-    },
-    {
-     "titre": "Visual Studio Code 1.150 et TypeScript 7.1 en version candidate",
-     "rubrique": "Développement",
-     "debut": 397.78,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://typescript.developpez.com/actu/390111/Microsoft-publie-la-version-Release-Candidate-de-TypeScript-7-1-avec-des-ameliorations-de-l-API-et-un-paquet-WebAssembly-experimental-qui-facilite-l-execution-de-TypeScript-dans-les-navigateurs/"
-      }
-     ]
-    },
-    {
-     "titre": "Stag lève 10,2 millions de dollars pour simuler les changements avant déploiement",
-     "rubrique": "Développement",
-     "debut": 439.92,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia"
-      }
-     ]
-    },
-    {
-     "titre": "Microsoft 365 : un problème réseau dégrade Teams et SharePoint",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 475.68,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/"
-      }
-     ]
-    },
-    {
-     "titre": "Windows Server 2016 : fin du support le mois prochain",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 516.1,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
-      }
-     ]
-    },
-    {
-     "titre": "Cubixion : un nouveau stockage de sauvegardes européen",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 551.64,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655883/Stockage-de-sauvegardes-Cubixion-un-nouveau-Wasabi-europeen"
-      }
-     ]
-    },
-    {
-     "titre": "Atlassian : la fin de l'on-premise en 2029 pousse vers l'open source",
-     "rubrique": "Business et régulation",
-     "debut": 588.1,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/fin-du-on-prem-atlassian-comment-les-dsi-francaises-preparent-la-sortie-avec-lopen-source-510082.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Meta accusée d'avoir scanné des livres pour entraîner ses IA",
-     "rubrique": "Business et régulation",
-     "debut": 624.5,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/"
       }
      ]
     }

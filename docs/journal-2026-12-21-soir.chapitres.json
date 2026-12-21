@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.72,
+   "title": "Fnac Darty : des données de clients dérobées",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
+  },
+  {
+   "startTime": 53.09,
+   "title": "Crédit Mutuel Arkéa : neuf mises en examen",
+   "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/"
+  },
+  {
+   "startTime": 85.7,
+   "title": "Fuites de données : prestataires et services en ligne touchés",
+   "url": "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html"
+  },
+  {
+   "startTime": 137.18,
+   "title": "Carte de presse : une fuite menace les journalistes",
+   "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/"
+  },
+  {
+   "startTime": 172.66,
+   "title": "Mots de passe : hameçonnage chez LastPass et identifiants volés qui durent",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+  },
+  {
+   "startTime": 212.52,
+   "title": "OpenAI ouvre ses modèles les plus avancés à des partenaires choisis",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes"
+  },
+  {
+   "startTime": 252.41,
+   "title": "Restrictions de Claude sur la recherche en IA : la polémique grandit",
+   "url": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/"
+  },
+  {
+   "startTime": 295.39,
+   "title": "DeepMind tempère les craintes sur l'auto-amélioration de l'IA",
+   "url": "https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 325.46,
+   "title": "Microsoft en tête des plus grandes pannes de 2026",
+   "url": "https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/"
+  },
+  {
+   "startTime": 358.08,
+   "title": "EDF veut transformer six sites industriels en centres de données",
+   "url": "https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 391.7,
+   "title": "Les ESN rationnent leur consommation d'IA",
+   "url": "https://www.zdnet.fr/actualites/eviter-de-cramer-du-token-pour-rien-dans-les-coulisses-du-rationnement-ia-des-esn-510687.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 429.0,
+   "title": "Puces d'IA : le Sénat américain durcit les contrôles à l'export",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia"
+  },
+  {
+   "startTime": 471.34,
+   "title": "Réseaux sociaux interdits aux mineurs : un avis mitigé du Conseil d'État",
+   "url": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/"
+  },
+  {
+   "startTime": 499.27,
+   "title": "Meta met son agent Muse au service de la publicité ciblée",
+   "url": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/"
+  }
+ ]
+}
