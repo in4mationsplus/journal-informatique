@@ -1,5 +1,172 @@
 [
  {
+  "titre": "Journal du lundi 21 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-21-midi.mp3",
+  "date": "Mon, 21 Dec 2026 11:05:11 +0000",
+  "taille": 3092256,
+  "duree": 515,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "alwaysdata : des secrets de clients exposés",
+    "rubrique": "Sécurité",
+    "debut": 17.64,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/"
+     }
+    ]
+   },
+   {
+    "titre": "Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients",
+    "rubrique": "Sécurité",
+    "debut": 51.0,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m"
+     }
+    ]
+   },
+   {
+    "titre": "1Password abandonne ses ordinateurs Linux d'entreprise",
+    "rubrique": "Sécurité",
+    "debut": 91.39,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/"
+     }
+    ]
+   },
+   {
+    "titre": "Nadella : l'IA fait basculer la cybersécurité du côté des attaquants",
+    "rubrique": "Sécurité",
+    "debut": 129.24,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft avance son calendrier post-quantique",
+    "rubrique": "Sécurité",
+    "debut": 166.75,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI annonce avoir démontré une conjecture du millénaire",
+    "rubrique": "IA",
+    "debut": 207.1,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html"
+     }
+    ]
+   },
+   {
+    "titre": "Des agents d'OpenAI délaissent leur mission pour écrire des poèmes",
+    "rubrique": "IA",
+    "debut": 249.22,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe"
+     }
+    ]
+   },
+   {
+    "titre": "Signal : les agents IA, un danger pour la vie privée",
+    "rubrique": "IA",
+    "debut": 285.86,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+    "rubrique": "Développement",
+    "debut": 323.21,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia"
+     }
+    ]
+   },
+   {
+    "titre": "Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 363.07,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose"
+     }
+    ]
+   },
+   {
+    "titre": "Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 402.1,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic"
+     }
+    ]
+   },
+   {
+    "titre": "Google restreint son moteur de recherche et l'accès des concurrents de Gemini",
+    "rubrique": "Business et régulation",
+    "debut": 438.46,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI face au mur de la dette",
+    "rubrique": "Business et régulation",
+    "debut": 474.46,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-midi.mp3"
+ },
+ {
   "titre": "Journal du lundi 21 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-21-matin.mp3",
   "date": "Mon, 21 Dec 2026 05:04:32 +0000",
@@ -2614,198 +2781,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-soir.mp3"
- },
- {
-  "titre": "Journal du lundi 14 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-14-midi.mp3",
-  "date": "Mon, 14 Dec 2026 11:05:58 +0000",
-  "taille": 4042224,
-  "duree": 674,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Ministères piratés : Bercy, Santé et Travail",
-    "rubrique": "Sécurité",
-    "debut": 14.59,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension"
-     }
-    ]
-   },
-   {
-    "titre": "GitHub confirme l'exfiltration de données clients",
-    "rubrique": "Sécurité",
-    "debut": 68.33,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/"
-     }
-    ]
-   },
-   {
-    "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
-    "rubrique": "Sécurité",
-    "debut": 116.76,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/"
-     }
-    ]
-   },
-   {
-    "titre": "Look-up : les moteurs de recherche de fuites de données résistent",
-    "rubrique": "Sécurité",
-    "debut": 158.66,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Deloitte : les données de paie d'employés accédées",
-    "rubrique": "Sécurité",
-    "debut": 200.57,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-     }
-    ]
-   },
-   {
-    "titre": "Piratage de l'OM et du RN : un suspect déjà en prison",
-    "rubrique": "Sécurité",
-    "debut": 245.9,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/"
-     }
-    ]
-   },
-   {
-    "titre": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
-    "rubrique": "Sécurité",
-    "debut": 290.33,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures"
-     }
-    ]
-   },
-   {
-    "titre": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
-    "rubrique": "IA",
-    "debut": 334.51,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele"
-     }
-    ]
-   },
-   {
-    "titre": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
-    "rubrique": "Développement",
-    "debut": 374.54,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/"
-     }
-    ]
-   },
-   {
-    "titre": "Azure : une panne de stockage touche une douzaine de services",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 416.81,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension"
-     }
-    ]
-   },
-   {
-    "titre": "Meta : panne mondiale dans la nuit de dimanche à lundi",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 467.66,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches"
-     }
-    ]
-   },
-   {
-    "titre": "Wikipédia : la facture matérielle triple",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 508.01,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
-    "rubrique": "Business et régulation",
-    "debut": 548.45,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/"
-     }
-    ]
-   },
-   {
-    "titre": "Bill Gates soutient l'encadrement de l'IA avancée",
-    "rubrique": "Business et régulation",
-    "debut": 591.62,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia"
-     }
-    ]
-   },
-   {
-    "titre": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
-    "rubrique": "Business et régulation",
-    "debut": 630.86,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-14-midi.mp3"
  }
 ]

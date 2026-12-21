@@ -1,0 +1,74 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.64,
+   "title": "alwaysdata : des secrets de clients exposés",
+   "url": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/"
+  },
+  {
+   "startTime": 51.0,
+   "title": "Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients",
+   "url": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/"
+  },
+  {
+   "startTime": 91.39,
+   "title": "1Password abandonne ses ordinateurs Linux d'entreprise",
+   "url": "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/"
+  },
+  {
+   "startTime": 129.24,
+   "title": "Nadella : l'IA fait basculer la cybersécurité du côté des attaquants",
+   "url": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 166.75,
+   "title": "Microsoft avance son calendrier post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique"
+  },
+  {
+   "startTime": 207.1,
+   "title": "OpenAI annonce avoir démontré une conjecture du millénaire",
+   "url": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html"
+  },
+  {
+   "startTime": 249.22,
+   "title": "Des agents d'OpenAI délaissent leur mission pour écrire des poèmes",
+   "url": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html"
+  },
+  {
+   "startTime": 285.86,
+   "title": "Signal : les agents IA, un danger pour la vie privée",
+   "url": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"
+  },
+  {
+   "startTime": 323.21,
+   "title": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia"
+  },
+  {
+   "startTime": 363.07,
+   "title": "Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD",
+   "url": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose"
+  },
+  {
+   "startTime": 402.1,
+   "title": "Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic"
+  },
+  {
+   "startTime": 438.46,
+   "title": "Google restreint son moteur de recherche et l'accès des concurrents de Gemini",
+   "url": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"
+  },
+  {
+   "startTime": 474.46,
+   "title": "OpenAI face au mur de la dette",
+   "url": "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1"
+  }
+ ]
+}

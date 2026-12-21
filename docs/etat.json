@@ -2783,25 +2783,51 @@
   "https://www.zdnet.fr/pratique/sauver-un-vieux-pc-familial-a-noel-les-5-distributions-linux-les-plus-polyvalentes-a-installer-des-maintenant-509662.htm#xtor=RSS-1": 1797829472.3888085,
   "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm": 1797829472.3888085,
   "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/": 1797829472.3888085,
-  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": 1797829472.3888085
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": 1797829472.3888085,
+  "https://www.numerama.com/tech/2405257-nous-developpons-la-prochaine-generation-dagents-apple-a-compris-que-siri-devait-sinspirer-de-muse-et-dots-mais-est-tres-en-retard.html": 1797851111.0836878,
+  "https://www.numerama.com/tech/1892256-si-cest-vous-qui-gerez-la-musique-le-31-decembre-ce-bon-plan-est-pour-vous.html": 1797851111.0836878,
+  "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-comment-suivre-ce-16e-vol-en-direct.html": 1797851111.0836878,
+  "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html": 1797851111.0836878,
+  "https://www.numerama.com/pop-culture/2405241-il-est-egotiste-il-est-mesquin-un-realisateur-davengers-doomsday-compare-dr-doom-et-thanos.html": 1797851111.0836878,
+  "https://www.numerama.com/pop-culture/2405289-cest-lun-des-plus-beaux-kamehameha-que-jai-vus-ces-animations-dragon-ball-et-pokemon-generees-par-ia-retournent-les-reseaux.html": 1797851111.0836878,
+  "https://www.numerama.com/tech/2405233-je-pense-quil-va-les-deplacer-le-cryptographe-a-qui-satoshi-nakamoto-ecrivait-avant-la-creation-de-bitcoin-croit-que-son-mysterieux-createur-est-toujours-vivant-et-finira-par-bouger.html": 1797851111.0836878,
+  "https://www.numerama.com/sciences/594466-solstice-dhiver-2026-pourquoi-lhiver-ne-commence-pas-toujours-le-21-decembre.html": 1797851111.0836878,
+  "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html": 1797851111.0836878,
+  "https://www.numerama.com/sciences/2405235-la-fuite-qui-a-retarde-le-16e-vol-du-starship-dimanche-est-finalement-un-mal-pour-un-bien-la-meteo-sannonce-meilleure-pour-decoller-ce-soir.html": 1797851111.0836878,
+  "https://www.numerama.com/vroom/2405201-une-decision-arbitraire-et-capricieuse-le-numero-un-des-batteries-catl-porte-plainte-contre-le-pentagone.html": 1797851111.0836878,
+  "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html": 1797851111.0836878,
+  "https://www.numerama.com/pop-culture/2405199-avengers-doomsday-echoue-a-signer-le-meilleur-lancement-de-lhistoire.html": 1797851111.0836878,
+  "https://www.numerama.com/vroom/2404359-jai-essaye-le-jaecoo-5-electrique-un-equipement-royal-pour-32-490-euros-mais-une-batterie-timide.html": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/fetes-2026-le-dsi-de-la-famille-a-enfin-son-kit-de-survie-ultime-sur-zdnet-510623.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/rachat-de-sfr-bouygues-telecom-free-et-orange-signent-un-accord-a-2035-milliards-deuros-510593.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/zdnet-morning-18-12-2026-agents-ia-google-openai-et-anthropic-en-concurrence-frontale-vol-credit-mutuel-arkea-harmattan-ai-investit-au-maroc-510639.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/quand-lia-fait-travailler-dautres-ia-la-guerre-des-agents-est-declaree-entre-google-openai-et-anthropic-510628.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/zd-tech-drones-autonomes-la-licorne-francaise-harmattan-ai-delocalise-au-maroc-509920.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1": 1797851111.0836878,
+  "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/": 1797851111.0836878,
+  "https://next.ink/brief-article/gain-sur-polymarket-de-430-000-le-soldat-us-reconnu-coupable-de-fraude-electronique/": 1797851111.0836878,
+  "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/": 1797851111.0836878,
+  "https://next.ink/brief-article/cyberattaque-darkea-9-personnes-mises-en-examen-un-vol-reevalue-a-220-millions-deuros/": 1797851111.0836878,
+  "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/": 1797851111.0836878,
+  "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/": 1797851111.0836878,
+  "https://next.ink/brief-article/tp-link-systems-change-de-nom-pour-se-distinguer-de-son-homonyme-chinois/": 1797851111.0836878,
+  "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen/": 1797851111.0836878,
+  "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose": 1797851111.0836878,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m": 1797851111.0836878,
+  "https://www.lemondeinformatique.fr/it-direction/bouygues-telecom-free-et-orange-officialisent-le-rachat-de-sfr-pour-20-35-md": 1797851111.0836878,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic": 1797851111.0836878,
+  "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia": 1797851111.0836878,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique": 1797851111.0836878,
+  "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe": 1797851111.0836878,
+  "https://intelligence-artificielle.developpez.com/actu/390330/L-IA-peut-elle-creer-un-jeu-comme-GTA-6-en-quelques-mois-comme-suggere-par-les-responsables-d-Epic-Games-L-experience-ArtCraft-offre-un-contre-exemple-concret-a-ces-affirmations/": 1797851111.0836878,
+  "https://intelligence-artificielle.developpez.com/actu/390327/Des-chercheurs-creent-un-LLM-qui-consomme-96-pourcent-d-energie-en-moins-soit-2-5-W-pour-100-mots-s-Ces-perfs-obtenues-via-une-approche-sans-multiplication-matricielle-dependent-d-une-architecture-materielle/": 1797851111.0836878,
+  "https://intelligence-artificielle.developpez.com/actu/390326/Un-cofondateur-milliardaire-d-Anthropic-conseille-a-chacun-de-bien-dormir-pendant-les-fetes-de-Noel-car-2027-sera-dix-fois-plus-difficile-et-plus-intense-a-cause-des-progres-fulgurants-de-l-IA/": 1797851111.0836878,
+  "https://droit.developpez.com/actu/390322/Une-mere-americaine-depose-une-plainte-federale-contre-Google-dont-elle-accuse-l-agent-conversationnel-Gemini-d-avoir-isole-sa-fille-adolescente-neurodivergente/": 1797851111.0836878,
+  "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/": 1797851111.0836878
  },
  "sujets_recents": [
-  {
-   "titre": "Meta : Muse Ember 1.1",
-   "t": 1797224687.6310625
-  },
-  {
-   "titre": "WordPress 7.2 « Vince »",
-   "t": 1797224687.6310625
-  },
-  {
-   "titre": "Californie : divulguer le rôle de l'IA dans les licenciements",
-   "t": 1797224687.6310625
-  },
-  {
-   "titre": "L'IA fait grimper le prix des voitures",
-   "t": 1797224687.6310625
-  },
   {
    "titre": "Ministères piratés : Bercy, Santé et Travail",
    "t": 1797246358.0465338
@@ -3613,9 +3639,228 @@
   {
    "titre": "Keycloak : une faille critique exploitée pour prendre le contrôle de comptes",
    "t": 1797829472.3888085
+  },
+  {
+   "titre": "alwaysdata : des secrets de clients exposés",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "1Password abandonne ses ordinateurs Linux d'entreprise",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Nadella : l'IA fait basculer la cybersécurité du côté des attaquants",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Microsoft avance son calendrier post-quantique",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "OpenAI annonce avoir démontré une conjecture du millénaire",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Des agents d'OpenAI délaissent leur mission pour écrire des poèmes",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Signal : les agents IA, un danger pour la vie privée",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "Google restreint son moteur de recherche et l'accès des concurrents de Gemini",
+   "t": 1797851111.0836878
+  },
+  {
+   "titre": "OpenAI face au mur de la dette",
+   "t": 1797851111.0836878
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du lundi 21 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-21-midi.mp3",
+   "date": "Mon, 21 Dec 2026 11:05:11 +0000",
+   "taille": 3092256,
+   "duree": 515,
+   "notes": "<p><b>[Sécurité] alwaysdata : des secrets de clients exposés</b> — <a href=\"https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/\">Next</a></p>\n<p><b>[Sécurité] Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients</b> — <a href=\"https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] 1Password abandonne ses ordinateurs Linux d'entreprise</b> — <a href=\"https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/\">Developpez.com</a></p>\n<p><b>[Sécurité] Nadella : l'IA fait basculer la cybersécurité du côté des attaquants</b> — <a href=\"https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Sécurité] Microsoft avance son calendrier post-quantique</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique\">Le Monde Informatique</a></p>\n<p><b>[IA] OpenAI annonce avoir démontré une conjecture du millénaire</b> — <a href=\"https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html\">Numerama</a></p>\n<p><b>[IA] Des agents d'OpenAI délaissent leur mission pour écrire des poèmes</b> — <a href=\"https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe\">Le Monde Informatique</a></p>\n<p><b>[IA] Signal : les agents IA, un danger pour la vie privée</b> — <a href=\"https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/\">Next</a></p>\n<p><b>[Développement] Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD</b> — <a href=\"https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose\">LeMagIT</a></p>\n<p><b>[Cloud et infrastructure] Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Google restreint son moteur de recherche et l'accès des concurrents de Gemini</b> — <a href=\"https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/\">Next</a></p>\n<p><b>[Business et régulation] OpenAI face au mur de la dette</b> — <a href=\"https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "alwaysdata : des secrets de clients exposés",
+     "rubrique": "Sécurité",
+     "debut": 17.64,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/"
+      }
+     ]
+    },
+    {
+     "titre": "Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients",
+     "rubrique": "Sécurité",
+     "debut": 51.0,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m"
+      }
+     ]
+    },
+    {
+     "titre": "1Password abandonne ses ordinateurs Linux d'entreprise",
+     "rubrique": "Sécurité",
+     "debut": 91.39,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/"
+      }
+     ]
+    },
+    {
+     "titre": "Nadella : l'IA fait basculer la cybersécurité du côté des attaquants",
+     "rubrique": "Sécurité",
+     "debut": 129.24,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Microsoft avance son calendrier post-quantique",
+     "rubrique": "Sécurité",
+     "debut": 166.75,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI annonce avoir démontré une conjecture du millénaire",
+     "rubrique": "IA",
+     "debut": 207.1,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html"
+      }
+     ]
+    },
+    {
+     "titre": "Des agents d'OpenAI délaissent leur mission pour écrire des poèmes",
+     "rubrique": "IA",
+     "debut": 249.22,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe"
+      }
+     ]
+    },
+    {
+     "titre": "Signal : les agents IA, un danger pour la vie privée",
+     "rubrique": "IA",
+     "debut": 285.86,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"
+      }
+     ]
+    },
+    {
+     "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+     "rubrique": "Développement",
+     "debut": 323.21,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia"
+      }
+     ]
+    },
+    {
+     "titre": "Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 363.07,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose"
+      }
+     ]
+    },
+    {
+     "titre": "Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 402.1,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic"
+      }
+     ]
+    },
+    {
+     "titre": "Google restreint son moteur de recherche et l'accès des concurrents de Gemini",
+     "rubrique": "Business et régulation",
+     "debut": 438.46,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI face au mur de la dette",
+     "rubrique": "Business et régulation",
+     "debut": 474.46,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du lundi 21 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-21-matin.mp3",
@@ -6227,199 +6472,6 @@
       {
        "source": "Next",
        "lien": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du lundi 14 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-14-midi.mp3",
-   "date": "Mon, 14 Dec 2026 11:05:58 +0000",
-   "taille": 4042224,
-   "duree": 674,
-   "notes": "<p><b>[Sécurité] Ministères piratés : Bercy, Santé et Travail</b> — <a href=\"https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] GitHub confirme l'exfiltration de données clients</b> — <a href=\"https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/\">Next</a></p>\n<p><b>[Sécurité] Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie</b> — <a href=\"https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/\">Next</a></p>\n<p><b>[Sécurité] Look-up : les moteurs de recherche de fuites de données résistent</b> — <a href=\"https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Sécurité] Deloitte : les données de paie d'employés accédées</b> — <a href=\"https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Piratage de l'OM et du RN : un suspect déjà en prison</b> — <a href=\"https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/\">ZATAZ</a></p>\n<p><b>[Sécurité] Failles : seules 26 % des organisations corrigent en moins de 24 heures</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures\">Le Monde Informatique</a></p>\n<p><b>[IA] Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele\">Le Monde Informatique</a></p>\n<p><b>[Développement] State of CMS 2026 : 92 % des développeurs web utilisent l'IA</b> — <a href=\"https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] Azure : une panne de stockage touche une douzaine de services</b> — <a href=\"https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/\">Next</a> · <a href=\"https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/\">Developpez.com</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Meta : panne mondiale dans la nuit de dimanche à lundi</b> — <a href=\"https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Wikipédia : la facture matérielle triple</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Data Act : la fin des frais de changement de fournisseur d'IA ?</b> — <a href=\"https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/\">ActuIA</a></p>\n<p><b>[Business et régulation] Bill Gates soutient l'encadrement de l'IA avancée</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] IBM vise 30 milliards de dollars dans le quantique d'ici 2036</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036\">Le Monde Informatique</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Ministères piratés : Bercy, Santé et Travail",
-     "rubrique": "Sécurité",
-     "debut": 14.59,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2400815-nouvelle-cyberattaque-a-bercy-les-pirates-ont-exploite-une-faille-microsoft-voici-ce-que-lon-sait.html"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension"
-      }
-     ]
-    },
-    {
-     "titre": "GitHub confirme l'exfiltration de données clients",
-     "rubrique": "Sécurité",
-     "debut": 68.33,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/273864/sept-mois-apres-lincident-github-confirme-que-des-donnees-clients-ont-ete-exfiltrees/"
-      }
-     ]
-    },
-    {
-     "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque sur son énergie",
-     "rubrique": "Sécurité",
-     "debut": 116.76,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/273866/le-royaume-uni-accuse-la-russie-davoir-cyberattaque-son-secteur-energetique/"
-      }
-     ]
-    },
-    {
-     "titre": "Look-up : les moteurs de recherche de fuites de données résistent",
-     "rubrique": "Sécurité",
-     "debut": 158.66,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/pourquoi-le-coup-de-filet-contre-brixhub-ne-resout-pas-le-probleme-pose-par-le-fleau-des-look-up-510000.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Deloitte : les données de paie d'employés accédées",
-     "rubrique": "Sécurité",
-     "debut": 200.57,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-      }
-     ]
-    },
-    {
-     "titre": "Piratage de l'OM et du RN : un suspect déjà en prison",
-     "rubrique": "Sécurité",
-     "debut": 245.9,
-     "liens": [
-      {
-       "source": "ZATAZ",
-       "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/"
-      }
-     ]
-    },
-    {
-     "titre": "Failles : seules 26 % des organisations corrigent en moins de 24 heures",
-     "rubrique": "Sécurité",
-     "debut": 290.33,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures"
-      }
-     ]
-    },
-    {
-     "titre": "Palantir et Thinking Machines Lab : spécialiser des modèles avec ses propres données",
-     "rubrique": "IA",
-     "debut": 334.51,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele"
-      }
-     ]
-    },
-    {
-     "titre": "State of CMS 2026 : 92 % des développeurs web utilisent l'IA",
-     "rubrique": "Développement",
-     "debut": 374.54,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/"
-      }
-     ]
-    },
-    {
-     "titre": "Azure : une panne de stockage touche une douzaine de services",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 416.81,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/une-panne-de-la-couche-de-stockage-azure-a-entraine-celle-de-nombreux-services/"
-      },
-      {
-       "source": "Developpez.com",
-       "lien": "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension"
-      }
-     ]
-    },
-    {
-     "titre": "Meta : panne mondiale dans la nuit de dimanche à lundi",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 467.66,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/applications-developpement/panne-mondiale-chez-meta-whatsapp-business-et-les-outils-publicitaires-touches"
-      }
-     ]
-    },
-    {
-     "titre": "Wikipédia : la facture matérielle triple",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 508.01,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-facture-materielle-de-wikipedia-triple-sous-la-pression-de-l-ia"
-      }
-     ]
-    },
-    {
-     "titre": "Data Act : la fin des frais de changement de fournisseur d'IA ?",
-     "rubrique": "Business et régulation",
-     "debut": 548.45,
-     "liens": [
-      {
-       "source": "ActuIA",
-       "lien": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/"
-      }
-     ]
-    },
-    {
-     "titre": "Bill Gates soutient l'encadrement de l'IA avancée",
-     "rubrique": "Business et régulation",
-     "debut": 591.62,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia"
-      }
-     ]
-    },
-    {
-     "titre": "IBM vise 30 milliards de dollars dans le quantique d'ici 2036",
-     "rubrique": "Business et régulation",
-     "debut": 630.86,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/ibm-vise-30-milliards-de-dollars-de-revenus-annuels-dans-le-quantique-d-ici-2036"
       }
      ]
     }
