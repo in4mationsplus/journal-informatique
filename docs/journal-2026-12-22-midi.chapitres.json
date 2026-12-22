@@ -1,0 +1,74 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.06,
+   "title": "Apple corrige en urgence une faille exploitée dans iOS",
+   "url": "https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 68.42,
+   "title": "L'Anssi demande d'anticiper des coupures d'Internet",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-par-agents-ia-l-anssi-appelle-a-anticiper-des-coupures-d-internet"
+  },
+  {
+   "startTime": 110.93,
+   "title": "CyberStrikeAI, un outil de tests d'intrusion détourné par les criminels",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels"
+  },
+  {
+   "startTime": 155.02,
+   "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic accélère, mais resserre les garde-fous",
+   "url": "https://www.numerama.com/tech/2406021-deux-modeles-beaucoup-plus-intelligents-anthropic-lance-claude-opus-5-6-et-sonnet-5-6-dix-jours-apres-gpt-6-3-astra.html"
+  },
+  {
+   "startTime": 202.56,
+   "title": "Premières réactions : refus à répétition et agents trop zélés chez Claude Opus 5.6",
+   "url": "https://www.numerama.com/tech/2406155-nappelez-pas-ca-des-garde-fous-a-peine-sorti-claude-opus-5-6-exaspere-les-utilisateurs-qui-testent-ses-limites.html"
+  },
+  {
+   "startTime": 245.02,
+   "title": "OpenAI lance GPT-6.2 Cyber, un modèle pour la chasse aux failles",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber"
+  },
+  {
+   "startTime": 282.62,
+   "title": "Voxtral 3.1 : Mistral AI talonne Microsoft en transcription française",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais"
+  },
+  {
+   "startTime": 316.01,
+   "title": "Meta dévoile Muse Network, un réseau d'agents pour organiser vos projets",
+   "url": "https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html"
+  },
+  {
+   "startTime": 350.06,
+   "title": "Société Générale : dix-huit mois pour mettre en production un premier agent d'IA",
+   "url": "https://www.zdnet.fr/actualites/18-mois-pour-un-premier-agent-laveu-de-societe-generale-sur-la-realite-de-lindustrialisation-de-lia-510726.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 383.11,
+   "title": "OVHcloud lance une suite bureautique souveraine et son premier modèle d'IA",
+   "url": "https://www.zdnet.fr/actualites/zd-tech-ovh-defie-microsoft-365-avec-une-suite-bureautique-souveraine-et-son-ia-olala-509921.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 418.44,
+   "title": "Les États-Unis adoptent la loi sur le contrôle des exportations de puces",
+   "url": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/"
+  },
+  {
+   "startTime": 457.13,
+   "title": "Nvidia–Hugging Face : le patron défend le rachat face aux sénateurs américains",
+   "url": "https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html"
+  },
+  {
+   "startTime": 489.55,
+   "title": "Aperçus IA : Google contredit Google sur le trafic des sites",
+   "url": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/"
+  }
+ ]
+}
