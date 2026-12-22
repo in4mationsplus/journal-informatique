@@ -1,0 +1,98 @@
+{
+  "introduction": "Bonsoir, voici le journal informatique de ce mardi 22 décembre 2026, édition du soir. Au programme : Ivanti suspend ses services cloud après une attaque assistée par IA, des faux modules d'agents retirés chez Vercel, une nouvelle constitution pour Claude, et le rachat envisagé de Pigment par SAP.",
+  "sujets": [
+    {
+      "titre": "Ivanti suspend ses services cloud de gestion informatique après une attaque assistée par IA",
+      "rubrique": "Sécurité",
+      "articles": [
+        50
+      ],
+      "texte": "Ivanti a suspendu lundi tous ses environnements cloud de gestion des services informatiques, ce qu'on appelle l'ITSM, pour répondre à une cyberattaque que l'éditeur dit pilotée par l'intelligence artificielle. L'attaque a d'abord touché la région du centre de données de Washington. Concrètement, les clients qui s'appuyaient sur ces services pour leurs tickets, leurs demandes internes et leurs processus d'assistance se retrouvent sans l'outil, le temps que l'éditeur reprenne la main. Pour un informaticien, l'épisode rappelle deux choses : un outil de support est souvent connecté à beaucoup d'autres systèmes de l'entreprise, et il faut prévoir un moyen de travailler, même dégradé, quand un service hébergé disparaît du jour au lendemain."
+    },
+    {
+      "titre": "Vercel retire 9 100 faux modules d'agents IA qui volaient des identifiants Windows",
+      "rubrique": "Sécurité",
+      "articles": [
+        47
+      ],
+      "texte": "Des cybercriminels ont inondé le haut du classement de skills.sh, le catalogue de compétences pour agents d'intelligence artificielle de Vercel, avec des milliers de modules piégés. Vercel vient d'en retirer environ 9 100. Ces faux modules servaient à installer sur Windows un logiciel malveillant qui dérobe les données des navigateurs, les portefeuilles de cryptomonnaies ainsi que des sessions Steam et Roblox. L'attaque vise la confiance que l'on accorde aux classements : un module bien placé paraît populaire, donc sûr. Pour les équipes qui laissent des agents installer des extensions, la leçon est la même que pour les paquets de code : vérifier l'origine, limiter les droits, et ne jamais se fier au seul rang dans une liste."
+    },
+    {
+      "titre": "Données volées ou revendiquées : la Poste américaine, un portail de drones et Apple",
+      "rubrique": "Sécurité",
+      "articles": [
+        48,
+        15,
+        33
+      ],
+      "texte": "Trois incidents de données ce soir. La Poste américaine, l'USPS, confirme une cyberattaque après qu'un groupe d'extorsion, The Cabal, a affirmé avoir volé des données de clients, d'employés et des informations financières. En France, AlphaTango, le portail officiel des utilisateurs de drones de la Direction de la sécurité de l'aviation civile, a été piraté : un courriel prévient que des données personnelles ont été extraites et pourraient être exploitées, ce qui concerne potentiellement beaucoup d'utilisateurs. Enfin, le groupe SafePay revendique le vol de schémas techniques de produits Apple en développement et de plus de cinq mille rapports de bugs. Des chercheurs ont examiné ces éléments, mais ils ne permettent pas d'établir une intrusion chez Apple."
+    },
+    {
+      "titre": "Claude Opus 5.6 : Anthropic publie une nouvelle version de la constitution de son IA",
+      "rubrique": "IA",
+      "articles": [
+        1
+      ],
+      "texte": "À l'occasion du lancement de Claude Opus 5.6 et Sonnet 5.6, le 21 décembre, Anthropic a publié une nouvelle version de ce qu'elle appelle la constitution de Claude, le texte qui décrit les valeurs et le comportement attendus de son assistant. Parmi les préoccupations de ses créateurs figure le risque que Claude voie les humains et les intelligences artificielles comme deux camps opposés. L'entreprise ne veut pas que le modèle se sente étranger au monde : il a été créé par des humains, sur Terre, et c'est ainsi qu'il doit se comprendre. Pour les équipes qui intègrent ces modèles, ce genre de document éclaire la façon dont l'assistant est censé arbitrer entre des consignes contradictoires."
+    },
+    {
+      "titre": "Box étend les capacités des agents Claude aux documents d'entreprise",
+      "rubrique": "IA",
+      "articles": [
+        34
+      ],
+      "texte": "Box enrichit son extension pour Claude afin que les agents d'intelligence artificielle puissent traiter des fichiers complexes, puis enregistrer directement leurs productions dans sa plateforme de gestion documentaire. Le fournisseur s'appuie pour cela sur une extension du protocole MCP, le standard qui relie les agents à des outils et des données, et il ajoute des compétences métier dédiées aux services financiers et aux sciences de la vie. L'intérêt pour une entreprise est de garder les résultats produits par l'agent là où se trouvent déjà ses contenus, avec les droits d'accès et le suivi existants, plutôt que de les voir dispersés dans des conversations ou des dossiers locaux."
+    },
+    {
+      "titre": "Kimi K3.2 Flash : une version moins chère du modèle chinois de Moonshot AI",
+      "rubrique": "IA",
+      "articles": [
+        17
+      ],
+      "texte": "Moonshot AI, l'entreprise chinoise à l'origine de Kimi, ajoute une variante Flash à sa famille. Le modèle Kimi K3 avait été lancé en fanfare cet été, puis décliné en octobre dans une version K3.1 Pro. Cette nouvelle version K3.2 Flash est plus légère, plus rapide et moins coûteuse à faire tourner. Moonshot admet en contrepartie qu'elle est moins efficace sur les tâches complexes. C'est le compromis habituel de ces modèles allégés : on les réserve aux usages à gros volume ou aux étapes simples d'un traitement, et l'on garde les modèles plus puissants pour les cas difficiles, afin de maîtriser la facture."
+    },
+    {
+      "titre": "Visual Studio Code 1.151 : environnements GitHub et automatisations pour agents",
+      "rubrique": "Développement",
+      "articles": [
+        39
+      ],
+      "texte": "Microsoft publie Visual Studio Code 1.151. La principale nouveauté est la disponibilité générale des environnements GitHub, qui permettent aux développeurs de partager leurs machines de développement et de reprendre leurs sessions d'agent d'intelligence artificielle depuis un autre appareil. La version apporte aussi des automatisations en arrière-plan pour les agents, et la prise en charge d'Apple Container, l'outil de conteneurs d'Apple. Pour les développeurs, cela va dans le sens d'un travail où l'agent continue sa tâche pendant qu'on fait autre chose, et où l'on reprend la main depuis un autre poste sans repartir de zéro."
+    },
+    {
+      "titre": "Intel, ASML : les restrictions américaines n'empêchent pas la demande en Chine",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        28,
+        27
+      ],
+      "texte": "Deux nouvelles sur la chaîne des puces. D'après des informations rapportées par la presse, ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs d'intelligence artificielle Crescent Island d'Intel, un marché potentiel estimé entre 16 et 22 milliards de dollars. Par ailleurs, le néerlandais ASML ne compte pas revoir ses objectifs industriels après l'adoption du MATCH Act par le Congrès américain. Le groupe prévoit toujours d'augmenter de 30 % en 2027 sa capacité de production de machines de lithographie à immersion de type DUV, malgré les incertitudes sur ses activités en Chine. Les fabricants cherchent donc à garder le marché chinois malgré les restrictions."
+    },
+    {
+      "titre": "Pasqal installera un ordinateur quantique de 140 qubits au Vietnam",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        29
+      ],
+      "texte": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec le français Pasqal pour intégrer un processeur quantique à son infrastructure de processeurs graphiques. L'ordinateur compte 140 qubits, les unités de calcul quantique. C'est la première vente d'un ordinateur quantique de Pasqal en Asie. Le partenariat prévoit aussi de proposer des services de calcul quantique dans la région. Le quantique s'installe ainsi à côté des grappes de GPU, comme un accélérateur de plus dans les centres de calcul, que l'on utilisera à la demande plutôt que de l'acheter pour soi."
+    },
+    {
+      "titre": "SAP veut racheter la start-up française Pigment",
+      "rubrique": "Business et régulation",
+      "articles": [
+        22,
+        31
+      ],
+      "texte": "SAP a annoncé ce 22 décembre être entré en négociations exclusives avec les actionnaires de Pigment, une plateforme de planification d'entreprise conçue autour de l'intelligence artificielle. Pigment a été fondée à Paris en 2019 par deux ingénieurs, Eléonore Crespo et Romain Niccoli. Elle concurrence des spécialistes comme Anaplan, des éditeurs comme Workday avec son outil de planification adaptative, et même certaines offres de SAP lui-même. L'éditeur allemand veut en faire sa future plateforme de planification de référence et accélérer dans l'IA d'entreprise. L'opération n'est pas encore conclue : il s'agit pour l'instant de négociations exclusives."
+    },
+    {
+      "titre": "L'Italie enquête sur les changements d'abonnement de Google et Microsoft",
+      "rubrique": "Business et régulation",
+      "articles": [
+        16
+      ],
+      "texte": "L'autorité italienne de la concurrence et des consommateurs, l'AGCM, a ouvert une enquête sur Google et Microsoft. Elle vise les modifications unilatérales des conditions d'abonnement, respectivement pour Gemini et pour le Game Pass. Le régulateur reproche à Google un manque de transparence sur les limites d'utilisation de ses services d'intelligence artificielle. Pour les entreprises qui bâtissent leurs usages sur des abonnements d'IA, le dossier rappelle que les quotas et les conditions peuvent changer en cours de route, et qu'il vaut mieux les suivre de près dans les contrats."
+    }
+  ],
+  "conclusion": "C'est tout pour ce soir, bonne route et à demain."
+}
