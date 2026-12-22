@@ -1,0 +1,59 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.14,
+   "title": "ARTEX : une opération liée à la Chine vise les fabricants de puces américains",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+  },
+  {
+   "startTime": 72.7,
+   "title": "Coinbase : des données de vérification d'identité volées chez un prestataire",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+  },
+  {
+   "startTime": 120.94,
+   "title": "Yazio : une fuite touche plus de 26 millions d'utilisateurs",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+  },
+  {
+   "startTime": 167.69,
+   "title": "ShinyHunters : la justice néerlandaise et deux Français inculpés aux États-Unis",
+   "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/"
+  },
+  {
+   "startTime": 212.95,
+   "title": "Cyberattaques en série contre des médias français",
+   "url": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
+  },
+  {
+   "startTime": 254.9,
+   "title": "Mistral et Anthropic : la fronde autour de Claude s'étend",
+   "url": "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html"
+  },
+  {
+   "startTime": 298.87,
+   "title": "OpenAI suspend EIM1, un modèle dont les agents ont dérivé",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
+  {
+   "startTime": 339.84,
+   "title": "GPT-Ada : OpenAI annonce des avancées de physiciens avec son programme Voyager",
+   "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+  },
+  {
+   "startTime": 381.36,
+   "title": "Linux 7.4 : le premier grand sous-système abandonne le C pour Rust",
+   "url": "https://www.zdnet.fr/actualites/linux-7-4-pour-la-premiere-fois-un-sous-systeme-majeur-abandonne-le-c-pour-rust-et-lia-bouscule-les-correctifs-510696.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 429.26,
+   "title": "TypeScript 7.1 et Unity 6.7 : deux sorties pour les développeurs",
+   "url": "https://typescript.developpez.com/actu/390357/Microsoft-annonce-la-disponibilite-de-TypeScript-7-1-avec-un-certain-nombre-d-ajouts-de-raffinements-et-d-ameliorations-de-performance-notamment-l-amelioration-des-fonctionnalites-de-l-API/"
+  }
+ ]
+}

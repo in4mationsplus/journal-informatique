@@ -2870,7 +2870,31 @@
   "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": 1797872768.751538,
   "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": 1797872768.751538,
   "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": 1797872768.751538,
-  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": 1797872768.751538
+  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": 1797872768.751538,
+  "https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html": 1797915900.243051,
+  "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html": 1797915900.243051,
+  "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html": 1797915900.243051,
+  "https://www.numerama.com/pop-culture/2405743-star-wars-ahsoka-saison-2-les-fans-danakin-skywalker-vont-etre-ravis-avec-ce-nouvel-extrait.html": 1797915900.243051,
+  "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html": 1797915900.243051,
+  "https://www.zdnet.fr/actualites/cryptographie-lanssi-revoit-encore-ses-recommandations-510615.htm#xtor=RSS-1": 1797915900.243051,
+  "https://www.zdnet.fr/actualites/linux-7-4-pour-la-premiere-fois-un-sous-systeme-majeur-abandonne-le-c-pour-rust-et-lia-bouscule-les-correctifs-510696.htm#xtor=RSS-1": 1797915900.243051,
+  "https://www.zdnet.fr/actualites/point-tech-quand-votre-telephone-sera-t-il-equipe-du-bluetooth-7-0-510678.htm#xtor=RSS-1": 1797915900.243051,
+  "https://www.zdnet.fr/pratique/vieil-ipad-ou-tablette-android-remplace-a-noel-transformez-le-en-centre-de-controle-domotique-pour-toute-la-maison-509658.htm#xtor=RSS-1": 1797915900.243051,
+  "https://www.zdnet.fr/actualites/agents-ia-77-des-entreprises-subissent-des-surcouts-imprevus-et-presque-aucune-na-de-kill-switch-510548.htm#xtor=RSS-1": 1797915900.243051,
+  "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/": 1797915900.243051,
+  "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/": 1797915900.243051,
+  "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/": 1797915900.243051,
+  "https://www.zataz.com/alphatango/": 1797915900.243051,
+  "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/": 1797915900.243051,
+  "https://jeux.developpez.com/actu/390362/Le-moteur-de-jeux-video-Unity-est-disponible-en-version-6-7-et-prepare-l-arrivee-de-Unity-7/": 1797915900.243051,
+  "https://web.developpez.com/actu/390361/Google-Search-exige-desormais-une-connexion-pour-l-acces-aux-resultats-au-dela-de-la-page-3-sur-PC-limitant-les-utilisateurs-a-environ-30-resultats-par-requete-pour-lutter-contre-le-scraping-automatise/": 1797915900.243051,
+  "https://droit.developpez.com/actu/390360/Le-Senat-americain-adopte-des-mesures-de-controle-des-exportations-de-puces-dans-le-sillage-du-scandale-Nvidia-ces-projets-de-loi-confereraient-le-pouvoir-de-reguler-les-exportations-de-puces-de-pointe/": 1797915900.243051,
+  "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/": 1797915900.243051,
+  "https://typescript.developpez.com/actu/390357/Microsoft-annonce-la-disponibilite-de-TypeScript-7-1-avec-un-certain-nombre-d-ajouts-de-raffinements-et-d-ameliorations-de-performance-notamment-l-amelioration-des-fonctionnalites-de-l-API/": 1797915900.243051,
+  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": 1797915900.243051,
+  "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/": 1797915900.243051,
+  "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/": 1797915900.243051,
+  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": 1797915900.243051
  },
  "sujets_recents": [
   {
@@ -3664,9 +3688,183 @@
   {
    "titre": "EDF veut transformer six sites industriels en centres de données",
    "t": 1797872768.751538
+  },
+  {
+   "titre": "ARTEX : une opération liée à la Chine vise les fabricants de puces américains",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "Coinbase : des données de vérification d'identité volées chez un prestataire",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "Yazio : une fuite touche plus de 26 millions d'utilisateurs",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "ShinyHunters : la justice néerlandaise et deux Français inculpés aux États-Unis",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "Cyberattaques en série contre des médias français",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "Mistral et Anthropic : la fronde autour de Claude s'étend",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "OpenAI suspend EIM1, un modèle dont les agents ont dérivé",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "GPT-Ada : OpenAI annonce des avancées de physiciens avec son programme Voyager",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "Linux 7.4 : le premier grand sous-système abandonne le C pour Rust",
+   "t": 1797915900.243051
+  },
+  {
+   "titre": "TypeScript 7.1 et Unity 6.7 : deux sorties pour les développeurs",
+   "t": 1797915900.243051
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du mardi 22 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-22-matin.mp3",
+   "date": "Tue, 22 Dec 2026 05:05:00 +0000",
+   "taille": 2866752,
+   "duree": 478,
+   "notes": "<p><b>[Sécurité] ARTEX : une opération liée à la Chine vise les fabricants de puces américains</b> — <a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Coinbase : des données de vérification d'identité volées chez un prestataire</b> — <a href=\"https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Yazio : une fuite touche plus de 26 millions d'utilisateurs</b> — <a href=\"https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/\">BleepingComputer</a></p>\n<p><b>[Sécurité] ShinyHunters : la justice néerlandaise et deux Français inculpés aux États-Unis</b> — <a href=\"https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/\">ZATAZ</a> · <a href=\"https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/\">ZATAZ</a></p>\n<p><b>[Sécurité] Cyberattaques en série contre des médias français</b> — <a href=\"https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/\">Next</a></p>\n<p><b>[IA] Mistral et Anthropic : la fronde autour de Claude s'étend</b> — <a href=\"https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html\">Numerama</a></p>\n<p><b>[IA] OpenAI suspend EIM1, un modèle dont les agents ont dérivé</b> — <a href=\"https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/\">BleepingComputer</a></p>\n<p><b>[IA] GPT-Ada : OpenAI annonce des avancées de physiciens avec son programme Voyager</b> — <a href=\"https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html\">Numerama</a></p>\n<p><b>[Développement] Linux 7.4 : le premier grand sous-système abandonne le C pour Rust</b> — <a href=\"https://www.zdnet.fr/actualites/linux-7-4-pour-la-premiere-fois-un-sous-systeme-majeur-abandonne-le-c-pour-rust-et-lia-bouscule-les-correctifs-510696.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Développement] TypeScript 7.1 et Unity 6.7 : deux sorties pour les développeurs</b> — <a href=\"https://typescript.developpez.com/actu/390357/Microsoft-annonce-la-disponibilite-de-TypeScript-7-1-avec-un-certain-nombre-d-ajouts-de-raffinements-et-d-ameliorations-de-performance-notamment-l-amelioration-des-fonctionnalites-de-l-API/\">Developpez.com</a> · <a href=\"https://jeux.developpez.com/actu/390362/Le-moteur-de-jeux-video-Unity-est-disponible-en-version-6-7-et-prepare-l-arrivee-de-Unity-7/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "ARTEX : une opération liée à la Chine vise les fabricants de puces américains",
+     "rubrique": "Sécurité",
+     "debut": 17.14,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+      }
+     ]
+    },
+    {
+     "titre": "Coinbase : des données de vérification d'identité volées chez un prestataire",
+     "rubrique": "Sécurité",
+     "debut": 72.7,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+      }
+     ]
+    },
+    {
+     "titre": "Yazio : une fuite touche plus de 26 millions d'utilisateurs",
+     "rubrique": "Sécurité",
+     "debut": 120.94,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+      }
+     ]
+    },
+    {
+     "titre": "ShinyHunters : la justice néerlandaise et deux Français inculpés aux États-Unis",
+     "rubrique": "Sécurité",
+     "debut": 167.69,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/"
+      }
+     ]
+    },
+    {
+     "titre": "Cyberattaques en série contre des médias français",
+     "rubrique": "Sécurité",
+     "debut": 212.95,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
+      }
+     ]
+    },
+    {
+     "titre": "Mistral et Anthropic : la fronde autour de Claude s'étend",
+     "rubrique": "IA",
+     "debut": 254.9,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI suspend EIM1, un modèle dont les agents ont dérivé",
+     "rubrique": "IA",
+     "debut": 298.87,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+      }
+     ]
+    },
+    {
+     "titre": "GPT-Ada : OpenAI annonce des avancées de physiciens avec son programme Voyager",
+     "rubrique": "IA",
+     "debut": 339.84,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+      }
+     ]
+    },
+    {
+     "titre": "Linux 7.4 : le premier grand sous-système abandonne le C pour Rust",
+     "rubrique": "Développement",
+     "debut": 381.36,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/linux-7-4-pour-la-premiere-fois-un-sous-systeme-majeur-abandonne-le-c-pour-rust-et-lia-bouscule-les-correctifs-510696.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "TypeScript 7.1 et Unity 6.7 : deux sorties pour les développeurs",
+     "rubrique": "Développement",
+     "debut": 429.26,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://typescript.developpez.com/actu/390357/Microsoft-annonce-la-disponibilite-de-TypeScript-7-1-avec-un-certain-nombre-d-ajouts-de-raffinements-et-d-ameliorations-de-performance-notamment-l-amelioration-des-fonctionnalites-de-l-API/"
+      },
+      {
+       "source": "Developpez.com",
+       "lien": "https://jeux.developpez.com/actu/390362/Le-moteur-de-jeux-video-Unity-est-disponible-en-version-6-7-et-prepare-l-arrivee-de-Unity-7/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du lundi 21 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-21-soir.mp3",
@@ -6308,110 +6506,6 @@
       {
        "source": "ActuIA",
        "lien": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du mardi 15 décembre 2026, édition du matin",
-   "fichier": "journal-2026-12-15-matin.mp3",
-   "date": "Tue, 15 Dec 2026 05:05:02 +0000",
-   "taille": 1953936,
-   "duree": 326,
-   "notes": "<p><b>[Sécurité] Popup Maker : le flux de notifications du plugin WordPress empoisonné</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Mailbird : l'installateur officiel compromis</b> — <a href=\"https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/\">BleepingComputer</a></p>\n<p><b>[Sécurité] fastcore : une faille critique toujours sans correctif cinq mois après</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/\">BleepingComputer</a></p>\n<p><b>[IA] Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau</b> — <a href=\"https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau\">LeMagIT</a></p>\n<p><b>[IA] Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe</b> — <a href=\"https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/\">Next</a></p>\n<p><b>[Business et régulation] Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME</b> — <a href=\"https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Cloud et infrastructure] VMware : l'accès aux articles d'assistance réservé aux comptes avec droits</b> — <a href=\"https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/\">Developpez.com</a></p>\n<p><b>[Business et régulation] Quantique : nouvelles restrictions américaines à l'exportation</b> — <a href=\"https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/\">Developpez.com</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Popup Maker : le flux de notifications du plugin WordPress empoisonné",
-     "rubrique": "Sécurité",
-     "debut": 17.59,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
-      }
-     ]
-    },
-    {
-     "titre": "Mailbird : l'installateur officiel compromis",
-     "rubrique": "Sécurité",
-     "debut": 61.97,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-      }
-     ]
-    },
-    {
-     "titre": "fastcore : une faille critique toujours sans correctif cinq mois après",
-     "rubrique": "Sécurité",
-     "debut": 99.98,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
-      }
-     ]
-    },
-    {
-     "titre": "Geminiforce : Gemini se connecte à Salesforce, Slack et Tableau",
-     "rubrique": "IA",
-     "debut": 136.2,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau"
-      }
-     ]
-    },
-    {
-     "titre": "Dario Amodei veut ralentir l'IA avant qu'elle ne nous échappe",
-     "rubrique": "IA",
-     "debut": 176.78,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/"
-      }
-     ]
-    },
-    {
-     "titre": "VMware : l'accès aux articles d'assistance réservé aux comptes avec droits",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 213.0,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"
-      }
-     ]
-    },
-    {
-     "titre": "Osez l'IA : Bercy relance ses ambassadeurs pour convaincre les PME",
-     "rubrique": "Business et régulation",
-     "debut": 251.4,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/osez-lia-bercy-relance-ses-600-ambassadeurs-pour-convertir-enfin-les-pme-510110.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Quantique : nouvelles restrictions américaines à l'exportation",
-     "rubrique": "Business et régulation",
-     "debut": 288.82,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/"
       }
      ]
     }
