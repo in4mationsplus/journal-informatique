@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.77,
+   "title": "Ivanti suspend ses services cloud de gestion informatique après une attaque assistée par IA",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+  },
+  {
+   "startTime": 61.15,
+   "title": "Vercel retire 9 100 faux modules d'agents IA qui volaient des identifiants Windows",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+  },
+  {
+   "startTime": 102.07,
+   "title": "Données volées ou revendiquées : la Poste américaine, un portail de drones et Apple",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+  },
+  {
+   "startTime": 145.9,
+   "title": "Claude Opus 5.6 : Anthropic publie une nouvelle version de la constitution de son IA",
+   "url": "https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html"
+  },
+  {
+   "startTime": 186.53,
+   "title": "Box étend les capacités des agents Claude aux documents d'entreprise",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise"
+  },
+  {
+   "startTime": 221.45,
+   "title": "Kimi K3.2 Flash : une version moins chère du modèle chinois de Moonshot AI",
+   "url": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/"
+  },
+  {
+   "startTime": 257.9,
+   "title": "Visual Studio Code 1.151 : environnements GitHub et automatisations pour agents",
+   "url": "https://visualstudio.developpez.com/actu/390387/Microsoft-annonce-Visual-Studio-Code-1-151-avec-la-disponibilite-generale-des-environnements-GitHub-des-automatisations-en-arriere-plan-pour-les-agents-IA-et-la-prise-en-charge-d-Apple-Container/"
+  },
+  {
+   "startTime": 295.22,
+   "title": "Intel, ASML : les restrictions américaines n'empêchent pas la demande en Chine",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois"
+  },
+  {
+   "startTime": 339.72,
+   "title": "Pasqal installera un ordinateur quantique de 140 qubits au Vietnam",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam"
+  },
+  {
+   "startTime": 374.5,
+   "title": "SAP veut racheter la start-up française Pigment",
+   "url": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference"
+  },
+  {
+   "startTime": 415.9,
+   "title": "L'Italie enquête sur les changements d'abonnement de Google et Microsoft",
+   "url": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/"
+  }
+ ]
+}
