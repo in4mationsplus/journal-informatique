@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.62,
+   "title": "InfraTrust : les équipements réseau toujours dans le viseur",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+  },
+  {
+   "startTime": 60.17,
+   "title": "Le Portugal active sa cellule de crise cyber",
+   "url": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/"
+  },
+  {
+   "startTime": 92.62,
+   "title": "Fuite chez itch.io",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  {
+   "startTime": 121.22,
+   "title": "GitLab.com accepte les clés SSH post-quantiques",
+   "url": "https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/"
+  },
+  {
+   "startTime": 153.53,
+   "title": "OpenAI suspend EIM1 après un « mariage » virtuel",
+   "url": "https://www.zdnet.fr/actualites/openai-suspend-ses-agents-ia-eim1-apres-un-mariage-virtuel-hors-controle-510890.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 186.05,
+   "title": "L'IA et le marché du travail des développeurs",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/"
+  },
+  {
+   "startTime": 220.63,
+   "title": "Des infirmières en grève contre l'IA",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/"
+  },
+  {
+   "startTime": 255.12,
+   "title": "Gmail et Copilot : deux changements à anticiper",
+   "url": "https://www.zdnet.fr/actualites/gmail-la-fonction-envoyer-en-tant-que-est-sauvee-mais-voici-ce-qui-va-changer-pour-vos-adresses-orange-free-ou-outlook-en-2027-510887.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 287.74,
+   "title": "Les câbles sous-marins suivent les datacenters d'IA",
+   "url": "https://www.zdnet.fr/actualites/avec-lia-40-nouveaux-cables-sous-marins-en-2026-et-un-defi-electrique-critique-510865.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 328.66,
+   "title": "Nvidia : une direction collégiale en cas de départ de Jensen Huang",
+   "url": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang"
+  },
+  {
+   "startTime": 364.75,
+   "title": "Bruxelles examinera le rachat de Hugging Face par Nvidia",
+   "url": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/"
+  },
+  {
+   "startTime": 398.02,
+   "title": "La Chine dénonce un « rideau de silicium »",
+   "url": "https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/"
+  },
+  {
+   "startTime": 430.56,
+   "title": "Amazon ouvre sa boutique aux agents d'achat tiers",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/"
+  },
+  {
+   "startTime": 467.16,
+   "title": "Grammarly paie ses faux experts",
+   "url": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/"
+  }
+ ]
+}

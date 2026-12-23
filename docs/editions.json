@@ -1,5 +1,183 @@
 [
  {
+  "titre": "Journal du mercredi 23 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-23-soir.mp3",
+  "date": "Wed, 23 Dec 2026 17:06:16 +0000",
+  "taille": 3045600,
+  "duree": 508,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "InfraTrust : les équipements réseau toujours dans le viseur",
+    "rubrique": "Sécurité",
+    "debut": 17.62,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "Le Portugal active sa cellule de crise cyber",
+    "rubrique": "Sécurité",
+    "debut": 60.17,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/"
+     }
+    ]
+   },
+   {
+    "titre": "Fuite chez itch.io",
+    "rubrique": "Sécurité",
+    "debut": 92.62,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+     }
+    ]
+   },
+   {
+    "titre": "GitLab.com accepte les clés SSH post-quantiques",
+    "rubrique": "Sécurité",
+    "debut": 121.22,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI suspend EIM1 après un « mariage » virtuel",
+    "rubrique": "IA",
+    "debut": 153.53,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/openai-suspend-ses-agents-ia-eim1-apres-un-mariage-virtuel-hors-controle-510890.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "L'IA et le marché du travail des développeurs",
+    "rubrique": "IA",
+    "debut": 186.05,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/"
+     }
+    ]
+   },
+   {
+    "titre": "Des infirmières en grève contre l'IA",
+    "rubrique": "IA",
+    "debut": 220.63,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/"
+     }
+    ]
+   },
+   {
+    "titre": "Gmail et Copilot : deux changements à anticiper",
+    "rubrique": "Développement",
+    "debut": 255.12,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/gmail-la-fonction-envoyer-en-tant-que-est-sauvee-mais-voici-ce-qui-va-changer-pour-vos-adresses-orange-free-ou-outlook-en-2027-510887.htm#xtor=RSS-1"
+     },
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/nouvelle-application-copilot-vous-avez-jusquau-31-decembre-pour-sauver-vos-donnees-et-ce-qui-va-disparaitre-510882.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Les câbles sous-marins suivent les datacenters d'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 287.74,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/avec-lia-40-nouveaux-cables-sous-marins-en-2026-et-un-defi-electrique-critique-510865.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins"
+     }
+    ]
+   },
+   {
+    "titre": "Nvidia : une direction collégiale en cas de départ de Jensen Huang",
+    "rubrique": "Business et régulation",
+    "debut": 328.66,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang"
+     }
+    ]
+   },
+   {
+    "titre": "Bruxelles examinera le rachat de Hugging Face par Nvidia",
+    "rubrique": "Business et régulation",
+    "debut": 364.75,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/"
+     }
+    ]
+   },
+   {
+    "titre": "La Chine dénonce un « rideau de silicium »",
+    "rubrique": "Business et régulation",
+    "debut": 398.02,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/"
+     }
+    ]
+   },
+   {
+    "titre": "Amazon ouvre sa boutique aux agents d'achat tiers",
+    "rubrique": "Business et régulation",
+    "debut": 430.56,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/"
+     }
+    ]
+   },
+   {
+    "titre": "Grammarly paie ses faux experts",
+    "rubrique": "Business et régulation",
+    "debut": 467.16,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-soir.mp3"
+ },
+ {
   "titre": "Journal du mercredi 23 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-23-midi.mp3",
   "date": "Wed, 23 Dec 2026 11:05:29 +0000",
@@ -2521,224 +2699,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-matin.mp3"
- },
- {
-  "titre": "Journal du mercredi 16 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-16-soir.mp3",
-  "date": "Wed, 16 Dec 2026 17:06:14 +0000",
-  "taille": 4139856,
-  "duree": 690,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Oracle corrige une faille vieille de vingt-quatre ans dans sa base de données",
-    "rubrique": "Sécurité",
-    "debut": 18.29,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database"
-     }
-    ]
-   },
-   {
-    "titre": "VMware vCenter : la CISA signale une faille critique exploitée",
-    "rubrique": "Sécurité",
-    "debut": 64.68,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "RandReaper : un effaceur de données qui se fait passer pour CHKDSK",
-    "rubrique": "Sécurité",
-    "debut": 113.14,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-     }
-    ]
-   },
-   {
-    "titre": "Une cyberattaque assistée par IA touche quatre-vingt-un serveurs publics américains",
-    "rubrique": "Sécurité",
-    "debut": 153.74,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390176/81-serveurs-d-agences-publiques-americaines-victimes-d-une-cyberattaque-par-intelligence-artificielle-exploitant-une-faille-de-securite-de-Microsoft/"
-     }
-    ]
-   },
-   {
-    "titre": "Accenture : l'IA est partout, sa sécurité presque nulle part",
-    "rubrique": "Sécurité",
-    "debut": 194.14,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/95-des-entreprises-utilisent-lia-mais-seules-10-disposent-des-mesures-de-securite-necessaires-pour-en-garantir-la-securite-510294.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees"
-     }
-    ]
-   },
-   {
-    "titre": "Ubuntu 24.04 : Canonical prépare la cryptographie post-quantique",
-    "rubrique": "Sécurité",
-    "debut": 231.55,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://linux.developpez.com/actu/390195/Canonical-accelere-le-deploiement-de-la-cryptographie-post-quantique-sur-Ubuntu-24-04-LTS-conformement-aux-recentes-recommandations-du-gouvernement-US/"
-     }
-    ]
-   },
-   {
-    "titre": "Décisions plutôt que texte : Nvidia et Google lancent des modèles de décision",
-    "rubrique": "IA",
-    "debut": 269.38,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390204/Nvidia-rejoint-le-nombre-croissant-d-entreprises-tech-qui-lancent-un-modele-de-decision-Nvidia-Nemotron-3-5-Decision-un-modele-IA-a-poids-ouvert-personnalisable-avec-8-milliards-de-parametres/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390180/Google-lance-Gemini-Decision-2-un-modele-de-decision-multimodal-plus-rapide-qui-obtient-un-score-superieur-de-13-points-a-celui-de-son-predecesseur-sur-le-Decision-Index/"
-     }
-    ]
-   },
-   {
-    "titre": "LookAtMyQuant : un modèle de 35 milliards de paramètres dans 12 gigaoctets",
-    "rubrique": "IA",
-    "debut": 317.16,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/"
-     }
-    ]
-   },
-   {
-    "titre": "Les responsables IA hésitent à dévoiler leur retour sur investissement",
-    "rubrique": "IA",
-    "debut": 355.82,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/62-des-responsables-ia-hesitent-a-communiquer-leurs-chiffres-de-roi-aux-investisseurs-et-ce-nest-pas-etonnant-510322.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Une énigme informatique de 1991 résolue avec l'aide de Gemini",
-    "rubrique": "Développement",
-    "debut": 388.92,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2402747-le-probleme-des-dictionnaires-deterministes-lia-de-google-a-aide-a-resoudre-une-enigme-informatique-vieille-de-35-ans.html"
-     }
-    ]
-   },
-   {
-    "titre": "VirtualBox 7.2.24 : une nouvelle version, mais un avenir incertain",
-    "rubrique": "Développement",
-    "debut": 431.11,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/nouvelle-mouture-pour-virtualbox-mais-un-avenir-incertain/"
-     }
-    ]
-   },
-   {
-    "titre": "Windows 11 : les mises à jour de novembre ralentissent certains postes",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 462.22,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/windows-11-les-mises-a-jour-de-novembre-provoquent-des-pics-de-consommation-cpu-et-des-ralentissements"
-     }
-    ]
-   },
-   {
-    "titre": "Thales ouvre un cloud souverain en Allemagne",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 502.9,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/thales-lance-une-plateforme-cloud-en-allemagne"
-     }
-    ]
-   },
-   {
-    "titre": "Apple et Micron : 8,5 milliards de dollars de mémoire fabriquée aux États-Unis",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 537.91,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/apple-securise-la-memoire-de-ses-modems-avec-un-accord-de-8-5-md-avec-micron"
-     }
-    ]
-   },
-   {
-    "titre": "G20 : Trump refuse toute régulation mondiale de l'IA, les dirigeants s'inquiètent",
-    "rubrique": "Business et régulation",
-    "debut": 574.44,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390207/Les-dirigeants-mondiaux-mettent-en-garde-contre-une-catastrophe-liee-a-l-IA-pouvant-survenir-d-ici-quelques-semaines-Friedrich-Merz-la-compare-a-l-attaque-surprise-de-Pearl-Harbor/"
-     }
-    ]
-   },
-   {
-    "titre": "Adobe lance un agent pour le commerce en ligne à l'heure des assistants d'achat",
-    "rubrique": "Business et régulation",
-    "debut": 618.48,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat"
-     }
-    ]
-   },
-   {
-    "titre": "L'Assurance Maladie annonce un assistant IA souverain pour la santé",
-    "rubrique": "Business et régulation",
-    "debut": 650.06,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274242/lassurance-maladie-promet-un-vrai-chatbot-ia-specialise-en-sante-pour-le-printemps-2027/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-16-soir.mp3"
  }
 ]
