@@ -1,5 +1,158 @@
 [
  {
+  "titre": "Journal du mercredi 23 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-23-midi.mp3",
+  "date": "Wed, 23 Dec 2026 11:05:29 +0000",
+  "taille": 2578464,
+  "duree": 430,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "ServiceNow : une faille zero-day exploitée dans sa plateforme d'IA",
+    "rubrique": "Sécurité",
+    "debut": 19.78,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "METR a passé trois mois chez Anthropic : la supervision des agents d'IA est défaillante",
+    "rubrique": "IA",
+    "debut": 56.04,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic publie d'un coup 222 notes de Claude sur la cryptographie",
+    "rubrique": "IA",
+    "debut": 104.69,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2406947-epoque-formidable-ou-slop-anthropic-publie-dun-seul-coup-222-notes-de-claude-sur-la-cryptographie-et-laisse-les-experts-demeler-le-vrai-du-flou.html"
+     }
+    ]
+   },
+   {
+    "titre": "ElevenLabs lance ElevenAI, un assistant vocal pour les réunions",
+    "rubrique": "IA",
+    "debut": 137.81,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion"
+     }
+    ]
+   },
+   {
+    "titre": "Meta : l'application Muse arrive sur Mac dans l'Union européenne",
+    "rubrique": "IA",
+    "debut": 171.48,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2406951-meta-lance-lapplication-muse-sur-mac-votre-agent-peut-maintenant-controler-votre-ordinateur-a-distance.html"
+     }
+    ]
+   },
+   {
+    "titre": "LM Studio lance Bionic pour piloter ses agents depuis l'iPhone",
+    "rubrique": "IA",
+    "debut": 200.62,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html"
+     }
+    ]
+   },
+   {
+    "titre": "Bpifrance crée un laboratoire de recherche en IA bancaire",
+    "rubrique": "IA",
+    "debut": 239.02,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires"
+     }
+    ]
+   },
+   {
+    "titre": "La 6G devra atteindre 36 gigabits par seconde",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 276.5,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes"
+     }
+    ]
+   },
+   {
+    "titre": "L'Allemagne adopte la conservation des adresses IP pendant trois mois",
+    "rubrique": "Business et régulation",
+    "debut": 312.65,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/"
+     }
+    ]
+   },
+   {
+    "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France en 2027",
+    "rubrique": "Business et régulation",
+    "debut": 351.1,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027"
+     }
+    ]
+   },
+   {
+    "titre": "Meta aurait diffusé 90 téraoctets de livres piratés sur BitTorrent",
+    "rubrique": "Business et régulation",
+    "debut": 387.94,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390436/Meta-aurait-diffuse-90-To-de-livres-pirates-via-le-site-Anna-s-Archive-dans-le-cadre-de-la-plus-grande-operation-de-piratage-de-l-histoire-2-000-serveurs-AWS-auraient-heberge-des-torrents-durant-21-mois/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-midi.mp3"
+ },
+ {
   "titre": "Journal du mercredi 23 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-23-matin.mp3",
   "date": "Wed, 23 Dec 2026 05:05:02 +0000",
@@ -2587,154 +2740,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-16-soir.mp3"
- },
- {
-  "titre": "Journal du mercredi 16 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-16-midi.mp3",
-  "date": "Wed, 16 Dec 2026 11:05:22 +0000",
-  "taille": 2834928,
-  "duree": 472,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "VMware Tools : des rançongiciels exploitent une faille d'authentification",
-    "rubrique": "Sécurité",
-    "debut": 18.82,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "iOS : un chercheur publie une faille non corrigée par Apple",
-    "rubrique": "Sécurité",
-    "debut": 59.28,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390173/Sans-reponse-d-Apple-144-jours-apres-son-signalement-un-chercheur-divulgue-une-faille-zero-day-qui-permet-de-contourner-le-mecanisme-d-isolation-des-applications-sur-iOS-et-d-acceder-aux-donnees-privees/"
-     }
-    ]
-   },
-   {
-    "titre": "Cdiscount : des mots de passe saisis ont pu être captés",
-    "rubrique": "Sécurité",
-    "debut": 104.86,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/des-mots-de-passe-saisis-sur-cdiscount-ont-pu-etre-captes-par-un-tiers/"
-     }
-    ]
-   },
-   {
-    "titre": "Floa : une fuite interne expose des IBAN",
-    "rubrique": "Sécurité",
-    "debut": 144.17,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients"
-     }
-    ]
-   },
-   {
-    "titre": "Deux assureurs américains touchés : MetLife et Allstate",
-    "rubrique": "Sécurité",
-    "debut": 183.53,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI demande une agence fédérale pour les IA les plus puissantes",
-    "rubrique": "IA",
-    "debut": 226.61,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants"
-     }
-    ]
-   },
-   {
-    "titre": "Copilot : plus de 80 millions d'utilisateurs professionnels par semaine",
-    "rubrique": "IA",
-    "debut": 268.56,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/copilot-va-beaucoup-mieux-selon-microsoft/"
-     }
-    ]
-   },
-   {
-    "titre": "Un agent d'IA obtient un diplôme à la place d'un étudiant",
-    "rubrique": "IA",
-    "debut": 309.24,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390170/Un-agent-d-intelligence-artificielle-obtient-l-equivalent-d-un-DEUG-au-nom-d-un-etudiant-et-jette-le-doute-sur-les-titres-universitaires-obtenus-via-des-des-examens-en-ligne/"
-     }
-    ]
-   },
-   {
-    "titre": "Oracle : 30,8 milliards de dollars investis en un trimestre dans l'IA",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 349.39,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/oracle-engloutit-30-8-md-dans-ses-infrastructures-ia-en-un-trimestre"
-     }
-    ]
-   },
-   {
-    "titre": "NIS 2 : le Parlement français adopte définitivement la loi",
-    "rubrique": "Business et régulation",
-    "debut": 394.27,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite"
-     }
-    ]
-   },
-   {
-    "titre": "Virements : la BCE ferme ses infrastructures pendant les fêtes",
-    "rubrique": "Business et régulation",
-    "debut": 434.81,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/zd-tech-salaires-factures-comment-eviter-le-blocage-de-vos-virements-a-noel-509917.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-16-midi.mp3"
  }
 ]

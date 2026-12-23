@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.78,
+   "title": "ServiceNow : une faille zero-day exploitée dans sa plateforme d'IA",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  {
+   "startTime": 56.04,
+   "title": "METR a passé trois mois chez Anthropic : la supervision des agents d'IA est défaillante",
+   "url": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html"
+  },
+  {
+   "startTime": 104.69,
+   "title": "Anthropic publie d'un coup 222 notes de Claude sur la cryptographie",
+   "url": "https://www.numerama.com/cyberguerre/2406947-epoque-formidable-ou-slop-anthropic-publie-dun-seul-coup-222-notes-de-claude-sur-la-cryptographie-et-laisse-les-experts-demeler-le-vrai-du-flou.html"
+  },
+  {
+   "startTime": 137.81,
+   "title": "ElevenLabs lance ElevenAI, un assistant vocal pour les réunions",
+   "url": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 171.48,
+   "title": "Meta : l'application Muse arrive sur Mac dans l'Union européenne",
+   "url": "https://www.numerama.com/tech/2406951-meta-lance-lapplication-muse-sur-mac-votre-agent-peut-maintenant-controler-votre-ordinateur-a-distance.html"
+  },
+  {
+   "startTime": 200.62,
+   "title": "LM Studio lance Bionic pour piloter ses agents depuis l'iPhone",
+   "url": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html"
+  },
+  {
+   "startTime": 239.02,
+   "title": "Bpifrance crée un laboratoire de recherche en IA bancaire",
+   "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires"
+  },
+  {
+   "startTime": 276.5,
+   "title": "La 6G devra atteindre 36 gigabits par seconde",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes"
+  },
+  {
+   "startTime": 312.65,
+   "title": "L'Allemagne adopte la conservation des adresses IP pendant trois mois",
+   "url": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/"
+  },
+  {
+   "startTime": 351.1,
+   "title": "Identité numérique européenne : le portefeuille EUDI attendu en France en 2027",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027"
+  },
+  {
+   "startTime": 387.94,
+   "title": "Meta aurait diffusé 90 téraoctets de livres piratés sur BitTorrent",
+   "url": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/"
+  }
+ ]
+}
