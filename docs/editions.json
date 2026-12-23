@@ -1,5 +1,124 @@
 [
  {
+  "titre": "Journal du mercredi 23 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-23-matin.mp3",
+  "date": "Wed, 23 Dec 2026 05:05:02 +0000",
+  "taille": 2197008,
+  "duree": 366,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Sompo Japan : jusqu'à 27,6 millions de données de clients exposées",
+    "rubrique": "Sécurité",
+    "debut": 18.77,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+     }
+    ]
+   },
+   {
+    "titre": "Dicker Data : des environnements Microsoft de gestion de partenaires piratés",
+    "rubrique": "Sécurité",
+    "debut": 59.57,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+     }
+    ]
+   },
+   {
+    "titre": "Prime Market : un adolescent soupçonné d'avoir bâti une place de marché illégale avec des agents d'IA",
+    "rubrique": "Sécurité",
+    "debut": 98.23,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+     }
+    ]
+   },
+   {
+    "titre": "Mistral Discovery : une équipe pour mettre l'IA la plus avancée entre les mains des chercheurs",
+    "rubrique": "IA",
+    "debut": 132.55,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html"
+     }
+    ]
+   },
+   {
+    "titre": "Meta : Muse Glimmer 1.5, un modèle ouvert pour programmer hors ligne",
+    "rubrique": "IA",
+    "debut": 169.94,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/"
+     }
+    ]
+   },
+   {
+    "titre": "OUTSCALE sur la place de marché d'AWS en 2027",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 209.64,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS"
+     }
+    ]
+   },
+   {
+    "titre": "Datacenters : la contestation locale s'organise en France et aux États-Unis",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 249.84,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/datacenters-en-seine-saint-denis-les-oppositions-locales-se-multiplient-face-aux-projets-510684.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/"
+     }
+    ]
+   },
+   {
+    "titre": "SAP et Pigment : pas de migration forcée pour les clients",
+    "rubrique": "Business et régulation",
+    "debut": 288.65,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/rachat-de-pigment-sap-promet-quil-ny-aura-aucune-migration-forcee-pour-ses-clients-510752.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Japon : Apple devra ouvrir notifications et appairage aux accessoires tiers",
+    "rubrique": "Business et régulation",
+    "debut": 325.7,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/repondre-a-un-sms-sur-iphone-depuis-une-garmin-le-japon-impose-louverture-a-apple-510776.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-matin.mp3"
+ },
+ {
   "titre": "Journal du mardi 22 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-22-soir.mp3",
   "date": "Tue, 22 Dec 2026 17:05:54 +0000",
@@ -2617,76 +2736,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-16-midi.mp3"
- },
- {
-  "titre": "Journal du mercredi 16 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-16-matin.mp3",
-  "date": "Wed, 16 Dec 2026 05:04:19 +0000",
-  "taille": 1311408,
-  "duree": 219,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Redsys : une passerelle de paiement piratée",
-    "rubrique": "Sécurité",
-    "debut": 19.22,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-     }
-    ]
-   },
-   {
-    "titre": "DEUTZ SerDia : des mises à jour détournées pour diffuser un voleur d'identifiants",
-    "rubrique": "Sécurité",
-    "debut": 54.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
-     }
-    ]
-   },
-   {
-    "titre": "Neo4j : une base de données graphes pour les agents d'IA",
-    "rubrique": "IA",
-    "debut": 97.08,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655807/Relate-Neo4j-mise-sur-une-base-de-donnees-graphes-a-destination-des-agents-IA"
-     }
-    ]
-   },
-   {
-    "titre": "Cinquième année de l'IA : l'entreprise agentique, mais quel retour sur investissement ?",
-    "rubrique": "IA",
-    "debut": 139.08,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/liannee-5-sera-celle-de-lentreprise-agentique-et-aussi-du-roi-et-de-la-maitrise-510219.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI : des objectifs de revenus largement manqués",
-    "rubrique": "Business et régulation",
-    "debut": 173.3,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390162/OpenAI-ferait-face-a-un-net-ralentissement-de-son-chiffre-d-affaires-ses-ventes-aux-entreprises-seraient-inferieures-de-42-pourcent-a-l-objectif-et-ses-abonnements-grand-public-resteraient-sous-les-previsions/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-16-matin.mp3"
  }
 ]
