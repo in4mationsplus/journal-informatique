@@ -1,5 +1,146 @@
 [
  {
+  "titre": "Journal du jeudi 24 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-24-matin.mp3",
+  "date": "Thu, 24 Dec 2026 05:05:03 +0000",
+  "taille": 2208672,
+  "duree": 368,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "W3C : une intrusion expose mots de passe, bases internes et code source",
+    "rubrique": "Sécurité",
+    "debut": 16.49,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+     }
+    ]
+   },
+   {
+    "titre": "DigiCert et Barnes & Noble : des scripts tiers piégés volent des cartes bancaires",
+    "rubrique": "Sécurité",
+    "debut": 54.58,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+     }
+    ]
+   },
+   {
+    "titre": "Casio : 1,35 million de clients touchés par une fuite chez un prestataire",
+    "rubrique": "Sécurité",
+    "debut": 86.42,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/"
+     }
+    ]
+   },
+   {
+    "titre": "Australie : des services en ligne coupés pendant les fêtes par précaution",
+    "rubrique": "Sécurité",
+    "debut": 119.33,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+     }
+    ]
+   },
+   {
+    "titre": "Ivanti : le service Cloud ITSM toujours à l'arrêt",
+    "rubrique": "Sécurité",
+    "debut": 146.06,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite"
+     }
+    ]
+   },
+   {
+    "titre": "Galahad : une mémoire longue durée sur SSD pour les modèles d'IA",
+    "rubrique": "IA",
+    "debut": 178.13,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache"
+     }
+    ]
+   },
+   {
+    "titre": "L'EFF demande à Google de laisser chacun désactiver l'IA dans la recherche",
+    "rubrique": "IA",
+    "debut": 212.57,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390462/L-EFF-demande-a-Google-de-permettre-a-tous-les-utilisateurs-de-desactiver-l-IA-dans-son-moteur-de-recherche-Google-ne-vous-limitez-pas-aux-etablissements-scolaires-Donnez-a-chacun-le-choix/"
+     }
+    ]
+   },
+   {
+    "titre": "JetBrains : un plugin Neovim pour Java et Kotlin",
+    "rubrique": "Développement",
+    "debut": 241.3,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://jetbrains.developpez.com/actu/390461/Un-cadeau-de-Noel-avant-l-heure-JetBrains-annonce-un-nouveau-plugin-Neovim-qui-offre-une-prise-en-charge-de-Java-et-Kotlin-notamment-les-fonctionnalites-intelligentes-de-l-EDI-JetBrains-IntelliJ-IDEA/"
+     }
+    ]
+   },
+   {
+    "titre": "Cohere absorbe Aleph Alpha, mais reste flou sur l'avenir des modèles allemands",
+    "rubrique": "Business et régulation",
+    "debut": 270.19,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Appel de Paris : le Cigref pose six conditions pour acheter européen",
+    "rubrique": "Business et régulation",
+    "debut": 303.12,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/appel-de-paris-sur-lia-et-le-cloud-le-cigref-pose-six-conditions-pour-acheter-europeen-510862.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement",
+    "rubrique": "Business et régulation",
+    "debut": 334.01,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-matin.mp3"
+ },
+ {
   "titre": "Journal du mercredi 23 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-23-soir.mp3",
   "date": "Wed, 23 Dec 2026 17:06:16 +0000",
@@ -2561,143 +2702,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-midi.mp3"
- },
- {
-  "titre": "Journal du jeudi 17 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-17-matin.mp3",
-  "date": "Thu, 17 Dec 2026 05:05:08 +0000",
-  "taille": 2849904,
-  "duree": 475,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Cisco : une faille de sévérité maximale exploitée dans ses pare-feu ASA et FTD",
-    "rubrique": "Sécurité",
-    "debut": 19.73,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "FortiWeb : des comptes administrateurs fantômes créés par les attaquants",
-    "rubrique": "Sécurité",
-    "debut": 67.85,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-     }
-    ]
-   },
-   {
-    "titre": "Le ministère américain de la Justice touché via la faille NemesIIS",
-    "rubrique": "Sécurité",
-    "debut": 113.69,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-     }
-    ]
-   },
-   {
-    "titre": "Attaque par IA autonome : l'autopsie de Stormshield tempère le récit",
-    "rubrique": "Sécurité",
-    "debut": 157.42,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Fuites de données : Linxo, OMEGA, Hostelworld et Resy",
-    "rubrique": "Sécurité",
-    "debut": 202.15,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
-     }
-    ]
-   },
-   {
-    "titre": "SOC : si l'IA prend le travail des débutants, qui formera les seniors ?",
-    "rubrique": "Sécurité",
-    "debut": 249.82,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior"
-     }
-    ]
-   },
-   {
-    "titre": "Dust 9B : un modèle ouvert qui génère des objets 3D sous forme de code",
-    "rubrique": "IA",
-    "debut": 291.7,
-    "liens": [
-     {
-      "source": "ActuIA",
-      "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/"
-     }
-    ]
-   },
-   {
-    "titre": "Project Vellum : Meta voulait détruire jusqu'à vingt millions de livres",
-    "rubrique": "IA",
-    "debut": 339.91,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390216/C-est-du-vol-Des-documents-judiciaires-revelent-le-plan-de-Meta-visant-a-numeriser-et-a-detruire-des-millions-de-livres-pour-entrainer-son-intelligence-artificielle/"
-     }
-    ]
-   },
-   {
-    "titre": "Vsora : une puce d'IA française face à Nvidia et AMD",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 382.51,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia : l'action perd près de moitié en deux mois",
-    "rubrique": "Business et régulation",
-    "debut": 429.07,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-matin.mp3"
  }
 ]

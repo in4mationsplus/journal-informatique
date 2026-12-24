@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 16.49,
+   "title": "W3C : une intrusion expose mots de passe, bases internes et code source",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  },
+  {
+   "startTime": 54.58,
+   "title": "DigiCert et Barnes & Noble : des scripts tiers piégés volent des cartes bancaires",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+  },
+  {
+   "startTime": 86.42,
+   "title": "Casio : 1,35 million de clients touchés par une fuite chez un prestataire",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+  },
+  {
+   "startTime": 119.33,
+   "title": "Australie : des services en ligne coupés pendant les fêtes par précaution",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+  },
+  {
+   "startTime": 146.06,
+   "title": "Ivanti : le service Cloud ITSM toujours à l'arrêt",
+   "url": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite"
+  },
+  {
+   "startTime": 178.13,
+   "title": "Galahad : une mémoire longue durée sur SSD pour les modèles d'IA",
+   "url": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache"
+  },
+  {
+   "startTime": 212.57,
+   "title": "L'EFF demande à Google de laisser chacun désactiver l'IA dans la recherche",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390462/L-EFF-demande-a-Google-de-permettre-a-tous-les-utilisateurs-de-desactiver-l-IA-dans-son-moteur-de-recherche-Google-ne-vous-limitez-pas-aux-etablissements-scolaires-Donnez-a-chacun-le-choix/"
+  },
+  {
+   "startTime": 241.3,
+   "title": "JetBrains : un plugin Neovim pour Java et Kotlin",
+   "url": "https://jetbrains.developpez.com/actu/390461/Un-cadeau-de-Noel-avant-l-heure-JetBrains-annonce-un-nouveau-plugin-Neovim-qui-offre-une-prise-en-charge-de-Java-et-Kotlin-notamment-les-fonctionnalites-intelligentes-de-l-EDI-JetBrains-IntelliJ-IDEA/"
+  },
+  {
+   "startTime": 270.19,
+   "title": "Cohere absorbe Aleph Alpha, mais reste flou sur l'avenir des modèles allemands",
+   "url": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 303.12,
+   "title": "Appel de Paris : le Cigref pose six conditions pour acheter européen",
+   "url": "https://www.zdnet.fr/actualites/appel-de-paris-sur-lia-et-le-cloud-le-cigref-pose-six-conditions-pour-acheter-europeen-510862.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 334.01,
+   "title": "Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/"
+  }
+ ]
+}
