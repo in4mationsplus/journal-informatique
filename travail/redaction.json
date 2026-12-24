@@ -1,0 +1,142 @@
+{
+  "introduction": "Bonsoir, vous écoutez l'édition du soir du jeudi 24 décembre 2026. Au programme : des attaques assistées par IA contre les serveurs PaperCut, une fuite chez KFC Japon, le laboratoire Mistral Discovery, et une décision néerlandaise contre les lunettes connectées de Meta.",
+  "sujets": [
+    {
+      "titre": "PaperCut : des attaques assistées par IA et un correctif annoncé",
+      "rubrique": "Sécurité",
+      "articles": [
+        27,
+        41
+      ],
+      "texte": "L'éditeur PaperCut prévient que des pirates utilisent des outils d'intelligence artificielle pour exploiter des chaînes complexes de vulnérabilités dans ses serveurs PaperCut NG et MF exposés sur internet. Ces produits de gestion d'impression sont très répandus dans les entreprises et les administrations. Aujourd'hui, jeudi, l'éditeur a publié une annonce anticipée : une mise à jour de sécurité importante est planifiée pour le 29 décembre. Les identifiants des failles et les détails techniques ne seront publiés qu'avec cette mise à jour. Pour un informaticien, le message est clair : si un serveur PaperCut est joignable depuis internet, c'est le moment de vérifier son exposition, de le restreindre si possible, et de prévoir l'installation du correctif dès sa sortie, en pleine période de fêtes."
+    },
+    {
+      "titre": "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
+      "rubrique": "Sécurité",
+      "articles": [
+        40
+      ],
+      "texte": "KFC Japon a révélé une fuite de données pouvant toucher jusqu'à 17,45 millions de clients. Des pirates ont pénétré un service d'analyse de données hébergé dans le cloud, exploité par un prestataire tiers, et ont ainsi exposé des informations personnelles d'utilisateurs de l'application de l'enseigne. L'incident illustre une fois de plus le risque lié à la chaîne de sous-traitance : l'entreprise n'a pas été attaquée directement, c'est un fournisseur d'analyse de données dans le cloud qui a servi de porte d'entrée. Pour les équipes informatiques, c'est un rappel de la nécessité de cartographier les prestataires qui hébergent des données clients, de limiter les données transmises et de contrôler les accès accordés à ces services externes."
+    },
+    {
+      "titre": "Fuites de données revendiquées en France",
+      "rubrique": "Sécurité",
+      "articles": [
+        28,
+        29,
+        30
+      ],
+      "texte": "Trois fuites de données sont revendiquées par des pirates en France, selon le site Zataz. Un pirate affirme détenir les fiches de 158 463 personnes et de pharmacies liées à MaQuestionMedicale. Un autre met en vente près de deux millions de fiches personnelles attribuées au bijoutier Maty. Enfin, un pirate surnommé Angel Batista revendique la fuite de 2,7 millions d'amendes françaises, avec des informations bancaires, pour le site amendes.gouv.fr. Ces annonces restent des revendications : elles ne sont pas confirmées à ce stade. Pour les équipes sécurité, elles rappellent l'intérêt de surveiller les places de marché de données piratées et de préparer, avant tout incident, la procédure de notification et d'information des personnes concernées."
+    },
+    {
+      "titre": "BNP Paribas Factor suspend son portail",
+      "rubrique": "Sécurité",
+      "articles": [
+        23
+      ],
+      "texte": "BNP Paribas Factor, la filiale du groupe spécialisée dans l'affacturage, a suspendu l'accès à son portail de gestion des opérations après la détection d'opérations inhabituelles. La mesure est présentée comme une précaution. Ce n'est pas un cas isolé au sein du groupe : en décembre, deux autres entités, BGL BNP Paribas au Luxembourg et Floa en France, ont elles aussi été touchées par des incidents. Pour un informaticien, ce type de suspension préventive montre l'importance d'avoir un plan permettant de couper rapidement un portail exposé, tout en gardant une continuité de service pour les clients. On ne dispose pas, à cette heure, de précisions sur la nature exacte des opérations détectées."
+    },
+    {
+      "titre": "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
+      "rubrique": "Sécurité",
+      "articles": [
+        35,
+        32
+      ],
+      "texte": "Cloudflare indique que les demandes d'assistance adressées à son équipe de réponse aux incidents de sécurité ont augmenté de 3 000 % depuis le 1er décembre. Selon l'entreprise, des acteurs malveillants, notamment des groupes soutenus par des États, utilisent de plus en plus des outils d'intelligence artificielle. Dans le même registre, l'assureur américain Allstate a subi une panne massive que des articles attribuent à des cyberattaques assistées par IA. Elles surviennent après la suppression de plus de 400 postes dans sa filiale technologique, dont des membres des équipes de support informatique. Le lien entre les deux faits reste à prendre avec prudence. Pour les équipes techniques, le message est de renforcer la détection et de ne pas fragiliser les équipes de support."
+    },
+    {
+      "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
+      "rubrique": "IA",
+      "articles": [
+        10,
+        18,
+        31
+      ],
+      "texte": "Mistral AI lance Mistral Discovery, une équipe de recherche inspirée des célèbres Bell Labs. Son objectif est de faire progresser la science grâce à des modèles d'IA ouverts, souverains et de pointe, avec des partenariats internationaux. Elle réunira des scientifiques de différents domaines, des chercheurs en IA et des ingénieurs, pour travailler sur des problèmes fondamentaux en physique, chimie, science des matériaux, mathématiques, biologie et médecine, notamment des simulations en physique quantique. Mistral cherche à séduire des organismes comme le CNRS, l'INRIA et le CERN en promettant une IA scientifique ouverte et peu coûteuse, face à OpenAI et Anthropic. Reste à voir comment l'offre se concrétisera, mais elle confirme l'ambition européenne de l'entreprise."
+    },
+    {
+      "titre": "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
+      "rubrique": "IA",
+      "articles": [
+        24
+      ],
+      "texte": "Le directeur général d'OpenAI, Sam Altman, propose la création d'une agence fédérale chargée de limiter les capacités des IA les plus avancées. Selon sa proposition, les laboratoires qui développent les modèles les plus puissants devraient démontrer qu'ils savent maîtriser les risques avant de franchir certains seuils de performance. Il souhaite aussi que leurs activités de recherche soient soumises à des inspections fédérales. Pour les professionnels de l'informatique, c'est un signal : si une telle logique de seuils et d'inspections voyait le jour, elle pourrait peser sur l'accès aux modèles de pointe et sur les exigences de conformité des entreprises qui les utilisent. À ce stade, il s'agit d'une proposition et non d'une règle adoptée."
+    },
+    {
+      "titre": "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
+      "rubrique": "IA",
+      "articles": [
+        33
+      ],
+      "texte": "Anthropic empêchera son prochain modèle Claude Opus de contribuer à la recherche sur le pré-entraînement, c'est-à-dire la première étape de la construction d'un grand modèle de langage. Le cofondateur Sam McCandlish l'a annoncé dans un article de blog. La restriction concerne notamment les travaux sur les données, les tokeniseurs, les architectures et la mise à l'échelle. L'annonce suscite des critiques. Elle montre que les laboratoires commencent à limiter volontairement ce que leurs modèles peuvent faire, ici pour éviter qu'une IA accélère la fabrication de modèles plus puissants. Pour les équipes qui s'appuient sur ces modèles dans leurs outils de recherche, il faudra suivre précisément le périmètre des usages refusés."
+    },
+    {
+      "titre": "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
+      "rubrique": "IA",
+      "articles": [
+        37,
+        38
+      ],
+      "texte": "OpenAI présente deux modèles à accès limité. GPT-Ada est le premier modèle disponible via Voyager, un programme offrant à des entreprises et organismes de recherche présélectionnés un accès anticipé à des modèles avancés. Parmi les premiers partenaires figurent AMD, Shopify, Epic Games, Higgsfield et Diode Computers. Par ailleurs, GPT-6.2 Cyber est un modèle spécialisé destiné aux chercheurs en cybersécurité pour des tests offensifs autorisés, tâche que le modèle généraliste GPT-6.3 Astra refuse généralement d'effectuer. Il est conçu pour détecter et corriger des vulnérabilités. Pour les équipes de sécurité, la tendance est à des modèles distincts, réservés à des profils vérifiés, plutôt qu'à un accès ouvert pour tous."
+    },
+    {
+      "titre": "Cohere finalise sa fusion avec Aleph Alpha",
+      "rubrique": "IA",
+      "articles": [
+        26
+      ],
+      "texte": "Huit mois après l'annonce de leur rapprochement, Cohere et l'allemand Aleph Alpha réunissent leurs activités sous la marque Cohere. Le groupe canadien renforce ainsi ses capacités de recherche en Allemagne. Il prévoit aussi de déployer ses modèles sur le cloud de Schwarz Digits, afin de répondre aux besoins des administrations et des entreprises européennes en matière d'IA souveraine. Pour un informaticien européen, cette fusion élargit l'offre de fournisseurs d'IA qui promettent un hébergement local, un critère de plus en plus important quand les données sont sensibles ou réglementées. Les détails commerciaux de l'opération n'ont pas été précisés dans les articles consultés."
+    },
+    {
+      "titre": "OpenAI abandonne les Mac Intel le 15 janvier",
+      "rubrique": "Développement",
+      "articles": [
+        25
+      ],
+      "texte": "À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ChatGPT et de Codex avec les Mac équipés de processeurs Intel, ni la correction des anomalies sur ces machines. Même des entreprises qui ont terminé leur migration vers Apple Silicon peuvent être concernées, notamment dans leurs chaînes d'intégration continue, si certains agents de compilation ou de test tournent encore sur des Mac Intel. Pour les équipes de développement, la consigne est simple : d'ici à mi-janvier, inventorier les machines et les runners encore sous Intel qui utilisent ces outils, et prévoir leur remplacement ou une solution de repli pour ne pas casser les pipelines."
+    },
+    {
+      "titre": "Quantification : un test de douze versions de Qwen4-35B-A3B",
+      "rubrique": "Développement",
+      "articles": [
+        16
+      ],
+      "texte": "Le site Next a testé douze versions du modèle Qwen4-35B-A3B, depuis le format BF16 jusqu'à une quantification Q1. La quantification réduit fortement l'espace occupé en mémoire et permet de faire tourner un modèle sur des cartes graphiques plus petites. Diviser la taille des poids par deux, par quatre, voire presque par dix a-t-il une incidence forte sur les performances, et qu'en est-il de la vitesse de génération des réponses ? C'est la question posée par ce comparatif. Pour un développeur qui déploie des modèles en local, ce type de mesure aide à choisir le bon compromis entre qualité, mémoire et rapidité plutôt que de se fier aux seules tailles annoncées."
+    },
+    {
+      "titre": "VAST Data lance DataEnclave pour l'informatique confidentielle",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        19
+      ],
+      "texte": "VAST Data, dont la plateforme de stockage propose déjà analytique, lakehouse, entraînement et inférence, ajoute DataEnclave. Cette solution veut protéger à la fois les données des entreprises et les modèles propriétaires des fournisseurs de grands modèles de langage au sein de leurs environnements respectifs, grâce à l'informatique confidentielle. Le constat est que les néoclouds et les fournisseurs de modèles tentent de convaincre les grandes entreprises, qui hésitent à confier leurs données sensibles. Pour les architectes cloud, ce type d'enclave est un moyen de faire tourner une IA sur des données internes sans les exposer, et sans que le fournisseur doive dévoiler ses modèles."
+    },
+    {
+      "titre": "Oracle envisagerait de supprimer plus de 41 000 emplois",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        34
+      ],
+      "texte": "Oracle envisagerait de supprimer plus de 41 000 postes supplémentaires, afin de ramener ses effectifs sous la barre des 100 000 employés. Selon l'article de Developpez, cette restructuration vise à mobiliser 95 milliards de dollars pour financer des projets considérables dans l'intelligence artificielle et les centres de données. Il s'agit d'une information au conditionnel, pas d'une annonce confirmée. Pour les clients d'Oracle et les équipes qui dépendent de ses bases de données et de son cloud, l'enjeu est de surveiller les conséquences possibles sur le support et les feuilles de route. Cela illustre aussi le coût énorme de l'infrastructure nécessaire à l'IA."
+    },
+    {
+      "titre": "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
+      "rubrique": "Business et régulation",
+      "articles": [
+        17,
+        22
+      ],
+      "texte": "Le tribunal d'Amsterdam, statuant en référé, a ordonné à Meta de suspendre la vente de ses lunettes connectées aux Pays-Bas. Il estime que ces lunettes ne protègent pas suffisamment les personnes susceptibles d'être filmées à leur insu. Il interdit aussi au groupe d'exploiter certains enregistrements, notamment pour entraîner ses modèles d'intelligence artificielle, faute de base juridique valable. La décision est provisoire, mais elle pourrait donner des idées aux défenseurs de la vie privée dans le reste de l'Union européenne, et plusieurs pays cherchent parallèlement à mieux encadrer ces équipements. Pour les entreprises, le point à retenir est le risque juridique lié à la collecte d'images de tiers."
+    },
+    {
+      "titre": "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
+      "rubrique": "Business et régulation",
+      "articles": [
+        36
+      ],
+      "texte": "Donald Trump avertit que la loi sur la modernisation des contrôles à l'exportation, récemment adoptée par le Congrès sans opposition, pourrait déclencher une guerre commerciale à grande échelle, voire pire. Ce texte renforce les contrôles sur l'exportation des puces d'IA avancées et prolonge de dix-huit mois une mesure existante. Pour les entreprises qui achètent ou revendent des accélérateurs d'IA, les règles d'exportation conditionnent les délais de livraison et les marchés accessibles. Il faudra suivre la suite, et les directions achats et infrastructures devront en tenir compte dans leurs prévisions d'investissement."
+    }
+  ],
+  "conclusion": "Voilà pour cette édition du soir. Bonne route, et joyeux Noël."
+}
