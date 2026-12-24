@@ -1,0 +1,54 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.59,
+   "title": "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+  },
+  {
+   "startTime": 59.88,
+   "title": "MongoDB : une faille critique dans Ops Manager",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+  },
+  {
+   "startTime": 98.52,
+   "title": "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
+   "url": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html"
+  },
+  {
+   "startTime": 138.14,
+   "title": "Des cybercriminels délèguent leurs attaques à des agents d'IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia"
+  },
+  {
+   "startTime": 179.64,
+   "title": "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
+   "url": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html"
+  },
+  {
+   "startTime": 216.0,
+   "title": "OpenAI reprend les tests de son modèle EIM1",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage"
+  },
+  {
+   "startTime": 254.35,
+   "title": "GPT 6.3 Astra et les documents déchiquetés",
+   "url": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 290.59,
+   "title": "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
+   "url": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html"
+  },
+  {
+   "startTime": 325.85,
+   "title": "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
+   "url": "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html"
+  }
+ ]
+}

@@ -1,7 +1,5 @@
 {
  "liens_vus": {
-  "https://www.01net.com/bons-plans/shokz-openrun-pro-2-avec-ce-deal-xxl-sur-amazon-la-rupture-de-stock-lui-pend-au-nez.html": 1795499800.8016093,
-  "https://www.01net.com/bons-plans/votre-manette-commence-a-rendre-lame-cest-le-moment-la-sony-ps5-dualsense-est-a-30.html": 1795499800.8016112,
   "https://www.numerama.com/pop-culture/2383635-6-bonnes-raisons-de-donner-sa-chance-a-blade-runner-2099-au-meme-niveau-que-les-films.html": 1795589472.3458538,
   "https://www.numerama.com/tech/2382555-black-friday-2026-les-meilleures-offres-en-direct.html": 1795589472.3458538,
   "https://www.numerama.com/cyberguerre/2384009-quelle-etait-la-grande-promesse-cyber-du-mois-dernier-cyberguerre-lance-sa-newsletter-pour-voir-ce-quil-en-reste.html": 1795589472.3458538,
@@ -2969,105 +2967,36 @@
   "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": 1798088703.030795,
   "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": 1798088703.030795,
   "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": 1798088703.030795,
-  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": 1798088703.030795
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": 1798088703.030795,
+  "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html": 1798110343.1978924,
+  "https://www.numerama.com/pop-culture/2407859-cest-le-directors-cut-non-disney-na-pas-charcute-avengers-doomsday-selon-les-freres-russo.html": 1798110343.1978924,
+  "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html": 1798110343.1978924,
+  "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html": 1798110343.1978924,
+  "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html": 1798110343.1978924,
+  "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html": 1798110343.1978924,
+  "https://www.numerama.com/tech/2407837-votre-muse-a-desormais-sa-propre-adresse-mail-en-france.html": 1798110343.1978924,
+  "https://www.numerama.com/pop-culture/2407815-dans-fable-coucher-avec-tout-le-monde-pourrait-vous-couter-tres-cher.html": 1798110343.1978924,
+  "https://www.numerama.com/pop-culture/2407805-des-films-pour-enfants-letrange-defense-dun-realisateur-davengers-doomsday-face-aux-critiques.html": 1798110343.1978924,
+  "https://www.zdnet.fr/actualites/agents-ia-sur-windows-verifiez-si-vos-extensions-skills-sh-sont-compromises-510929.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://www.zdnet.fr/actualites/sous-le-flot-des-affaires-comment-nvidia-prepare-lapres-jensen-huang-510927.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://www.zdnet.fr/publicite/un-nouveau-projet-pour-2027-hostinger-reduit-le-prix-de-son-pack-scale-de-69-510879.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://www.zdnet.fr/actualites/zdnet-morning-24-12-2026-une-echeance-importante-pour-copilot-au-31-decembre-aws-integre-les-offres-secnumcloud-doutscale-gpt-6-3-astra-vs-votre-dechiqueteur-de-documents-510916.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1": 1798110343.1978924,
+  "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/": 1798110343.1978924,
+  "https://next.ink/275476/un-mac-classic-passe-deux-ans-sur-un-toit-au-canada-et-il-fonctionne-toujours/": 1798110343.1978924,
+  "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/": 1798110343.1978924,
+  "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail": 1798110343.1978924,
+  "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage": 1798110343.1978924,
+  "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude": 1798110343.1978924,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia": 1798110343.1978924,
+  "https://intelligence-artificielle.developpez.com/actu/390484/Sam-Altman-amenage-une-immense-propriete-d-environ-30-millions-de-dollars-incluant-un-possible-bunker-apocalyptique-ce-qui-souleve-des-questions-inquietantes-sur-les-risques-lies-a-l-IA/": 1798110343.1978924,
+  "https://intelligence-artificielle.developpez.com/actu/390481/Sans-aucune-intervention-humaine-Alpha-School-promet-de-dynamiser-l-education-des-enfants-grace-a-l-IA-Mais-certains-observateurs-expriment-des-craintes-de-voir-les-apprenants-plonges-dans-un-cercle-vicieux/": 1798110343.1978924,
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": 1798110343.1978924,
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": 1798110343.1978924
  },
  "sujets_recents": [
-  {
-   "titre": "Cisco : une faille de sévérité maximale exploitée dans ses pare-feu ASA et FTD",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "FortiWeb : des comptes administrateurs fantômes créés par les attaquants",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Le ministère américain de la Justice touché via la faille NemesIIS",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Attaque par IA autonome : l'autopsie de Stormshield tempère le récit",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Fuites de données : Linxo, OMEGA, Hostelworld et Resy",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "SOC : si l'IA prend le travail des débutants, qui formera les seniors ?",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Dust 9B : un modèle ouvert qui génère des objets 3D sous forme de code",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Project Vellum : Meta voulait détruire jusqu'à vingt millions de livres",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Vsora : une puce d'IA française face à Nvidia et AMD",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Nvidia : l'action perd près de moitié en deux mois",
-   "t": 1797483908.4871516
-  },
-  {
-   "titre": "Gemini Titanium : un modèle de Google dédié à la cybersécurité",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "PHP : une troisième vague de correctifs critiques",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "GhostBroker : un logiciel malveillant Android qui embarque 133 failles",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Un réseau de recrutement militaire russe exploitait l'IA",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Cloudflare : le web est désormais dominé à 60 % par les robots",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Meta lance Muse Video 2 et Muse Image 2",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Replit rachète Cline, l'agent de programmation open source",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Outlook classique : Microsoft prolonge le support jusqu'en 2035",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Oracle regroupe cloud et IA dans ses Cloud Universal Credits",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Google Cloud publie une architecture pour les agents vocaux et vidéo",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Quatre États américains veulent faire suspendre les IA les plus dangereuses",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Databricks lève 4 milliards de dollars",
-   "t": 1797505526.5780454
-  },
-  {
-   "titre": "Anna's Archive annonce sa fermeture",
-   "t": 1797505526.5780454
-  },
   {
    "titre": "Dirty Wrap : une faille du noyau Linux donne les droits root",
    "t": 1797527128.943714
@@ -3779,9 +3708,160 @@
   {
    "titre": "Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement",
    "t": 1798088703.030795
+  },
+  {
+   "titre": "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "MongoDB : une faille critique dans Ops Manager",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "Des cybercriminels délèguent leurs attaques à des agents d'IA",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "OpenAI reprend les tests de son modèle EIM1",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "GPT 6.3 Astra et les documents déchiquetés",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
+   "t": 1798110343.1978924
+  },
+  {
+   "titre": "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
+   "t": 1798110343.1978924
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du jeudi 24 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-24-midi.mp3",
+   "date": "Thu, 24 Dec 2026 11:05:43 +0000",
+   "taille": 2223360,
+   "duree": 371,
+   "notes": "<p><b>[Sécurité] Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation</b> — <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/\">BleepingComputer</a></p>\n<p><b>[Sécurité] MongoDB : une faille critique dans Ops Manager</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels</b> — <a href=\"https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html\">Numerama</a></p>\n<p><b>[Sécurité] Des cybercriminels délèguent leurs attaques à des agents d'IA</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia\">Le Monde Informatique</a></p>\n<p><b>[IA] Sam Altman demande à l'État de limiter les capacités des modèles d'IA</b> — <a href=\"https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html\">Numerama</a></p>\n<p><b>[IA] OpenAI reprend les tests de son modèle EIM1</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage\">Le Monde Informatique</a></p>\n<p><b>[IA] GPT 6.3 Astra et les documents déchiquetés</b> — <a href=\"https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic</b> — <a href=\"https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html\">Numerama</a></p>\n<p><b>[Business et régulation] Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous</b> — <a href=\"https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html\">Numerama</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
+     "rubrique": "Sécurité",
+     "debut": 17.59,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      }
+     ]
+    },
+    {
+     "titre": "MongoDB : une faille critique dans Ops Manager",
+     "rubrique": "Sécurité",
+     "debut": 59.88,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+      }
+     ]
+    },
+    {
+     "titre": "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
+     "rubrique": "Sécurité",
+     "debut": 98.52,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html"
+      }
+     ]
+    },
+    {
+     "titre": "Des cybercriminels délèguent leurs attaques à des agents d'IA",
+     "rubrique": "Sécurité",
+     "debut": 138.14,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia"
+      }
+     ]
+    },
+    {
+     "titre": "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
+     "rubrique": "IA",
+     "debut": 179.64,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI reprend les tests de son modèle EIM1",
+     "rubrique": "IA",
+     "debut": 216.0,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage"
+      }
+     ]
+    },
+    {
+     "titre": "GPT 6.3 Astra et les documents déchiquetés",
+     "rubrique": "IA",
+     "debut": 254.35,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
+     "rubrique": "IA",
+     "debut": 290.59,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html"
+      }
+     ]
+    },
+    {
+     "titre": "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
+     "rubrique": "Business et régulation",
+     "debut": 325.85,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du jeudi 24 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-24-matin.mp3",
@@ -6295,192 +6375,6 @@
       {
        "source": "BleepingComputer",
        "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du jeudi 17 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-17-midi.mp3",
-   "date": "Thu, 17 Dec 2026 11:05:26 +0000",
-   "taille": 3046608,
-   "duree": 508,
-   "notes": "<p><b>[Sécurité] Gemini Titanium : un modèle de Google dédié à la cybersécurité</b> — <a href=\"https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] PHP : une troisième vague de correctifs critiques</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques\">Le Monde Informatique</a></p>\n<p><b>[Sécurité] GhostBroker : un logiciel malveillant Android qui embarque 133 failles</b> — <a href=\"https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Un réseau de recrutement militaire russe exploitait l'IA</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia\">Le Monde Informatique</a></p>\n<p><b>[IA] Cloudflare : le web est désormais dominé à 60 % par les robots</b> — <a href=\"https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.numerama.com/sciences/2402971-en-2026-leclipse-solaire-totale-du-12-aout-a-mis-internet-sur-pause-243-de-trafic-en-moins-en-france.html\">Numerama</a></p>\n<p><b>[IA] Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok\">Le Monde Informatique</a></p>\n<p><b>[IA] Meta lance Muse Video 2 et Muse Image 2</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia\">Le Monde Informatique</a></p>\n<p><b>[Développement] Replit rachète Cline, l'agent de programmation open source</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Outlook classique : Microsoft prolonge le support jusqu'en 2035</b> — <a href=\"https://www.lemondeinformatique.fr/applications-developpement/microsoft-prolonge-le-support-d-outlook-classique-jusqu-en-2035\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Oracle regroupe cloud et IA dans ses Cloud Universal Credits</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Google Cloud publie une architecture pour les agents vocaux et vidéo</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Quatre États américains veulent faire suspendre les IA les plus dangereuses</b> — <a href=\"https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/\">Next</a> · <a href=\"https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Databricks lève 4 milliards de dollars</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] Anna's Archive annonce sa fermeture</b> — <a href=\"https://www.numerama.com/cyberguerre/2403185-cest-probablement-la-fin-annas-archive-perd-lacces-a-ses-serveurs-et-annonce-sa-fermeture-mais-tout-nest-peut-etre-pas-perdu.html\">Numerama</a> · <a href=\"https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Gemini Titanium : un modèle de Google dédié à la cybersécurité",
-     "rubrique": "Sécurité",
-     "debut": 18.43,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense"
-      }
-     ]
-    },
-    {
-     "titre": "PHP : une troisième vague de correctifs critiques",
-     "rubrique": "Sécurité",
-     "debut": 62.74,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques"
-      }
-     ]
-    },
-    {
-     "titre": "GhostBroker : un logiciel malveillant Android qui embarque 133 failles",
-     "rubrique": "Sécurité",
-     "debut": 95.81,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
-      }
-     ]
-    },
-    {
-     "titre": "Un réseau de recrutement militaire russe exploitait l'IA",
-     "rubrique": "Sécurité",
-     "debut": 127.8,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia"
-      }
-     ]
-    },
-    {
-     "titre": "Cloudflare : le web est désormais dominé à 60 % par les robots",
-     "rubrique": "IA",
-     "debut": 163.34,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/sciences/2402971-en-2026-leclipse-solaire-totale-du-12-aout-a-mis-internet-sur-pause-243-de-trafic-en-moins-en-france.html"
-      }
-     ]
-    },
-    {
-     "titre": "Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-     "rubrique": "IA",
-     "debut": 205.9,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok"
-      }
-     ]
-    },
-    {
-     "titre": "Meta lance Muse Video 2 et Muse Image 2",
-     "rubrique": "IA",
-     "debut": 239.21,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia"
-      }
-     ]
-    },
-    {
-     "titre": "Replit rachète Cline, l'agent de programmation open source",
-     "rubrique": "Développement",
-     "debut": 274.44,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia"
-      }
-     ]
-    },
-    {
-     "titre": "Outlook classique : Microsoft prolonge le support jusqu'en 2035",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 309.19,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/applications-developpement/microsoft-prolonge-le-support-d-outlook-classique-jusqu-en-2035"
-      }
-     ]
-    },
-    {
-     "titre": "Oracle regroupe cloud et IA dans ses Cloud Universal Credits",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 347.38,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia"
-      }
-     ]
-    },
-    {
-     "titre": "Google Cloud publie une architecture pour les agents vocaux et vidéo",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 378.41,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux"
-      }
-     ]
-    },
-    {
-     "titre": "Quatre États américains veulent faire suspendre les IA les plus dangereuses",
-     "rubrique": "Business et régulation",
-     "debut": 407.11,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/"
-      },
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Databricks lève 4 milliards de dollars",
-     "rubrique": "Business et régulation",
-     "debut": 443.76,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md"
-      }
-     ]
-    },
-    {
-     "titre": "Anna's Archive annonce sa fermeture",
-     "rubrique": "Business et régulation",
-     "debut": 475.99,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2403185-cest-probablement-la-fin-annas-archive-perd-lacces-a-ses-serveurs-et-annonce-sa-fermeture-mais-tout-nest-peut-etre-pas-perdu.html"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/"
       }
      ]
     }

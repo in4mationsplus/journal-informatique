@@ -1,5 +1,120 @@
 [
  {
+  "titre": "Journal du jeudi 24 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-24-midi.mp3",
+  "date": "Thu, 24 Dec 2026 11:05:43 +0000",
+  "taille": 2223360,
+  "duree": 371,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
+    "rubrique": "Sécurité",
+    "debut": 17.59,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+     }
+    ]
+   },
+   {
+    "titre": "MongoDB : une faille critique dans Ops Manager",
+    "rubrique": "Sécurité",
+    "debut": 59.88,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+     }
+    ]
+   },
+   {
+    "titre": "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
+    "rubrique": "Sécurité",
+    "debut": 98.52,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html"
+     }
+    ]
+   },
+   {
+    "titre": "Des cybercriminels délèguent leurs attaques à des agents d'IA",
+    "rubrique": "Sécurité",
+    "debut": 138.14,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia"
+     }
+    ]
+   },
+   {
+    "titre": "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
+    "rubrique": "IA",
+    "debut": 179.64,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI reprend les tests de son modèle EIM1",
+    "rubrique": "IA",
+    "debut": 216.0,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage"
+     }
+    ]
+   },
+   {
+    "titre": "GPT 6.3 Astra et les documents déchiquetés",
+    "rubrique": "IA",
+    "debut": 254.35,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
+    "rubrique": "IA",
+    "debut": 290.59,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html"
+     }
+    ]
+   },
+   {
+    "titre": "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
+    "rubrique": "Business et régulation",
+    "debut": 325.85,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-midi.mp3"
+ },
+ {
   "titre": "Journal du jeudi 24 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-24-matin.mp3",
   "date": "Thu, 24 Dec 2026 05:05:03 +0000",
@@ -2516,191 +2631,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-soir.mp3"
- },
- {
-  "titre": "Journal du jeudi 17 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-17-midi.mp3",
-  "date": "Thu, 17 Dec 2026 11:05:26 +0000",
-  "taille": 3046608,
-  "duree": 508,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Gemini Titanium : un modèle de Google dédié à la cybersécurité",
-    "rubrique": "Sécurité",
-    "debut": 18.43,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense"
-     }
-    ]
-   },
-   {
-    "titre": "PHP : une troisième vague de correctifs critiques",
-    "rubrique": "Sécurité",
-    "debut": 62.74,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques"
-     }
-    ]
-   },
-   {
-    "titre": "GhostBroker : un logiciel malveillant Android qui embarque 133 failles",
-    "rubrique": "Sécurité",
-    "debut": 95.81,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
-     }
-    ]
-   },
-   {
-    "titre": "Un réseau de recrutement militaire russe exploitait l'IA",
-    "rubrique": "Sécurité",
-    "debut": 127.8,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Cloudflare : le web est désormais dominé à 60 % par les robots",
-    "rubrique": "IA",
-    "debut": 163.34,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/agents-ia-claude-depasse-chatgpt-dans-un-web-desormais-domine-a-60-par-les-bots-510389.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/sciences/2402971-en-2026-leclipse-solaire-totale-du-12-aout-a-mis-internet-sur-pause-243-de-trafic-en-moins-en-france.html"
-     }
-    ]
-   },
-   {
-    "titre": "Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-    "rubrique": "IA",
-    "debut": 205.9,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok"
-     }
-    ]
-   },
-   {
-    "titre": "Meta lance Muse Video 2 et Muse Image 2",
-    "rubrique": "IA",
-    "debut": 239.21,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia"
-     }
-    ]
-   },
-   {
-    "titre": "Replit rachète Cline, l'agent de programmation open source",
-    "rubrique": "Développement",
-    "debut": 274.44,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Outlook classique : Microsoft prolonge le support jusqu'en 2035",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 309.19,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/microsoft-prolonge-le-support-d-outlook-classique-jusqu-en-2035"
-     }
-    ]
-   },
-   {
-    "titre": "Oracle regroupe cloud et IA dans ses Cloud Universal Credits",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 347.38,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Google Cloud publie une architecture pour les agents vocaux et vidéo",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 378.41,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux"
-     }
-    ]
-   },
-   {
-    "titre": "Quatre États américains veulent faire suspendre les IA les plus dangereuses",
-    "rubrique": "Business et régulation",
-    "debut": 407.11,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Databricks lève 4 milliards de dollars",
-    "rubrique": "Business et régulation",
-    "debut": 443.76,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md"
-     }
-    ]
-   },
-   {
-    "titre": "Anna's Archive annonce sa fermeture",
-    "rubrique": "Business et régulation",
-    "debut": 475.99,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2403185-cest-probablement-la-fin-annas-archive-perd-lacces-a-ses-serveurs-et-annonce-sa-fermeture-mais-tout-nest-peut-etre-pas-perdu.html"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-midi.mp3"
  }
 ]
