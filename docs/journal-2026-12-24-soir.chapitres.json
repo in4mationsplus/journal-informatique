@@ -1,0 +1,89 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.62,
+   "title": "PaperCut : des attaques assistées par IA et un correctif annoncé",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
+  },
+  {
+   "startTime": 65.98,
+   "title": "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  {
+   "startTime": 106.03,
+   "title": "Fuites de données revendiquées en France",
+   "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/"
+  },
+  {
+   "startTime": 151.54,
+   "title": "BNP Paribas Factor suspend son portail",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles"
+  },
+  {
+   "startTime": 192.67,
+   "title": "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
+   "url": "https://securite.developpez.com/actu/390487/Le-fournisseur-d-infrastructures-Internet-Cloudflare-a-enregistre-une-hausse-de-3-000-pourcent-des-appels-lies-a-des-cyberattaques-en-decembre-2026-alors-que-le-piratage-assiste-par-IA-prend-le-dessus/"
+  },
+  {
+   "startTime": 236.54,
+   "title": "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
+   "url": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 284.38,
+   "title": "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
+   "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees"
+  },
+  {
+   "startTime": 325.61,
+   "title": "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/"
+  },
+  {
+   "startTime": 367.42,
+   "title": "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/"
+  },
+  {
+   "startTime": 414.48,
+   "title": "Cohere finalise sa fusion avec Aleph Alpha",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha"
+  },
+  {
+   "startTime": 452.5,
+   "title": "OpenAI abandonne les Mac Intel le 15 janvier",
+   "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel"
+  },
+  {
+   "startTime": 492.17,
+   "title": "Quantification : un test de douze versions de Qwen4-35B-A3B",
+   "url": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/"
+  },
+  {
+   "startTime": 531.46,
+   "title": "VAST Data lance DataEnclave pour l'informatique confidentielle",
+   "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM"
+  },
+  {
+   "startTime": 571.44,
+   "title": "Oracle envisagerait de supprimer plus de 41 000 emplois",
+   "url": "https://emploi.developpez.com/actu/390488/Oracle-envisagerait-de-supprimer-plus-de-41-000-emplois-supplementaires-afin-de-ramener-ses-effectifs-sous-la-barre-des-100-000-dans-le-cadre-d-un-pari-de-95-milliards-de-dollars-sur-l-IA/"
+  },
+  {
+   "startTime": 608.54,
+   "title": "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
+   "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/"
+  },
+  {
+   "startTime": 650.64,
+   "title": "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
+   "url": "https://droit.developpez.com/actu/390486/Donald-Trump-avertit-que-la-loi-adoptee-par-le-Congres-pour-renforcer-les-controles-a-l-exportation-des-puces-IA-avancees-pourrait-declencher-une-guerre-commerciale-a-grande-echelle-voire-pire/"
+  }
+ ]
+}

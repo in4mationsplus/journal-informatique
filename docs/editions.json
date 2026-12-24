@@ -1,5 +1,229 @@
 [
  {
+  "titre": "Journal du jeudi 24 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-24-soir.mp3",
+  "date": "Thu, 24 Dec 2026 17:06:53 +0000",
+  "taille": 4140720,
+  "duree": 690,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "PaperCut : des attaques assistées par IA et un correctif annoncé",
+    "rubrique": "Sécurité",
+    "debut": 17.62,
+    "liens": [
+     {
+      "source": "CERT-FR alertes",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
+    "rubrique": "Sécurité",
+    "debut": 65.98,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+     }
+    ]
+   },
+   {
+    "titre": "Fuites de données revendiquées en France",
+    "rubrique": "Sécurité",
+    "debut": 106.03,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/"
+     }
+    ]
+   },
+   {
+    "titre": "BNP Paribas Factor suspend son portail",
+    "rubrique": "Sécurité",
+    "debut": 151.54,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles"
+     }
+    ]
+   },
+   {
+    "titre": "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
+    "rubrique": "Sécurité",
+    "debut": 192.67,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/390487/Le-fournisseur-d-infrastructures-Internet-Cloudflare-a-enregistre-une-hausse-de-3-000-pourcent-des-appels-lies-a-des-cyberattaques-en-decembre-2026-alors-que-le-piratage-assiste-par-IA-prend-le-dessus/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/390493/Des-cyberattaques-a-base-d-IA-sont-a-l-origine-de-la-panne-massive-subie-par-Allstate-Elles-font-suite-a-la-suppression-de-centaines-de-postes-dont-ceux-de-membres-de-ses-equipes-de-support-IT/"
+     }
+    ]
+   },
+   {
+    "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
+    "rubrique": "IA",
+    "debut": 236.54,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/"
+     }
+    ]
+   },
+   {
+    "titre": "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
+    "rubrique": "IA",
+    "debut": 284.38,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
+    "rubrique": "IA",
+    "debut": 325.61,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
+    "rubrique": "IA",
+    "debut": 367.42,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390479/OpenAI-lance-GPT-6-2-Cyber-un-modele-d-IA-specialise-et-restreint-concu-pour-detecter-et-corriger-des-vulnerabilites-destine-aux-chercheurs-en-cybersecurite-pour-des-tests-offensifs-autorises/"
+     }
+    ]
+   },
+   {
+    "titre": "Cohere finalise sa fusion avec Aleph Alpha",
+    "rubrique": "IA",
+    "debut": 414.48,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI abandonne les Mac Intel le 15 janvier",
+    "rubrique": "Développement",
+    "debut": 452.5,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel"
+     }
+    ]
+   },
+   {
+    "titre": "Quantification : un test de douze versions de Qwen4-35B-A3B",
+    "rubrique": "Développement",
+    "debut": 492.17,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/"
+     }
+    ]
+   },
+   {
+    "titre": "VAST Data lance DataEnclave pour l'informatique confidentielle",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 531.46,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM"
+     }
+    ]
+   },
+   {
+    "titre": "Oracle envisagerait de supprimer plus de 41 000 emplois",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 571.44,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://emploi.developpez.com/actu/390488/Oracle-envisagerait-de-supprimer-plus-de-41-000-emplois-supplementaires-afin-de-ramener-ses-effectifs-sous-la-barre-des-100-000-dans-le-cadre-d-un-pari-de-95-milliards-de-dollars-sur-l-IA/"
+     }
+    ]
+   },
+   {
+    "titre": "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
+    "rubrique": "Business et régulation",
+    "debut": 608.54,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees"
+     }
+    ]
+   },
+   {
+    "titre": "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
+    "rubrique": "Business et régulation",
+    "debut": 650.64,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390486/Donald-Trump-avertit-que-la-loi-adoptee-par-le-Congres-pour-renforcer-les-controles-a-l-exportation-des-puces-IA-avancees-pourrait-declencher-une-guerre-commerciale-a-grande-echelle-voire-pire/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-soir.mp3"
+ },
+ {
   "titre": "Journal du jeudi 24 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-24-midi.mp3",
   "date": "Thu, 24 Dec 2026 11:05:43 +0000",
@@ -2456,180 +2680,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-18-matin.mp3"
- },
- {
-  "titre": "Journal du jeudi 17 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-17-soir.mp3",
-  "date": "Thu, 17 Dec 2026 17:05:28 +0000",
-  "taille": 2322432,
-  "duree": 387,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Dirty Wrap : une faille du noyau Linux donne les droits root",
-    "rubrique": "Sécurité",
-    "debut": 19.8,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/"
-     }
-    ]
-   },
-   {
-    "titre": "PHP : cinq failles critiques corrigées",
-    "rubrique": "Sécurité",
-    "debut": 72.77,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/php-publie-un-3e-correctif-critique-en-deux-mois-attention-a-la-confusion-sur-les-cve-et-a-la-fin-de-php-8-2-510444.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-     }
-    ]
-   },
-   {
-    "titre": "Pare-feu Cisco : l'Anssi rappelle que les correctifs de septembre ne suffisent pas",
-    "rubrique": "Sécurité",
-    "debut": 126.02,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee"
-     },
-     {
-      "source": "CERT-FR alertes",
-      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
-     }
-    ]
-   },
-   {
-    "titre": "SAP NetWeaver et Windows : deux failles désormais exploitées",
-    "rubrique": "Sécurité",
-    "debut": 163.2,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-     }
-    ]
-   },
-   {
-    "titre": "Mistral et Perplexity publient de nouveaux modèles",
-    "rubrique": "IA",
-    "debut": 210.55,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic et Arm veulent standardiser le pilotage d'équipements par les agents IA",
-    "rubrique": "IA",
-    "debut": 253.78,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques"
-     }
-    ]
-   },
-   {
-    "titre": "Agents de développement : Cohere lance North Code, JetBrains lance Kite",
-    "rubrique": "Développement",
-    "debut": 288.5,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/"
-     }
-    ]
-   },
-   {
-    "titre": "TikTok : 1,91 milliard d'euros d'amende de Bruxelles pour conception addictive",
-    "rubrique": "Business et régulation",
-    "debut": 323.18,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/regulation-algorithmique-lamende-de-19-milliard-deuros-contre-tiktok-impose-le-safety-by-design-510450.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
-     }
-    ]
-   },
-   {
-    "titre": "Gemini pour les enfants : Google paierait un milliard de dollars à la FTC",
-    "rubrique": "Business et régulation",
-    "debut": 360.24,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390227/La-FTC-oblige-Google-a-payer-la-somme-record-de-1-milliard-pour-regler-les-accusations-de-violation-de-la-loi-protegeant-la-vie-privee-des-enfants-en-activant-par-defaut-Gemini-pour-les-enfants/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-17-soir.mp3"
  }
 ]
