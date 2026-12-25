@@ -1,5 +1,65 @@
 [
  {
+  "titre": "Journal du vendredi 25 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-25-soir.mp3",
+  "date": "Fri, 25 Dec 2026 17:04:32 +0000",
+  "taille": 1241280,
+  "duree": 207,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Anacron : une porte dérobée vieille d'un an dans Debian",
+    "rubrique": "Sécurité",
+    "debut": 18.91,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+     }
+    ]
+   },
+   {
+    "titre": "Cyberattaques en série à Noël en France",
+    "rubrique": "Sécurité",
+    "debut": 65.3,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
+     }
+    ]
+   },
+   {
+    "titre": "Boris Cherny et la « singularité logicielle »",
+    "rubrique": "Développement",
+    "debut": 109.1,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/"
+     }
+    ]
+   },
+   {
+    "titre": "Texas : un projet de loi pour refuser la personnalité juridique aux IA",
+    "rubrique": "Business et régulation",
+    "debut": 153.1,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-soir.mp3"
+ },
+ {
   "titre": "Journal du vendredi 25 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-25-midi.mp3",
   "date": "Fri, 25 Dec 2026 11:03:55 +0000",
@@ -2261,191 +2321,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-matin.mp3"
- },
- {
-  "titre": "Journal du vendredi 18 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-18-soir.mp3",
-  "date": "Fri, 18 Dec 2026 17:06:20 +0000",
-  "taille": 3834432,
-  "duree": 639,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Barracuda et Wallix : deux failles critiques côté sécurité",
-    "rubrique": "Sécurité",
-    "debut": 18.14,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Cyberhebdo : 99 cyberattaques, l'énergie polonaise dans la tourmente",
-    "rubrique": "Sécurité",
-    "debut": 74.83,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026"
-     }
-    ]
-   },
-   {
-    "titre": "L'Anssi renforce ses recommandations sur RSA et courbes elliptiques",
-    "rubrique": "Sécurité",
-    "debut": 121.13,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc"
-     }
-    ]
-   },
-   {
-    "titre": "GPT-6.3 Astra : un test de référence retiré, des démonstrations exagérées",
-    "rubrique": "IA",
-    "debut": 170.28,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2404149-il-a-empoche-plus-dargent-quil-ny-a-detoiles-dans-lunivers-gpt-6-3-astra-pulverise-un-test-de-reference-de-lia-et-lui-ote-tout-interet.html"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic offre jusqu'à 100 millions de dollars aux biologistes",
-    "rubrique": "IA",
-    "debut": 224.57,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/"
-     }
-    ]
-   },
-   {
-    "titre": "Meta prépare Muse for Enterprise pour les grands comptes",
-    "rubrique": "IA",
-    "debut": 267.5,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes"
-     }
-    ]
-   },
-   {
-    "titre": "Excel : annuler une à une les modifications de Copilot",
-    "rubrique": "IA",
-    "debut": 308.81,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/excel-vous-permet-desormais-dannuler-les-modifications-apportees-individuellement-par-copilot-mais-avec-des-limites-510558.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Opencode Desktop abandonne Electron pour une architecture native en Rust",
-    "rubrique": "Développement",
-    "debut": 347.02,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/"
-     }
-    ]
-   },
-   {
-    "titre": "Firefox sur Linux : installer la version de son choix",
-    "rubrique": "Développement",
-    "debut": 392.14,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/"
-     }
-    ]
-   },
-   {
-    "titre": "Pourquoi l'IA qui code rend les testeurs indispensables",
-    "rubrique": "Développement",
-    "debut": 431.95,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/tribune/ingo-philipp-uipath-pourquoi-lia-qui-code-rend-les-testeurs-indispensables-509745.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Électricité : les centres de données menacent la stabilité du réseau américain",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 470.09,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia : le contrôle des exportations de puces vers la Chine se durcit",
-    "rubrique": "Business et régulation",
-    "debut": 513.89,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud"
-     }
-    ]
-   },
-   {
-    "titre": "Meta perd son recours contre Ofcom, Windscribe quitte le Canada",
-    "rubrique": "Business et régulation",
-    "debut": 558.72,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390280/Le-fournisseur-de-VPN-Windscribe-demenage-son-siege-social-hors-du-Canada-apres-11-ans-d-activite-a-la-suite-de-l-adoption-du-projet-de-loi-C-22-qui-impose-la-conservation-des-metadonnees-des-utilisateurs/"
-     }
-    ]
-   },
-   {
-    "titre": "Qualcomm supprime des postes dans le monde et chez Alphawave",
-    "rubrique": "Business et régulation",
-    "debut": 600.19,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/qualcomm-confirme-des-suppressions-de-postes-dans-le-monde-et-chez-alphawave"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-18-soir.mp3"
  }
 ]

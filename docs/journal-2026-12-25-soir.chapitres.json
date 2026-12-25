@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.91,
+   "title": "Anacron : une porte dérobée vieille d'un an dans Debian",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+  },
+  {
+   "startTime": 65.3,
+   "title": "Cyberattaques en série à Noël en France",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
+  },
+  {
+   "startTime": 109.1,
+   "title": "Boris Cherny et la « singularité logicielle »",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/"
+  },
+  {
+   "startTime": 153.1,
+   "title": "Texas : un projet de loi pour refuser la personnalité juridique aux IA",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/"
+  }
+ ]
+}
