@@ -1,0 +1,24 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.02,
+   "title": "Amendes.gouv.fr : une fuite revendiquée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+  },
+  {
+   "startTime": 76.46,
+   "title": "Singapour : 1,1 million de personnes touchées dans la santé",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+  },
+  {
+   "startTime": 126.1,
+   "title": "PowerToys 0.103 : plus de fiabilité",
+   "url": "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/"
+  }
+ ]
+}
