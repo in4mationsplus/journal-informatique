@@ -1,0 +1,7 @@
+Bonjour, voici le journal informatique de midi, ce vendredi 25 décembre 2026. Peu de nouveautés aujourd'hui : une faille dans des guirlandes de Noël connectées.
+
+Rubrique sécurité.
+
+Un chercheur nommé Sammy Azdoufal a démontré qu'une faille dans l'application GoveeHome permettait de prendre le contrôle de 37 millions de guirlandes de Noël et d'autres objets connectés de la marque Govee. Ce qui rend l'affaire intéressante pour un informaticien, c'est que ces équipements grand public ne restent pas à la maison : on en trouve jusque dans des sites professionnels, notamment chez SpaceX et à Disney World. Le message pour les entreprises est clair : un simple objet décoratif connecté au réseau est une surface d'attaque, et il vaut la peine d'inventorier ce qui s'y branche.
+
+C'est tout pour ce journal de midi, joyeux Noël et bonne route.
