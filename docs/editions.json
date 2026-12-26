@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du samedi 26 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-26-matin.mp3",
+  "date": "Sat, 26 Dec 2026 05:04:42 +0000",
+  "taille": 686448,
+  "duree": 114,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Windows 11 : un pilote NVMe natif pour les SSD",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 15.96,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/"
+     }
+    ]
+   },
+   {
+    "titre": "Tri des candidatures par IA : syndicats et étudiants réclament une régulation",
+    "rubrique": "Business et régulation",
+    "debut": 67.73,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-matin.mp3"
+ },
+ {
   "titre": "Journal du vendredi 25 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-25-soir.mp3",
   "date": "Fri, 25 Dec 2026 17:04:32 +0000",
@@ -2217,109 +2255,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-midi.mp3"
- },
- {
-  "titre": "Journal du samedi 19 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-19-matin.mp3",
-  "date": "Sat, 19 Dec 2026 05:04:38 +0000",
-  "taille": 2180016,
-  "duree": 363,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Quest Diagnostics : 2,45 millions de patients concernés",
-    "rubrique": "Sécurité",
-    "debut": 19.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-     }
-    ]
-   },
-   {
-    "titre": "FreshBooks hors ligne après une menace de sécurité",
-    "rubrique": "Sécurité",
-    "debut": 63.29,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-     }
-    ]
-   },
-   {
-    "titre": "Orlen et Tauron visés par des cyberattaques en Pologne",
-    "rubrique": "Sécurité",
-    "debut": 105.55,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-     }
-    ]
-   },
-   {
-    "titre": "1Password : une faille d'extension de navigateur pourrait divulguer des données",
-    "rubrique": "Sécurité",
-    "debut": 143.16,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-     }
-    ]
-   },
-   {
-    "titre": "Gemini Helium : Google vise les architectures multi-agents",
-    "rubrique": "IA",
-    "debut": 183.31,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents"
-     }
-    ]
-   },
-   {
-    "titre": "IAM : six tendances pour 2027",
-    "rubrique": "IA",
-    "debut": 227.3,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027"
-     }
-    ]
-   },
-   {
-    "titre": "Linux Mint 27 « Adrien » est disponible",
-    "rubrique": "Développement",
-    "debut": 270.26,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/"
-     }
-    ]
-   },
-   {
-    "titre": "CetraFS : un stockage partagé pour Proxmox, façon VMFS",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 315.82,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-matin.mp3"
  }
 ]

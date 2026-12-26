@@ -7,6 +7,15 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 26 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-26-matin.mp3</guid>
+<pubDate>Sat, 26 Dec 2026 05:04:42 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-matin.mp3" length="686448" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-26-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Windows 11 : un pilote NVMe natif pour les SSD&lt;/b&gt; — &lt;a href="https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Tri des candidatures par IA : syndicats et étudiants réclament une régulation&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du vendredi 25 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-25-soir.mp3</guid>
 <pubDate>Fri, 25 Dec 2026 17:04:32 +0000</pubDate>
@@ -302,21 +311,6 @@
 &lt;p&gt;&lt;b&gt;[IA] Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[IA] OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Rachat de SFR : les accords sont signés&lt;/b&gt; — &lt;a href="https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 19 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-19-matin.mp3</guid>
-<pubDate>Sat, 19 Dec 2026 05:04:38 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-matin.mp3" length="2180016" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-19-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Quest Diagnostics : 2,45 millions de patients concernés&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] FreshBooks hors ligne après une menace de sécurité&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Orlen et Tauron visés par des cyberattaques en Pologne&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] 1Password : une faille d'extension de navigateur pourrait divulguer des données&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Gemini Helium : Google vise les architectures multi-agents&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] IAM : six tendances pour 2027&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] CetraFS : un stockage partagé pour Proxmox, façon VMFS&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Linux Mint 27 « Adrien » est disponible&lt;/b&gt; — &lt;a href="https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
