@@ -1,0 +1,18 @@
+{
+  "introduction": "Bonjour, voici le journal du samedi 26 décembre 2026, édition du matin. Peu de nouveautés ce matin : un pilote natif pour les disques SSD sous Windows 11, et une demande de régulation du tri des candidatures par intelligence artificielle.",
+  "sujets": [
+    {
+      "titre": "Windows 11 : un pilote NVMe natif pour les SSD",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [1],
+      "texte": "Microsoft prévoit d'intégrer dans Windows 11 un pilote NVMe natif. NVMe est le protocole utilisé par les disques SSD rapides. Jusqu'ici, Windows passait par une ancienne couche d'émulation SCSI, un héritage des disques durs classiques. Le nouveau pilote la remplace par une prise en charge directe du protocole. D'après l'annonce, cette mise à jour doit améliorer nettement les performances des SSD et réduire l'utilisation du processeur. Pour un informaticien, c'est une bonne nouvelle pour les postes de travail et les machines qui font beaucoup d'accès disque, comme les compilations, les bases de données locales ou la virtualisation. Il faudra toutefois attendre les mesures réelles pour juger de l'ampleur du gain. Certains commentateurs notent que Microsoft répond enfin à un besoin réel."
+    },
+    {
+      "titre": "Tri des candidatures par IA : syndicats et étudiants réclament une régulation",
+      "rubrique": "Business et régulation",
+      "articles": [2],
+      "texte": "Des organisations syndicales importantes et des représentants d'étudiants alertent sur l'opacité du tri automatisé des candidatures par intelligence artificielle. Ils demandent une supervision humaine obligatoire, à la suite de rapports faisant état de rejets injustifiés dus à des erreurs de l'IA. Plusieurs cadres législatifs récents, notamment au Canada et dans l'Union européenne, vont dans ce sens. La question est de savoir si un être humain lit réellement chaque dossier. Pour les informaticiens, le sujet les concerne doublement : comme candidats, dont le profil peut être écarté sans explication, et comme concepteurs ou intégrateurs de ces outils, qui devront probablement prévoir transparence et contrôle humain."
+    }
+  ],
+  "conclusion": "Voilà pour ce matin, bonne route et bonne journée."
+}
