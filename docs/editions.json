@@ -1,5 +1,32 @@
 [
  {
+  "titre": "Journal du samedi 26 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-26-midi.mp3",
+  "date": "Sat, 26 Dec 2026 11:04:35 +0000",
+  "taille": 410688,
+  "duree": 68,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Amendes : le paiement en ligne reste suspendu après le piratage",
+    "rubrique": "Sécurité",
+    "debut": 12.02,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-midi.mp3"
+ },
+ {
   "titre": "Journal du samedi 26 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-26-matin.mp3",
   "date": "Sat, 26 Dec 2026 05:04:42 +0000",
@@ -2184,76 +2211,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-soir.mp3"
- },
- {
-  "titre": "Journal du samedi 19 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-19-midi.mp3",
-  "date": "Sat, 19 Dec 2026 11:04:39 +0000",
-  "taille": 1229040,
-  "duree": 205,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Anthropic bride davantage Claude en recherche sur l'IA",
-    "rubrique": "IA",
-    "debut": 16.32,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html"
-     }
-    ]
-   },
-   {
-    "titre": "Levent Alpöge, d'Anthropic, s'excuse après un appel au boycott",
-    "rubrique": "IA",
-    "debut": 58.87,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html"
-     }
-    ]
-   },
-   {
-    "titre": "Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA",
-    "rubrique": "IA",
-    "debut": 94.78,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct",
-    "rubrique": "IA",
-    "debut": 127.61,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html"
-     }
-    ]
-   },
-   {
-    "titre": "Rachat de SFR : les accords sont signés",
-    "rubrique": "Business et régulation",
-    "debut": 161.38,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-midi.mp3"
  }
 ]

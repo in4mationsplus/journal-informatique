@@ -7,6 +7,14 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 26 décembre 2026, édition de midi</title>
+<guid isPermaLink="false">journal-2026-12-26-midi.mp3</guid>
+<pubDate>Sat, 26 Dec 2026 11:04:35 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-midi.mp3" length="410688" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-26-midi.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Amendes : le paiement en ligne reste suspendu après le piratage&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 26 décembre 2026, édition du matin</title>
 <guid isPermaLink="false">journal-2026-12-26-matin.mp3</guid>
 <pubDate>Sat, 26 Dec 2026 05:04:42 +0000</pubDate>
@@ -299,18 +307,6 @@
 &lt;p&gt;&lt;b&gt;[IA] Google lance Gemini Live 1 et Duplex 1&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Développement] Ladybird gère désormais les extensions&lt;/b&gt; — &lt;a href="https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] SFR : l'avenir des 8 000 salariés se précise&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 19 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-19-midi.mp3</guid>
-<pubDate>Sat, 19 Dec 2026 11:04:39 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-midi.mp3" length="1229040" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-19-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[IA] Anthropic bride davantage Claude en recherche sur l'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Levent Alpöge, d'Anthropic, s'excuse après un appel au boycott&lt;/b&gt; — &lt;a href="https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Neel Nanda quitte Google DeepMind et appelle à ralentir l'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] OpenAI dévoile GPT-Live-1.2, un ChatGPT qui écoute et regarde en direct&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Rachat de SFR : les accords sont signés&lt;/b&gt; — &lt;a href="https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
