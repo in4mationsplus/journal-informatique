@@ -1,0 +1,14 @@
+{
+ "introduction": "Bonjour, voici le journal informatique du samedi 26 décembre 2026, édition de midi. Peu de nouveautés ce matin : on fait le point sur le piratage du site des amendes.",
+ "sujets": [
+  {
+   "titre": "Amendes : le paiement en ligne reste suspendu après le piratage",
+   "rubrique": "Sécurité",
+   "articles": [
+    3
+   ],
+   "texte": "On revient sur la fuite de données revendiquée sur le site des amendes, avec des précisions nouvelles. Le paiement en ligne des amendes est suspendu depuis le 24 décembre 2026, après la diffusion de données liées à 2,7 millions de contraventions. Concrètement, les automobilistes concernés ne peuvent plus régler leurs procès-verbaux par internet pendant les fêtes. Et surtout, les délais de paiement, eux, n'ont pas bougé : la majoration continue de courir malgré l'impossibilité de payer en ligne. Pour un informaticien, l'épisode rappelle qu'un incident de sécurité sur un service public a des conséquences très concrètes pour les usagers, et que la suspension d'un service n'arrête pas les échéances légales qui y sont attachées. Si vous êtes concerné, mieux vaut ne pas attendre une reprise du service pour vous occuper de votre amende, et rester prudent face aux messages qui prétendraient vous réclamer un paiement."
+  }
+ ],
+ "conclusion": "Voilà pour cette édition de midi, bonne fin de journée."
+}
