@@ -1,0 +1,34 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.02,
+   "title": "Coinbase : un vol de fonds le jour de Noël",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+  },
+  {
+   "startTime": 57.36,
+   "title": "Orlando Health : une cyberattaque assistée par IA",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+  },
+  {
+   "startTime": 93.05,
+   "title": "Neutrino-2 : un modèle de raisonnement de 4,8 gigaoctets",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390527/Fermion-Research-lance-Neutrino-2-un-modele-de-raisonnement-de-26-4-milliards-de-parametres-reduit-a-4-8-Go-soit-11-fois-plus-petit-que-ses-poids-en-16-bits/"
+  },
+  {
+   "startTime": 127.03,
+   "title": "ChatGPT et Codex ne composent plus de musique en code",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/"
+  },
+  {
+   "startTime": 164.62,
+   "title": "Kali Linux 2026.4 : dernière version de l'année",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+  }
+ ]
+}

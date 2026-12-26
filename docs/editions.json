@@ -1,5 +1,76 @@
 [
  {
+  "titre": "Journal du samedi 26 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-26-soir.mp3",
+  "date": "Sat, 26 Dec 2026 17:04:40 +0000",
+  "taille": 1235376,
+  "duree": 206,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Coinbase : un vol de fonds le jour de Noël",
+    "rubrique": "Sécurité",
+    "debut": 18.02,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+     }
+    ]
+   },
+   {
+    "titre": "Orlando Health : une cyberattaque assistée par IA",
+    "rubrique": "Sécurité",
+    "debut": 57.36,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+     }
+    ]
+   },
+   {
+    "titre": "Neutrino-2 : un modèle de raisonnement de 4,8 gigaoctets",
+    "rubrique": "IA",
+    "debut": 93.05,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390527/Fermion-Research-lance-Neutrino-2-un-modele-de-raisonnement-de-26-4-milliards-de-parametres-reduit-a-4-8-Go-soit-11-fois-plus-petit-que-ses-poids-en-16-bits/"
+     }
+    ]
+   },
+   {
+    "titre": "ChatGPT et Codex ne composent plus de musique en code",
+    "rubrique": "IA",
+    "debut": 127.03,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/"
+     }
+    ]
+   },
+   {
+    "titre": "Kali Linux 2026.4 : dernière version de l'année",
+    "rubrique": "Développement",
+    "debut": 164.62,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-soir.mp3"
+ },
+ {
   "titre": "Journal du samedi 26 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-26-midi.mp3",
   "date": "Sat, 26 Dec 2026 11:04:35 +0000",
@@ -2113,103 +2184,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-matin.mp3"
- },
- {
-  "titre": "Journal du samedi 19 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-19-soir.mp3",
-  "date": "Sat, 19 Dec 2026 17:05:48 +0000",
-  "taille": 1581120,
-  "duree": 264,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "De faux correctifs piégés sur GitHub",
-    "rubrique": "Sécurité",
-    "debut": 19.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-     }
-    ]
-   },
-   {
-    "titre": "Konami : jusqu'à 2,24 millions de comptes concernés",
-    "rubrique": "Sécurité",
-    "debut": 58.56,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-     }
-    ]
-   },
-   {
-    "titre": "Nouvelle série de fuites de données en France",
-    "rubrique": "Sécurité",
-    "debut": 95.47,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/banque-alimentaire-pirate/"
-     }
-    ]
-   },
-   {
-    "titre": "Google lance Gemini Live 1 et Duplex 1",
-    "rubrique": "IA",
-    "debut": 139.56,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/"
-     }
-    ]
-   },
-   {
-    "titre": "Ladybird gère désormais les extensions",
-    "rubrique": "Développement",
-    "debut": 182.33,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"
-     }
-    ]
-   },
-   {
-    "titre": "SFR : l'avenir des 8 000 salariés se précise",
-    "rubrique": "Business et régulation",
-    "debut": 222.72,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-19-soir.mp3"
  }
 ]

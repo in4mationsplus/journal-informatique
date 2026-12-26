@@ -1,0 +1,19 @@
+Bonsoir, voici le journal informatique du samedi 26 décembre 2026, édition du soir. Au programme : une attaque assistée par intelligence artificielle contre un hôpital américain, un vol de fonds chez Coinbase, un modèle de raisonnement miniature et la nouvelle version de Kali Linux.
+
+Rubrique sécurité.
+
+La plateforme d'échange de cryptomonnaies Coinbase a confirmé qu'une faille de sa plateforme a été exploitée le jour de Noël pour dérober des fonds appartenant à l'entreprise. Des retraits suspects de plus de 86 millions de dollars en cryptomonnaies avaient été signalés, et le chiffre de 80 millions de dollars circule également. Coinbase reconnaît donc officiellement l'attaque, ce qui la distingue des simples rumeurs qui couraient jusque-là. Pour un informaticien, l'épisode rappelle qu'une vulnérabilité exploitée pendant les fêtes, quand les équipes sont réduites, peut coûter très cher en très peu de temps. Les détails techniques de la faille n'ont pas encore été précisés.
+
+Le système de santé américain Orlando Health, en Floride, a confirmé que les perturbations récentes de son activité venaient d'une cyberattaque baptisée ARTEX, menée avec l'aide de l'intelligence artificielle. L'organisation a dû mettre ses systèmes informatiques hors ligne pour contenir l'incident. C'est un nouvel exemple d'attaque assistée par IA qui touche une structure de santé, un secteur où une panne informatique a des conséquences directes sur le fonctionnement des soins. Pour les équipes de sécurité, le message est de préparer des procédures de fonctionnement dégradé, capables de tenir quand les systèmes doivent être coupés rapidement.
+
+Rubrique ia.
+
+La société Fermion Research lance Neutrino-2, un modèle de raisonnement de 26,4 milliards de paramètres compressé pour tenir dans 4,8 gigaoctets, soit onze fois moins que ses poids d'origine en seize bits. Selon l'annonce, il est assez petit pour faire tourner un raisonneur de pointe sur un ordinateur portable sans ventilateur. Il s'appuie sur Inkling-2-Mini, un modèle de Thinking Machines Lab. Pour les développeurs, l'intérêt est de pouvoir exécuter un modèle capable de raisonner directement sur sa machine.
+
+Des utilisateurs de ChatGPT et de Codex, l'assistant de programmation d'OpenAI, expriment leur colère après une mise à jour récente. Depuis l'ajout d'un nouvel outil audio nommé Sound, les modèles refusent de composer de la musique sous forme de code Python, de fichiers MIDI ou de partitions. Le changement oblige à passer par des fichiers audio finis, générés par le nouvel outil. Développeurs et créateurs y voient une perte de souplesse, car le code ou le MIDI permettaient de modifier et de retravailler une composition. C'est un rappel qu'une mise à jour d'un service d'IA peut du jour au lendemain retirer une fonction sur laquelle on s'appuyait.
+
+Rubrique développement.
+
+La distribution Linux Kali, spécialisée dans les tests d'intrusion, publie sa version 2026.4, la dernière de l'année. Elle apporte cinq nouveaux outils de sécurité offensive et passe au bureau GNOME 51. De nombreuses mises à jour de sécurité sont incluses, et la prise en charge de Kali NetHunter, la déclinaison mobile de la distribution, est améliorée pour les montres connectées. Pour les professionnels de la sécurité qui utilisent Kali au quotidien, c'est l'occasion de mettre à jour leur environnement de travail et de découvrir les nouveaux outils au calme pendant la période des fêtes.
+
+C'était le journal du soir, merci de votre écoute et bonne fin de week-end.
