@@ -1,5 +1,65 @@
 [
  {
+  "titre": "Journal du dimanche 27 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-27-soir.mp3",
+  "date": "Sun, 27 Dec 2026 17:04:06 +0000",
+  "taille": 1043856,
+  "duree": 174,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Mistral AI : intrusion dans des sandboxes Vibe",
+    "rubrique": "Sécurité",
+    "debut": 18.82,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+     }
+    ]
+   },
+   {
+    "titre": "Vodafone : fuite de données chez des clients britanniques",
+    "rubrique": "Sécurité",
+    "debut": 62.5,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+     }
+    ]
+   },
+   {
+    "titre": "Rogers : fuite de données chez les clients internet et télévision",
+    "rubrique": "Sécurité",
+    "debut": 96.24,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+     }
+    ]
+   },
+   {
+    "titre": "L'inférence, le coût qui préoccupe les géants de l'IA",
+    "rubrique": "IA",
+    "debut": 131.64,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-27-soir.mp3"
+ },
+ {
   "titre": "Journal du samedi 26 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-26-soir.mp3",
   "date": "Sat, 26 Dec 2026 17:04:40 +0000",
@@ -2157,32 +2217,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-midi.mp3"
- },
- {
-  "titre": "Journal du dimanche 20 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-20-matin.mp3",
-  "date": "Sun, 20 Dec 2026 05:04:52 +0000",
-  "taille": 360432,
-  "duree": 60,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Piratage au Crédit mutuel Arkéa : 220 millions d'euros volés",
-    "rubrique": "Sécurité",
-    "debut": 12.48,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-matin.mp3"
  }
 ]

@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.82,
+   "title": "Mistral AI : intrusion dans des sandboxes Vibe",
+   "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+  },
+  {
+   "startTime": 62.5,
+   "title": "Vodafone : fuite de données chez des clients britanniques",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+  },
+  {
+   "startTime": 96.24,
+   "title": "Rogers : fuite de données chez les clients internet et télévision",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+  },
+  {
+   "startTime": 131.64,
+   "title": "L'inférence, le coût qui préoccupe les géants de l'IA",
+   "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html"
+  }
+ ]
+}
