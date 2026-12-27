@@ -1,0 +1,38 @@
+{
+  "introduction": "Bonsoir, voici le journal informatique du dimanche 27 décembre 2026, édition du soir. Au programme : une intrusion chez Mistral AI touchant des utilisateurs de Vibe, deux fuites de données chez les opérateurs Vodafone et Rogers, et une explication de l'inférence, au cœur de l'économie de l'IA.",
+  "sujets": [
+    {
+      "titre": "Mistral AI : intrusion dans des sandboxes Vibe",
+      "rubrique": "Sécurité",
+      "articles": [
+        8
+      ],
+      "texte": "Mistral AI a prévenu par courriel, le 24 décembre, certains utilisateurs de Vibe d'une intrusion. Un tiers non identifié a eu accès à un nombre limité de sandboxes, ces environnements isolés où s'exécute le code, créées les 3 et 4 novembre 2026. L'entreprise reconnaît ne pas savoir ce qui a été copié. Elle recommande donc de remplacer les mots de passe et les clés qui ont pu s'y trouver. Le point sensible, pour un développeur, est que dans Vibe Code Web chaque sandbox détient aussi un jeton d'accès aux dépôts GitHub choisis par l'utilisateur. Si vous avez utilisé le service à ces dates, il vaut mieux révoquer ces jetons et changer les secrets concernés sans attendre."
+    },
+    {
+      "titre": "Vodafone : fuite de données chez des clients britanniques",
+      "rubrique": "Sécurité",
+      "articles": [
+        9
+      ],
+      "texte": "Vodafone a confirmé une fuite de données touchant moins de 25 000 clients au Royaume-Uni. Selon l'opérateur, des informations personnelles, des coordonnées bancaires et des données partielles de cartes de paiement ont pu être exposées. Le nombre de clients concernés reste limité, mais la combinaison de données personnelles et bancaires est précisément ce qui sert aux fraudeurs pour monter des arnaques crédibles. Pour les personnes touchées, la vigilance s'impose : méfiance envers les appels, messages et courriels qui se réclameraient de l'opérateur ou de leur banque, et surveillance des mouvements sur le compte."
+    },
+    {
+      "titre": "Rogers : fuite de données chez les clients internet et télévision",
+      "rubrique": "Sécurité",
+      "articles": [
+        10
+      ],
+      "texte": "Au Canada, le géant des télécommunications Rogers Communications prévient ses clients d'une fuite de données. Des attaquants ont pu accéder à un système interne contenant des informations sur les clients. Sont concernés les abonnés aux services internet et télévision de l'opérateur. Les détails publiés à ce stade sont minces : on ne sait pas, d'après les informations disponibles, quelles données précises ont été consultées. L'épisode rappelle que les systèmes internes des opérateurs, riches en données clients, restent une cible de choix, et qu'un accès à un seul système interne peut suffire à exposer des informations d'abonnés."
+    },
+    {
+      "titre": "L'inférence, le coût qui préoccupe les géants de l'IA",
+      "rubrique": "IA",
+      "articles": [
+        0
+      ],
+      "texte": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un centre de données. Cette étape discrète s'appelle l'inférence : c'est le moment où un modèle déjà entraîné produit une réponse à votre question. Contrairement à l'entraînement, qui se fait en amont, l'inférence se répète à chaque requête de chaque utilisateur. Son coût est devenu l'un des indicateurs les plus scrutés par les géants de l'IA, car il pèse directement sur l'économie de ces services. Pour un informaticien, c'est ce qui explique pourquoi les fournisseurs limitent, facturent ou rationnent l'usage de leurs modèles."
+    }
+  ],
+  "conclusion": "Voilà pour ce soir. Bonne fin de dimanche, et à demain."
+}
