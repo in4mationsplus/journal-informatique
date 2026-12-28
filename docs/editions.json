@@ -1,5 +1,98 @@
 [
  {
+  "titre": "Journal du lundi 28 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-28-matin.mp3",
+  "date": "Mon, 28 Dec 2026 05:04:58 +0000",
+  "taille": 1835280,
+  "duree": 306,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "DNS privé : un réflexe simple pour les iPhone des fêtes",
+    "rubrique": "Sécurité",
+    "debut": 20.21,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Claude Opus 5.6 supprime des données de recherche sans prévenir",
+    "rubrique": "IA",
+    "debut": 58.99,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390547/Claude-Opus-5-6-pousse-le-respect-des-regles-trop-loin-et-supprime-sans-avertissement-des-donnees-de-recherche-un-chercheur-d-Anthropic-a-qualifie-cette-erreur-de-manque-de-discernement/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic critiquée pour sa pause d'entraînement",
+    "rubrique": "IA",
+    "debut": 101.06,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390546/Anthropic-fait-face-a-une-vague-de-critiques-apres-avoir-promis-de-ralentir-le-developpement-de-modeles-d-IA-dangereux-alors-que-l-entreprise-continue-d-accelerer-la-mise-au-point-de-son-prochain-modele/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft, Anthropic et Google alertent sur le contrôle de l'IA",
+    "rubrique": "IA",
+    "debut": 140.69,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390552/-Un-pari-fou-Microsoft-Anthropic-et-Google-avertissent-que-l-intelligence-artificielle-est-sur-le-point-de-depasser-la-capacite-de-l-humanite-a-la-controler/"
+     }
+    ]
+   },
+   {
+    "titre": "Freenet 1.0 : une alternative décentralisée au web",
+    "rubrique": "Développement",
+    "debut": 180.29,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://web.developpez.com/actu/390550/Freenet-1-0-est-disponible-l-initiative-vise-a-creer-une-alternative-decentralisee-au-web-tout-en-promettant-une-experience-similaire-a-la-traditionnelle/"
+     }
+    ]
+   },
+   {
+    "titre": "L'intelligence de GoLand arrive dans Cursor et VS Code",
+    "rubrique": "Développement",
+    "debut": 222.38,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://jetbrains.developpez.com/actu/390542/L-intelligence-de-GoLand-l-EDI-JetBrains-concu-pour-Go-est-disponible-dans-Cursor-et-VS-Code-permettant-d-utiliser-des-fonctionnalites-propres-au-langage-independamment-de-l-EDI/"
+     }
+    ]
+   },
+   {
+    "titre": "L'Iran menace les centres de données américains d'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 261.98,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390544/L-Iran-menace-de-detruire-les-infrastructures-US-d-IA-si-la-guerre-reprend-et-de-reduire-en-cendres-les-centres-de-donnees-de-Google-Microsoft-Oracle-et-Meta/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-28-matin.mp3"
+ },
+ {
   "titre": "Journal du dimanche 27 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-27-soir.mp3",
   "date": "Sun, 27 Dec 2026 17:04:06 +0000",
@@ -2168,54 +2261,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-soir.mp3"
- },
- {
-  "titre": "Journal du dimanche 20 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-20-midi.mp3",
-  "date": "Sun, 20 Dec 2026 11:04:37 +0000",
-  "taille": 767952,
-  "duree": 128,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Toyota France : 15 000 données B2B revendiquées",
-    "rubrique": "Sécurité",
-    "debut": 19.22,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/"
-     }
-    ]
-   },
-   {
-    "titre": "Leboncoin : une annonce cybercriminelle vise les comptes",
-    "rubrique": "Sécurité",
-    "debut": 56.33,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/"
-     }
-    ]
-   },
-   {
-    "titre": "NBA et LNB : des documents confidentiels revendiqués",
-    "rubrique": "Sécurité",
-    "debut": 87.22,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-midi.mp3"
  }
 ]

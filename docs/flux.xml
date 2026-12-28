@@ -7,6 +7,20 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 28 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-28-matin.mp3</guid>
+<pubDate>Mon, 28 Dec 2026 05:04:58 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-28-matin.mp3" length="1835280" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-28-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] DNS privé : un réflexe simple pour les iPhone des fêtes&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Claude Opus 5.6 supprime des données de recherche sans prévenir&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390547/Claude-Opus-5-6-pousse-le-respect-des-regles-trop-loin-et-supprime-sans-avertissement-des-donnees-de-recherche-un-chercheur-d-Anthropic-a-qualifie-cette-erreur-de-manque-de-discernement/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Anthropic critiquée pour sa pause d'entraînement&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390546/Anthropic-fait-face-a-une-vague-de-critiques-apres-avoir-promis-de-ralentir-le-developpement-de-modeles-d-IA-dangereux-alors-que-l-entreprise-continue-d-accelerer-la-mise-au-point-de-son-prochain-modele/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Microsoft, Anthropic et Google alertent sur le contrôle de l'IA&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390552/-Un-pari-fou-Microsoft-Anthropic-et-Google-avertissent-que-l-intelligence-artificielle-est-sur-le-point-de-depasser-la-capacite-de-l-humanite-a-la-controler/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Freenet 1.0 : une alternative décentralisée au web&lt;/b&gt; — &lt;a href="https://web.developpez.com/actu/390550/Freenet-1-0-est-disponible-l-initiative-vise-a-creer-une-alternative-decentralisee-au-web-tout-en-promettant-une-experience-similaire-a-la-traditionnelle/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] L'intelligence de GoLand arrive dans Cursor et VS Code&lt;/b&gt; — &lt;a href="https://jetbrains.developpez.com/actu/390542/L-intelligence-de-GoLand-l-EDI-JetBrains-concu-pour-Go-est-disponible-dans-Cursor-et-VS-Code-permettant-d-utiliser-des-fonctionnalites-propres-au-langage-independamment-de-l-EDI/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] L'Iran menace les centres de données américains d'IA&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390544/L-Iran-menace-de-detruire-les-infrastructures-US-d-IA-si-la-guerre-reprend-et-de-reduire-en-cendres-les-centres-de-donnees-de-Google-Microsoft-Oracle-et-Meta/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du dimanche 27 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-27-soir.mp3</guid>
 <pubDate>Sun, 27 Dec 2026 17:04:06 +0000</pubDate>
@@ -299,16 +313,6 @@
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-20-soir.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Un pirate condamné pour des attaques sur l'énergie américaine&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Un guide du numérique pour les élus des collectivités&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 20 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-20-midi.mp3</guid>
-<pubDate>Sun, 20 Dec 2026 11:04:37 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-midi.mp3" length="767952" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-20-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Toyota France : 15 000 données B2B revendiquées&lt;/b&gt; — &lt;a href="https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Leboncoin : une annonce cybercriminelle vise les comptes&lt;/b&gt; — &lt;a href="https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] NBA et LNB : des documents confidentiels revendiqués&lt;/b&gt; — &lt;a href="https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

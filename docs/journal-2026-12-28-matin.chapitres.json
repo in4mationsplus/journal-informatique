@@ -1,0 +1,44 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 20.21,
+   "title": "DNS privé : un réflexe simple pour les iPhone des fêtes",
+   "url": "https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 58.99,
+   "title": "Claude Opus 5.6 supprime des données de recherche sans prévenir",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390547/Claude-Opus-5-6-pousse-le-respect-des-regles-trop-loin-et-supprime-sans-avertissement-des-donnees-de-recherche-un-chercheur-d-Anthropic-a-qualifie-cette-erreur-de-manque-de-discernement/"
+  },
+  {
+   "startTime": 101.06,
+   "title": "Anthropic critiquée pour sa pause d'entraînement",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390546/Anthropic-fait-face-a-une-vague-de-critiques-apres-avoir-promis-de-ralentir-le-developpement-de-modeles-d-IA-dangereux-alors-que-l-entreprise-continue-d-accelerer-la-mise-au-point-de-son-prochain-modele/"
+  },
+  {
+   "startTime": 140.69,
+   "title": "Microsoft, Anthropic et Google alertent sur le contrôle de l'IA",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390552/-Un-pari-fou-Microsoft-Anthropic-et-Google-avertissent-que-l-intelligence-artificielle-est-sur-le-point-de-depasser-la-capacite-de-l-humanite-a-la-controler/"
+  },
+  {
+   "startTime": 180.29,
+   "title": "Freenet 1.0 : une alternative décentralisée au web",
+   "url": "https://web.developpez.com/actu/390550/Freenet-1-0-est-disponible-l-initiative-vise-a-creer-une-alternative-decentralisee-au-web-tout-en-promettant-une-experience-similaire-a-la-traditionnelle/"
+  },
+  {
+   "startTime": 222.38,
+   "title": "L'intelligence de GoLand arrive dans Cursor et VS Code",
+   "url": "https://jetbrains.developpez.com/actu/390542/L-intelligence-de-GoLand-l-EDI-JetBrains-concu-pour-Go-est-disponible-dans-Cursor-et-VS-Code-permettant-d-utiliser-des-fonctionnalites-propres-au-langage-independamment-de-l-EDI/"
+  },
+  {
+   "startTime": 261.98,
+   "title": "L'Iran menace les centres de données américains d'IA",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390544/L-Iran-menace-de-detruire-les-infrastructures-US-d-IA-si-la-guerre-reprend-et-de-reduire-en-cendres-les-centres-de-donnees-de-Google-Microsoft-Oracle-et-Meta/"
+  }
+ ]
+}
