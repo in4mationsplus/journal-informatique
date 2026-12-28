@@ -1,5 +1,158 @@
 [
  {
+  "titre": "Journal du lundi 28 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-28-soir.mp3",
+  "date": "Mon, 28 Dec 2026 17:06:16 +0000",
+  "taille": 2852064,
+  "duree": 475,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Springer Nature paralysé par une cyberattaque",
+    "rubrique": "Sécurité",
+    "debut": 16.99,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+     }
+    ]
+   },
+   {
+    "titre": "WhatsApp se protège contre les ordinateurs quantiques",
+    "rubrique": "Sécurité",
+    "debut": 62.71,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques"
+     }
+    ]
+   },
+   {
+    "titre": "Exchange Online et Teams : deux changements à anticiper pour les administrateurs",
+    "rubrique": "Sécurité",
+    "debut": 105.1,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+     }
+    ]
+   },
+   {
+    "titre": "Prestataires informatiques : XEFI visé, Noël sous cyberattaques",
+    "rubrique": "Sécurité",
+    "debut": 145.73,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne"
+     }
+    ]
+   },
+   {
+    "titre": "Codex : OpenAI remet les quotas à zéro pour la troisième fois",
+    "rubrique": "IA",
+    "debut": 186.48,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html"
+     }
+    ]
+   },
+   {
+    "titre": "Meta préfère une réponse de l'IA à « une chiée de liens »",
+    "rubrique": "IA",
+    "debut": 226.97,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/"
+     }
+    ]
+   },
+   {
+    "titre": "Un correctif de 67 lignes accélère les processeurs AMD sous Linux",
+    "rubrique": "Développement",
+    "debut": 265.7,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://linux.developpez.com/actu/390574/Les-anciens-processeurs-AMD-Zen-1-a-Zen-4-gagneront-en-performances-grace-a-la-suppression-de-67-lignes-de-code-Linux-avec-des-operations-memoire-jusqu-a-8-pourcent-plus-rapides-sans-code-supplementaire/"
+     }
+    ]
+   },
+   {
+    "titre": "DataGrip arrive dans Visual Studio Code",
+    "rubrique": "Développement",
+    "debut": 306.6,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://jetbrains.developpez.com/actu/390538/DataGrip-l-EDI-JetBrains-pour-les-bases-de-donnees-debarque-sur-Visual-Studio-Code-et-Grok-Build-apportant-des-outils-de-gestion-de-bases-de-donnees-pour-les-developpeurs-et-les-agents-IA/"
+     }
+    ]
+   },
+   {
+    "titre": "SecNumCloud : 75 millions d'euros pour des services d'IA de confiance",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 345.53,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft rend payants les outils d'IA de Notepad et Paint",
+    "rubrique": "Business et régulation",
+    "debut": 388.13,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/"
+     }
+    ]
+   },
+   {
+    "titre": "IA : la dette des géants s'assure à prix record, et les actions de Xerox s'envolent",
+    "rubrique": "Business et régulation",
+    "debut": 431.62,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390575/Le-cout-de-l-assurance-de-la-dette-par-le-biais-de-swaps-sur-defaillance-de-credit-a-atteint-des-niveaux-records-en-decembre-2026-pour-les-principaux-emprunteurs-du-secteur-de-l-IA-tels-qu-Oracle-et-Nvidia/"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://securite.developpez.com/actu/390573/Les-actions-de-Xerox-s-envolent-de-110-pourcent-alors-que-les-investisseurs-considerent-les-documents-papier-comme-une-protection-contre-les-cyberattaques-basees-sur-l-IA/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-28-soir.mp3"
+ },
+ {
   "titre": "Journal du lundi 28 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-28-midi.mp3",
   "date": "Mon, 28 Dec 2026 11:05:00 +0000",
@@ -2312,32 +2465,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-midi.mp3"
- },
- {
-  "titre": "Journal du lundi 21 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-21-matin.mp3",
-  "date": "Mon, 21 Dec 2026 05:04:32 +0000",
-  "taille": 399888,
-  "duree": 67,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Keycloak : une faille critique exploitée pour prendre le contrôle de comptes",
-    "rubrique": "Sécurité",
-    "debut": 12.86,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-matin.mp3"
  }
 ]

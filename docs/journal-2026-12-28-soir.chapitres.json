@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 16.99,
+   "title": "Springer Nature paralysé par une cyberattaque",
+   "url": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/"
+  },
+  {
+   "startTime": 62.71,
+   "title": "WhatsApp se protège contre les ordinateurs quantiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques"
+  },
+  {
+   "startTime": 105.1,
+   "title": "Exchange Online et Teams : deux changements à anticiper pour les administrateurs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+  },
+  {
+   "startTime": 145.73,
+   "title": "Prestataires informatiques : XEFI visé, Noël sous cyberattaques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees"
+  },
+  {
+   "startTime": 186.48,
+   "title": "Codex : OpenAI remet les quotas à zéro pour la troisième fois",
+   "url": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html"
+  },
+  {
+   "startTime": 226.97,
+   "title": "Meta préfère une réponse de l'IA à « une chiée de liens »",
+   "url": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/"
+  },
+  {
+   "startTime": 265.7,
+   "title": "Un correctif de 67 lignes accélère les processeurs AMD sous Linux",
+   "url": "https://linux.developpez.com/actu/390574/Les-anciens-processeurs-AMD-Zen-1-a-Zen-4-gagneront-en-performances-grace-a-la-suppression-de-67-lignes-de-code-Linux-avec-des-operations-memoire-jusqu-a-8-pourcent-plus-rapides-sans-code-supplementaire/"
+  },
+  {
+   "startTime": 306.6,
+   "title": "DataGrip arrive dans Visual Studio Code",
+   "url": "https://jetbrains.developpez.com/actu/390538/DataGrip-l-EDI-JetBrains-pour-les-bases-de-donnees-debarque-sur-Visual-Studio-Code-et-Grok-Build-apportant-des-outils-de-gestion-de-bases-de-donnees-pour-les-developpeurs-et-les-agents-IA/"
+  },
+  {
+   "startTime": 345.53,
+   "title": "SecNumCloud : 75 millions d'euros pour des services d'IA de confiance",
+   "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA"
+  },
+  {
+   "startTime": 388.13,
+   "title": "Microsoft rend payants les outils d'IA de Notepad et Paint",
+   "url": "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/"
+  },
+  {
+   "startTime": 431.62,
+   "title": "IA : la dette des géants s'assure à prix record, et les actions de Xerox s'envolent",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390575/Le-cout-de-l-assurance-de-la-dette-par-le-biais-de-swaps-sur-defaillance-de-credit-a-atteint-des-niveaux-records-en-decembre-2026-pour-les-principaux-emprunteurs-du-secteur-de-l-IA-tels-qu-Oracle-et-Nvidia/"
+  }
+ ]
+}

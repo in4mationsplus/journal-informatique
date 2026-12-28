@@ -7,6 +7,24 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 28 décembre 2026, édition du soir</title>
+<guid isPermaLink="false">journal-2026-12-28-soir.mp3</guid>
+<pubDate>Mon, 28 Dec 2026 17:06:16 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-28-soir.mp3" length="2852064" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-28-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Springer Nature paralysé par une cyberattaque&lt;/b&gt; — &lt;a href="https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] WhatsApp se protège contre les ordinateurs quantiques&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Exchange Online et Teams : deux changements à anticiper pour les administrateurs&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"&gt;BleepingComputer&lt;/a&gt; · &lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Prestataires informatiques : XEFI visé, Noël sous cyberattaques&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees"&gt;Le Monde Informatique&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Codex : OpenAI remet les quotas à zéro pour la troisième fois&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Meta préfère une réponse de l'IA à « une chiée de liens »&lt;/b&gt; — &lt;a href="https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Un correctif de 67 lignes accélère les processeurs AMD sous Linux&lt;/b&gt; — &lt;a href="https://linux.developpez.com/actu/390574/Les-anciens-processeurs-AMD-Zen-1-a-Zen-4-gagneront-en-performances-grace-a-la-suppression-de-67-lignes-de-code-Linux-avec-des-operations-memoire-jusqu-a-8-pourcent-plus-rapides-sans-code-supplementaire/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] DataGrip arrive dans Visual Studio Code&lt;/b&gt; — &lt;a href="https://jetbrains.developpez.com/actu/390538/DataGrip-l-EDI-JetBrains-pour-les-bases-de-donnees-debarque-sur-Visual-Studio-Code-et-Grok-Build-apportant-des-outils-de-gestion-de-bases-de-donnees-pour-les-developpeurs-et-les-agents-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] SecNumCloud : 75 millions d'euros pour des services d'IA de confiance&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Microsoft rend payants les outils d'IA de Notepad et Paint&lt;/b&gt; — &lt;a href="https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] IA : la dette des géants s'assure à prix record, et les actions de Xerox s'envolent&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390575/Le-cout-de-l-assurance-de-la-dette-par-le-biais-de-swaps-sur-defaillance-de-credit-a-atteint-des-niveaux-records-en-decembre-2026-pour-les-principaux-emprunteurs-du-secteur-de-l-IA-tels-qu-Oracle-et-Nvidia/"&gt;Developpez.com&lt;/a&gt; · &lt;a href="https://securite.developpez.com/actu/390573/Les-actions-de-Xerox-s-envolent-de-110-pourcent-alors-que-les-investisseurs-considerent-les-documents-papier-comme-une-protection-contre-les-cyberattaques-basees-sur-l-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 28 décembre 2026, édition de midi</title>
 <guid isPermaLink="false">journal-2026-12-28-midi.mp3</guid>
 <pubDate>Mon, 28 Dec 2026 11:05:00 +0000</pubDate>
@@ -311,14 +329,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Google restreint son moteur de recherche et l'accès des concurrents de Gemini&lt;/b&gt; — &lt;a href="https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] OpenAI face au mur de la dette&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du lundi 21 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-21-matin.mp3</guid>
-<pubDate>Mon, 21 Dec 2026 05:04:32 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-matin.mp3" length="399888" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-21-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Keycloak : une faille critique exploitée pour prendre le contrôle de comptes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
