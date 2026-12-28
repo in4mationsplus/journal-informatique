@@ -7,6 +7,21 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du lundi 28 décembre 2026, édition de midi</title>
+<guid isPermaLink="false">journal-2026-12-28-midi.mp3</guid>
+<pubDate>Mon, 28 Dec 2026 11:05:00 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-28-midi.mp3" length="2121696" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-28-midi.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Claude Desktop inspectait certains ordinateurs&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Gemini n'aidera plus à casser les protections d'Internet&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/chiffrement-gemini-naidera-plus-a-casser-les-protections-dinternet-511005.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Des mathématiciens demandent à Anthropic des preuves lisibles&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2408635-inutilement-difficile-pourquoi-les-mathematiques-de-claude-lia-danthropic-exasperent-jusqua-des-medailles-fields.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Le code source de Windows 3.1 a fuité&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/"&gt;Next&lt;/a&gt; · &lt;a href="https://windows.developpez.com/actu/390571/Le-code-source-de-Windows-3-1-se-retrouve-en-ligne-apres-une-fuite-et-devoile-des-commentaires-etranges-qui-remontent-aux-annees-90/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Développement] Microsoft refond l'application Photos de Windows 11 avec Claude&lt;/b&gt; — &lt;a href="https://windows.developpez.com/actu/390576/Microsoft-utilise-Claude-pour-refondre-une-appli-integree-a-Windows-11-sous-forme-d-application-web-et-non-d-application-native-WinUI-Une-partie-de-son-code-porte-le-nom-de-VibePhotos/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Starlink veut redistribuer le trafic par laser&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/starlink-veut-utiliser-ses-lasers-pour-eviter-la-saturation-du-reseau-mobile-par-satellite-511011.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] SpaceX reconnaît avoir limité Starlink pour l'armée ukrainienne&lt;/b&gt; — &lt;a href="https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Puces : Trump ne signera pas la loi, mais la laissera passer&lt;/b&gt; — &lt;a href="https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine"&gt;Le Monde Informatique&lt;/a&gt; · &lt;a href="https://hardware.developpez.com/actu/390580/La-penurie-de-puces-devrait-s-aggraver-en-2027-Donald-Trump-redoute-une-guerre-commerciale-a-grande-echelle-et-l-etau-chinois-sur-les-terres-rares-pourrait-freiner-la-production-mondiale/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 28 décembre 2026, édition du matin</title>
 <guid isPermaLink="false">journal-2026-12-28-matin.mp3</guid>
 <pubDate>Mon, 28 Dec 2026 05:04:58 +0000</pubDate>
@@ -304,15 +319,6 @@
 <enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-matin.mp3" length="399888" type="audio/mpeg"/>
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-21-matin.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Keycloak : une faille critique exploitée pour prendre le contrôle de comptes&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du dimanche 20 décembre 2026, édition du soir</title>
-<guid isPermaLink="false">journal-2026-12-20-soir.mp3</guid>
-<pubDate>Sun, 20 Dec 2026 17:05:16 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-20-soir.mp3" length="573840" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-20-soir.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Un pirate condamné pour des attaques sur l'énergie américaine&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Un guide du numérique pour les élus des collectivités&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/blogs/l-esprit-libre/collectivites-un-guide-pratique-du-numerique-pour-les-elus-510605.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
