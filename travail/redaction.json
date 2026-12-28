@@ -1,0 +1,73 @@
+{
+ "introduction": "Bonjour, voici le journal informatique de ce lundi 28 décembre 2026, édition de midi. Au programme : un module discret dans Claude Desktop, Gemini et le chiffrement, le code source de Windows 3.1, et le feuilleton américain des puces.",
+ "sujets": [
+  {
+   "titre": "Claude Desktop inspectait certains ordinateurs",
+   "rubrique": "Sécurité",
+   "articles": [
+    5
+   ],
+   "texte": "Un ingénieur d'Anthropic a reconnu que Claude Desktop, l'application de bureau de l'assistant, contenait un module chiffré capable de relever des informations sur l'ordinateur de certains utilisateurs. Selon l'ingénieur, il s'agissait d'un test. Anthropic explique avoir voulu repérer les fermes de comptes et les revendeurs d'accès, c'est-à-dire des personnes qui multiplient ou revendent des comptes pour contourner les limites du service. L'entreprise affirme avoir mis fin à l'expérience. Pour un informaticien, l'épisode rappelle qu'une application installée sur un poste de travail peut embarquer des fonctions que l'utilisateur ne voit pas. Le fait que le module soit chiffré a précisément nourri la polémique. Si vous déployez ce type d'outil en entreprise, c'est un bon motif pour surveiller ce que les applications de bureau collectent et pour demander à leur éditeur une description claire de ces fonctions."
+  },
+  {
+   "titre": "Gemini n'aidera plus à casser les protections d'Internet",
+   "rubrique": "IA",
+   "articles": [
+    13
+   ],
+   "texte": "Google restreint ses modèles Gemini les plus récents pour qu'ils ne servent pas à affaiblir la cryptographie, cette base technique sur laquelle reposent les messageries, la finance et le cloud. Concrètement, le modèle refusera d'aider à casser ces protections. Les travaux défensifs, l'enseignement et les mathématiques restent autorisés. Google reconnaît le risque de quelques refus injustifiés : un chercheur ou un étudiant légitime pourrait se voir répondre non alors que sa demande est parfaitement inoffensive. Pour les équipes de sécurité, c'est une nouvelle illustration d'une tendance du moment : les éditeurs de modèles d'IA ajoutent des garde-fous sur les usages sensibles, au prix d'une utilité parfois réduite pour les professionnels du domaine."
+  },
+  {
+   "titre": "Des mathématiciens demandent à Anthropic des preuves lisibles",
+   "rubrique": "IA",
+   "articles": [
+    3
+   ],
+   "texte": "Un groupe de neuf mathématiciens, dont trois médaillés Fields, a demandé à Anthropic de rendre lisibles les preuves obtenues avec son IA Claude. Ils jugent ces preuves inutilement difficiles à suivre et reprochent à l'entreprise d'ignorer les standards de base de la communication scientifique. Ils n'ont toutefois aucun moyen de l'obliger à s'y plier. L'enjeu dépasse les mathématiques : un résultat produit par une IA n'a de valeur que si des humains peuvent le comprendre et le vérifier. Les développeurs connaissent la même difficulté avec le code généré, que l'on ne peut pas déployer sereinement sans le relire."
+  },
+  {
+   "titre": "Le code source de Windows 3.1 a fuité",
+   "rubrique": "Développement",
+   "articles": [
+    15,
+    23
+   ],
+   "texte": "Le code source de Windows 3.1 est apparu en ligne le 25 décembre sur le site archive.org. Il s'agit d'une copie brute d'un CD contenant l'implémentation de Windows 3.1 pour OS/2 version 2 d'IBM. Le code semble dater de mars 1992, et ce CD était probablement destiné à des développeurs. Il est truffé de blagues et de commentaires étranges laissés par les programmeurs de l'époque. Microsoft n'a publié aucun communiqué, et les informations disponibles reposent sur les métadonnées de l'archive, qui présentent d'ailleurs quelques incohérences de dates. Pour les curieux d'histoire de l'informatique, c'est un document intéressant sur la manière dont on écrivait des systèmes d'exploitation au début des années 1990."
+  },
+  {
+   "titre": "Microsoft refond l'application Photos de Windows 11 avec Claude",
+   "rubrique": "Développement",
+   "articles": [
+    22
+   ],
+   "texte": "Microsoft a confirmé avoir utilisé Claude Code, l'outil de programmation d'Anthropic, puis GitHub Copilot pour refondre la galerie de l'application Photos de Windows 11. Au lieu d'une application native avec WinUI, la technologie d'interface habituelle de Windows, la galerie devient une application web reposant sur Edge WebView2 et WebGL. Une partie du code porte le nom de VibePhotos. Le choix d'une application web plutôt que native intéressera les développeurs Windows, car il montre jusqu'où Microsoft accepte de s'éloigner de ses propres outils maison, avec l'aide d'assistants de programmation."
+  },
+  {
+   "titre": "Starlink veut redistribuer le trafic par laser",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    12
+   ],
+   "texte": "SpaceX a breveté une technologie destinée à éviter la saturation du réseau mobile par satellite de Starlink. Pour absorber les pics de trafic générés par les smartphones, l'idée est de redistribuer les données entre satellites grâce à leurs liaisons laser. La solution exploite les capacités disponibles de l'infrastructure Internet existante de Starlink. C'est un brevet, pas un produit annoncé, mais il montre comment l'opérateur compte faire face à une charge croissante sur ses satellites. Pour un informaticien, c'est un rappel que la qualité d'un accès mobile par satellite dépend de la façon dont le réseau gère ses pointes de charge, et pas seulement du nombre de satellites en orbite."
+  },
+  {
+   "titre": "SpaceX reconnaît avoir limité Starlink pour l'armée ukrainienne",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    18
+   ],
+   "texte": "SpaceX reconnaît avoir imposé une limite de vitesse à Starlink en Ukraine. Les drones ukrainiens allaient trop vite au goût de l'entreprise : le contrat souscrit par l'armée américaine pour le compte de Kiev excluait les usages aériens. SpaceX admet avoir restreint l'accès des forces militaires ukrainiennes à son réseau au mois de novembre. L'affaire illustre un risque classique de dépendance envers un fournisseur : ce que le contrat n'autorise pas peut être coupé techniquement, du jour au lendemain. Pour les équipes qui s'appuient sur un accès satellite, mieux vaut relire les clauses d'usage de leur contrat et prévoir une liaison de secours."
+  },
+  {
+   "titre": "Puces : Trump ne signera pas la loi, mais la laissera passer",
+   "rubrique": "Business et régulation",
+   "articles": [
+    19,
+    20,
+    21
+   ],
+   "texte": "Donald Trump ne signera finalement pas la loi qui durcit les restrictions à l'exportation vers la Chine des équipements de fabrication de puces, mais il ne s'opposera pas non plus à son entrée en vigueur. Le texte, connu sous le nom de MATCH Act, inquiète les industriels européens. Le président redoute une guerre commerciale à grande échelle. Des analystes alertent déjà sur une aggravation de la pénurie de puces en 2027, d'autant que l'emprise de la Chine sur les terres rares pourrait freiner la production mondiale. Pour les équipes informatiques, cela veut dire des prix et des délais de livraison de matériel qui risquent de rester tendus l'an prochain, ce qui justifie d'anticiper les commandes."
+  }
+ ],
+ "conclusion": "C'était le journal de midi. Bonne fin de journée, et à ce soir."
+}
