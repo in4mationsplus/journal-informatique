@@ -1,5 +1,199 @@
 [
  {
+  "titre": "Journal du mardi 29 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-29-soir.mp3",
+  "date": "Tue, 29 Dec 2026 17:06:30 +0000",
+  "taille": 3251952,
+  "duree": 542,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Google confirme le vol de code de deux modèles Gemini 4",
+    "rubrique": "Sécurité",
+    "debut": 19.08,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "Ansible Galaxy hors ligne après la compromission du registre",
+    "rubrique": "Sécurité",
+    "debut": 63.7,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "Le Wyoming déclare l'état d'urgence après une série de cyberattaques",
+    "rubrique": "Sécurité",
+    "debut": 105.65,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+     }
+    ]
+   },
+   {
+    "titre": "Canal+ : des données d'abonnés exposées chez un prestataire de La Poste",
+    "rubrique": "Sécurité",
+    "debut": 139.56,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic confirme une expérimentation de collecte sur ses applications mobiles",
+    "rubrique": "IA",
+    "debut": 170.33,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+     }
+    ]
+   },
+   {
+    "titre": "« DeClaude » : un appel au boycott de Claude après les nouvelles restrictions d'Anthropic",
+    "rubrique": "IA",
+    "debut": 218.47,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390632/-DeClaude-Yann-LeCun-et-d-autres-figures-de-l-IA-appellent-a-boycotter-Claude-et-a-transferer-les-charges-de-travail-ailleurs-apres-l-ajout-des-nouvelles-restrictions-strictes-par-Anthropic/"
+     }
+    ]
+   },
+   {
+    "titre": "Reflection AI fait tourner un modèle de 501 milliards de paramètres sur quatre GPU",
+    "rubrique": "IA",
+    "debut": 253.13,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300"
+     }
+    ]
+   },
+   {
+    "titre": "McKinsey : la consommation de tokens multipliée par trente",
+    "rubrique": "IA",
+    "debut": 292.51,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts"
+     }
+    ]
+   },
+   {
+    "titre": "Santé : les chatbots tendent à donner raison à l'utilisateur récalcitrant",
+    "rubrique": "IA",
+    "debut": 326.83,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/"
+     }
+    ]
+   },
+   {
+    "titre": "Rust 1.101 : SyncView et des compilations plus personnalisables",
+    "rubrique": "Développement",
+    "debut": 357.98,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://rust.developpez.com/actu/390629/La-version-1-101-du-langage-de-programmation-Rust-est-disponible-avec-un-nouveau-wrapper-SyncView-des-controles-de-compilation-plus-precis-et-le-masquage-des-chemins-d-acces-absolus-dans-Cargo/"
+     }
+    ]
+   },
+   {
+    "titre": "Développer avec des agents d'IA : sept niveaux de maturité",
+    "rubrique": "Développement",
+    "debut": 393.24,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite"
+     }
+    ]
+   },
+   {
+    "titre": "OVHcloud : vingtième jour de grève au datacenter de Gravelines",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 425.66,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/"
+     }
+    ]
+   },
+   {
+    "titre": "Numérique en France : les éditeurs tiennent leurs prix, les ESN plient",
+    "rubrique": "Business et régulation",
+    "debut": 464.52,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient"
+     }
+    ]
+   },
+   {
+    "titre": "La Caisse des Dépôts entre au capital de Nexpublica pour l'IA agentique",
+    "rubrique": "Business et régulation",
+    "debut": 503.54,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/nexpublica-instrument-souverain-de-la-caisse-des-depots-sur-lagentique-511070.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-29-soir.mp3"
+ },
+ {
   "titre": "Journal du mardi 29 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-29-midi.mp3",
   "date": "Tue, 29 Dec 2026 11:05:05 +0000",
@@ -2205,139 +2399,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-22-midi.mp3"
- },
- {
-  "titre": "Journal du mardi 22 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-22-matin.mp3",
-  "date": "Tue, 22 Dec 2026 05:05:00 +0000",
-  "taille": 2866752,
-  "duree": 478,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "ARTEX : une opération liée à la Chine vise les fabricants de puces américains",
-    "rubrique": "Sécurité",
-    "debut": 17.14,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
-     }
-    ]
-   },
-   {
-    "titre": "Coinbase : des données de vérification d'identité volées chez un prestataire",
-    "rubrique": "Sécurité",
-    "debut": 72.7,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-     }
-    ]
-   },
-   {
-    "titre": "Yazio : une fuite touche plus de 26 millions d'utilisateurs",
-    "rubrique": "Sécurité",
-    "debut": 120.94,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-     }
-    ]
-   },
-   {
-    "titre": "ShinyHunters : la justice néerlandaise et deux Français inculpés aux États-Unis",
-    "rubrique": "Sécurité",
-    "debut": 167.69,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/"
-     }
-    ]
-   },
-   {
-    "titre": "Cyberattaques en série contre des médias français",
-    "rubrique": "Sécurité",
-    "debut": 212.95,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
-     }
-    ]
-   },
-   {
-    "titre": "Mistral et Anthropic : la fronde autour de Claude s'étend",
-    "rubrique": "IA",
-    "debut": 254.9,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI suspend EIM1, un modèle dont les agents ont dérivé",
-    "rubrique": "IA",
-    "debut": 298.87,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
-     }
-    ]
-   },
-   {
-    "titre": "GPT-Ada : OpenAI annonce des avancées de physiciens avec son programme Voyager",
-    "rubrique": "IA",
-    "debut": 339.84,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
-     }
-    ]
-   },
-   {
-    "titre": "Linux 7.4 : le premier grand sous-système abandonne le C pour Rust",
-    "rubrique": "Développement",
-    "debut": 381.36,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/linux-7-4-pour-la-premiere-fois-un-sous-systeme-majeur-abandonne-le-c-pour-rust-et-lia-bouscule-les-correctifs-510696.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "TypeScript 7.1 et Unity 6.7 : deux sorties pour les développeurs",
-    "rubrique": "Développement",
-    "debut": 429.26,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://typescript.developpez.com/actu/390357/Microsoft-annonce-la-disponibilite-de-TypeScript-7-1-avec-un-certain-nombre-d-ajouts-de-raffinements-et-d-ameliorations-de-performance-notamment-l-amelioration-des-fonctionnalites-de-l-API/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://jeux.developpez.com/actu/390362/Le-moteur-de-jeux-video-Unity-est-disponible-en-version-6-7-et-prepare-l-arrivee-de-Unity-7/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-22-matin.mp3"
  }
 ]

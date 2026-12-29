@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 19.08,
+   "title": "Google confirme le vol de code de deux modèles Gemini 4",
+   "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html"
+  },
+  {
+   "startTime": 63.7,
+   "title": "Ansible Galaxy hors ligne après la compromission du registre",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre"
+  },
+  {
+   "startTime": 105.65,
+   "title": "Le Wyoming déclare l'état d'urgence après une série de cyberattaques",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+  },
+  {
+   "startTime": 139.56,
+   "title": "Canal+ : des données d'abonnés exposées chez un prestataire de La Poste",
+   "url": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html"
+  },
+  {
+   "startTime": 170.33,
+   "title": "Anthropic confirme une expérimentation de collecte sur ses applications mobiles",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android"
+  },
+  {
+   "startTime": 218.47,
+   "title": "« DeClaude » : un appel au boycott de Claude après les nouvelles restrictions d'Anthropic",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390632/-DeClaude-Yann-LeCun-et-d-autres-figures-de-l-IA-appellent-a-boycotter-Claude-et-a-transferer-les-charges-de-travail-ailleurs-apres-l-ajout-des-nouvelles-restrictions-strictes-par-Anthropic/"
+  },
+  {
+   "startTime": 253.13,
+   "title": "Reflection AI fait tourner un modèle de 501 milliards de paramètres sur quatre GPU",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300"
+  },
+  {
+   "startTime": 292.51,
+   "title": "McKinsey : la consommation de tokens multipliée par trente",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts"
+  },
+  {
+   "startTime": 326.83,
+   "title": "Santé : les chatbots tendent à donner raison à l'utilisateur récalcitrant",
+   "url": "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/"
+  },
+  {
+   "startTime": 357.98,
+   "title": "Rust 1.101 : SyncView et des compilations plus personnalisables",
+   "url": "https://rust.developpez.com/actu/390629/La-version-1-101-du-langage-de-programmation-Rust-est-disponible-avec-un-nouveau-wrapper-SyncView-des-controles-de-compilation-plus-precis-et-le-masquage-des-chemins-d-acces-absolus-dans-Cargo/"
+  },
+  {
+   "startTime": 393.24,
+   "title": "Développer avec des agents d'IA : sept niveaux de maturité",
+   "url": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite"
+  },
+  {
+   "startTime": 425.66,
+   "title": "OVHcloud : vingtième jour de grève au datacenter de Gravelines",
+   "url": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/"
+  },
+  {
+   "startTime": 464.52,
+   "title": "Numérique en France : les éditeurs tiennent leurs prix, les ESN plient",
+   "url": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient"
+  },
+  {
+   "startTime": 503.54,
+   "title": "La Caisse des Dépôts entre au capital de Nexpublica pour l'IA agentique",
+   "url": "https://www.zdnet.fr/actualites/nexpublica-instrument-souverain-de-la-caisse-des-depots-sur-lagentique-511070.htm#xtor=RSS-1"
+  }
+ ]
+}
