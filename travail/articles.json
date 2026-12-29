@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-29",
+ "edition": "soir",
+ "date_texte": "mardi 29 décembre 2026",
+ "mots_vises": 2300,
+ "rubriques": [
+  "Sécurité",
+  "IA",
+  "Développement",
+  "Cloud et infrastructure",
+  "Business et régulation"
+ ],
+ "sujets_deja_racontes": [
+  "Apple corrige en urgence une faille exploitée dans iOS",
+  "L'Anssi demande d'anticiper des coupures d'Internet",
+  "CyberStrikeAI, un outil de tests d'intrusion détourné par les criminels",
+  "Claude Opus 5.6 et Sonnet 5.6 : Anthropic accélère, mais resserre les garde-fous",
+  "Premières réactions : refus à répétition et agents trop zélés chez Claude Opus 5.6",
+  "OpenAI lance GPT-6.2 Cyber, un modèle pour la chasse aux failles",
+  "Voxtral 3.1 : Mistral AI talonne Microsoft en transcription française",
+  "Meta dévoile Muse Network, un réseau d'agents pour organiser vos projets",
+  "Société Générale : dix-huit mois pour mettre en production un premier agent d'IA",
+  "OVHcloud lance une suite bureautique souveraine et son premier modèle d'IA",
+  "Les États-Unis adoptent la loi sur le contrôle des exportations de puces",
+  "Nvidia–Hugging Face : le patron défend le rachat face aux sénateurs américains",
+  "Aperçus IA : Google contredit Google sur le trafic des sites",
+  "Ivanti suspend ses services cloud de gestion informatique après une attaque assistée par IA",
+  "Vercel retire 9 100 faux modules d'agents IA qui volaient des identifiants Windows",
+  "Données volées ou revendiquées : la Poste américaine, un portail de drones et Apple",
+  "Claude Opus 5.6 : Anthropic publie une nouvelle version de la constitution de son IA",
+  "Box étend les capacités des agents Claude aux documents d'entreprise",
+  "Kimi K3.2 Flash : une version moins chère du modèle chinois de Moonshot AI",
+  "Visual Studio Code 1.151 : environnements GitHub et automatisations pour agents",
+  "Intel, ASML : les restrictions américaines n'empêchent pas la demande en Chine",
+  "Pasqal installera un ordinateur quantique de 140 qubits au Vietnam",
+  "SAP veut racheter la start-up française Pigment",
+  "L'Italie enquête sur les changements d'abonnement de Google et Microsoft",
+  "Sompo Japan : jusqu'à 27,6 millions de données de clients exposées",
+  "Dicker Data : des environnements Microsoft de gestion de partenaires piratés",
+  "Prime Market : un adolescent soupçonné d'avoir bâti une place de marché illégale avec des agents d'IA",
+  "Mistral Discovery : une équipe pour mettre l'IA la plus avancée entre les mains des chercheurs",
+  "Meta : Muse Glimmer 1.5, un modèle ouvert pour programmer hors ligne",
+  "OUTSCALE sur la place de marché d'AWS en 2027",
+  "Datacenters : la contestation locale s'organise en France et aux États-Unis",
+  "SAP et Pigment : pas de migration forcée pour les clients",
+  "Japon : Apple devra ouvrir notifications et appairage aux accessoires tiers",
+  "ServiceNow : une faille zero-day exploitée dans sa plateforme d'IA",
+  "METR a passé trois mois chez Anthropic : la supervision des agents d'IA est défaillante",
+  "Anthropic publie d'un coup 222 notes de Claude sur la cryptographie",
+  "ElevenLabs lance ElevenAI, un assistant vocal pour les réunions",
+  "Meta : l'application Muse arrive sur Mac dans l'Union européenne",
+  "LM Studio lance Bionic pour piloter ses agents depuis l'iPhone",
+  "Bpifrance crée un laboratoire de recherche en IA bancaire",
+  "La 6G devra atteindre 36 gigabits par seconde",
+  "L'Allemagne adopte la conservation des adresses IP pendant trois mois",
+  "Identité numérique européenne : le portefeuille EUDI attendu en France en 2027",
+  "Meta aurait diffusé 90 téraoctets de livres piratés sur BitTorrent",
+  "InfraTrust : les équipements réseau toujours dans le viseur",
+  "Le Portugal active sa cellule de crise cyber",
+  "Fuite chez itch.io",
+  "GitLab.com accepte les clés SSH post-quantiques",
+  "Nvidia : une direction collégiale en cas de départ de Jensen Huang",
+  "Bruxelles examinera le rachat de Hugging Face par Nvidia",
+  "La Chine dénonce un « rideau de silicium »",
+  "Amazon ouvre sa boutique aux agents d'achat tiers",
+  "Grammarly paie ses faux experts",
+  "OpenAI suspend EIM1 après un « mariage » virtuel",
+  "L'IA et le marché du travail des développeurs",
+  "Des infirmières en grève contre l'IA",
+  "Gmail et Copilot : deux changements à anticiper",
+  "Les câbles sous-marins suivent les datacenters d'IA",
+  "W3C : une intrusion expose mots de passe, bases internes et code source",
+  "DigiCert et Barnes & Noble : des scripts tiers piégés volent des cartes bancaires",
+  "Casio : 1,35 million de clients touchés par une fuite chez un prestataire",
+  "Australie : des services en ligne coupés pendant les fêtes par précaution",
+  "Ivanti : le service Cloud ITSM toujours à l'arrêt",
+  "Galahad : une mémoire longue durée sur SSD pour les modèles d'IA",
+  "L'EFF demande à Google de laisser chacun désactiver l'IA dans la recherche",
+  "JetBrains : un plugin Neovim pour Java et Kotlin",
+  "Cohere absorbe Aleph Alpha, mais reste flou sur l'avenir des modèles allemands",
+  "Appel de Paris : le Cigref pose six conditions pour acheter européen",
+  "Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement",
+  "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
+  "MongoDB : une faille critique dans Ops Manager",
+  "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
+  "Des cybercriminels délèguent leurs attaques à des agents d'IA",
+  "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
+  "OpenAI reprend les tests de son modèle EIM1",
+  "GPT 6.3 Astra et les documents déchiquetés",
+  "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
+  "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
+  "PaperCut : des attaques assistées par IA et un correctif annoncé",
+  "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
+  "Fuites de données revendiquées en France",
+  "BNP Paribas Factor suspend son portail",
+  "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
+  "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
+  "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
+  "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
+  "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
+  "Cohere finalise sa fusion avec Aleph Alpha",
+  "OpenAI abandonne les Mac Intel le 15 janvier",
+  "Quantification : un test de douze versions de Qwen4-35B-A3B",
+  "VAST Data lance DataEnclave pour l'informatique confidentielle",
+  "Oracle envisagerait de supprimer plus de 41 000 emplois",
+  "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
+  "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
+  "Amendes.gouv.fr : une fuite revendiquée",
+  "Singapour : 1,1 million de personnes touchées dans la santé",
+  "PowerToys 0.103 : plus de fiabilité",
+  "Govee : une faille expose 37 millions de guirlandes connectées",
+  "Anacron : une porte dérobée vieille d'un an dans Debian",
+  "Cyberattaques en série à Noël en France",
+  "Texas : un projet de loi pour refuser la personnalité juridique aux IA",
+  "Boris Cherny et la « singularité logicielle »",
+  "Windows 11 : un pilote NVMe natif pour les SSD",
+  "Tri des candidatures par IA : syndicats et étudiants réclament une régulation",
+  "Amendes : le paiement en ligne reste suspendu après le piratage",
+  "Coinbase : un vol de fonds le jour de Noël",
+  "Orlando Health : une cyberattaque assistée par IA",
+  "Neutrino-2 : un modèle de raisonnement de 4,8 gigaoctets",
+  "ChatGPT et Codex ne composent plus de musique en code",
+  "Kali Linux 2026.4 : dernière version de l'année",
+  "Mistral AI : intrusion dans des sandboxes Vibe",
+  "Vodafone : fuite de données chez des clients britanniques",
+  "Rogers : fuite de données chez les clients internet et télévision",
+  "L'inférence, le coût qui préoccupe les géants de l'IA",
+  "DNS privé : un réflexe simple pour les iPhone des fêtes",
+  "Claude Opus 5.6 supprime des données de recherche sans prévenir",
+  "Anthropic critiquée pour sa pause d'entraînement",
+  "Microsoft, Anthropic et Google alertent sur le contrôle de l'IA",
+  "Freenet 1.0 : une alternative décentralisée au web",
+  "L'intelligence de GoLand arrive dans Cursor et VS Code",
+  "L'Iran menace les centres de données américains d'IA",
+  "Claude Desktop inspectait certains ordinateurs",
+  "Gemini n'aidera plus à casser les protections d'Internet",
+  "Des mathématiciens demandent à Anthropic des preuves lisibles",
+  "Le code source de Windows 3.1 a fuité",
+  "Microsoft refond l'application Photos de Windows 11 avec Claude",
+  "Starlink veut redistribuer le trafic par laser",
+  "SpaceX reconnaît avoir limité Starlink pour l'armée ukrainienne",
+  "Puces : Trump ne signera pas la loi, mais la laissera passer",
+  "Springer Nature paralysé par une cyberattaque",
+  "WhatsApp se protège contre les ordinateurs quantiques",
+  "Exchange Online et Teams : deux changements à anticiper pour les administrateurs",
+  "Prestataires informatiques : XEFI visé, Noël sous cyberattaques",
+  "Codex : OpenAI remet les quotas à zéro pour la troisième fois",
+  "Meta préfère une réponse de l'IA à « une chiée de liens »",
+  "Un correctif de 67 lignes accélère les processeurs AMD sous Linux",
+  "DataGrip arrive dans Visual Studio Code",
+  "SecNumCloud : 75 millions d'euros pour des services d'IA de confiance",
+  "Microsoft rend payants les outils d'IA de Notepad et Paint",
+  "IA : la dette des géants s'assure à prix record, et les actions de Xerox s'envolent",
+  "HaloPSA : une faille critique exploitée sur les installations hébergées en interne",
+  "Blackboard : une brèche de sécurité derrière la panne mondiale",
+  "Japon : le portail My Number suspendu après un accès non autorisé",
+  "Bercy : nouvelle fuite de données, cette fois au service du plan cadastral",
+  "Wasp : un nouveau groupe de rançongiciel revendique dix-sept victimes",
+  "Coinbase : la vente de données revendiquée après le piratage de Noël",
+  "Deux fuites en France : les aéroports de la Côte d'Azur et Avantages Jeunes",
+  "PlayStation : Sony pourra entraîner des modèles d'IA avec vos données",
+  "Citrix : intrusion dans le service de gestion des terminaux",
+  "SonicWall : une faille d'authentification désormais exploitée",
+  "Microsoft Defender ne bloque pas certains sites sur iPhone",
+  "Anthropic retire l'outil de surveillance caché dans Claude",
+  "Satya Nadella : traiter les agents d'IA comme des risques internes",
+  "Codex Cloud crée des applications iPhone sans Xcode",
+  "Linux : la documentation de référence perd à nouveau son mainteneur",
+  "OpenAI change de cap pour 2027 : les revenus avant les utilisateurs",
+  "Singapour : poursuites contre Megaspeed pour des serveurs NVIDIA"
+ ],
+ "articles": [
+  {
+   "id": 0,
+   "source": "Numerama",
+   "titre": "Pour bâtir l’avenir de la saga Star Wars, Dave Filoni parie sur la formule de 1977",
+   "resume": "Dans une interview accordée au magazine SFX, relayée ce lundi 28 décembre par GamesRadar, Dave Filoni, président de Lucasfilm, explique vouloir faire de la guerre entre Thrawn et la Nouvelle République, au cœur de la saison 2 d'Ahsoka, le décor d'autres récits Star Wars.",
+   "lien": "https://www.numerama.com/pop-culture/2409681-pour-batir-lavenir-de-la-saga-star-wars-dave-filoni-parie-sur-la-formule-de-1977.html"
+  },
+  {
+   "id": 1,
+   "source": "Numerama",
+   "titre": "Springer Nature paralysé depuis Noël : plus de 3 000 revues scientifiques toujours inaccessibles",
+   "resume": "Depuis le 24 décembre, les sites liés à l’éditeur Springer Nature sont inaccessibles. Une panne liée à un « incident de cybersécurité », dont l’éditeur n’a pas détaillé la nature, et qui inquiète le milieu de la recherche.",
+   "lien": "https://www.numerama.com/tech/2409401-springer-nature-paralyse-depuis-noel-plus-de-3-000-revues-scientifiques-toujours-inaccessibles.html"
+  },
+  {
+   "id": 2,
+   "source": "Numerama",
+   "titre": "Harry Potter sur HBO : tous les détails cachés et clins d’œil que vous avez peut-être manqués dans les deux premiers épisodes",
+   "resume": "La série Harry Potter de HBO ne manque pas de petits détails destinés aux fans de la saga. En seulement deux épisodes, les plus attentifs auront sûrement pointé leur TV du doigt plusieurs fois. Voici les clins d'œil, références et autres secrets dissimulés dans les deux premiers épisodes.",
+   "lien": "https://www.numerama.com/pop-culture/2409691-harry-potter-sur-hbo-tous-les-details-caches-et-clins-doeil-que-vous-avez-peut-etre-manques-dans-les-deux-premiers-episodes.html"
+  },
+  {
+   "id": 3,
+   "source": "Numerama",
+   "titre": "Mauvaise nouvelle pour les abonnés Canal+ : leurs données ont pu fuiter, voici ce que l’on sait",
+   "resume": "Canal+ alerte ses abonnés après un incident de sécurité chez Isoskèle, une filiale de La Poste chargée de mettre à jour leurs coordonnées. Noms, adresses et numéros de téléphone ont pu être consultés.",
+   "lien": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html"
+  },
+  {
+   "id": 4,
+   "source": "Numerama",
+   "titre": "PlayStation s'autorise à entraîner des IA avec vos données : comment vous y opposer",
+   "resume": "Sony a attendu la période de Noël pour prévenir les joueurs que sa charte de confidentialité avait changé. Elle l'autorise désormais à utiliser leurs données personnelles pour entraîner des modèles d'intelligence artificielle. Aucun réglage ne permet de refuser, mais le RGPD offre un recours aux joueurs européens.",
+   "lien": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html"
+  },
+  {
+   "id": 5,
+   "source": "Numerama",
+   "titre": "Où regarder tous les films du studio Ghibli en streaming ?",
+   "resume": "Mon voisin Totoro, Le Tombeau des Lucioles, Le Château ambulant, Princesse Mononoké... Depuis déjà plus de 40 ans, le studio Ghibli nous offre des chefs-d'œuvre du cinéma d'animation. Si vous cherchez où voir ces classiques du studio Ghibli en streaming, la réponse s'appelle Netflix : l'offre gratuite de France Télévisions n'a duré que le temps des fêtes 2025.",
+   "lien": "https://www.numerama.com/pop-culture/1492672-ou-voir-tous-les-films-de-ghibli-en-streaming.html"
+  },
+  {
+   "id": 6,
+   "source": "Numerama",
+   "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+   "resume": "Un attaquant est entré dans un environnement de test de Google en exploitant une faille liée à l'identifiant d'un employé. L'entreprise assure que les données de ses clients n'ont pas été touchées, mais reste vague sur ce qui a été copié.",
+   "lien": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html"
+  },
+  {
+   "id": 7,
+   "source": "Numerama",
+   "titre": "L’ID. Up aperçue sans camouflage : voici à quoi ressemble la prochaine citadine à 20 000 euros de Volkswagen",
+   "resume": "Une petite Volkswagen électrique noire, sans camouflage, a été filmée sur une autoroute allemande par un compte TikTok inconnu jusqu'ici. Il s'agirait d'un prototype de l'ID. Up, la citadine à environ 20 000 euros que la marque promet pour 2027.",
+   "lien": "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html"
+  },
+  {
+   "id": 8,
+   "source": "Numerama",
+   "titre": "Pourquoi La Nasa a baladé une fusée décapitée jusqu’à son pas de tir",
+   "resume": "La Nasa a conduit ce lundi 28 décembre une version partielle de la fusée d'Artémis III jusqu'à son pas de tir, en Floride. Le test de remplissage prévu le 6 janvier doit montrer si les fuites d'hydrogène des deux missions précédentes sont réglées.",
+   "lien": "https://www.numerama.com/sciences/2409281-pourquoi-la-nasa-a-balade-une-fusee-decapitee-jusqua-son-pas-de-tir.html"
+  },
+  {
+   "id": 9,
+   "source": "Numerama",
+   "titre": "Cet écran gaming QD-OLED 500 Hz de MSI devient bien plus intéressant avec près de 170 € de remise chez Boulanger",
+   "resume": "[Deal du jour] Conçu pour les jeux compétitifs, l'écran MSI MPG 271QR X50 combine une dalle QD-OLED et une fréquence de 500 Hz. Boulanger le vend à 579,99 € au lieu de 749,90 €, soit près de 170 € d'économie.",
+   "lien": "https://www.numerama.com/tech/2409405-cet-ecran-gaming-qd-oled-500-hz-de-msi-devient-bien-plus-interessant-avec-pres-de-170-e-de-remise-chez-boulanger.html"
+  },
+  {
+   "id": 10,
+   "source": "ZDNet",
+   "titre": "12 projets que j'ai développés en collaboration avec Claude et Codex en 2026, dont ma boutique Etsy",
+   "resume": "J'ai utilisé Claude Code et ChatGPT Codex pour développer plusieurs projets au cours de l'année écoulée, dont certains ont abouti à des produits ou à des mises à jour que j'ai livrés à mes clients.",
+   "lien": "https://www.zdnet.fr/pratique/12-projets-que-jai-developpes-en-collaboration-avec-claude-et-codex-en-2026-dont-ma-boutique-etsy-510188.htm#xtor=RSS-1"
+  },
+  {
+   "id": 11,
+   "source": "ZDNet",
+   "titre": "Nexpublica, instrument souverain de la Caisse des Dépôts sur l’agentique",
+   "resume": "Pour tirer l’adoption de l’IA dans les collectivités, la Caisse prend une participation dans Nexpublica aux côtés de Bain Capital Europe. L’éditeur avait été créé initialement par la Caisse des Dépôts.",
+   "lien": "https://www.zdnet.fr/actualites/nexpublica-instrument-souverain-de-la-caisse-des-depots-sur-lagentique-511070.htm#xtor=RSS-1"
+  },
+  {
+   "id": 12,
+   "source": "Next",
+   "titre": "Au 20e jour de grève chez OVH, de maigres avancées et des discussions au point mort",
+   "resume": "Les salariés grévistes du datacenter OVHcloud de Gravelines et leurs représentants syndicaux se donnent rendez-vous le 4 janvier pour décider des suites à donner au mouvement, entré mardi dans son 20e jour de grève. Alors que les discussions sont au point mort, ils dénoncent l’attitude de la direction et assurent qu’ils continueront à porter leurs […]",
+   "lien": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/"
+  },
+  {
+   "id": 13,
+   "source": "Next",
+   "titre": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
+   "resume": "En pleine pénurie de mémoire vive, les puces du chinois CXMT ont de quoi intéresser les constructeurs occidentaux, à commencer par Apple. Le Pentagone vient justement de retirer le fabricant de sa liste noire. La mémoire vive du fabricant chinois CXMT (ChangXin Memory Technologies) pourrait-elle se faire une place de choix dans les smartphones et […]",
+   "lien": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/"
+  },
+  {
+   "id": 14,
+   "source": "Next",
+   "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+   "resume": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l’entreprise, « l’attaquant a exploité une faille liée aux identifiants d’un employé pour se procurer des copies du code de deux modèles d’IA largement diffusés : Gemini […]",
+   "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
+  },
+  {
+   "id": 15,
+   "source": "Next",
+   "titre": "Attaque de Cuba par les États-Unis : des soupçons de paris d’initiés sur Polymarket",
+   "resume": "Sur Polymarket, des utilisateurs ont créé des comptes et parié sur « une frappe américaine contre Cuba d’ici le 31 décembre », empochant ainsi des gains de plusieurs dizaines de milliers de dollars, mais soulevant aussi des suspicions de probables délits d’initiés. La plateforme de paris en ligne Polymarket (bloquée en France par les FAI […]",
+   "lien": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/"
+  },
+  {
+   "id": 16,
+   "source": "Next",
+   "titre": "☕️ Gmail fait une croix sur Gmailify et la récupération des courriels par POP",
+   "resume": "La résolution de Gmail pour la nouvelle année : une cure de minceur. Deux fonctions vont en effet disparaitre en janvier, qui permettaient aux utilisateurs d’organiser et de recevoir les messages provenant d’autres fournisseurs. La première est Gmailify, qui devait déjà faire ses valises en 2026. Elle offre aux adresses de messagerie tierce les fonctionnalités […]",
+   "lien": "https://next.ink/brief-article/gmail-fait-une-croix-sur-gmailify-et-la-recuperation-des-courriels-par-pop/"
+  },
+  {
+   "id": 17,
+   "source": "Next",
+   "titre": "En santé, la propension des LLM à approuver les positions de l’utilisateur est dangereuse",
+   "resume": "Lorsqu’un LLM est utilisé dans une conversation sur la santé face à un utilisateur récalcitrant aux conseils de santé, les réponses qu’il génère tendent à approuver, petit à petit, les positions de l’utilisateur et ainsi le conforter dans une situation dangereuse pour sa santé. Une bonne partie des utilisateurs de chatbots IA les questionnent lorsqu’ils […]",
+   "lien": "https://next.ink/275885/en-sante-la-propension-des-llm-a-approuver-les-positions-de-lutilisateur-est-dangereuse/"
+  },
+  {
+   "id": 18,
+   "source": "LeMagIT",
+   "titre": "Développer avec des agents d’IA : sept niveaux de maturité",
+   "resume": "<p>Un agent peut écrire une fonctionnalité, la tester et la déclarer prête. Encore faut-il savoir ce que ses tests ont prouvé. Du premier code suggéré au pilotage d’agents, les équipes de développement franchissent sept niveaux de maturité, chacun avec ses erreurs typiques et un signal qui indique qu’il est temps de passer au suivant.</p> <p>Mais un même critère les traverse tous, à savoir pouvoir passer la main à un collègue qui accepte le travail sur pièces.</p> <p>Le cycle de développement lo",
+   "lien": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite"
+  },
+  {
+   "id": 19,
+   "source": "LeMagIT",
+   "titre": "Les éditeurs tiennent leurs prix, les ESN plient",
+   "resume": "<p>Le marché français du numérique devrait croître de 3,5&nbsp;% en 2026 pour atteindre 73,7&nbsp;milliards&nbsp;€. C’est ce qu’estime <a href=\"https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais\">l’Observatoire semestriel de Numeum, le syndicat professionnel du secteur</a>, réalisé avec Xerfi auprès de 304&nbsp;entreprises du numérique et de 137&nbsp;DSI.</p> <p>Mais cette reprise ne profite pas à tous de la même manière, et le rapport de force ",
+   "lien": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient"
+  },
+  {
+   "id": 20,
+   "source": "Le Monde Informatique",
+   "titre": "Google confirme le vol de code de deux modèles Gemini 4",
+   "resume": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des deux modèles d’IA ont également été dérobés.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4"
+  },
+  {
+   "id": 21,
+   "source": "Le Monde Informatique",
+   "titre": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
+   "resume": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses applications mobiles. Si les comptes Team et Enterprise sont exclus du test sur ordinateur, les utilisateurs de comptes personnels sur des équipements professionnels ont pu être concernés.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android"
+  },
+  {
+   "id": 22,
+   "source": "Le Monde Informatique",
+   "titre": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
+   "resume": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre GPU Nvidia B300, contre huit en BF16. Les essais de l'éditeur révèlent toutefois les limites de la quantification du cache KV en 4 bits pour les agents de développement.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300"
+  },
+  {
+   "id": 23,
+   "source": "Le Monde Informatique",
+   "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "resume": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees"
+  },
+  {
+   "id": 24,
+   "source": "Le Monde Informatique",
+   "titre": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+   "resume": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès GitHub. Les entreprises sont invitées à contrôler l'intégrité des composants téléchargés depuis le 7 décembre, y compris ceux intégrés à leurs pipelines CI/CD.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre"
+  },
+  {
+   "id": 25,
+   "source": "Le Monde Informatique",
+   "titre": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "resume": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés. Dans deux entretiens accordés à LMI, Benoît Grunemwald, expert en cybersécurité chez ESET, et Pascal Baratoux, RSSI de Jamespot, analysent les implications de cette évolution pour les entreprises et leurs priorités pour 2027.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia"
+  },
+  {
+   "id": 26,
+   "source": "Le Monde Informatique",
+   "titre": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+   "resume": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans imposer de plafond, le cabinet de conseil revoit ses contrats de licences, répartit les requêtes entre plusieurs fournisseurs et adapte le choix des grands modèles de langage à la complexité des tâches.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts"
+  },
+  {
+   "id": 27,
+   "source": "Le Monde Informatique",
+   "titre": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "resume": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien accordé au Monde Informatique, Jeanne Heuré, vice-présidente chez Capgemini Invent, en charge des activités de cybersécurité et de confiance à l'échelle mondiale, détaille les difficultés opérationnelles de la cyberdéfense, les limites de l'IA agentique et les priorités des RSSI pour 2027.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite"
+  },
+  {
+   "id": 28,
+   "source": "Le Monde Informatique",
+   "titre": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+   "resume": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs. Anthropic affirme avoir expérimenté ce mécanisme pour lutter contre les fermes de comptes et la revente d'accès à son IA.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs"
+  },
+  {
+   "id": 29,
+   "source": "ZATAZ",
+   "titre": "Cyberattaques bancaires : ZATAZ lance son observatoire",
+   "resume": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur ZATAZ.COM .",
+   "lien": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/"
+  },
+  {
+   "id": 30,
+   "source": "Developpez.com",
+   "titre": "« DeClaude » : Yann LeCun et d'autres figures de l'IA appellent à boycotter Claude et à transférer les charges de travail ailleurs, après l'ajout des nouvelles restrictions strictes par Anthropic",
+   "resume": "« DeClaude » : Yann LeCun et d'autres figures de l'IA appellent à boycotter Claude et à transférer les charges de travail ailleurs après l'ajout des nouvelles restrictions strictes par Anthropic Anthropic fait face à une importante levée de boucliers, baptisé « DeClaude », après avoir ajouté à Claude Opus 5.6 des restrictions strictes qui bloquent les recherches externes liées au préentraînement et d'autres recherches légitimes. Les équipes internes d'Anthropic conservent un accès illimité à ces",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390632/-DeClaude-Yann-LeCun-et-d-autres-figures-de-l-IA-appellent-a-boycotter-Claude-et-a-transferer-les-charges-de-travail-ailleurs-apres-l-ajout-des-nouvelles-restrictions-strictes-par-Anthropic/"
+  },
+  {
+   "id": 31,
+   "source": "Developpez.com",
+   "titre": "La version 1.101 du langage de programmation Rust est disponible avec un nouveau wrapper SyncView, des contrôles de compilation plus précis et le masquage des chemins d'accès absolus dans Cargo",
+   "resume": "La version 1.101 du langage de programmation Rust est disponible avec un nouveau wrapper SyncView, des contrôles de compilation plus précis et le masquage des chemins d'accès absolus dans Cargo Le projet Rust a publié la version 1.101 du langage de programmation Rust, une mise à jour axée sur la personnalisation des compilations. Cette version introduit SyncView, un wrapper de la bibliothèque standard permettant de partager des valeurs mutables entre les threads sans avoir recours à des opératio",
+   "lien": "https://rust.developpez.com/actu/390629/La-version-1-101-du-langage-de-programmation-Rust-est-disponible-avec-un-nouveau-wrapper-SyncView-des-controles-de-compilation-plus-precis-et-le-masquage-des-chemins-d-acces-absolus-dans-Cargo/"
+  },
+  {
+   "id": 32,
+   "source": "Developpez.com",
+   "titre": "Si vous craignez que l'IA ne sonne le glas des filières artistiques, vous allez détester ce qui se passe en Chine : plus de 12 000 cursus universitaires ont été supprimé en cinq ans au profit de l'IA",
+   "resume": "Si vous craignez que l'IA ne sonne le glas des filières artistiques, vous allez détester ce qui se passe en Chine : plus de 12 000 cursus universitaires ont été supprimé en cinq ans au profit de l'IA Les universités chinoises ont supprimé plus de 12 000 cursus universitaires en cinq ans, alors que le ministère de l'Éducation du pays incite les établissements à former des diplômés dotés des compétences requises par les industries modernes. Selon CNN, qui cite des chiffres du ministère chinois de ",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390626/Si-vous-craignez-que-l-IA-ne-sonne-le-glas-des-filieres-artistiques-vous-allez-detester-ce-qui-se-passe-en-Chine-plus-de-12-000-cursus-universitaires-ont-ete-supprime-en-cinq-ans-au-profit-de-l-IA/"
+  },
+  {
+   "id": 33,
+   "source": "Developpez.com",
+   "titre": "Un ingénieur d'Anthropic estime que Claude devrait être autorisé à tuer dans certains cas et compare l'autonomie létale de l'IA aux interventions des forces de l'ordre et aux actes de guerre autorisés",
+   "resume": "Un ingénieur d'Anthropic estime que Claude devrait être autorisé à tuer dans certains cas et compare l'autonomie létale de l'IA aux interventions des forces de l'ordre et aux actes de guerre autorisés Cette publication de Michael Graczyk a déjà fait l'objet de suppression. L'ingénieur d'Anthropic donnait son avis dans le cadre d'un débat à propos de la nouvelle « Constitution » de Claude d'Anthropic parue au début de l'année qui tire à son terme. Ledit document stipule que Claude ne doit jamais.",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390614/Un-ingenieur-d-Anthropic-estime-que-Claude-devrait-etre-autorise-a-tuer-dans-certains-cas-et-compare-l-autonomie-letale-de-l-IA-aux-interventions-des-forces-de-l-ordre-et-aux-actes-de-guerre-autorises/"
+  },
+  {
+   "id": 34,
+   "source": "Developpez.com",
+   "titre": "Singapour a mis en examen la société de cloud computing Megaspeed International pour avoir transféré illégalement 576 serveurs équipés de puces IA de pointe Nvidia à une autre société singapourienne",
+   "resume": "Singapour a mis en examen la société de cloud computing Megaspeed International pour avoir transféré illégalement 576 serveurs équipés de puces IA de pointe Nvidia à une autre société singapourienne Megaspeed International a été mise en examen à Singapour pour des achats et des transferts présumés frauduleux de 576 serveurs équipés de puces d'intelligence artificielle (IA) Nvidia d'une valeur de 161,8 millions de dollars vers une autre entreprise singapourienne. Dirigée autrefois par Alice Huang",
+   "lien": "https://droit.developpez.com/actu/390613/Singapour-a-mis-en-examen-la-societe-de-cloud-computing-Megaspeed-International-pour-avoir-transfere-illegalement-576-serveurs-equipes-de-puces-IA-de-pointe-Nvidia-a-une-autre-societe-singapourienne/"
+  },
+  {
+   "id": 35,
+   "source": "Developpez.com",
+   "titre": "Anthropic volerait-il les travaux des chercheurs et bloquerait-il leurs comptes ? Des utilisateurs rapportent que leurs idées inédites partagées avec l'IA Claude ont été exploitées par le laboratoire ",
+   "resume": "Anthropic volerait-il les travaux des chercheurs et bloquerait-il leurs comptes ? Des utilisateurs rapportent que leurs idées inédites partagées avec l'IA Claude ont été exploitées par le laboratoire d'IA Anthropic fait face à des critiques cinglantes et de graves accusations de vol de propriétés intellectuelles. Les chercheurs accusent le laboratoire de bloquer injustement des travaux fondamentaux de préentraînement et de modifier en secret des données scientifiques sous couvert de mesures de s",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390611/Anthropic-volerait-il-les-travaux-des-chercheurs-et-bloquerait-il-leurs-comptes-Des-utilisateurs-rapportent-que-leurs-idees-inedites-partagees-avec-l-IA-Claude-ont-ete-exploitees-par-le-laboratoire-d-IA/"
+  },
+  {
+   "id": 36,
+   "source": "Developpez.com",
+   "titre": "Dès le 29 décembre, la Chine restreint l'exportation de « robots dotés de jambes » et de technologies associées, ces machines ayant des usages militaires manifestes, de la reconnaissance au déminage",
+   "resume": "Dès le 29 décembre, la Chine restreint l'exportation de « robots dotés de jambes » et de technologies associées, ces machines ayant des usages militaires manifestes, de la reconnaissance au déminage À compter du 29 décembre 2026, la Chine exige des exportateurs qu'ils obtiennent une licence avant de vendre à l'étranger certains robots à pattes de pointe, tels que les chiens robots de gros gabarit. Les contrôles à l'exportation s'appliquent également aux articulations robotiques à couple élevé ai",
+   "lien": "https://embarque.developpez.com/actu/390610/Des-le-29-decembre-la-Chine-restreint-l-exportation-de-robots-dotes-de-jambes-et-de-technologies-associees-ces-machines-ayant-des-usages-militaires-manifestes-de-la-reconnaissance-au-deminage/"
+  },
+  {
+   "id": 37,
+   "source": "Developpez.com",
+   "titre": "Craignant la colère de la Chine, Donald Trump refuse de signer le projet de loi « AI Chip Export Controls Modernization Act », mais le laissera entrer en vigueur puisqu'il n'y opposera pas non plus so",
+   "resume": "Craignant la colère de la Chine, Donald Trump refuse de signer le projet de loi « AI Chip Export Controls Modernization Act », mais le laissera entrer en vigueur puisqu'il n'y opposera pas non plus son veto Récemment, le président américain Donald Trump a déclaté qu'il ne signera pas le projet de loi sur les puces d'IA adopté par le Congrès. Il ne s'y opposera pas non plus. Dans un message publié dimanche sur Truth Social, il a déclaré qu'il le laisserait « aller de l'avant » sans y apposer sa s",
+   "lien": "https://droit.developpez.com/actu/390609/Craignant-la-colere-de-la-Chine-Donald-Trump-refuse-de-signer-le-projet-de-loi-AI-Chip-Export-Controls-Modernization-Act-mais-le-laissera-entrer-en-vigueur-puisqu-il-n-y-opposera-pas-non-plus-son-veto/"
+  },
+  {
+   "id": 38,
+   "source": "Developpez.com",
+   "titre": "Le PDG de Microsoft, Satya Nadella, doute que l'IA améliore la vie des gens et exhorte les entreprises à privilégier un impact concret plutôt que des modèles toujours plus puissants",
+   "resume": "Le PDG de Microsoft, Satya Nadella, doute que l'IA améliore la vie des gens et exhorte les entreprises à privilégier un impact concret plutôt que des modèles toujours plus puissants Dans un article philosophique publié sur X, Satya Nadella, PDG de Microsoft, s'est penché sur l'IA à la lumière de sa lecture de l'ouvrage d'Ada Palmer intitulé « Inventing the Renaissance: The Myth of a Golden Age ». Il se demande si la même analogie s'appliquera un jour à l'IA. « J'avoue aujourd'hui que ma propre v",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390608/Le-PDG-de-Microsoft-Satya-Nadella-doute-que-l-IA-ameliore-la-vie-des-gens-et-exhorte-les-entreprises-a-privilegier-un-impact-concret-plutot-que-des-modeles-toujours-plus-puissants/"
+  },
+  {
+   "id": 39,
+   "source": "BleepingComputer",
+   "titre": "Wyoming declares state of emergency after flood of cyberattacks",
+   "resume": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+  },
+  {
+   "id": 40,
+   "source": "BleepingComputer",
+   "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "resume": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  {
+   "id": 41,
+   "source": "BleepingComputer",
+   "titre": "Hidden Claude Code data collector used on less than 10% of users",
+   "resume": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+  },
+  {
+   "id": 42,
+   "source": "BleepingComputer",
+   "titre": "Red Hat takes Ansible Galaxy offline following security breach",
+   "resume": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+  }
+ ]
+}
