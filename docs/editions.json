@@ -1,5 +1,132 @@
 [
  {
+  "titre": "Journal du mardi 29 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-29-midi.mp3",
+  "date": "Tue, 29 Dec 2026 11:05:05 +0000",
+  "taille": 2272176,
+  "duree": 379,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Citrix : intrusion dans le service de gestion des terminaux",
+    "rubrique": "Sécurité",
+    "debut": 14.83,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "SonicWall : une faille d'authentification désormais exploitée",
+    "rubrique": "Sécurité",
+    "debut": 64.1,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft Defender ne bloque pas certains sites sur iPhone",
+    "rubrique": "Sécurité",
+    "debut": 107.88,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic retire l'outil de surveillance caché dans Claude",
+    "rubrique": "IA",
+    "debut": 141.67,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2409293-jai-insiste-pour-quil-soit-retire-face-a-la-gronde-anthropic-supprime-en-urgence-le-mouchard-glisse-dans-claude-et-son-ingenieur-refile-la-patate-chaude.html"
+     }
+    ]
+   },
+   {
+    "titre": "Satya Nadella : traiter les agents d'IA comme des risques internes",
+    "rubrique": "IA",
+    "debut": 181.61,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes"
+     }
+    ]
+   },
+   {
+    "titre": "Codex Cloud crée des applications iPhone sans Xcode",
+    "rubrique": "Développement",
+    "debut": 219.29,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2409231-chatgpt-peut-desormais-fabriquer-des-apps-iphone-sans-installer-xcode-sur-un-ordinateur.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode"
+     }
+    ]
+   },
+   {
+    "titre": "Linux : la documentation de référence perd à nouveau son mainteneur",
+    "rubrique": "Développement",
+    "debut": 262.3,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/open-source-pourquoi-la-documentation-de-reference-de-linux-perd-a-nouveau-son-mainteneur-511040.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI change de cap pour 2027 : les revenus avant les utilisateurs",
+    "rubrique": "Business et régulation",
+    "debut": 299.64,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/openai-change-de-cap-pour-2027-priorite-aux-revenus-plutot-qua-la-conquete-de-nouveaux-utilisateurs-511043.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Singapour : poursuites contre Megaspeed pour des serveurs NVIDIA",
+    "rubrique": "Business et régulation",
+    "debut": 340.66,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-29-midi.mp3"
+ },
+ {
   "titre": "Journal du mardi 29 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-29-matin.mp3",
   "date": "Tue, 29 Dec 2026 05:04:59 +0000",
@@ -2212,199 +2339,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-22-matin.mp3"
- },
- {
-  "titre": "Journal du lundi 21 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-21-soir.mp3",
-  "date": "Mon, 21 Dec 2026 17:06:08 +0000",
-  "taille": 3221712,
-  "duree": 537,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Fnac Darty : des données de clients dérobées",
-    "rubrique": "Sécurité",
-    "debut": 15.72,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
-     }
-    ]
-   },
-   {
-    "titre": "Crédit Mutuel Arkéa : neuf mises en examen",
-    "rubrique": "Sécurité",
-    "debut": 53.09,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/"
-     }
-    ]
-   },
-   {
-    "titre": "Fuites de données : prestataires et services en ligne touchés",
-    "rubrique": "Sécurité",
-    "debut": 85.7,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-     }
-    ]
-   },
-   {
-    "titre": "Carte de presse : une fuite menace les journalistes",
-    "rubrique": "Sécurité",
-    "debut": 137.18,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/"
-     }
-    ]
-   },
-   {
-    "titre": "Mots de passe : hameçonnage chez LastPass et identifiants volés qui durent",
-    "rubrique": "Sécurité",
-    "debut": 172.66,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI ouvre ses modèles les plus avancés à des partenaires choisis",
-    "rubrique": "IA",
-    "debut": 212.52,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes"
-     }
-    ]
-   },
-   {
-    "titre": "Restrictions de Claude sur la recherche en IA : la polémique grandit",
-    "rubrique": "IA",
-    "debut": 252.41,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers"
-     }
-    ]
-   },
-   {
-    "titre": "DeepMind tempère les craintes sur l'auto-amélioration de l'IA",
-    "rubrique": "IA",
-    "debut": 295.39,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Microsoft en tête des plus grandes pannes de 2026",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 325.46,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/"
-     }
-    ]
-   },
-   {
-    "titre": "EDF veut transformer six sites industriels en centres de données",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 358.08,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Les ESN rationnent leur consommation d'IA",
-    "rubrique": "Business et régulation",
-    "debut": 391.7,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/eviter-de-cramer-du-token-pour-rien-dans-les-coulisses-du-rationnement-ia-des-esn-510687.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Puces d'IA : le Sénat américain durcit les contrôles à l'export",
-    "rubrique": "Business et régulation",
-    "debut": 429.0,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/"
-     }
-    ]
-   },
-   {
-    "titre": "Réseaux sociaux interdits aux mineurs : un avis mitigé du Conseil d'État",
-    "rubrique": "Business et régulation",
-    "debut": 471.34,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275088/interdiction-des-reseaux-sociaux-aux-mineurs-lavis-mitige-du-conseil-detat/"
-     }
-    ]
-   },
-   {
-    "titre": "Meta met son agent Muse au service de la publicité ciblée",
-    "rubrique": "Business et régulation",
-    "debut": 499.27,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-soir.mp3"
  }
 ]

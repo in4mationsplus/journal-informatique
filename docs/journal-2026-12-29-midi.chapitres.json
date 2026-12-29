@@ -1,0 +1,54 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 14.83,
+   "title": "Citrix : intrusion dans le service de gestion des terminaux",
+   "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/"
+  },
+  {
+   "startTime": 64.1,
+   "title": "SonicWall : une faille d'authentification désormais exploitée",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+  },
+  {
+   "startTime": 107.88,
+   "title": "Microsoft Defender ne bloque pas certains sites sur iPhone",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+  },
+  {
+   "startTime": 141.67,
+   "title": "Anthropic retire l'outil de surveillance caché dans Claude",
+   "url": "https://www.numerama.com/cyberguerre/2409293-jai-insiste-pour-quil-soit-retire-face-a-la-gronde-anthropic-supprime-en-urgence-le-mouchard-glisse-dans-claude-et-son-ingenieur-refile-la-patate-chaude.html"
+  },
+  {
+   "startTime": 181.61,
+   "title": "Satya Nadella : traiter les agents d'IA comme des risques internes",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes"
+  },
+  {
+   "startTime": 219.29,
+   "title": "Codex Cloud crée des applications iPhone sans Xcode",
+   "url": "https://www.numerama.com/tech/2409231-chatgpt-peut-desormais-fabriquer-des-apps-iphone-sans-installer-xcode-sur-un-ordinateur.html"
+  },
+  {
+   "startTime": 262.3,
+   "title": "Linux : la documentation de référence perd à nouveau son mainteneur",
+   "url": "https://www.zdnet.fr/actualites/open-source-pourquoi-la-documentation-de-reference-de-linux-perd-a-nouveau-son-mainteneur-511040.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 299.64,
+   "title": "OpenAI change de cap pour 2027 : les revenus avant les utilisateurs",
+   "url": "https://www.zdnet.fr/actualites/openai-change-de-cap-pour-2027-priorite-aux-revenus-plutot-qua-la-conquete-de-nouveaux-utilisateurs-511043.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 340.66,
+   "title": "Singapour : poursuites contre Megaspeed pour des serveurs NVIDIA",
+   "url": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/"
+  }
+ ]
+}
