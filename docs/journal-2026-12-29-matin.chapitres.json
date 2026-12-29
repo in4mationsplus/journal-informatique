@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.59,
+   "title": "HaloPSA : une faille critique exploitée sur les installations hébergées en interne",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+  },
+  {
+   "startTime": 55.63,
+   "title": "Blackboard : une brèche de sécurité derrière la panne mondiale",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+  },
+  {
+   "startTime": 89.16,
+   "title": "Japon : le portail My Number suspendu après un accès non autorisé",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+  },
+  {
+   "startTime": 125.09,
+   "title": "Bercy : nouvelle fuite de données, cette fois au service du plan cadastral",
+   "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/"
+  },
+  {
+   "startTime": 160.15,
+   "title": "Wasp : un nouveau groupe de rançongiciel revendique dix-sept victimes",
+   "url": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/"
+  },
+  {
+   "startTime": 195.58,
+   "title": "Coinbase : la vente de données revendiquée après le piratage de Noël",
+   "url": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/"
+  },
+  {
+   "startTime": 228.19,
+   "title": "Deux fuites en France : les aéroports de la Côte d'Azur et Avantages Jeunes",
+   "url": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/"
+  },
+  {
+   "startTime": 263.95,
+   "title": "PlayStation : Sony pourra entraîner des modèles d'IA avec vos données",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/"
+  }
+ ]
+}

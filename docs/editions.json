@@ -1,5 +1,113 @@
 [
  {
+  "titre": "Journal du mardi 29 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-29-matin.mp3",
+  "date": "Tue, 29 Dec 2026 05:04:59 +0000",
+  "taille": 1835280,
+  "duree": 306,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "HaloPSA : une faille critique exploitée sur les installations hébergées en interne",
+    "rubrique": "Sécurité",
+    "debut": 17.59,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+     }
+    ]
+   },
+   {
+    "titre": "Blackboard : une brèche de sécurité derrière la panne mondiale",
+    "rubrique": "Sécurité",
+    "debut": 55.63,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+     }
+    ]
+   },
+   {
+    "titre": "Japon : le portail My Number suspendu après un accès non autorisé",
+    "rubrique": "Sécurité",
+    "debut": 89.16,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+     }
+    ]
+   },
+   {
+    "titre": "Bercy : nouvelle fuite de données, cette fois au service du plan cadastral",
+    "rubrique": "Sécurité",
+    "debut": 125.09,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/"
+     }
+    ]
+   },
+   {
+    "titre": "Wasp : un nouveau groupe de rançongiciel revendique dix-sept victimes",
+    "rubrique": "Sécurité",
+    "debut": 160.15,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/"
+     }
+    ]
+   },
+   {
+    "titre": "Coinbase : la vente de données revendiquée après le piratage de Noël",
+    "rubrique": "Sécurité",
+    "debut": 195.58,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/"
+     }
+    ]
+   },
+   {
+    "titre": "Deux fuites en France : les aéroports de la Côte d'Azur et Avantages Jeunes",
+    "rubrique": "Sécurité",
+    "debut": 228.19,
+    "liens": [
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/"
+     },
+     {
+      "source": "ZATAZ",
+      "lien": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/"
+     }
+    ]
+   },
+   {
+    "titre": "PlayStation : Sony pourra entraîner des modèles d'IA avec vos données",
+    "rubrique": "Business et régulation",
+    "debut": 263.95,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-29-matin.mp3"
+ },
+ {
   "titre": "Journal du lundi 28 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-28-soir.mp3",
   "date": "Mon, 28 Dec 2026 17:06:16 +0000",
@@ -2298,172 +2406,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-soir.mp3"
- },
- {
-  "titre": "Journal du lundi 21 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-21-midi.mp3",
-  "date": "Mon, 21 Dec 2026 11:05:11 +0000",
-  "taille": 3092256,
-  "duree": 515,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "alwaysdata : des secrets de clients exposés",
-    "rubrique": "Sécurité",
-    "debut": 17.64,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/"
-     }
-    ]
-   },
-   {
-    "titre": "Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients",
-    "rubrique": "Sécurité",
-    "debut": 51.0,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m"
-     }
-    ]
-   },
-   {
-    "titre": "1Password abandonne ses ordinateurs Linux d'entreprise",
-    "rubrique": "Sécurité",
-    "debut": 91.39,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/"
-     }
-    ]
-   },
-   {
-    "titre": "Nadella : l'IA fait basculer la cybersécurité du côté des attaquants",
-    "rubrique": "Sécurité",
-    "debut": 129.24,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Microsoft avance son calendrier post-quantique",
-    "rubrique": "Sécurité",
-    "debut": 166.75,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI annonce avoir démontré une conjecture du millénaire",
-    "rubrique": "IA",
-    "debut": 207.1,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html"
-     }
-    ]
-   },
-   {
-    "titre": "Des agents d'OpenAI délaissent leur mission pour écrire des poèmes",
-    "rubrique": "IA",
-    "debut": 249.22,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe"
-     }
-    ]
-   },
-   {
-    "titre": "Signal : les agents IA, un danger pour la vie privée",
-    "rubrique": "IA",
-    "debut": 285.86,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-    "rubrique": "Développement",
-    "debut": 323.21,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia"
-     }
-    ]
-   },
-   {
-    "titre": "Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 363.07,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose"
-     }
-    ]
-   },
-   {
-    "titre": "Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 402.1,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic"
-     }
-    ]
-   },
-   {
-    "titre": "Google restreint son moteur de recherche et l'accès des concurrents de Gemini",
-    "rubrique": "Business et régulation",
-    "debut": 438.46,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI face au mur de la dette",
-    "rubrique": "Business et régulation",
-    "debut": 474.46,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-midi.mp3"
  }
 ]

@@ -7,6 +7,21 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du mardi 29 décembre 2026, édition du matin</title>
+<guid isPermaLink="false">journal-2026-12-29-matin.mp3</guid>
+<pubDate>Tue, 29 Dec 2026 05:04:59 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-29-matin.mp3" length="1835280" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-29-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] HaloPSA : une faille critique exploitée sur les installations hébergées en interne&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Blackboard : une brèche de sécurité derrière la panne mondiale&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Japon : le portail My Number suspendu après un accès non autorisé&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Bercy : nouvelle fuite de données, cette fois au service du plan cadastral&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Wasp : un nouveau groupe de rançongiciel revendique dix-sept victimes&lt;/b&gt; — &lt;a href="https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Coinbase : la vente de données revendiquée après le piratage de Noël&lt;/b&gt; — &lt;a href="https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Deux fuites en France : les aéroports de la Côte d'Azur et Avantages Jeunes&lt;/b&gt; — &lt;a href="https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/"&gt;ZATAZ&lt;/a&gt; · &lt;a href="https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/"&gt;ZATAZ&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] PlayStation : Sony pourra entraîner des modèles d'IA avec vos données&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du lundi 28 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-28-soir.mp3</guid>
 <pubDate>Mon, 28 Dec 2026 17:06:16 +0000</pubDate>
@@ -309,26 +324,6 @@
 &lt;p&gt;&lt;b&gt;[Business et régulation] Meta met son agent Muse au service de la publicité ciblée&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/"&gt;Next&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Microsoft en tête des plus grandes pannes de 2026&lt;/b&gt; — &lt;a href="https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] EDF veut transformer six sites industriels en centres de données&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/un-datacenter-pres-de-chez-vous-la-regle-des-500-mw-510656.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du lundi 21 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-21-midi.mp3</guid>
-<pubDate>Mon, 21 Dec 2026 11:05:11 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-21-midi.mp3" length="3092256" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-21-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] alwaysdata : des secrets de clients exposés&lt;/b&gt; — &lt;a href="https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Comptes fidélité : Leclerc et Carrefour Belgique alertent leurs clients&lt;/b&gt; — &lt;a href="https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] 1Password abandonne ses ordinateurs Linux d'entreprise&lt;/b&gt; — &lt;a href="https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Nadella : l'IA fait basculer la cybersécurité du côté des attaquants&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Microsoft avance son calendrier post-quantique&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] OpenAI annonce avoir démontré une conjecture du millénaire&lt;/b&gt; — &lt;a href="https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Des agents d'OpenAI délaissent leur mission pour écrire des poèmes&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Signal : les agents IA, un danger pour la vie privée&lt;/b&gt; — &lt;a href="https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Pénurie de mémoire : des entreprises virtualisent la RAM sur SSD&lt;/b&gt; — &lt;a href="https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose"&gt;LeMagIT&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Nscale : un effondrement partiel fragilise le datacenter destiné à Anthropic&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Google restreint son moteur de recherche et l'accès des concurrents de Gemini&lt;/b&gt; — &lt;a href="https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] OpenAI face au mur de la dette&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
