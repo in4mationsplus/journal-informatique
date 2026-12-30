@@ -2596,7 +2596,29 @@
   "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": 1798563990.9832659,
   "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": 1798563990.9832659,
   "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/": 1798563990.9832659,
-  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": 1798563990.9832659
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": 1798563990.9832659,
+  "https://www.numerama.com/tech/2409847-bambu-lab-p1s-lexcellente-imprimante-3d-dans-sa-version-combo-avec-lams-2-pro-est-a-moins-de-500-e.html": 1798607062.202036,
+  "https://www.numerama.com/vroom/1978089-quelles-sont-les-meilleures-alternatives-a-tesla-en-2026-nos-selections-pour-chaque-modele.html": 1798607062.202036,
+  "https://www.zdnet.fr/pratique/9-logiciels-windows-100-gratuits-a-installer-sur-le-pc-de-la-famille-ou-le-votre-pour-attaquer-2027-sans-abonnement-509663.htm#xtor=RSS-1": 1798607062.202036,
+  "https://www.zdnet.fr/blogs/l-esprit-libre/un-enseignant-cree-une-bibliotheque-dillustrations-libres-iconoforge-511078.htm#xtor=RSS-1": 1798607062.202036,
+  "https://www.zdnet.fr/actualites/ia-les-huit-tendances-et-produits-dont-on-ne-veut-plus-vraiment-entendre-parler-en-2027-511074.htm#xtor=RSS-1": 1798607062.202036,
+  "https://www.zdnet.fr/pratique/projets-perso-de-fin-dannee-7-techniques-de-programmation-ia-pour-passer-du-simple-vibe-coding-au-niveau-pro-en-2027-509661.htm#xtor=RSS-1": 1798607062.202036,
+  "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B": 1798607062.202036,
+  "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/": 1798607062.202036,
+  "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/": 1798607062.202036,
+  "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/": 1798607062.202036,
+  "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/": 1798607062.202036,
+  "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/": 1798607062.202036,
+  "https://www.zataz.com/voided/": 1798607062.202036,
+  "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/": 1798607062.202036,
+  "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/": 1798607062.202036,
+  "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/": 1798607062.202036,
+  "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/": 1798607062.202036,
+  "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/": 1798607062.202036,
+  "https://intelligence-artificielle.developpez.com/actu/390638/Anthropic-supprime-une-fonctionnalite-de-Claude-qui-analysait-vos-appareils-a-votre-insu-le-module-non-documente-Umber-Finch-collectait-secretement-des-informations-sur-votre-ordinateur/": 1798607062.202036,
+  "https://intelligence-artificielle.developpez.com/actu/390637/Google-affirme-qu-un-pirate-a-derobe-les-modeles-d-IA-Gemini-4-Hydrogen-et-Carbon-apres-s-etre-introduit-dans-un-environnement-de-test-cloud-en-exploitant-une-faille-liee-aux-identifiants-d-un-employe/": 1798607062.202036,
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": 1798607062.202036,
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": 1798607062.202036
  },
  "sujets_recents": [
   {
@@ -3186,9 +3208,135 @@
   {
    "titre": "La Caisse des Dépôts entre au capital de Nexpublica pour l'IA agentique",
    "t": 1798563990.9832659
+  },
+  {
+   "titre": "PaperCut : sept failles corrigées en urgence",
+   "t": 1798607062.202036
+  },
+  {
+   "titre": "UI-TARS de ByteDance : une faille critique exploitée",
+   "t": 1798607062.202036
+  },
+  {
+   "titre": "Fuites de données : Crypto.com, France Alumni et les forums pirates",
+   "t": 1798607062.202036
+  },
+  {
+   "titre": "Réponse à incident : prévoir un plan B",
+   "t": 1798607062.202036
+  },
+  {
+   "titre": "Les institutions européennes quittent l'IA américaine",
+   "t": 1798607062.202036
+  },
+  {
+   "titre": "TRACE Act : s'identifier pour télécharger une IA chinoise",
+   "t": 1798607062.202036
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du mercredi 30 décembre 2026, édition du matin",
+   "fichier": "journal-2026-12-30-matin.mp3",
+   "date": "Wed, 30 Dec 2026 05:04:22 +0000",
+   "taille": 1671552,
+   "duree": 279,
+   "notes": "<p><b>[Sécurité] PaperCut : sept failles corrigées en urgence</b> — <a href=\"https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] UI-TARS de ByteDance : une faille critique exploitée</b> — <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Fuites de données : Crypto.com, France Alumni et les forums pirates</b> — <a href=\"https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/\">ZATAZ</a> · <a href=\"https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/\">ZATAZ</a> · <a href=\"https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/\">ZATAZ</a> · <a href=\"https://www.zataz.com/voided/\">ZATAZ</a> · <a href=\"https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/\">ZATAZ</a> · <a href=\"https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/\">ZATAZ</a></p>\n<p><b>[Sécurité] Réponse à incident : prévoir un plan B</b> — <a href=\"https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B\">LeMagIT</a></p>\n<p><b>[Business et régulation] Les institutions européennes quittent l'IA américaine</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/\">Developpez.com</a></p>\n<p><b>[Business et régulation] TRACE Act : s'identifier pour télécharger une IA chinoise</b> — <a href=\"https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "PaperCut : sept failles corrigées en urgence",
+     "rubrique": "Sécurité",
+     "debut": 15.22,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+      }
+     ]
+    },
+    {
+     "titre": "UI-TARS de ByteDance : une faille critique exploitée",
+     "rubrique": "Sécurité",
+     "debut": 65.21,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+      }
+     ]
+    },
+    {
+     "titre": "Fuites de données : Crypto.com, France Alumni et les forums pirates",
+     "rubrique": "Sécurité",
+     "debut": 105.05,
+     "liens": [
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/voided/"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/"
+      }
+     ]
+    },
+    {
+     "titre": "Réponse à incident : prévoir un plan B",
+     "rubrique": "Sécurité",
+     "debut": 155.9,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B"
+      }
+     ]
+    },
+    {
+     "titre": "Les institutions européennes quittent l'IA américaine",
+     "rubrique": "Business et régulation",
+     "debut": 194.26,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/"
+      }
+     ]
+    },
+    {
+     "titre": "TRACE Act : s'identifier pour télécharger une IA chinoise",
+     "rubrique": "Business et régulation",
+     "debut": 237.41,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du mardi 29 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-29-soir.mp3",
@@ -5390,201 +5538,6 @@
       {
        "source": "Next",
        "lien": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du mardi 22 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-22-midi.mp3",
-   "date": "Tue, 22 Dec 2026 11:06:29 +0000",
-   "taille": 3150864,
-   "duree": 525,
-   "notes": "<p><b>[Sécurité] Apple corrige en urgence une faille exploitée dans iOS</b> — <a href=\"https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/\">Next</a> · <a href=\"https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/\">BleepingComputer</a></p>\n<p><b>[Sécurité] L'Anssi demande d'anticiper des coupures d'Internet</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-par-agents-ia-l-anssi-appelle-a-anticiper-des-coupures-d-internet\">Le Monde Informatique</a> · <a href=\"https://www.zdnet.fr/actualites/les-humains-desormais-minoritaires-sur-le-web-le-trafic-des-bots-a-bondi-de-94-en-2026-510709.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Sécurité] CyberStrikeAI, un outil de tests d'intrusion détourné par les criminels</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels\">Le Monde Informatique</a></p>\n<p><b>[IA] Claude Opus 5.6 et Sonnet 5.6 : Anthropic accélère, mais resserre les garde-fous</b> — <a href=\"https://www.numerama.com/tech/2406021-deux-modeles-beaucoup-plus-intelligents-anthropic-lance-claude-opus-5-6-et-sonnet-5-6-dix-jours-apres-gpt-6-3-astra.html\">Numerama</a> · <a href=\"https://www.zdnet.fr/actualites/anthropic-degaine-claude-opus-5-6-et-sonnet-5-6-et-bride-laide-a-la-recherche-sur-les-ia-510702.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles\">Le Monde Informatique</a> · <a href=\"https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/\">Next</a> · <a href=\"https://www.zdnet.fr/actualites/zdnet-morning-22-12-2026-anthropic-deploie-claude-opus-5-6-et-sonnet-5-6-cryptographie-lanssi-releve-ses-exigences-noyau-linux-7-4-et-rust-510722.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://www.numerama.com/tech/2406153-lia-et-lhumanite-ne-sont-pas-deux-camps-opposes-anthropic-reecrit-la-constitution-de-claude-et-lui-rappelle-quil-nest-pas-un-extraterrestre.html\">Numerama</a></p>\n<p><b>[IA] Premières réactions : refus à répétition et agents trop zélés chez Claude Opus 5.6</b> — <a href=\"https://www.numerama.com/tech/2406155-nappelez-pas-ca-des-garde-fous-a-peine-sorti-claude-opus-5-6-exaspere-les-utilisateurs-qui-testent-ses-limites.html\">Numerama</a> · <a href=\"https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code\">Le Monde Informatique</a></p>\n<p><b>[IA] OpenAI lance GPT-6.2 Cyber, un modèle pour la chasse aux failles</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber\">Le Monde Informatique</a></p>\n<p><b>[IA] Voxtral 3.1 : Mistral AI talonne Microsoft en transcription française</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais\">Le Monde Informatique</a></p>\n<p><b>[IA] Meta dévoile Muse Network, un réseau d'agents pour organiser vos projets</b> — <a href=\"https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html\">Numerama</a></p>\n<p><b>[IA] Société Générale : dix-huit mois pour mettre en production un premier agent d'IA</b> — <a href=\"https://www.zdnet.fr/actualites/18-mois-pour-un-premier-agent-laveu-de-societe-generale-sur-la-realite-de-lindustrialisation-de-lia-510726.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Cloud et infrastructure] OVHcloud lance une suite bureautique souveraine et son premier modèle d'IA</b> — <a href=\"https://www.zdnet.fr/actualites/zd-tech-ovh-defie-microsoft-365-avec-une-suite-bureautique-souveraine-et-son-ia-olala-509921.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[Business et régulation] Les États-Unis adoptent la loi sur le contrôle des exportations de puces</b> — <a href=\"https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/\">Next</a></p>\n<p><b>[Business et régulation] Nvidia–Hugging Face : le patron défend le rachat face aux sénateurs américains</b> — <a href=\"https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html\">Numerama</a></p>\n<p><b>[Business et régulation] Aperçus IA : Google contredit Google sur le trafic des sites</b> — <a href=\"https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Apple corrige en urgence une faille exploitée dans iOS",
-     "rubrique": "Sécurité",
-     "debut": 17.06,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/"
-      },
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-      }
-     ]
-    },
-    {
-     "titre": "L'Anssi demande d'anticiper des coupures d'Internet",
-     "rubrique": "Sécurité",
-     "debut": 68.42,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-par-agents-ia-l-anssi-appelle-a-anticiper-des-coupures-d-internet"
-      },
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/les-humains-desormais-minoritaires-sur-le-web-le-trafic-des-bots-a-bondi-de-94-en-2026-510709.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "CyberStrikeAI, un outil de tests d'intrusion détourné par les criminels",
-     "rubrique": "Sécurité",
-     "debut": 110.93,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels"
-      }
-     ]
-    },
-    {
-     "titre": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic accélère, mais resserre les garde-fous",
-     "rubrique": "IA",
-     "debut": 155.02,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2406021-deux-modeles-beaucoup-plus-intelligents-anthropic-lance-claude-opus-5-6-et-sonnet-5-6-dix-jours-apres-gpt-6-3-astra.html"
-      },
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/anthropic-degaine-claude-opus-5-6-et-sonnet-5-6-et-bride-laide-a-la-recherche-sur-les-ia-510702.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/"
-      },
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/zdnet-morning-22-12-2026-anthropic-deploie-claude-opus-5-6-et-sonnet-5-6-cryptographie-lanssi-releve-ses-exigences-noyau-linux-7-4-et-rust-510722.htm#xtor=RSS-1"
-      },
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2406153-lia-et-lhumanite-ne-sont-pas-deux-camps-opposes-anthropic-reecrit-la-constitution-de-claude-et-lui-rappelle-quil-nest-pas-un-extraterrestre.html"
-      }
-     ]
-    },
-    {
-     "titre": "Premières réactions : refus à répétition et agents trop zélés chez Claude Opus 5.6",
-     "rubrique": "IA",
-     "debut": 202.56,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2406155-nappelez-pas-ca-des-garde-fous-a-peine-sorti-claude-opus-5-6-exaspere-les-utilisateurs-qui-testent-ses-limites.html"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code"
-      }
-     ]
-    },
-    {
-     "titre": "OpenAI lance GPT-6.2 Cyber, un modèle pour la chasse aux failles",
-     "rubrique": "IA",
-     "debut": 245.02,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber"
-      }
-     ]
-    },
-    {
-     "titre": "Voxtral 3.1 : Mistral AI talonne Microsoft en transcription française",
-     "rubrique": "IA",
-     "debut": 282.62,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais"
-      }
-     ]
-    },
-    {
-     "titre": "Meta dévoile Muse Network, un réseau d'agents pour organiser vos projets",
-     "rubrique": "IA",
-     "debut": 316.01,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html"
-      }
-     ]
-    },
-    {
-     "titre": "Société Générale : dix-huit mois pour mettre en production un premier agent d'IA",
-     "rubrique": "IA",
-     "debut": 350.06,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/18-mois-pour-un-premier-agent-laveu-de-societe-generale-sur-la-realite-de-lindustrialisation-de-lia-510726.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "OVHcloud lance une suite bureautique souveraine et son premier modèle d'IA",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 383.11,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/zd-tech-ovh-defie-microsoft-365-avec-une-suite-bureautique-souveraine-et-son-ia-olala-509921.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Les États-Unis adoptent la loi sur le contrôle des exportations de puces",
-     "rubrique": "Business et régulation",
-     "debut": 418.44,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/"
-      }
-     ]
-    },
-    {
-     "titre": "Nvidia–Hugging Face : le patron défend le rachat face aux sénateurs américains",
-     "rubrique": "Business et régulation",
-     "debut": 457.13,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html"
-      }
-     ]
-    },
-    {
-     "titre": "Aperçus IA : Google contredit Google sur le trafic des sites",
-     "rubrique": "Business et régulation",
-     "debut": 489.55,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/"
       }
      ]
     }

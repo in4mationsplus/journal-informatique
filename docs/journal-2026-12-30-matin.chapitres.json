@@ -1,0 +1,39 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.22,
+   "title": "PaperCut : sept failles corrigées en urgence",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+  },
+  {
+   "startTime": 65.21,
+   "title": "UI-TARS de ByteDance : une faille critique exploitée",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+  },
+  {
+   "startTime": 105.05,
+   "title": "Fuites de données : Crypto.com, France Alumni et les forums pirates",
+   "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/"
+  },
+  {
+   "startTime": 155.9,
+   "title": "Réponse à incident : prévoir un plan B",
+   "url": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B"
+  },
+  {
+   "startTime": 194.26,
+   "title": "Les institutions européennes quittent l'IA américaine",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/"
+  },
+  {
+   "startTime": 237.41,
+   "title": "TRACE Act : s'identifier pour télécharger une IA chinoise",
+   "url": "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/"
+  }
+ ]
+}
