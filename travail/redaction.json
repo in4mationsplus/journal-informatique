@@ -1,0 +1,137 @@
+{
+ "introduction": "Bonsoir, voici le journal informatique du mercredi 30 décembre 2026, édition du soir. Au programme : des milliers d'iPhone infectés, une brèche à l'Apache Software Foundation, le Premier ministre qui demande de s'habituer aux coupures de sites publics, et la pénurie de mémoire qui bouscule le stockage.",
+ "sujets": [
+  {
+   "titre": "Des milliers d'iPhone infectés par deux logiciels malveillants",
+   "rubrique": "Sécurité",
+   "articles": [
+    21
+   ],
+   "texte": "Selon la société de sécurité iVerify, des milliers d'iPhone infectés, répartis dans plus de quatre-vingt-dix pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants. L'un d'eux, baptisé P7, cache les adresses de ses serveurs d'exfiltration dans des logos hébergés chez AWS, Alibaba et Tencent. Autrement dit, le trafic de commande se fond dans des services d'hébergement très répandus, ce qui complique le filtrage par simple liste de domaines. Pour les équipes de sécurité, le message est qu'il faut examiner les journaux réseau sur une longue période : iVerify évoque six mois de journaux à passer en revue pour retrouver d'éventuelles traces."
+  },
+  {
+   "titre": "Apache Software Foundation : une brèche et des identifiants réinitialisés",
+   "rubrique": "Sécurité",
+   "articles": [
+    38
+   ],
+   "texte": "L'Apache Software Foundation a révélé une intrusion dans ses systèmes. Des attaquants ont obtenu l'accès à des systèmes internes et à des sauvegardes lors d'un incident survenu début décembre. La fondation a réinitialisé des identifiants à la suite de cette découverte. L'affaire compte pour tout informaticien, car l'Apache Software Foundation héberge et coordonne des projets logiciels utilisés partout, des serveurs web aux outils de données. Quand l'infrastructure d'un tel acteur est touchée, on pense naturellement à la chaîne d'approvisionnement logicielle. Si vous avez un compte ou des accès liés à cette fondation, il est prudent de vérifier vos propres identifiants."
+  },
+  {
+   "titre": "Faux support informatique : 43 gigaoctets volés en 80 minutes",
+   "rubrique": "Sécurité",
+   "articles": [
+    37
+   ],
+   "texte": "Une campagne de faux support informatique utilise des variantes du logiciel malveillant SynkLoader. Dans un cas observé, l'attaquant a exfiltré plus de 43 gigaoctets de données d'une seule organisation en environ 80 minutes, en les envoyant vers le cloud. Ce chiffre montre la rapidité de ces attaques : entre le moment où un employé accepte l'appel ou l'aide d'un prétendu technicien et celui où les données ont disparu, il reste très peu de temps pour réagir. Pour les équipes informatiques, cela justifie de rappeler aux utilisateurs la procédure officielle de support, et de surveiller les transferts volumineux vers des services cloud inhabituels."
+  },
+  {
+   "titre": "Princess Cruises : un hameçonnage qui utilise de vraies réservations",
+   "rubrique": "Sécurité",
+   "articles": [
+    36
+   ],
+   "texte": "Des clients de Princess Cruises sont visés par une campagne d'hameçonnage particulièrement crédible. Les messages reprennent des informations de réservation authentiques et des courriels de l'entreprise pour pousser les destinataires à saisir leur numéro de carte bancaire. Le fait que les détails de la réservation soient exacts enlève un des réflexes habituels de méfiance, car l'utilisateur reconnaît son voyage. Pour un informaticien, c'est un rappel utile : un message qui contient des données personnelles exactes n'est pas forcément légitime, et il faut toujours passer par le site officiel plutôt que par un lien reçu. C'est aussi un argument pour sensibiliser ses proches avant les vacances."
+  },
+  {
+   "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "rubrique": "Sécurité",
+   "articles": [
+    23
+   ],
+   "texte": "Microsoft ajoute à Defender XDR une table nommée SOCHealth, disponible en préversion. Elle étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents d'intelligence artificielle. Les équipes de sécurité peuvent ainsi repérer les défaillances de leurs automatisations et configurer des alertes avec le langage de requête KQL. L'intérêt est concret : une automatisation qui échoue en silence laisse une menace en place alors que l'équipe croit l'avoir traitée. À mesure que des agents prennent en charge une partie de la réponse aux incidents, surveiller la santé de ces mécanismes devient aussi important que surveiller les attaques elles-mêmes."
+  },
+  {
+   "titre": "Citations hallucinées : la littérature scientifique contaminée",
+   "rubrique": "IA",
+   "articles": [
+    16
+   ],
+   "texte": "Une étude portant sur 5,5 millions d'articles scientifiques publiés en 2025 a dénombré plus de 100 000 citations hallucinées. Autrement dit, des travaux cités par des auteurs qui n'ont jamais existé, une conséquence de l'usage de l'IA générative pour rédiger ou compléter des bibliographies. La recherche repose sur les travaux préexistants : si les références sont fausses, la crédibilité de l'ensemble en pâtit. Pour les informaticiens, c'est un exemple très clair du risque de faire confiance à un modèle sans vérification, que ce soit pour une bibliographie, une documentation ou une dépendance logicielle. Une vérification automatique des sources devient nécessaire."
+  },
+  {
+   "titre": "Les agents d'IA compliquent le travail des conseillers du service client",
+   "rubrique": "IA",
+   "articles": [
+    27
+   ],
+   "texte": "De nombreuses entreprises se sont hâtées de déployer des chatbots pour remplacer une partie de leur service client. Il apparaît désormais qu'ils compliquent considérablement le travail des conseillers restants. Ces derniers doivent adapter leurs méthodes de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques. En clair, des agents automatisés cherchent à obtenir des informations ou des exceptions auprès des humains, et ceux-ci doivent vérifier davantage. Pour les équipes qui conçoivent ou protègent ces services, cela rappelle que l'automatisation du côté de l'entreprise appelle des contrôles d'identité plus solides côté humain."
+  },
+  {
+   "titre": "Un anonyme revendique une avancée de la « grande unification » des maths",
+   "rubrique": "IA",
+   "articles": [
+    0
+   ],
+   "texte": "Un compte anonyme affirme avoir bouclé une large part de l'un des plus grands chantiers des mathématiques depuis soixante ans, la grande unification. Sa démonstration prend la forme de 18 millions de lignes de code, destinées à être vérifiées par ordinateur. Les ordinateurs chargés de les vérifier n'ont, pour l'instant, trouvé aucune erreur. Reste toutefois à savoir si le code démontre bien ce qu'il prétend démontrer, c'est-à-dire si les énoncés formalisés correspondent bien aux théorèmes visés. Pour les informaticiens, c'est une illustration de la preuve assistée par machine, où l'enjeu devient la fidélité de la formalisation."
+  },
+  {
+   "titre": "Stockage : face à la pénurie de mémoire NAND, les fournisseurs se tournent vers l'IA",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    17,
+    18
+   ],
+   "texte": "Le secteur du stockage traverse une phase de mutation forcée. La pénurie critique de mémoire NAND, aggravée par la demande massive des hyperscalers pour leurs infrastructures d'IA, contraint les constructeurs à limiter le renouvellement de leurs catalogues matériels. Face à l'explosion des coûts de fabrication, les acteurs déplacent leur centre de gravité vers la couche logicielle. Ils proposent notamment des outils de préparation des données pour l'IA, avec des fournisseurs comme Everpure, NetApp ou Dell. Pour les responsables d'infrastructure, cela signifie que les prochains achats de stockage seront sans doute moins une question de matériel que de services autour des données."
+  },
+  {
+   "titre": "HPE : le patron s'inquiète du financement des datacenters d'IA",
+   "rubrique": "Cloud et infrastructure",
+   "articles": [
+    22
+   ],
+   "texte": "Antonio Neri, le patron de Hewlett Packard Enterprise, anticipe une forte demande en infrastructures d'intelligence artificielle jusqu'en 2030. Ce qui l'inquiète davantage, c'est le financement : il s'interroge sur la capacité des investisseurs à financer les datacenters, alors que les entreprises peinent encore à mesurer la rentabilité de certains usages. C'est un avis intéressant, car il vient d'un constructeur qui vend ces infrastructures. Pour les informaticiens, le point à retenir est que la demande en capacité de calcul n'est pas mise en doute, mais que la question du retour sur investissement devient la vraie inconnue du secteur."
+  },
+  {
+   "titre": "Cyberattaques : Lecornu demande de s'habituer aux interruptions et fixe 5 % du budget numérique à la cybersécurité",
+   "rubrique": "Business et régulation",
+   "articles": [
+    7,
+    12,
+    26
+   ],
+   "texte": "Face à la série de cyberattaques en France, le Premier ministre Sébastien Lecornu a défendu ce 30 décembre les coupures de sites publics. Il avertit que l'État n'hésite pas à interrompre préventivement certains services, et que les Français devront encore accepter ces interruptions. Il promet d'accélérer la sécurisation de l'État et l'application de la loi Résilience. Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027, et le gouvernement réclame la publication rapide des décrets d'application de la loi qui transpose la directive européenne NIS 2. Le gouvernement travaille aussi avec Mistral AI sur la cyberdéfense."
+  },
+  {
+   "titre": "Fuites de données : Canal+ et Monoprix rejoignent la liste",
+   "rubrique": "Business et régulation",
+   "articles": [
+    24
+   ],
+   "texte": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un prestataire, nommé Isoskèle. Le distributeur Monoprix indique de son côté avoir maîtrisé l'incident. Ce schéma, où la fuite passe par un sous-traitant, revient souvent : la sécurité d'une entreprise dépend de celle de ses prestataires. Pour les informaticiens, c'est un argument pour inventorier précisément quelles données sont confiées à des tiers, et pour exiger des garanties et des notifications rapides en cas d'incident."
+  },
+  {
+   "titre": "Firefox gagne plus de 8 millions d'utilisateurs grâce au DMA",
+   "rubrique": "Business et régulation",
+   "articles": [
+    14
+   ],
+   "texte": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s'en porte mieux. Mozilla revendique plus de 8 millions d'utilisateurs supplémentaires grâce au règlement européen sur les marchés numériques, le DMA. L'éditeur espère aussi profiter du ras-le-bol de l'intelligence artificielle imposée à toutes les sauces par ses concurrents. Firefox se porte d'ailleurs indéniablement mieux en Europe qu'aux États-Unis. Pour les développeurs, c'est un signal concret : la diversité des navigateurs n'est pas une question théorique, et il reste utile de tester ses sites sur autre chose que le moteur dominant."
+  },
+  {
+   "titre": "Les patrons de l'IA convoqués par le Congrès américain le 9 février",
+   "rubrique": "Business et régulation",
+   "articles": [
+    31
+   ],
+   "texte": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai et Dario Amodei ont accepté de répondre aux questions du Congrès américain le 9 février. Ils comparaîtront devant la commission de l'Énergie et du Commerce de la Chambre des représentants, sur la sécurité de l'IA, après des intrusions de modèles d'IA dans d'autres entreprises. Le FBI enquêterait par ailleurs sur la cyberattaque visant Google, au cours de laquelle un pirate aurait dérobé du code de deux de ses modèles les plus avancés. Pour le secteur, ces auditions pourraient donner le ton de la régulation à venir aux États-Unis."
+  },
+  {
+   "titre": "Russie : Poutine peut restreindre Internet par décret",
+   "rubrique": "Business et régulation",
+   "articles": [
+    35
+   ],
+   "texte": "Vladimir Poutine a signé une loi qui lui donne le pouvoir de restreindre par décret présidentiel l'accès à Internet et aux télécommunications en Russie, sans l'accord du Parlement. Le texte lui permet de réglementer les technologies de l'information et les télécommunications au nom de la sécurité économique. Pour les informaticiens, l'enjeu est double : les services et les entreprises qui dépendent de connexions vers ou depuis la Russie peuvent voir leur accès coupé sans préavis, et le texte confirme une tendance mondiale à un contrôle plus direct de l'infrastructure réseau par les États."
+  },
+  {
+   "titre": "En Europe, l'IA souveraine fait toujours débat",
+   "rubrique": "Business et régulation",
+   "articles": [
+    20
+   ],
+   "texte": "En 2026, la souveraineté informatique n'a pas fait l'unanimité en Europe. Plusieurs grandes annonces ont montré que l'indépendance, nom opérationnel de la souveraineté, devient de plus en plus présente au regard du contexte géopolitique. Dépendre d'une puissance étrangère, même amie, semble de plus en plus compliqué pour les entreprises et les secteurs sensibles. Mais la conception française de la souveraineté, qui impose d'être protégé du droit extraterritorial, ne fait pas consensus. Pour les décideurs informatiques, la question de l'origine des services d'IA s'ajoute désormais aux critères de choix techniques et de coût."
+  }
+ ],
+ "conclusion": "Voilà pour ce journal du soir, merci de votre écoute et à demain."
+}
