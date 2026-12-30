@@ -1,10 +1,5 @@
 {
  "liens_vus": {
-  "https://www.numerama.com/tech/2383165-ecoute-moi-bien-cretin-ce-jeu-vous-transforme-en-larbin-dune-ia-tyrannique-persuadee-que-vous-etes-son-agent.html": 1796015113.6682532,
-  "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html": 1796015113.6682532,
-  "https://www.01net.com/bons-plans/black-friday-amazon-lache-un-deal-xl-sur-les-ray-ban-meta-headliner-et-wayfarer-35.html": 1796015113.6682532,
-  "https://www.zdnet.fr/blogs/l-esprit-libre/reensauvager-internet-le-manifeste-et-lappel-de-framasoft-508875.htm#xtor=RSS-1": 1796015113.6682532,
-  "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite": 1796015113.6682532,
   "https://www.numerama.com/pop-culture/2387733-quand-sera-disponible-le-spotify-wrapped-2026.html": 1796036750.2588985,
   "https://www.numerama.com/pop-culture/2387583-attention-gta-6-devore-lautonomie-de-la-manette-ps5.html": 1796036750.2588985,
   "https://www.numerama.com/tech/2387689-pour-le-cyber-monday-amazon-baisse-le-prix-du-radiateur-connecte-dreo-pour-etre-pret-pour-lhiver.html": 1796036750.2588985,
@@ -2618,45 +2613,42 @@
   "https://intelligence-artificielle.developpez.com/actu/390638/Anthropic-supprime-une-fonctionnalite-de-Claude-qui-analysait-vos-appareils-a-votre-insu-le-module-non-documente-Umber-Finch-collectait-secretement-des-informations-sur-votre-ordinateur/": 1798607062.202036,
   "https://intelligence-artificielle.developpez.com/actu/390637/Google-affirme-qu-un-pirate-a-derobe-les-modeles-d-IA-Gemini-4-Hydrogen-et-Carbon-apres-s-etre-introduit-dans-un-environnement-de-test-cloud-en-exploitant-une-faille-liee-aux-identifiants-d-un-employe/": 1798607062.202036,
   "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": 1798607062.202036,
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": 1798607062.202036
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": 1798607062.202036,
+  "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html": 1798628725.5479944,
+  "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html": 1798628725.5479944,
+  "https://www.numerama.com/tech/2410165-parfait-pour-le-cinema-et-les-jeux-ce-tv-qd-mini-led-geant-de-75-pouces-a-144-hz-tombe-sous-les-800-e.html": 1798628725.5479944,
+  "https://www.numerama.com/vroom/2410177-37-millions-de-tesla-sous-enquete-une-signature-de-design-qui-pourrait-couter-cher.html": 1798628725.5479944,
+  "https://www.numerama.com/vroom/2410079-prime-au-retrofit-laide-de-letat-definitivement-supprimee-au-1er-janvier-2027.html": 1798628725.5479944,
+  "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html": 1798628725.5479944,
+  "https://www.numerama.com/pop-culture/2410077-gta-6-rockstar-aurait-discretement-durci-son-systeme-de-romance-et-les-joueurs-sont-mecontents.html": 1798628725.5479944,
+  "https://www.numerama.com/pop-culture/2410097-fallout-4-cache-une-fin-alternative-inspiree-de-dune-oubliee-depuis-10-ans.html": 1798628725.5479944,
+  "https://www.numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html": 1798628725.5479944,
+  "https://www.numerama.com/pop-culture/2410059-la-magie-a-disparu-des-joueurs-de-world-of-warcraft-forever-commencent-deja-a-quitter-le-jeu-apres-avoir-atteint-le-niveau-60.html": 1798628725.5479944,
+  "https://www.numerama.com/pop-culture/2410049-avengers-doomsday-disney-a-trouve-un-nouveau-moyen-honteux-pour-attirer-les-fans-au-cinema.html": 1798628725.5479944,
+  "https://www.numerama.com/tech/2410057-snapchat-ne-supprimera-pas-les-souvenirs-au-dela-de-5-go-voila-ce-quil-va-arriver-a-vos-photos.html": 1798628725.5479944,
+  "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html": 1798628725.5479944,
+  "https://www.numerama.com/vroom/2409989-pas-dautoroute-ni-de-pluie-ou-de-grand-froid-mkbhd-teste-son-tesla-cybercab-et-pointe-ses-limites.html": 1798628725.5479944,
+  "https://www.zdnet.fr/actualites/canal-et-monoprix-touches-par-des-cyberattaques-511115.htm#xtor=RSS-1": 1798628725.5479944,
+  "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1": 1798628725.5479944,
+  "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1": 1798628725.5479944,
+  "https://www.zdnet.fr/actualites/cadastre-amendes-et-ministere-de-linterieur-le-noel-mouvemente-de-ladministration-511084.htm#xtor=RSS-1": 1798628725.5479944,
+  "https://www.zdnet.fr/actualites/gemini-4-pirate-la-question-des-poids-du-modele-reste-sans-reponse-511094.htm#xtor=RSS-1": 1798628725.5479944,
+  "https://www.zdnet.fr/actualites/lunarlink-spacex-veut-deployer-605-satellites-pour-connecter-la-lune-511089.htm#xtor=RSS-1": 1798628725.5479944,
+  "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/": 1798628725.5479944,
+  "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/": 1798628725.5479944,
+  "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/": 1798628725.5479944,
+  "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement": 1798628725.5479944,
+  "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin": 1798628725.5479944,
+  "https://www.lemondeinformatique.fr/it-direction/qui-finance-le-deuxieme-deploiement-d-un-logiciel": 1798628725.5479944,
+  "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine": 1798628725.5479944,
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage": 1798628725.5479944,
+  "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/": 1798628725.5479944,
+  "https://intelligence-artificielle.developpez.com/actu/390659/Preparez-vous-a-l-arrivee-de-l-IA-dans-votre-cerveau-le-secteur-des-interfaces-cerveau-machine-est-passe-des-prototypes-experimentaux-aux-essais-cliniques-pivots-et-aux-premieres-autorisations-commerciales/": 1798628725.5479944,
+  "https://intelligence-artificielle.developpez.com/actu/390655/-Je-commence-a-avoir-l-impression-qu-il-faudrait-qu-un-avocat-soit-present-quand-je-parle-a-Claude-un-createur-denonce-le-comportement-excessivement-rigide-de-l-IA-Claude-qui-bloque-son-travail/": 1798628725.5479944,
+  "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/": 1798628725.5479944,
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": 1798628725.5479944
  },
  "sujets_recents": [
-  {
-   "titre": "Sompo Japan : jusqu'à 27,6 millions de données de clients exposées",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "Dicker Data : des environnements Microsoft de gestion de partenaires piratés",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "Prime Market : un adolescent soupçonné d'avoir bâti une place de marché illégale avec des agents d'IA",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "Mistral Discovery : une équipe pour mettre l'IA la plus avancée entre les mains des chercheurs",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "Meta : Muse Glimmer 1.5, un modèle ouvert pour programmer hors ligne",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "OUTSCALE sur la place de marché d'AWS en 2027",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "Datacenters : la contestation locale s'organise en France et aux États-Unis",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "SAP et Pigment : pas de migration forcée pour les clients",
-   "t": 1798002302.7819083
-  },
-  {
-   "titre": "Japon : Apple devra ouvrir notifications et appairage aux accessoires tiers",
-   "t": 1798002302.7819083
-  },
   {
    "titre": "ServiceNow : une faille zero-day exploitée dans sa plateforme d'IA",
    "t": 1798023929.0321774
@@ -3232,9 +3224,206 @@
   {
    "titre": "TRACE Act : s'identifier pour télécharger une IA chinoise",
    "t": 1798607062.202036
+  },
+  {
+   "titre": "Une faille de vingt-six ans dans la glibc",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "BunkerBuster : le pare-feu IPv6 contourné sous Linux",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "L'Assemblée nationale défigurée, le cadastre revendiqué",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "ShinyHunters : une série d'arrestations",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "OpenAI et Anthropic accusés d'avoir sacrifié la sécurité",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "Meta : le patron de l'IA s'excuse après des propos sur les humains",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "Un champion de code raconte comment l'IA l'a dépassé",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "Des entreprises européennes misent sur Mistral",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "AWS exclut les GPU Rubin des remises négociées",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "Swarmfile : éditer 30 secondes d'une vidéo de 200 gigaoctets",
+   "t": 1798628725.5479944
+  },
+  {
+   "titre": "IA en PME : un gain de temps jugé considérable",
+   "t": 1798628725.5479944
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du mercredi 30 décembre 2026, édition de midi",
+   "fichier": "journal-2026-12-30-midi.mp3",
+   "date": "Wed, 30 Dec 2026 11:05:25 +0000",
+   "taille": 3188016,
+   "duree": 531,
+   "notes": "<p><b>[Sécurité] Une faille de vingt-six ans dans la glibc</b> — <a href=\"https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html\">Numerama</a></p>\n<p><b>[Sécurité] BunkerBuster : le pare-feu IPv6 contourné sous Linux</b> — <a href=\"https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/\">BleepingComputer</a></p>\n<p><b>[Sécurité] L'Assemblée nationale défigurée, le cadastre revendiqué</b> — <a href=\"https://www.numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html\">Numerama</a> · <a href=\"https://www.zdnet.fr/actualites/cadastre-amendes-et-ministere-de-linterieur-le-noel-mouvemente-de-ladministration-511084.htm#xtor=RSS-1\">ZDNet</a> · <a href=\"https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage\">Le Monde Informatique</a> · <a href=\"https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/\">ZATAZ</a></p>\n<p><b>[Sécurité] ShinyHunters : une série d'arrestations</b> — <a href=\"https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/\">Next</a></p>\n<p><b>[IA] OpenAI et Anthropic accusés d'avoir sacrifié la sécurité</b> — <a href=\"https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] Meta : le patron de l'IA s'excuse après des propos sur les humains</b> — <a href=\"https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html\">Numerama</a></p>\n<p><b>[Développement] Un champion de code raconte comment l'IA l'a dépassé</b> — <a href=\"https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html\">Numerama</a></p>\n<p><b>[Cloud et infrastructure] Des entreprises européennes misent sur Mistral</b> — <a href=\"https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] AWS exclut les GPU Rubin des remises négociées</b> — <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Swarmfile : éditer 30 secondes d'une vidéo de 200 gigaoctets</b> — <a href=\"https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement\">LeMagIT</a></p>\n<p><b>[Business et régulation] IA en PME : un gain de temps jugé considérable</b> — <a href=\"https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1\">ZDNet</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "Une faille de vingt-six ans dans la glibc",
+     "rubrique": "Sécurité",
+     "debut": 15.53,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html"
+      }
+     ]
+    },
+    {
+     "titre": "BunkerBuster : le pare-feu IPv6 contourné sous Linux",
+     "rubrique": "Sécurité",
+     "debut": 69.46,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      }
+     ]
+    },
+    {
+     "titre": "L'Assemblée nationale défigurée, le cadastre revendiqué",
+     "rubrique": "Sécurité",
+     "debut": 120.19,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html"
+      },
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/cadastre-amendes-et-ministere-de-linterieur-le-noel-mouvemente-de-ladministration-511084.htm#xtor=RSS-1"
+      },
+      {
+       "source": "Next",
+       "lien": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage"
+      },
+      {
+       "source": "ZATAZ",
+       "lien": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/"
+      }
+     ]
+    },
+    {
+     "titre": "ShinyHunters : une série d'arrestations",
+     "rubrique": "Sécurité",
+     "debut": 168.79,
+     "liens": [
+      {
+       "source": "Next",
+       "lien": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/"
+      }
+     ]
+    },
+    {
+     "titre": "OpenAI et Anthropic accusés d'avoir sacrifié la sécurité",
+     "rubrique": "IA",
+     "debut": 214.97,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1"
+      }
+     ]
+    },
+    {
+     "titre": "Meta : le patron de l'IA s'excuse après des propos sur les humains",
+     "rubrique": "IA",
+     "debut": 259.75,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html"
+      }
+     ]
+    },
+    {
+     "titre": "Un champion de code raconte comment l'IA l'a dépassé",
+     "rubrique": "Développement",
+     "debut": 305.16,
+     "liens": [
+      {
+       "source": "Numerama",
+       "lien": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html"
+      }
+     ]
+    },
+    {
+     "titre": "Des entreprises européennes misent sur Mistral",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 351.67,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine"
+      }
+     ]
+    },
+    {
+     "titre": "AWS exclut les GPU Rubin des remises négociées",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 395.74,
+     "liens": [
+      {
+       "source": "Le Monde Informatique",
+       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin"
+      }
+     ]
+    },
+    {
+     "titre": "Swarmfile : éditer 30 secondes d'une vidéo de 200 gigaoctets",
+     "rubrique": "Cloud et infrastructure",
+     "debut": 439.39,
+     "liens": [
+      {
+       "source": "LeMagIT",
+       "lien": "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement"
+      }
+     ]
+    },
+    {
+     "titre": "IA en PME : un gain de temps jugé considérable",
+     "rubrique": "Business et régulation",
+     "debut": 482.16,
+     "liens": [
+      {
+       "source": "ZDNet",
+       "lien": "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du mercredi 30 décembre 2026, édition du matin",
    "fichier": "journal-2026-12-30-matin.mp3",
@@ -5385,159 +5574,6 @@
       {
        "source": "ZDNet",
        "lien": "https://www.zdnet.fr/actualites/repondre-a-un-sms-sur-iphone-depuis-une-garmin-le-japon-impose-louverture-a-apple-510776.htm#xtor=RSS-1"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du mardi 22 décembre 2026, édition du soir",
-   "fichier": "journal-2026-12-22-soir.mp3",
-   "date": "Tue, 22 Dec 2026 17:05:54 +0000",
-   "taille": 2708928,
-   "duree": 451,
-   "notes": "<p><b>[Sécurité] Ivanti suspend ses services cloud de gestion informatique après une attaque assistée par IA</b> — <a href=\"https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Vercel retire 9 100 faux modules d'agents IA qui volaient des identifiants Windows</b> — <a href=\"https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Données volées ou revendiquées : la Poste américaine, un portail de drones et Apple</b> — <a href=\"https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/\">BleepingComputer</a> · <a href=\"https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/\">Next</a> · <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple\">Le Monde Informatique</a></p>\n<p><b>[IA] Claude Opus 5.6 : Anthropic publie une nouvelle version de la constitution de son IA</b> — <a href=\"https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html\">Numerama</a></p>\n<p><b>[IA] Box étend les capacités des agents Claude aux documents d'entreprise</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise\">Le Monde Informatique</a></p>\n<p><b>[IA] Kimi K3.2 Flash : une version moins chère du modèle chinois de Moonshot AI</b> — <a href=\"https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/\">Next</a></p>\n<p><b>[Développement] Visual Studio Code 1.151 : environnements GitHub et automatisations pour agents</b> — <a href=\"https://visualstudio.developpez.com/actu/390387/Microsoft-annonce-Visual-Studio-Code-1-151-avec-la-disponibilite-generale-des-environnements-GitHub-des-automatisations-en-arriere-plan-pour-les-agents-IA-et-la-prise-en-charge-d-Apple-Container/\">Developpez.com</a></p>\n<p><b>[Cloud et infrastructure] Intel, ASML : les restrictions américaines n'empêchent pas la demande en Chine</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois\">Le Monde Informatique</a> · <a href=\"https://www.lemondeinformatique.fr/infrastructure-cloud/asml-maintient-sa-montee-en-puissance-industrielle-malgre-les-restrictions-americaines-sur-la-chine\">Le Monde Informatique</a></p>\n<p><b>[Cloud et infrastructure] Pasqal installera un ordinateur quantique de 140 qubits au Vietnam</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] SAP veut racheter la start-up française Pigment</b> — <a href=\"https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference\">LeMagIT</a> · <a href=\"https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise\">Le Monde Informatique</a></p>\n<p><b>[Business et régulation] L'Italie enquête sur les changements d'abonnement de Google et Microsoft</b> — <a href=\"https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/\">Next</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Ivanti suspend ses services cloud de gestion informatique après une attaque assistée par IA",
-     "rubrique": "Sécurité",
-     "debut": 18.77,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-      }
-     ]
-    },
-    {
-     "titre": "Vercel retire 9 100 faux modules d'agents IA qui volaient des identifiants Windows",
-     "rubrique": "Sécurité",
-     "debut": 61.15,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-      }
-     ]
-    },
-    {
-     "titre": "Données volées ou revendiquées : la Poste américaine, un portail de drones et Apple",
-     "rubrique": "Sécurité",
-     "debut": 102.07,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-      },
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/alphatango-le-portail-officiel-des-utilisateurs-de-drones-est-victime-dune-cyberattaque/"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple"
-      }
-     ]
-    },
-    {
-     "titre": "Claude Opus 5.6 : Anthropic publie une nouvelle version de la constitution de son IA",
-     "rubrique": "IA",
-     "debut": 145.9,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html"
-      }
-     ]
-    },
-    {
-     "titre": "Box étend les capacités des agents Claude aux documents d'entreprise",
-     "rubrique": "IA",
-     "debut": 186.53,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise"
-      }
-     ]
-    },
-    {
-     "titre": "Kimi K3.2 Flash : une version moins chère du modèle chinois de Moonshot AI",
-     "rubrique": "IA",
-     "debut": 221.45,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/"
-      }
-     ]
-    },
-    {
-     "titre": "Visual Studio Code 1.151 : environnements GitHub et automatisations pour agents",
-     "rubrique": "Développement",
-     "debut": 257.9,
-     "liens": [
-      {
-       "source": "Developpez.com",
-       "lien": "https://visualstudio.developpez.com/actu/390387/Microsoft-annonce-Visual-Studio-Code-1-151-avec-la-disponibilite-generale-des-environnements-GitHub-des-automatisations-en-arriere-plan-pour-les-agents-IA-et-la-prise-en-charge-d-Apple-Container/"
-      }
-     ]
-    },
-    {
-     "titre": "Intel, ASML : les restrictions américaines n'empêchent pas la demande en Chine",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 295.22,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/asml-maintient-sa-montee-en-puissance-industrielle-malgre-les-restrictions-americaines-sur-la-chine"
-      }
-     ]
-    },
-    {
-     "titre": "Pasqal installera un ordinateur quantique de 140 qubits au Vietnam",
-     "rubrique": "Cloud et infrastructure",
-     "debut": 339.72,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam"
-      }
-     ]
-    },
-    {
-     "titre": "SAP veut racheter la start-up française Pigment",
-     "rubrique": "Business et régulation",
-     "debut": 374.5,
-     "liens": [
-      {
-       "source": "LeMagIT",
-       "lien": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise"
-      }
-     ]
-    },
-    {
-     "titre": "L'Italie enquête sur les changements d'abonnement de Google et Microsoft",
-     "rubrique": "Business et régulation",
-     "debut": 415.9,
-     "liens": [
-      {
-       "source": "Next",
-       "lien": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/"
       }
      ]
     }

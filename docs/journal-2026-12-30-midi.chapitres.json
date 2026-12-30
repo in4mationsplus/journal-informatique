@@ -1,0 +1,64 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 15.53,
+   "title": "Une faille de vingt-six ans dans la glibc",
+   "url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html"
+  },
+  {
+   "startTime": 69.46,
+   "title": "BunkerBuster : le pare-feu IPv6 contourné sous Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+  },
+  {
+   "startTime": 120.19,
+   "title": "L'Assemblée nationale défigurée, le cadastre revendiqué",
+   "url": "https://www.numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html"
+  },
+  {
+   "startTime": 168.79,
+   "title": "ShinyHunters : une série d'arrestations",
+   "url": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/"
+  },
+  {
+   "startTime": 214.97,
+   "title": "OpenAI et Anthropic accusés d'avoir sacrifié la sécurité",
+   "url": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 259.75,
+   "title": "Meta : le patron de l'IA s'excuse après des propos sur les humains",
+   "url": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html"
+  },
+  {
+   "startTime": 305.16,
+   "title": "Un champion de code raconte comment l'IA l'a dépassé",
+   "url": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html"
+  },
+  {
+   "startTime": 351.67,
+   "title": "Des entreprises européennes misent sur Mistral",
+   "url": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine"
+  },
+  {
+   "startTime": 395.74,
+   "title": "AWS exclut les GPU Rubin des remises négociées",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin"
+  },
+  {
+   "startTime": 439.39,
+   "title": "Swarmfile : éditer 30 secondes d'une vidéo de 200 gigaoctets",
+   "url": "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement"
+  },
+  {
+   "startTime": 482.16,
+   "title": "IA en PME : un gain de temps jugé considérable",
+   "url": "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1"
+  }
+ ]
+}
