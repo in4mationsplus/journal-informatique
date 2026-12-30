@@ -1,5 +1,209 @@
 [
  {
+  "titre": "Journal du mercredi 30 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-30-soir.mp3",
+  "date": "Wed, 30 Dec 2026 17:05:41 +0000",
+  "taille": 3768768,
+  "duree": 628,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Des milliers d'iPhone infectés par deux logiciels malveillants",
+    "rubrique": "Sécurité",
+    "debut": 18.82,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner"
+     }
+    ]
+   },
+   {
+    "titre": "Apache Software Foundation : une brèche et des identifiants réinitialisés",
+    "rubrique": "Sécurité",
+    "debut": 62.02,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+     }
+    ]
+   },
+   {
+    "titre": "Faux support informatique : 43 gigaoctets volés en 80 minutes",
+    "rubrique": "Sécurité",
+    "debut": 100.44,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+     }
+    ]
+   },
+   {
+    "titre": "Princess Cruises : un hameçonnage qui utilise de vraies réservations",
+    "rubrique": "Sécurité",
+    "debut": 137.74,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+    "rubrique": "Sécurité",
+    "debut": 176.16,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee"
+     }
+    ]
+   },
+   {
+    "titre": "Citations hallucinées : la littérature scientifique contaminée",
+    "rubrique": "IA",
+    "debut": 214.7,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/"
+     }
+    ]
+   },
+   {
+    "titre": "Les agents d'IA compliquent le travail des conseillers du service client",
+    "rubrique": "IA",
+    "debut": 256.51,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/"
+     }
+    ]
+   },
+   {
+    "titre": "Un anonyme revendique une avancée de la « grande unification » des maths",
+    "rubrique": "IA",
+    "debut": 293.04,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html"
+     }
+    ]
+   },
+   {
+    "titre": "Stockage : face à la pénurie de mémoire NAND, les fournisseurs se tournent vers l'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 329.47,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA"
+     },
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/ezine/STORAGE/Storage-43-Le-stockage-devient-une-usine-de-preparation-des-donnees-pour-lIA"
+     }
+    ]
+   },
+   {
+    "titre": "HPE : le patron s'inquiète du financement des datacenters d'IA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 370.46,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande"
+     }
+    ]
+   },
+   {
+    "titre": "Cyberattaques : Lecornu demande de s'habituer aux interruptions et fixe 5 % du budget numérique à la cybersécurité",
+    "rubrique": "Business et régulation",
+    "debut": 406.58,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat"
+     }
+    ]
+   },
+   {
+    "titre": "Fuites de données : Canal+ et Monoprix rejoignent la liste",
+    "rubrique": "Business et régulation",
+    "debut": 448.08,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees"
+     }
+    ]
+   },
+   {
+    "titre": "Firefox gagne plus de 8 millions d'utilisateurs grâce au DMA",
+    "rubrique": "Business et régulation",
+    "debut": 486.36,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
+     }
+    ]
+   },
+   {
+    "titre": "Les patrons de l'IA convoqués par le Congrès américain le 9 février",
+    "rubrique": "Business et régulation",
+    "debut": 521.4,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390658/Elon-Musk-Sam-Altman-Mark-Zuckerberg-Sundar-Pichai-et-Dario-Amodei-ont-accepte-de-temoigner-devant-le-Congres-sur-la-securite-de-l-IA-apres-des-intrusions-de-modeles-d-IA-dans-d-autres-entreprises/"
+     }
+    ]
+   },
+   {
+    "titre": "Russie : Poutine peut restreindre Internet par décret",
+    "rubrique": "Business et régulation",
+    "debut": 555.46,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://droit.developpez.com/actu/390652/Vladimir-Poutine-signe-une-loi-lui-donnant-le-pouvoir-de-restreindre-par-decret-presidentiel-l-acces-a-Internet-et-aux-telecommunications-en-Russie-sans-l-accord-du-Parlement/"
+     }
+    ]
+   },
+   {
+    "titre": "En Europe, l'IA souveraine fait toujours débat",
+    "rubrique": "Business et régulation",
+    "debut": 586.85,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656080/En-2026-lIA-souveraine-fait-debat-en-Europe"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-30-soir.mp3"
+ },
+ {
   "titre": "Journal du mercredi 30 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-30-midi.mp3",
   "date": "Wed, 30 Dec 2026 11:05:25 +0000",
@@ -2187,124 +2391,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-midi.mp3"
- },
- {
-  "titre": "Journal du mercredi 23 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-23-matin.mp3",
-  "date": "Wed, 23 Dec 2026 05:05:02 +0000",
-  "taille": 2197008,
-  "duree": 366,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Sompo Japan : jusqu'à 27,6 millions de données de clients exposées",
-    "rubrique": "Sécurité",
-    "debut": 18.77,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
-     }
-    ]
-   },
-   {
-    "titre": "Dicker Data : des environnements Microsoft de gestion de partenaires piratés",
-    "rubrique": "Sécurité",
-    "debut": 59.57,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
-     }
-    ]
-   },
-   {
-    "titre": "Prime Market : un adolescent soupçonné d'avoir bâti une place de marché illégale avec des agents d'IA",
-    "rubrique": "Sécurité",
-    "debut": 98.23,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
-     }
-    ]
-   },
-   {
-    "titre": "Mistral Discovery : une équipe pour mettre l'IA la plus avancée entre les mains des chercheurs",
-    "rubrique": "IA",
-    "debut": 132.55,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html"
-     }
-    ]
-   },
-   {
-    "titre": "Meta : Muse Glimmer 1.5, un modèle ouvert pour programmer hors ligne",
-    "rubrique": "IA",
-    "debut": 169.94,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/"
-     }
-    ]
-   },
-   {
-    "titre": "OUTSCALE sur la place de marché d'AWS en 2027",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 209.64,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS"
-     }
-    ]
-   },
-   {
-    "titre": "Datacenters : la contestation locale s'organise en France et aux États-Unis",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 249.84,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/datacenters-en-seine-saint-denis-les-oppositions-locales-se-multiplient-face-aux-projets-510684.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/"
-     }
-    ]
-   },
-   {
-    "titre": "SAP et Pigment : pas de migration forcée pour les clients",
-    "rubrique": "Business et régulation",
-    "debut": 288.65,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/rachat-de-pigment-sap-promet-quil-ny-aura-aucune-migration-forcee-pour-ses-clients-510752.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Japon : Apple devra ouvrir notifications et appairage aux accessoires tiers",
-    "rubrique": "Business et régulation",
-    "debut": 325.7,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/repondre-a-un-sms-sur-iphone-depuis-une-garmin-le-japon-impose-louverture-a-apple-510776.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-matin.mp3"
  }
 ]

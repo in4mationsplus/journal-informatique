@@ -1,0 +1,89 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.82,
+   "title": "Des milliers d'iPhone infectés par deux logiciels malveillants",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner"
+  },
+  {
+   "startTime": 62.02,
+   "title": "Apache Software Foundation : une brèche et des identifiants réinitialisés",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  {
+   "startTime": 100.44,
+   "title": "Faux support informatique : 43 gigaoctets volés en 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+  },
+  {
+   "startTime": 137.74,
+   "title": "Princess Cruises : un hameçonnage qui utilise de vraies réservations",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+  },
+  {
+   "startTime": 176.16,
+   "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee"
+  },
+  {
+   "startTime": 214.7,
+   "title": "Citations hallucinées : la littérature scientifique contaminée",
+   "url": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/"
+  },
+  {
+   "startTime": 256.51,
+   "title": "Les agents d'IA compliquent le travail des conseillers du service client",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/"
+  },
+  {
+   "startTime": 293.04,
+   "title": "Un anonyme revendique une avancée de la « grande unification » des maths",
+   "url": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html"
+  },
+  {
+   "startTime": 329.47,
+   "title": "Stockage : face à la pénurie de mémoire NAND, les fournisseurs se tournent vers l'IA",
+   "url": "https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA"
+  },
+  {
+   "startTime": 370.46,
+   "title": "HPE : le patron s'inquiète du financement des datacenters d'IA",
+   "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande"
+  },
+  {
+   "startTime": 406.58,
+   "title": "Cyberattaques : Lecornu demande de s'habituer aux interruptions et fixe 5 % du budget numérique à la cybersécurité",
+   "url": "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html"
+  },
+  {
+   "startTime": 448.08,
+   "title": "Fuites de données : Canal+ et Monoprix rejoignent la liste",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees"
+  },
+  {
+   "startTime": 486.36,
+   "title": "Firefox gagne plus de 8 millions d'utilisateurs grâce au DMA",
+   "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
+  },
+  {
+   "startTime": 521.4,
+   "title": "Les patrons de l'IA convoqués par le Congrès américain le 9 février",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390658/Elon-Musk-Sam-Altman-Mark-Zuckerberg-Sundar-Pichai-et-Dario-Amodei-ont-accepte-de-temoigner-devant-le-Congres-sur-la-securite-de-l-IA-apres-des-intrusions-de-modeles-d-IA-dans-d-autres-entreprises/"
+  },
+  {
+   "startTime": 555.46,
+   "title": "Russie : Poutine peut restreindre Internet par décret",
+   "url": "https://droit.developpez.com/actu/390652/Vladimir-Poutine-signe-une-loi-lui-donnant-le-pouvoir-de-restreindre-par-decret-presidentiel-l-acces-a-Internet-et-aux-telecommunications-en-Russie-sans-l-accord-du-Parlement/"
+  },
+  {
+   "startTime": 586.85,
+   "title": "En Europe, l'IA souveraine fait toujours débat",
+   "url": "https://www.lemagit.fr/actualites/366656080/En-2026-lIA-souveraine-fait-debat-en-Europe"
+  }
+ ]
+}
