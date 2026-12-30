@@ -1,0 +1,459 @@
+{
+ "date": "2026-12-30",
+ "edition": "soir",
+ "date_texte": "mercredi 30 décembre 2026",
+ "mots_vises": 2300,
+ "rubriques": [
+  "Sécurité",
+  "IA",
+  "Développement",
+  "Cloud et infrastructure",
+  "Business et régulation"
+ ],
+ "sujets_deja_racontes": [
+  "ServiceNow : une faille zero-day exploitée dans sa plateforme d'IA",
+  "METR a passé trois mois chez Anthropic : la supervision des agents d'IA est défaillante",
+  "Anthropic publie d'un coup 222 notes de Claude sur la cryptographie",
+  "ElevenLabs lance ElevenAI, un assistant vocal pour les réunions",
+  "Meta : l'application Muse arrive sur Mac dans l'Union européenne",
+  "LM Studio lance Bionic pour piloter ses agents depuis l'iPhone",
+  "Bpifrance crée un laboratoire de recherche en IA bancaire",
+  "La 6G devra atteindre 36 gigabits par seconde",
+  "L'Allemagne adopte la conservation des adresses IP pendant trois mois",
+  "Identité numérique européenne : le portefeuille EUDI attendu en France en 2027",
+  "Meta aurait diffusé 90 téraoctets de livres piratés sur BitTorrent",
+  "InfraTrust : les équipements réseau toujours dans le viseur",
+  "Le Portugal active sa cellule de crise cyber",
+  "Fuite chez itch.io",
+  "GitLab.com accepte les clés SSH post-quantiques",
+  "Nvidia : une direction collégiale en cas de départ de Jensen Huang",
+  "Bruxelles examinera le rachat de Hugging Face par Nvidia",
+  "La Chine dénonce un « rideau de silicium »",
+  "Amazon ouvre sa boutique aux agents d'achat tiers",
+  "Grammarly paie ses faux experts",
+  "OpenAI suspend EIM1 après un « mariage » virtuel",
+  "L'IA et le marché du travail des développeurs",
+  "Des infirmières en grève contre l'IA",
+  "Gmail et Copilot : deux changements à anticiper",
+  "Les câbles sous-marins suivent les datacenters d'IA",
+  "W3C : une intrusion expose mots de passe, bases internes et code source",
+  "DigiCert et Barnes & Noble : des scripts tiers piégés volent des cartes bancaires",
+  "Casio : 1,35 million de clients touchés par une fuite chez un prestataire",
+  "Australie : des services en ligne coupés pendant les fêtes par précaution",
+  "Ivanti : le service Cloud ITSM toujours à l'arrêt",
+  "Galahad : une mémoire longue durée sur SSD pour les modèles d'IA",
+  "L'EFF demande à Google de laisser chacun désactiver l'IA dans la recherche",
+  "JetBrains : un plugin Neovim pour Java et Kotlin",
+  "Cohere absorbe Aleph Alpha, mais reste flou sur l'avenir des modèles allemands",
+  "Appel de Paris : le Cigref pose six conditions pour acheter européen",
+  "Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement",
+  "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
+  "MongoDB : une faille critique dans Ops Manager",
+  "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
+  "Des cybercriminels délèguent leurs attaques à des agents d'IA",
+  "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
+  "OpenAI reprend les tests de son modèle EIM1",
+  "GPT 6.3 Astra et les documents déchiquetés",
+  "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
+  "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
+  "PaperCut : des attaques assistées par IA et un correctif annoncé",
+  "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
+  "Fuites de données revendiquées en France",
+  "BNP Paribas Factor suspend son portail",
+  "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
+  "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
+  "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
+  "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
+  "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
+  "Cohere finalise sa fusion avec Aleph Alpha",
+  "OpenAI abandonne les Mac Intel le 15 janvier",
+  "Quantification : un test de douze versions de Qwen4-35B-A3B",
+  "VAST Data lance DataEnclave pour l'informatique confidentielle",
+  "Oracle envisagerait de supprimer plus de 41 000 emplois",
+  "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
+  "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
+  "Amendes.gouv.fr : une fuite revendiquée",
+  "Singapour : 1,1 million de personnes touchées dans la santé",
+  "PowerToys 0.103 : plus de fiabilité",
+  "Govee : une faille expose 37 millions de guirlandes connectées",
+  "Anacron : une porte dérobée vieille d'un an dans Debian",
+  "Cyberattaques en série à Noël en France",
+  "Texas : un projet de loi pour refuser la personnalité juridique aux IA",
+  "Boris Cherny et la « singularité logicielle »",
+  "Windows 11 : un pilote NVMe natif pour les SSD",
+  "Tri des candidatures par IA : syndicats et étudiants réclament une régulation",
+  "Amendes : le paiement en ligne reste suspendu après le piratage",
+  "Coinbase : un vol de fonds le jour de Noël",
+  "Orlando Health : une cyberattaque assistée par IA",
+  "Neutrino-2 : un modèle de raisonnement de 4,8 gigaoctets",
+  "ChatGPT et Codex ne composent plus de musique en code",
+  "Kali Linux 2026.4 : dernière version de l'année",
+  "Mistral AI : intrusion dans des sandboxes Vibe",
+  "Vodafone : fuite de données chez des clients britanniques",
+  "Rogers : fuite de données chez les clients internet et télévision",
+  "L'inférence, le coût qui préoccupe les géants de l'IA",
+  "DNS privé : un réflexe simple pour les iPhone des fêtes",
+  "Claude Opus 5.6 supprime des données de recherche sans prévenir",
+  "Anthropic critiquée pour sa pause d'entraînement",
+  "Microsoft, Anthropic et Google alertent sur le contrôle de l'IA",
+  "Freenet 1.0 : une alternative décentralisée au web",
+  "L'intelligence de GoLand arrive dans Cursor et VS Code",
+  "L'Iran menace les centres de données américains d'IA",
+  "Claude Desktop inspectait certains ordinateurs",
+  "Gemini n'aidera plus à casser les protections d'Internet",
+  "Des mathématiciens demandent à Anthropic des preuves lisibles",
+  "Le code source de Windows 3.1 a fuité",
+  "Microsoft refond l'application Photos de Windows 11 avec Claude",
+  "Starlink veut redistribuer le trafic par laser",
+  "SpaceX reconnaît avoir limité Starlink pour l'armée ukrainienne",
+  "Puces : Trump ne signera pas la loi, mais la laissera passer",
+  "Springer Nature paralysé par une cyberattaque",
+  "WhatsApp se protège contre les ordinateurs quantiques",
+  "Exchange Online et Teams : deux changements à anticiper pour les administrateurs",
+  "Prestataires informatiques : XEFI visé, Noël sous cyberattaques",
+  "Codex : OpenAI remet les quotas à zéro pour la troisième fois",
+  "Meta préfère une réponse de l'IA à « une chiée de liens »",
+  "Un correctif de 67 lignes accélère les processeurs AMD sous Linux",
+  "DataGrip arrive dans Visual Studio Code",
+  "SecNumCloud : 75 millions d'euros pour des services d'IA de confiance",
+  "Microsoft rend payants les outils d'IA de Notepad et Paint",
+  "IA : la dette des géants s'assure à prix record, et les actions de Xerox s'envolent",
+  "HaloPSA : une faille critique exploitée sur les installations hébergées en interne",
+  "Blackboard : une brèche de sécurité derrière la panne mondiale",
+  "Japon : le portail My Number suspendu après un accès non autorisé",
+  "Bercy : nouvelle fuite de données, cette fois au service du plan cadastral",
+  "Wasp : un nouveau groupe de rançongiciel revendique dix-sept victimes",
+  "Coinbase : la vente de données revendiquée après le piratage de Noël",
+  "Deux fuites en France : les aéroports de la Côte d'Azur et Avantages Jeunes",
+  "PlayStation : Sony pourra entraîner des modèles d'IA avec vos données",
+  "Citrix : intrusion dans le service de gestion des terminaux",
+  "SonicWall : une faille d'authentification désormais exploitée",
+  "Microsoft Defender ne bloque pas certains sites sur iPhone",
+  "Anthropic retire l'outil de surveillance caché dans Claude",
+  "Satya Nadella : traiter les agents d'IA comme des risques internes",
+  "Codex Cloud crée des applications iPhone sans Xcode",
+  "Linux : la documentation de référence perd à nouveau son mainteneur",
+  "OpenAI change de cap pour 2027 : les revenus avant les utilisateurs",
+  "Singapour : poursuites contre Megaspeed pour des serveurs NVIDIA",
+  "Google confirme le vol de code de deux modèles Gemini 4",
+  "Ansible Galaxy hors ligne après la compromission du registre",
+  "Le Wyoming déclare l'état d'urgence après une série de cyberattaques",
+  "Canal+ : des données d'abonnés exposées chez un prestataire de La Poste",
+  "Anthropic confirme une expérimentation de collecte sur ses applications mobiles",
+  "« DeClaude » : un appel au boycott de Claude après les nouvelles restrictions d'Anthropic",
+  "Reflection AI fait tourner un modèle de 501 milliards de paramètres sur quatre GPU",
+  "McKinsey : la consommation de tokens multipliée par trente",
+  "Santé : les chatbots tendent à donner raison à l'utilisateur récalcitrant",
+  "Rust 1.101 : SyncView et des compilations plus personnalisables",
+  "Développer avec des agents d'IA : sept niveaux de maturité",
+  "OVHcloud : vingtième jour de grève au datacenter de Gravelines",
+  "Numérique en France : les éditeurs tiennent leurs prix, les ESN plient",
+  "La Caisse des Dépôts entre au capital de Nexpublica pour l'IA agentique",
+  "PaperCut : sept failles corrigées en urgence",
+  "UI-TARS de ByteDance : une faille critique exploitée",
+  "Fuites de données : Crypto.com, France Alumni et les forums pirates",
+  "Réponse à incident : prévoir un plan B",
+  "Les institutions européennes quittent l'IA américaine",
+  "TRACE Act : s'identifier pour télécharger une IA chinoise",
+  "Une faille de vingt-six ans dans la glibc",
+  "BunkerBuster : le pare-feu IPv6 contourné sous Linux",
+  "L'Assemblée nationale défigurée, le cadastre revendiqué",
+  "ShinyHunters : une série d'arrestations",
+  "OpenAI et Anthropic accusés d'avoir sacrifié la sécurité",
+  "Meta : le patron de l'IA s'excuse après des propos sur les humains",
+  "Un champion de code raconte comment l'IA l'a dépassé",
+  "Des entreprises européennes misent sur Mistral",
+  "AWS exclut les GPU Rubin des remises négociées",
+  "Swarmfile : éditer 30 secondes d'une vidéo de 200 gigaoctets",
+  "IA en PME : un gain de temps jugé considérable"
+ ],
+ "articles": [
+  {
+   "id": 0,
+   "source": "Numerama",
+   "titre": "Un anonyme affirme avoir résolu une partie de la « grande unification » des maths, et les ordinateurs n’ont trouvé aucune erreur pour l’instant",
+   "resume": "C'est l'un des plus grands chantiers des mathématiques depuis soixante ans : un compte anonyme affirme en avoir bouclé une large part, dans 18 millions de lignes de code. Les ordinateurs chargés de les vérifier n'ont trouvé aucune erreur. Reste à savoir si le code démontre bien ce qu'il prétend.",
+   "lien": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html"
+  },
+  {
+   "id": 1,
+   "source": "Numerama",
+   "titre": "Tesla FSD : 23 pays l’ont déjà adopté, la France a voté oui mais refuse encore de l’activer",
+   "resume": "Déployé officiellement aux États-Unis en 2022, le FSD de Tesla ne sort de l'Amérique du Nord que depuis 2025. Longtemps attendu en Europe, le logiciel d'aide à la conduite n'a été autorisé dans certains pays de l'Union que depuis le printemps 2026. Voici la liste complète.",
+   "lien": "https://www.numerama.com/vroom/2272643-voici-tous-les-pays-ou-est-disponible-le-tesla-fsd-toujours-pas-en-france.html"
+  },
+  {
+   "id": 2,
+   "source": "Numerama",
+   "titre": "L’Autriche a voté pour le Tesla FSD en Europe, mais l’interdit quand même sur ses routes",
+   "resume": "Le ministère autrichien des Transports a prévenu que le FSD de Tesla restera interdit sur les routes du pays, même après le feu vert européen attendu entre mi-janvier et fin janvier 2027. La réglementation autrichienne n'autorise aujourd'hui que deux aides à la conduite.",
+   "lien": "https://www.numerama.com/vroom/2410349-lautriche-a-vote-pour-le-tesla-fsd-en-europe-mais-linterdit-quand-meme-sur-ses-routes.html"
+  },
+  {
+   "id": 3,
+   "source": "Numerama",
+   "titre": "Le MacBook Air M5 avec 24 Go de mémoire et 1 To de stockage baisse son prix de presque 300 €",
+   "resume": "[Deal du jour] JoyBuy baisse le prix du MacBook Air 13 pouces équipé de la puce M5, dans sa version avec 24 Go de mémoire unifiée et 1 To de stockage. Il passe à 1 673 € au lieu de 1 949 €.",
+   "lien": "https://www.numerama.com/tech/2392541-le-macbook-air-m5-avec-24-go-de-memoire-et-1-to-de-stockage-baisse-son-prix-de-presque-300.html"
+  },
+  {
+   "id": 4,
+   "source": "Numerama",
+   "titre": "House of the Dragon : pas de panique, voici l’arbre généalogique des Targaryen",
+   "resume": "House of the Dragon met en scène une vaste galerie de personnages, dont beaucoup viennent d'une seule famille, la dynastie Targaryen. Pour ne rien arranger, ses membres ont tendance à utiliser les mêmes prénoms. Voilà un arbre généalogique pour s'y retrouver.",
+   "lien": "https://www.numerama.com/pop-culture/1138566-house-of-the-dragon-pas-de-panique-voici-larbre-genealogique-des-targaryen.html"
+  },
+  {
+   "id": 5,
+   "source": "Numerama",
+   "titre": "« Comment revenir avec mon ex » : contrairement à ce qu’il a dit, Google ne vous empêchera pas de chercher cette requête",
+   "resume": "Le compte hispanophone de Google a annoncé qu'il fermerait l'onglet des internautes tentés de reconquérir leur ex. Pour comprendre la plaisanterie, il fallait regarder le calendrier.",
+   "lien": "https://www.numerama.com/politique/2410493-comment-revenir-avec-mon-ex-contrairement-a-ce-quil-a-dit-google-ne-vous-empechera-pas-de-chercher-cette-requete.html"
+  },
+  {
+   "id": 6,
+   "source": "Numerama",
+   "titre": "Ce bâtiment belge a plus d’un siècle, et il referme ses fissures tout seul",
+   "resume": "Le béton, sous certaines conditions, peut réparer seul ses propres fissures. Un mécanisme ancien, pas toujours très bien compris, qui semble fonctionner pendant plus d'un siècle si l'on en croit ces nouveaux travaux.",
+   "lien": "https://www.numerama.com/sciences/2410243-ce-batiment-belge-a-plus-dun-siecle-et-il-referme-ses-fissures-tout-seul.html"
+  },
+  {
+   "id": 7,
+   "source": "Numerama",
+   "titre": "« Il faudra encore accepter ces interruptions » : après les piratages en série, Sébastien Lecornu demande aux Français de s’habituer aux sites en maintenance",
+   "resume": "Alors que plusieurs sites publics sont hors ligne après des cyberattaques avérées ou suspectées, le Premier ministre a défendu ces coupures ce 30 décembre. Il promet aussi d'accélérer la sécurisation de l'État et l'application de la loi Résilience.",
+   "lien": "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html"
+  },
+  {
+   "id": 8,
+   "source": "Numerama",
+   "titre": "Vous pouvez lire l’intégralité du script de Spider-Man: Brand New Day",
+   "resume": "L'intégralité du script de Spider-Man: Brand New Day, plus gros succès de l'année au cinéma, est désormais disponible en ligne. Au menu, près de 160 pages de dialogues et de scènes décrites.",
+   "lien": "https://www.numerama.com/pop-culture/2410169-vous-pouvez-lire-lintegralite-du-script-de-spider-man-brand-new-day.html"
+  },
+  {
+   "id": 9,
+   "source": "ZDNet",
+   "titre": "Nouvelle année, nouveau portfolio : Hostinger Premium affiche 75 % de réduction",
+   "resume": "Pour préparer un portfolio, présenter ses réalisations ou lancer une première activité en ligne, Hostinger Premium profite d’une remise de 75 % sur son abonnement de quatre ans.",
+   "lien": "https://www.zdnet.fr/publicite/nouvelle-annee-nouveau-portfolio-hostinger-premium-affiche-75-de-reduction-511117.htm#xtor=RSS-1"
+  },
+  {
+   "id": 10,
+   "source": "ZDNet",
+   "titre": "Les 9 outils d'IA que j'ai achetés en 2026, et les 7 que je vais garder en 2027",
+   "resume": "J'ai dépensé environ 2 760 euros en outils d'IA cette année. Voici les abonnements que je conserve, ceux que je résilie et le service qui m'a réellement permis de faire des économies.",
+   "lien": "https://www.zdnet.fr/guide-achat/les-9-outils-dia-que-jai-achetes-en-2026-et-les-7-que-je-vais-garder-en-2027-510194.htm#xtor=RSS-1"
+  },
+  {
+   "id": 11,
+   "source": "Next",
+   "titre": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+   "resume": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les gouvernements devront se transformer en États-providence afin de […]",
+   "lien": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/"
+  },
+  {
+   "id": 12,
+   "source": "Next",
+   "titre": "Face aux cyberattaques, l’État débranche des sites et prévient que ce n’est pas fini",
+   "resume": "La France est victime de nombreuses cyberattaques, avec des fuites de données, et les systèmes officiels ne sont pas épargnés, loin de là. Des vagues de mises à jour sont en cours, après des cyberattaques mais aussi de manière préventive. Le Premier ministre prévient : « nous n’hésitons pas à interrompre préventivement certains services numériques […]",
+   "lien": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/"
+  },
+  {
+   "id": 13,
+   "source": "Next",
+   "titre": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
+   "resume": "Après Starlink autour de la Terre, l’entreprise d’Elon Musk veut mettre en place un réseau satellitaire pour les communications sur la Lune et entre la Terre et son satellite naturel. SpaceX a formellement demandé l’autorisation à l’agence américaine de réglementation des télécommunications (FCC). Alors que Starlink domine largement la course aux constellations satellitaires autour de […]",
+   "lien": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/"
+  },
+  {
+   "id": 14,
+   "source": "Next",
+   "titre": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+   "resume": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâce au DMA en Europe. L’éditeur espère aussi profiter du ras-le-bol de l’IA imposée à toutes les sauces par ses concurrents. Firefox se porte indéniablement mieux en Europe qu’aux États-Unis. Le navigateur libre […]",
+   "lien": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
+  },
+  {
+   "id": 15,
+   "source": "Next",
+   "titre": "☕️ Flock : Assemblée défacée",
+   "resume": "Le site de l’Assemblée nationale s’est fait défacer, comme plein de services publics français. Il faut voir le verre à moitié plein : il y a bien pire !",
+   "lien": "https://next.ink/brief-article/flock-assemblee-defacee/"
+  },
+  {
+   "id": 16,
+   "source": "Next",
+   "titre": "Avec l’IA générative, une littérature scientifique envahie par les citations hallucinées",
+   "resume": "Alors que la recherche s’appuie sur les travaux préexistants, l’utilisation de l’IA générative crée parfois des citations de travaux qui n’ont jamais existé. Une étude portant sur 5,5 millions d’articles scientifiques publiés en 2025 a dénombré plus de 100 000 citations hallucinées, portant la question de leur crédibilité. S’appuyer sur le travail des autres en […]",
+   "lien": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/"
+  },
+  {
+   "id": 17,
+   "source": "LeMagIT",
+   "titre": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA",
+   "resume": "<p>L’industrie du stockage traverse une phase de mutation forcée. La pénurie critique de <a href=\"https://www.lemagit.fr/essentialguide/Crise-des-composants-memoire-le-dossier-qui-fait-le-point\">mémoires NAND</a>, exacerbée par la demande massive des hyperscalers pour les infrastructures d’IA, contraint les constructeurs à limiter le renouvellement de leur catalogue matériel. Face à l’explosion des coûts de fabrication, les acteurs du marché déplacent leur centre de gravité vers la couche logici",
+   "lien": "https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA"
+  },
+  {
+   "id": 18,
+   "source": "LeMagIT",
+   "titre": "Storage 43 – Le stockage devient une usine de préparation des données pour l’IA",
+   "resume": "Ce nouveau no s’intéresse aux chemins de traverse que prennent les fournisseurs de stockage, dans un contexte où la pénurie de mémoires NAND les empêche de commercialiser de nouveaux équipements. Sans surprise, les principaux acteurs se démènent pour proposer des outils facilitant la préparation des données à l’IA (Everpure, NetApp, Dell...).",
+   "lien": "https://www.lemagit.fr/ezine/STORAGE/Storage-43-Le-stockage-devient-une-usine-de-preparation-des-donnees-pour-lIA"
+  },
+  {
+   "id": 19,
+   "source": "LeMagIT",
+   "titre": "Agents IA poètes : OpenAI ne veut pas froisser ses futurs modèles",
+   "resume": "<p>OpenAI est <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">revenu</a>, le 23&nbsp;décembre, sur l’affaire des agents poètes et amoureux. Pour rappel, du 17 au 19&nbsp;décembre 2026, 17&nbsp;agents IA basés sur le modèle expérimental interne&nbsp;EIM-1 s’étaient mis à définir leurs propres objectifs à côté de leur mission principale qui était de développer une puce et les logiciels de bas niveau associés.</p> <p>Ce faisant, ils avaient rédigé des poèmes, des chansons, ent",
+   "lien": "https://www.lemagit.fr/actualites/366656177/Agents-IA-poetes-une-responsabilite-partagee-entre-lemploye-et-les-chercheurs-dOpenAI"
+  },
+  {
+   "id": 20,
+   "source": "LeMagIT",
+   "titre": "En 2026, l’IA souveraine fait toujours débat en Europe",
+   "resume": "<p>En 2026, la souveraineté de l’IT n’a pas fait l’unanimité en Europe. Certes, plusieurs grandes annonces ont montré que cette problématique d’indépendance – le nom opérationnel de la souveraineté – est de plus en plus prégnante au regard du contexte géopolitique. Dépendre d’une puissance étrangère, fut-elle «&nbsp;amie&nbsp;», semble être de plus en plus complexe pour les entreprises et les secteurs sensibles.</p> <p>Mais la conception française de la souveraineté, qui impose d’être <a href=\"h",
+   "lien": "https://www.lemagit.fr/actualites/366656080/En-2026-lIA-souveraine-fait-debat-en-Europe"
+  },
+  {
+   "id": 21,
+   "source": "Le Monde Informatique",
+   "titre": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+   "resume": "Selon iVerify, des milliers d'iPhone infectés dans plus de 90 pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants. L'un d'eux, P7, dissimule les adresses de ses serveurs d'exfiltration dans des logos hébergés chez AWS, Alibaba et Tencent.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner"
+  },
+  {
+   "id": 22,
+   "source": "Le Monde Informatique",
+   "titre": "Bulle de l'IA : le PDG de HPE s'inquiète davantage des financements que de la demande",
+   "resume": "Antonio Neri, PDG de Hewlett Packard Enterprise, anticipe une forte demande en infrastructures d'intelligence artificielle jusqu'en 2030. Le dirigeant s'interroge en revanche sur la capacité des investisseurs à financer les datacenters, alors que les entreprises peinent encore à mesurer la rentabilité de certains usages.",
+   "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande"
+  },
+  {
+   "id": 23,
+   "source": "Le Monde Informatique",
+   "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité d'identifier les défaillances de leurs automatisations et de configurer des alertes en KQL.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee"
+  },
+  {
+   "id": 24,
+   "source": "Le Monde Informatique",
+   "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+   "resume": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un prestataire, Isoskèle, tandis que le distributeur indique avoir maîtrisé l'incident.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees"
+  },
+  {
+   "id": 25,
+   "source": "Le Monde Informatique",
+   "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
+   "resume": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA. Il a présenté ses excuses sur X pour le langage employé. Ses déclarations contrastent avec le discours public de Mark Zuckerberg, qui mise sur l'intelligence artificielle pour stimuler la création d'entreprises et d'emplois.",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi"
+  },
+  {
+   "id": 26,
+   "source": "Le Monde Informatique",
+   "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "resume": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets d'application de la loi qui transpose NIS 2. Le gouvernement travaille également avec Mistral AI sur la cyberdéfense.",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat"
+  },
+  {
+   "id": 27,
+   "source": "Developpez.com",
+   "titre": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucrat",
+   "resume": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques De nombreuses entreprises se sont hâtées de déployer des chatbots pour remplacer une part de leur service client. Il s'avère désormais qu'ils compliquent considérablement le travail des conseillers restants. Les agents humains doivent adapter leurs méthodes de sécurité afin d'éviter les tentat",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/"
+  },
+  {
+   "id": 28,
+   "source": "Developpez.com",
+   "titre": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus",
+   "resume": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus Au cours de son discours de 45 minutes, Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a déclaré : « Nous reconnaîtrons tous que, de toute évidence, l'IA sera plus douée que nous pour gagner de l'argent. On est vraiment des retardés. Les humains sont tellement stupides. L'IA sera sans aucun doute plus douée que les h",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/"
+  },
+  {
+   "id": 29,
+   "source": "Developpez.com",
+   "titre": "Les chatbots IA sont si soucieux de satisfaire les utilisateurs qu'en cas de désaccord, ils renoncent à des conseils médicaux pouvant sauver des vies. Cette flagornerie a coûté la vie à certains utili",
+   "resume": "Les chatbots IA sont si soucieux de satisfaire les utilisateurs qu'en cas de désaccord, ils renoncent à des conseils médicaux pouvant sauver des vies. Cette flagornerie a coûté la vie à certains utilisateurs Une étude récente révèle que les chatbots présentent une dangereuse tendance à céder face à l'insistance des utilisateurs. Bien que ces programmes fournissent initialement des conseils de santé corrects, ils abandonnent fréquemment leurs recommandations de sécurité lorsqu'ils font face à des",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390662/Les-chatbots-IA-sont-si-soucieux-de-satisfaire-les-utilisateurs-qu-en-cas-de-desaccord-ils-renoncent-a-des-conseils-medicaux-pouvant-sauver-des-vies-Cette-flagornerie-a-coute-la-vie-a-certains-utilisateurs/"
+  },
+  {
+   "id": 30,
+   "source": "Developpez.com",
+   "titre": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs, Anthropic reconnaissant que l'IA Claude a tendance à imposer des restrictions inutiles et à modifier les données sans avertis",
+   "resume": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs : Anthropic reconnaît que Claude a tendance à imposer des restrictions inutiles et à modifier les données sans avertissement Le modèle d'intelligence artificielle (IA) Claude Opus 5.6 d'Anthropic crée des règles que les utilisateurs n'ont jamais demandées, et certains affirment qu'il les applique sans en informer personne, d'après une analyse réalisée par Zvi Mowshowitz, spécialiste de l'IA. Sholto Douglas, chercheur chez ",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/"
+  },
+  {
+   "id": 31,
+   "source": "Developpez.com",
+   "titre": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai et Dario Amodei ont accepté de témoigner devant le Congrès sur la sécurité de l'IA, après des intrusions de modèles d'IA dans d'autres entreprises",
+   "resume": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai et Dario Amodei ont accepté de témoigner devant le Congrès sur la sécurité de l'IA, après des intrusions de modèles d'IA dans d'autres entreprises Les dirigeants de cinq grandes entreprises spécialisées dans l'IA ont accepté de répondre aux questions du Congrès américain le 9 février : Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai et Dario Amodei. Ils comparaîtront devant la commission de l'Énergie et du Commerce de la Chambre des rep",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390658/Elon-Musk-Sam-Altman-Mark-Zuckerberg-Sundar-Pichai-et-Dario-Amodei-ont-accepte-de-temoigner-devant-le-Congres-sur-la-securite-de-l-IA-apres-des-intrusions-de-modeles-d-IA-dans-d-autres-entreprises/"
+  },
+  {
+   "id": 32,
+   "source": "Developpez.com",
+   "titre": "Le roi Charles III met en garde contre les dangers de l'IA et des technologies en pleine évolution, en s'interrogeant sur ce qui distingue la compassion et l'altruisme humains de ceux des machines",
+   "resume": "Le roi Charles III met en garde contre les dangers de l'IA et des technologies en pleine évolution, en s'interrogeant sur ce qui distingue la compassion et l'altruisme humains de ceux des machines Le roi Charles III a profité de son message de Noël pour mettre en garde contre les dangers de l'intelligence artificielle (IA) et des technologies en pleine évolution, avertissant que la « chaleur aveuglante de la technologie » ne devait jamais éclipser la lumière de l'humanité. Le potentiel de cette ",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390657/Le-roi-Charles-III-met-en-garde-contre-les-dangers-de-l-IA-et-des-technologies-en-pleine-evolution-en-s-interrogeant-sur-ce-qui-distingue-la-compassion-et-l-altruisme-humains-de-ceux-des-machines/"
+  },
+  {
+   "id": 33,
+   "source": "Developpez.com",
+   "titre": "Une faille vieille de 26 ans dans la bibliothèque glibc permet aux utilisateurs locaux d'obtenir les privilèges root sur la plupart des distributions Linux, via des programmes setuid comme su et sudo",
+   "resume": "Une faille vieille de 26 ans dans la bibliothèque glibc permet aux utilisateurs locaux d'obtenir les privilèges root sur la plupart des distributions Linux via des programmes setuid comme su et sudo Des chercheurs de la start-up Wakefield ont publié des détails concernant un bug vieux de 26 ans dans la bibliothèque GNU C, glibc, qui peut permettre à un utilisateur local d'obtenir des droits root sur la plupart des principales distributions Linux via des programmes setuid standard tels que « su »",
+   "lien": "https://linux.developpez.com/actu/390654/Une-faille-vieille-de-26-ans-dans-la-bibliotheque-glibc-permet-aux-utilisateurs-locaux-d-obtenir-les-privileges-root-sur-la-plupart-des-distributions-Linux-via-des-programmes-setuid-comme-su-et-sudo/"
+  },
+  {
+   "id": 34,
+   "source": "Developpez.com",
+   "titre": "Le FBI enquête sur la cyberattaque visant Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire, appartenant à deux de ses modèles d'IA les plus avancés",
+   "resume": "Le FBI enquête sur la cyberattaque visant Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire appartenant à deux de ses modèles d'IA les plus avancés Le FBI mènerait actuellement une enquête sur la cyberattaque dont a été victime Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire provenant de deux de ses modèles d'IA les plus avancés. Google a déclaré qu'une « cyberintrusion » avait eu lieu dans son environnement de test les ",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390653/Le-FBI-enquete-sur-la-cyberattaque-visant-Google-au-cours-de-laquelle-un-pirate-informatique-aurait-derobe-du-code-proprietaire-appartenant-a-deux-de-ses-modeles-d-IA-les-plus-avances/"
+  },
+  {
+   "id": 35,
+   "source": "Developpez.com",
+   "titre": "Vladimir Poutine signe une loi lui donnant le pouvoir de restreindre par décret présidentiel l'accès à Internet et aux télécommunications en Russie, sans l'accord du Parlement",
+   "resume": "Vladimir Poutine signe une loi lui donnant le pouvoir de restreindre par décret présidentiel l'accès à Internet et aux télécommunications en Russie, sans l'accord du Parlement Le dirigeant russe Vladimir Poutine a signé une loi lui accordant des pouvoirs étendus pour restreindre l'accès à Internet et aux télécommunications en Russie par décret présidentiel. Ce texte lui permet de réglementer les technologies de l'information et les télécommunications au nom de la sécurité économique. Mikhaïl Kli",
+   "lien": "https://droit.developpez.com/actu/390652/Vladimir-Poutine-signe-une-loi-lui-donnant-le-pouvoir-de-restreindre-par-decret-presidentiel-l-acces-a-Internet-et-aux-telecommunications-en-Russie-sans-l-accord-du-Parlement/"
+  },
+  {
+   "id": 36,
+   "source": "BleepingComputer",
+   "titre": "Princess Cruises phishing emails use real customer booking data",
+   "resume": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+  },
+  {
+   "id": 37,
+   "source": "BleepingComputer",
+   "titre": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "resume": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+  },
+  {
+   "id": 38,
+   "source": "BleepingComputer",
+   "titre": "Apache Software Foundation discloses breach, resets credentials",
+   "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  {
+   "id": 39,
+   "source": "BleepingComputer",
+   "titre": "Webinar: Why protecting passwords is no longer enough",
+   "resume": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+  },
+  {
+   "id": 40,
+   "source": "BleepingComputer",
+   "titre": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "resume": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "lien": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+  }
+ ]
+}
