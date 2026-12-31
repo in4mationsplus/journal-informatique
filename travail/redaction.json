@@ -1,0 +1,30 @@
+{
+  "introduction": "Bonjour, nous sommes le jeudi 31 décembre 2026, voici le journal du matin. Au programme : l'alerte américaine sur les limites de certains algorithmes de chiffrement, la plateforme d'intégration Boomi face aux agents d'IA, et Firefox, que la législation européenne a remis en selle.",
+  "sujets": [
+    {
+      "titre": "La NSA confirme des faiblesses dans le chiffrement à courbes elliptiques",
+      "rubrique": "Sécurité",
+      "articles": [
+        7
+      ],
+      "texte": "Le gouvernement américain lance un avertissement : des découvertes mathématiques réalisées par des laboratoires d'intelligence artificielle mettent en danger certains algorithmes de chiffrement très répandus. L'agence américaine de renseignement, la NSA, confirme des faiblesses dans la cryptographie à courbes elliptiques, mais aussi dans l'algorithme de signature DSA et dans l'échange de clés Diffie-Hellman. La cryptographie à courbes elliptiques est l'une des briques qui protègent le trafic web, la signature des logiciels et les connexions à distance. Pour un informaticien, le message est clair : il vaut la peine de faire l'inventaire des endroits où ces algorithmes sont utilisés dans ses systèmes, des certificats aux accès à distance, afin de savoir ce qu'il faudra faire évoluer le moment venu. Les détails techniques de ces découvertes ne sont pas précisés dans l'article d'origine."
+    },
+    {
+      "titre": "Boomi s'adapte aux agents d'IA souverains et locaux",
+      "rubrique": "IA",
+      "articles": [
+        4
+      ],
+      "texte": "Dans le monde de l'intégration, gérer des interfaces de programmation et des connecteurs ne suffit plus. Les plateformes d'intégration en mode service, appelées iPaaS, et les outils de gestion d'API doivent maintenant superviser les agents d'IA : leurs permissions, leur accès aux outils, leurs coûts, et les intégrations qu'ils sollicitent. C'est dans ce contexte que l'éditeur Boomi cherche à s'adapter à une IA souveraine et locale. Il se frotte pour cela aux acteurs traditionnels du secteur, comme MuleSoft, qui appartient à Salesforce, ou Apigee, qui appartient à Google. Pour les équipes qui déploient des agents en entreprise, la question devient très concrète : qui contrôle ce que ces agents ont le droit de faire, et combien cela coûte. Les plateformes d'intégration se positionnent désormais comme cette couche de supervision."
+    },
+    {
+      "titre": "Firefox profite du DMA pour se rapprocher de 5 % de parts de marché en Europe",
+      "rubrique": "Business et régulation",
+      "articles": [
+        5
+      ],
+      "texte": "Firefox, longtemps le petit navigateur qui a réussi à s'imposer face aux géants, fait désormais vivre une entreprise de 800 millions de dollars. Google et Apple dominaient largement le marché des navigateurs, ne laissant qu'une faible part aux alternatives comme Mozilla Firefox. Mais l'application de la législation européenne sur les marchés numériques, le DMA, a changé la dynamique en imposant un écran de choix lors de l'accès à un navigateur. Résultat : Firefox frôle désormais 5 % de parts de marché en Europe. Pour les informaticiens, c'est un rappel utile : la régulation peut modifier concrètement les usages, et donc la manière de tester la compatibilité des sites et des applications web sur plusieurs navigateurs."
+    }
+  ],
+  "conclusion": "C'est tout pour ce matin, et bonne fin d'année à vous."
+}
