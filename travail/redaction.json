@@ -1,0 +1,79 @@
+{
+  "introduction": "Bonjour, voici le journal informatique de midi, ce jeudi 31 décembre 2026. Au programme : une faille dans Vim, la DGFiP qui coupe plusieurs services, SpaceX accusé d'avoir entraîné Grok avec Claude, et le NIST qui avance l'abandon des courbes elliptiques.",
+  "sujets": [
+    {
+      "titre": "Vim : une faille permet d'exécuter des commandes en ouvrant un fichier",
+      "rubrique": "Sécurité",
+      "articles": [
+        22
+      ],
+      "texte": "Une vulnérabilité touche Vim, l'éditeur de texte en terminal très répandu sous Linux et les systèmes de type Unix. Selon BleepingComputer, un fichier texte spécialement conçu peut suffire à faire exécuter des commandes du système d'exploitation à la personne qui l'ouvre. Autrement dit, ouvrir un simple document reçu d'un tiers, un journal, un fichier de configuration ou une pièce jointe, peut devenir un vecteur d'attaque. Pour un administrateur système ou un développeur qui passe ses journées dans un terminal, le risque est concret, car Vim est installé presque partout, y compris sur des serveurs. Il faut donc surveiller la publication d'un correctif par les distributions et l'appliquer dès qu'il est disponible, et d'ici là, éviter d'ouvrir des fichiers de provenance douteuse avec cet éditeur."
+    },
+    {
+      "titre": "KeepCool et Neoness : des RIB et mandats SEPA dérobés",
+      "rubrique": "Sécurité",
+      "articles": [
+        6
+      ],
+      "texte": "Les deux chaînes de salles de sport KeepCool et Neoness ont prévenu leurs adhérents d'une cyberattaque au cours de laquelle des relevés d'identité bancaire ont été dérobés, ainsi que des mandats de prélèvement SEPA. Un escroc ne peut pas faire n'importe quoi avec ces informations, mais il dispose tout de même de quoi nuire, notamment en tentant des prélèvements. Le conseil donné aux adhérents est de surveiller attentivement leurs relevés bancaires et de repérer les petits prélèvements inhabituels. Pour les équipes informatiques, l'épisode rappelle que les données de paiement stockées chez les prestataires et les enseignes sont une cible régulière, et qu'il faut limiter ce qui est conservé et bien cloisonner les accès."
+    },
+    {
+      "titre": "La DGFiP coupe plusieurs services en ligne",
+      "rubrique": "Sécurité",
+      "articles": [
+        16
+      ],
+      "texte": "La Direction générale des Finances publiques a rendu inaccessibles trois services supplémentaires : le site des impôts, pour les particuliers comme pour les professionnels, le service de paiement PayFiP et le portail Ensap. S'y ajoute le Cadastre, qui n'est toujours pas revenu après la cyberattaque qui l'a visé. Selon Next, ce ne sont pas les seuls sites à être injoignables, et cette fin d'année est particulièrement chargée en incidents. Pour les professionnels, la conséquence est immédiate : impossible d'utiliser ces services pour des démarches et des paiements. L'épisode illustre aussi la difficulté, pour une administration, de maintenir des services critiques pendant une série d'attaques et de décider quand les couper par précaution."
+    },
+    {
+      "titre": "Anthropic visé à son tour par une tentative d'intrusion",
+      "rubrique": "Sécurité",
+      "articles": [
+        19
+      ],
+      "texte": "Après Mistral en novembre, puis Google à Noël, les systèmes d'Anthropic ont à leur tour été la cible d'une tentative d'intrusion, selon une information de Reuters relayée par Next. Les entreprises de l'intelligence artificielle sont désormais visées par des pirates qui cherchent à subtiliser leurs secrets et leurs données. D'après ces informations, Anthropic n'aurait constaté aucune altération de son code source. Pour les équipes informatiques, le message est clair : les laboratoires d'IA, qui concentrent des modèles de grande valeur et beaucoup de données, sont devenus des cibles prioritaires, et leurs clients ont intérêt à se demander ce qui transite par ces plateformes."
+    },
+    {
+      "titre": "Le NIST avance l'abandon des courbes elliptiques",
+      "rubrique": "Sécurité",
+      "articles": [
+        8
+      ],
+      "texte": "Le NIST, l'organisme américain de normalisation, a publié le 30 décembre un nouveau calendrier de transition cryptographique. Les courbes elliptiques les plus répandues seront interdites dans les systèmes fédéraux américains après 2027, alors que l'échéance prévue était 2035. Selon Numerama, Washington est pris de vitesse par l'intelligence artificielle et l'informatique quantique, et pousse à abandonner ces courbes dès maintenant. Ces clés de chiffrement sont utilisées partout, dans les certificats, les connexions sécurisées et de nombreux protocoles. Pour un informaticien, cela signifie qu'il faut inventorier où ces algorithmes sont employés et préparer la migration vers des solutions résistantes au quantique, sans attendre la fin de la décennie."
+    },
+    {
+      "titre": "SpaceX aurait entraîné Grok avec les réponses de Claude",
+      "rubrique": "IA",
+      "articles": [
+        5,
+        18
+      ],
+      "texte": "Selon le New York Times, des ingénieurs de SpaceX ont utilisé en secret, pendant plus d'un an, les réponses de Claude, l'IA d'Anthropic, pour entraîner Grok. Next précise que SpaceX a fini par se voir couper l'accès à Claude, et que les ingénieurs de Tesla en ont été privés dans la foulée. Les employés des entreprises d'Elon Musk se servaient massivement de ces modèles pour travailler et programmer, mais chez SpaceX ils les auraient aussi employés pour distiller le modèle d'Anthropic. Elon Musk a violemment attaqué le journal sur X, parlant de demi-vérités et de purs mensonges, mais ne nie pas que des données issues de Claude aient servi à son IA. L'affaire illustre le débat sur la distillation de modèles et le respect des conditions d'utilisation."
+    },
+    {
+      "titre": "Les modèles d'IA perdent vite leur part de marché",
+      "rubrique": "IA",
+      "articles": [
+        14
+      ],
+      "texte": "Sur la plateforme OpenRouter, 82 % des tokens consommés le sont désormais par des modèles d'IA lancés il y a moins de trois mois, rapporte ZDNet. Certains modèles perdent la moitié de leur part de marché en seulement deux semaines. Face à l'accélération des sorties, même les géants du secteur peinent à fidéliser leurs utilisateurs. Pour les développeurs et les entreprises qui intègrent ces modèles, la leçon est pratique : mieux vaut concevoir ses applications de façon à pouvoir changer de modèle facilement, plutôt que de dépendre d'un seul fournisseur, car le meilleur choix d'aujourd'hui peut ne plus l'être dans quelques semaines."
+    },
+    {
+      "titre": "Vantage Data Centers poursuivi pour le bruit de ses turbines à gaz",
+      "rubrique": "Cloud et infrastructure",
+      "articles": [
+        21
+      ],
+      "texte": "Des riverains de Sterling, en Virginie, ont déposé une action collective contre Vantage Data Centers. Ils se plaignent des nuisances sonores produites par les turbines à gaz d'une centrale électrique installée sur le site pour contourner les délais de raccordement au réseau. Selon Developpez.com, le recours vise donc directement la solution choisie pour alimenter le centre de données plus vite. L'affaire montre que l'alimentation électrique est devenue un goulot d'étranglement pour les centres de données, et que les solutions de secours pour y répondre peuvent déclencher des conflits avec le voisinage. C'est un risque à intégrer dans les projets d'infrastructure."
+    },
+    {
+      "titre": "Snap s'engage à revoir Snapchat pour mettre fin aux procès",
+      "rubrique": "Business et régulation",
+      "articles": [
+        17
+      ],
+      "texte": "Snap a signé un accord avec 39 procureurs généraux américains pour mettre fin à plusieurs poursuites. L'entreprise s'engage à débourser quelque 350 millions de dollars et surtout à revoir en profondeur le fonctionnement de Snapchat pour les adolescents. Selon Next, les messages seront un peu moins éphémères et un couvre-feu sera instauré. Cet accord montre la pression judiciaire croissante sur la conception même des produits numériques destinés aux mineurs. Pour les équipes qui développent des services en ligne, c'est un signal : des choix de conception, comme la disparition automatique des messages, peuvent désormais avoir des conséquences juridiques."
+    }
+  ],
+  "conclusion": "C'était le journal de midi, bonne fin de journée et à ce soir."
+}
