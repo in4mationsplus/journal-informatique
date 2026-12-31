@@ -1,5 +1,191 @@
 [
  {
+  "titre": "Journal du jeudi 31 décembre 2026, édition du soir",
+  "fichier": "journal-2026-12-31-soir.mp3",
+  "date": "Thu, 31 Dec 2026 17:06:19 +0000",
+  "taille": 3906864,
+  "duree": 651,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Fuites de données : Parcoursup, l'ANTS, Vail Resorts et Zoho",
+    "rubrique": "Sécurité",
+    "debut": 17.14,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+     },
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+     }
+    ]
+   },
+   {
+    "titre": "glibc : un code d'exploitation publié pour la faille de vingt-six ans",
+    "rubrique": "Sécurité",
+    "debut": 71.59,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root"
+     }
+    ]
+   },
+   {
+    "titre": "Asus : 239 modèles de portables touchés par une faille de pilote",
+    "rubrique": "Sécurité",
+    "debut": 117.38,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes"
+     }
+    ]
+   },
+   {
+    "titre": "WhatsApp bloquera les iPhone vulnérables dès janvier",
+    "rubrique": "Sécurité",
+    "debut": 161.69,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables"
+     }
+    ]
+   },
+   {
+    "titre": "Cryptographie post-quantique : la NSA et le NIST accélèrent",
+    "rubrique": "Sécurité",
+    "debut": 204.26,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite"
+     },
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm"
+     }
+    ]
+   },
+   {
+    "titre": "Microsoft AI : quinze prédictions pour 2027, dont des agents autosuffisants",
+    "rubrique": "IA",
+    "debut": 261.55,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle"
+     },
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/"
+     }
+    ]
+   },
+   {
+    "titre": "Signal : les agents d'IA intégrés aux systèmes menacent la messagerie privée",
+    "rubrique": "IA",
+    "debut": 307.13,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390699/Meredith-Whittaker-de-Signal-previent-que-l-IA-pourrait-mettre-fin-a-la-confidentialite-de-la-messagerie-privee-d-ici-2-ans-si-les-entreprises-tech-continuent-d-integrer-des-agents-IA-dans-les-OS/"
+     }
+    ]
+   },
+   {
+    "titre": "Gemini pourrait fonctionner hors ligne avec Gemma 4 sur Android",
+    "rubrique": "IA",
+    "debut": 351.07,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4"
+     }
+    ]
+   },
+   {
+    "titre": "IA vocale : 2027, l'année du passage à l'échelle ?",
+    "rubrique": "IA",
+    "debut": 392.21,
+    "liens": [
+     {
+      "source": "Le Monde Informatique",
+      "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises"
+     }
+    ]
+   },
+   {
+    "titre": "Ladybird : nouvelle version alpha et premier build natif pour Windows",
+    "rubrique": "Développement",
+    "debut": 430.56,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://web.developpez.com/actu/390698/La-derniere-version-alpha-de-Ladybird-ameliore-considerablement-les-capacites-d-extension-et-la-compatibilite-Web-Ladybird-est-desormais-disponible-sous-forme-de-version-native-Windows-pour-les-PC-x64/"
+     }
+    ]
+   },
+   {
+    "titre": "Fibre Channel : deux nouvelles spécifications pour le RDMA",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 474.38,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course"
+     }
+    ]
+   },
+   {
+    "titre": "Puces IA : Broadcom prêterait 15,7 milliards de dollars à OCI",
+    "rubrique": "Business et régulation",
+    "debut": 520.92,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires"
+     }
+    ]
+   },
+   {
+    "titre": "McKinsey : l'IA ne rapporte rien sans repenser le travail",
+    "rubrique": "Business et régulation",
+    "debut": 564.91,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/"
+     }
+    ]
+   },
+   {
+    "titre": "Corée du Sud : les employés de centres d'appel pourront raccrocher au nez des agents IA",
+    "rubrique": "Business et régulation",
+    "debut": 604.37,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-31-soir.mp3"
+ },
+ {
   "titre": "Journal du jeudi 31 décembre 2026, édition de midi",
   "fichier": "journal-2026-12-31-midi.mp3",
   "date": "Thu, 31 Dec 2026 11:05:52 +0000",
@@ -2087,146 +2273,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-midi.mp3"
- },
- {
-  "titre": "Journal du jeudi 24 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-24-matin.mp3",
-  "date": "Thu, 24 Dec 2026 05:05:03 +0000",
-  "taille": 2208672,
-  "duree": 368,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "W3C : une intrusion expose mots de passe, bases internes et code source",
-    "rubrique": "Sécurité",
-    "debut": 16.49,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-     }
-    ]
-   },
-   {
-    "titre": "DigiCert et Barnes & Noble : des scripts tiers piégés volent des cartes bancaires",
-    "rubrique": "Sécurité",
-    "debut": 54.58,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-     }
-    ]
-   },
-   {
-    "titre": "Casio : 1,35 million de clients touchés par une fuite chez un prestataire",
-    "rubrique": "Sécurité",
-    "debut": 86.42,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/"
-     }
-    ]
-   },
-   {
-    "titre": "Australie : des services en ligne coupés pendant les fêtes par précaution",
-    "rubrique": "Sécurité",
-    "debut": 119.33,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
-     }
-    ]
-   },
-   {
-    "titre": "Ivanti : le service Cloud ITSM toujours à l'arrêt",
-    "rubrique": "Sécurité",
-    "debut": 146.06,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite"
-     }
-    ]
-   },
-   {
-    "titre": "Galahad : une mémoire longue durée sur SSD pour les modèles d'IA",
-    "rubrique": "IA",
-    "debut": 178.13,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache"
-     }
-    ]
-   },
-   {
-    "titre": "L'EFF demande à Google de laisser chacun désactiver l'IA dans la recherche",
-    "rubrique": "IA",
-    "debut": 212.57,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390462/L-EFF-demande-a-Google-de-permettre-a-tous-les-utilisateurs-de-desactiver-l-IA-dans-son-moteur-de-recherche-Google-ne-vous-limitez-pas-aux-etablissements-scolaires-Donnez-a-chacun-le-choix/"
-     }
-    ]
-   },
-   {
-    "titre": "JetBrains : un plugin Neovim pour Java et Kotlin",
-    "rubrique": "Développement",
-    "debut": 241.3,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://jetbrains.developpez.com/actu/390461/Un-cadeau-de-Noel-avant-l-heure-JetBrains-annonce-un-nouveau-plugin-Neovim-qui-offre-une-prise-en-charge-de-Java-et-Kotlin-notamment-les-fonctionnalites-intelligentes-de-l-EDI-JetBrains-IntelliJ-IDEA/"
-     }
-    ]
-   },
-   {
-    "titre": "Cohere absorbe Aleph Alpha, mais reste flou sur l'avenir des modèles allemands",
-    "rubrique": "Business et régulation",
-    "debut": 270.19,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Appel de Paris : le Cigref pose six conditions pour acheter européen",
-    "rubrique": "Business et régulation",
-    "debut": 303.12,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/appel-de-paris-sur-lia-et-le-cloud-le-cigref-pose-six-conditions-pour-acheter-europeen-510862.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement",
-    "rubrique": "Business et régulation",
-    "debut": 334.01,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-matin.mp3"
  }
 ]

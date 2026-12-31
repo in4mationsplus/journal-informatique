@@ -1,0 +1,79 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.14,
+   "title": "Fuites de données : Parcoursup, l'ANTS, Vail Resorts et Zoho",
+   "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+  },
+  {
+   "startTime": 71.59,
+   "title": "glibc : un code d'exploitation publié pour la faille de vingt-six ans",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root"
+  },
+  {
+   "startTime": 117.38,
+   "title": "Asus : 239 modèles de portables touchés par une faille de pilote",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes"
+  },
+  {
+   "startTime": 161.69,
+   "title": "WhatsApp bloquera les iPhone vulnérables dès janvier",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables"
+  },
+  {
+   "startTime": 204.26,
+   "title": "Cryptographie post-quantique : la NSA et le NIST accélèrent",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite"
+  },
+  {
+   "startTime": 261.55,
+   "title": "Microsoft AI : quinze prédictions pour 2027, dont des agents autosuffisants",
+   "url": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle"
+  },
+  {
+   "startTime": 307.13,
+   "title": "Signal : les agents d'IA intégrés aux systèmes menacent la messagerie privée",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390699/Meredith-Whittaker-de-Signal-previent-que-l-IA-pourrait-mettre-fin-a-la-confidentialite-de-la-messagerie-privee-d-ici-2-ans-si-les-entreprises-tech-continuent-d-integrer-des-agents-IA-dans-les-OS/"
+  },
+  {
+   "startTime": 351.07,
+   "title": "Gemini pourrait fonctionner hors ligne avec Gemma 4 sur Android",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4"
+  },
+  {
+   "startTime": 392.21,
+   "title": "IA vocale : 2027, l'année du passage à l'échelle ?",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises"
+  },
+  {
+   "startTime": 430.56,
+   "title": "Ladybird : nouvelle version alpha et premier build natif pour Windows",
+   "url": "https://web.developpez.com/actu/390698/La-derniere-version-alpha-de-Ladybird-ameliore-considerablement-les-capacites-d-extension-et-la-compatibilite-Web-Ladybird-est-desormais-disponible-sous-forme-de-version-native-Windows-pour-les-PC-x64/"
+  },
+  {
+   "startTime": 474.38,
+   "title": "Fibre Channel : deux nouvelles spécifications pour le RDMA",
+   "url": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course"
+  },
+  {
+   "startTime": 520.92,
+   "title": "Puces IA : Broadcom prêterait 15,7 milliards de dollars à OCI",
+   "url": "https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires"
+  },
+  {
+   "startTime": 564.91,
+   "title": "McKinsey : l'IA ne rapporte rien sans repenser le travail",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/"
+  },
+  {
+   "startTime": 604.37,
+   "title": "Corée du Sud : les employés de centres d'appel pourront raccrocher au nez des agents IA",
+   "url": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/"
+  }
+ ]
+}
