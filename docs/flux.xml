@@ -7,6 +7,22 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du jeudi 31 décembre 2026, édition de midi</title>
+<guid isPermaLink="false">journal-2026-12-31-midi.mp3</guid>
+<pubDate>Thu, 31 Dec 2026 11:05:52 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-31-midi.mp3" length="2320560" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-31-midi.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Vim : une faille permet d'exécuter des commandes en ouvrant un fichier&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] KeepCool et Neoness : des RIB et mandats SEPA dérobés&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2410975-surveillez-les-petits-prelevements-le-piratage-de-keepcool-et-neoness-expose-des-rib-et-des-mandats-sepa-voici-ce-quun-escroc-peut-en-faire.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] La DGFiP coupe plusieurs services en ligne&lt;/b&gt; — &lt;a href="https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Anthropic visé à son tour par une tentative d'intrusion&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Le NIST avance l'abandon des courbes elliptiques&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] SpaceX aurait entraîné Grok avec les réponses de Claude&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html"&gt;Numerama&lt;/a&gt; · &lt;a href="https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/"&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Les modèles d'IA perdent vite leur part de marché&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/ia-a-peine-lances-certains-modeles-perdent-la-moitie-de-leur-part-de-marche-en-deux-semaines-511137.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Vantage Data Centers poursuivi pour le bruit de ses turbines à gaz&lt;/b&gt; — &lt;a href="https://cloud-computing.developpez.com/actu/390690/Des-riverains-poursuivent-Vantage-Data-Centers-en-justice-en-raison-du-bruit-genere-par-les-turbines-a-gaz-installees-sur-le-site/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] Snap s'engage à revoir Snapchat pour mettre fin aux procès&lt;/b&gt; — &lt;a href="https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/"&gt;Next&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du jeudi 31 décembre 2026, édition du matin</title>
 <guid isPermaLink="false">journal-2026-12-31-matin.mp3</guid>
 <pubDate>Thu, 31 Dec 2026 05:05:26 +0000</pubDate>
@@ -294,27 +310,6 @@
 &lt;p&gt;&lt;b&gt;[Business et régulation] Cohere absorbe Aleph Alpha, mais reste flou sur l'avenir des modèles allemands&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Appel de Paris : le Cigref pose six conditions pour acheter européen&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/appel-de-paris-sur-lia-et-le-cloud-le-cigref-pose-six-conditions-pour-acheter-europeen-510862.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Anthropic et les modèles ouverts : un lobbying pour les réguler plus strictement&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du mercredi 23 décembre 2026, édition du soir</title>
-<guid isPermaLink="false">journal-2026-12-23-soir.mp3</guid>
-<pubDate>Wed, 23 Dec 2026 17:06:16 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-soir.mp3" length="3045600" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-23-soir.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] InfraTrust : les équipements réseau toujours dans le viseur&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Le Portugal active sa cellule de crise cyber&lt;/b&gt; — &lt;a href="https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Fuite chez itch.io&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] GitLab.com accepte les clés SSH post-quantiques&lt;/b&gt; — &lt;a href="https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Nvidia : une direction collégiale en cas de départ de Jensen Huang&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Bruxelles examinera le rachat de Hugging Face par Nvidia&lt;/b&gt; — &lt;a href="https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] La Chine dénonce un « rideau de silicium »&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Amazon ouvre sa boutique aux agents d'achat tiers&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Grammarly paie ses faux experts&lt;/b&gt; — &lt;a href="https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/"&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] OpenAI suspend EIM1 après un « mariage » virtuel&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/openai-suspend-ses-agents-ia-eim1-apres-un-mariage-virtuel-hors-controle-510890.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] L'IA et le marché du travail des développeurs&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Des infirmières en grève contre l'IA&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] Gmail et Copilot : deux changements à anticiper&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/gmail-la-fonction-envoyer-en-tant-que-est-sauvee-mais-voici-ce-qui-va-changer-pour-vos-adresses-orange-free-ou-outlook-en-2027-510887.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.zdnet.fr/actualites/nouvelle-application-copilot-vous-avez-jusquau-31-decembre-pour-sauver-vos-donnees-et-ce-qui-va-disparaitre-510882.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Les câbles sous-marins suivent les datacenters d'IA&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/avec-lia-40-nouveaux-cables-sous-marins-en-2026-et-un-defi-electrique-critique-510865.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

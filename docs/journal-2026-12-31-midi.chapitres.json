@@ -1,0 +1,54 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 17.26,
+   "title": "Vim : une faille permet d'exécuter des commandes en ouvrant un fichier",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+  },
+  {
+   "startTime": 65.52,
+   "title": "KeepCool et Neoness : des RIB et mandats SEPA dérobés",
+   "url": "https://www.numerama.com/cyberguerre/2410975-surveillez-les-petits-prelevements-le-piratage-de-keepcool-et-neoness-expose-des-rib-et-des-mandats-sepa-voici-ce-quun-escroc-peut-en-faire.html"
+  },
+  {
+   "startTime": 101.78,
+   "title": "La DGFiP coupe plusieurs services en ligne",
+   "url": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/"
+  },
+  {
+   "startTime": 142.18,
+   "title": "Anthropic visé à son tour par une tentative d'intrusion",
+   "url": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"
+  },
+  {
+   "startTime": 179.64,
+   "title": "Le NIST avance l'abandon des courbes elliptiques",
+   "url": "https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html"
+  },
+  {
+   "startTime": 223.32,
+   "title": "SpaceX aurait entraîné Grok avec les réponses de Claude",
+   "url": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html"
+  },
+  {
+   "startTime": 268.25,
+   "title": "Les modèles d'IA perdent vite leur part de marché",
+   "url": "https://www.zdnet.fr/actualites/ia-a-peine-lances-certains-modeles-perdent-la-moitie-de-leur-part-de-marche-en-deux-semaines-511137.htm#xtor=RSS-1"
+  },
+  {
+   "startTime": 303.6,
+   "title": "Vantage Data Centers poursuivi pour le bruit de ses turbines à gaz",
+   "url": "https://cloud-computing.developpez.com/actu/390690/Des-riverains-poursuivent-Vantage-Data-Centers-en-justice-en-raison-du-bruit-genere-par-les-turbines-a-gaz-installees-sur-le-site/"
+  },
+  {
+   "startTime": 342.22,
+   "title": "Snap s'engage à revoir Snapchat pour mettre fin aux procès",
+   "url": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/"
+  }
+ ]
+}

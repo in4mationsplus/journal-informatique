@@ -1,5 +1,124 @@
 [
  {
+  "titre": "Journal du jeudi 31 décembre 2026, édition de midi",
+  "fichier": "journal-2026-12-31-midi.mp3",
+  "date": "Thu, 31 Dec 2026 11:05:52 +0000",
+  "taille": 2320560,
+  "duree": 387,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Vim : une faille permet d'exécuter des commandes en ouvrant un fichier",
+    "rubrique": "Sécurité",
+    "debut": 17.26,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+     }
+    ]
+   },
+   {
+    "titre": "KeepCool et Neoness : des RIB et mandats SEPA dérobés",
+    "rubrique": "Sécurité",
+    "debut": 65.52,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2410975-surveillez-les-petits-prelevements-le-piratage-de-keepcool-et-neoness-expose-des-rib-et-des-mandats-sepa-voici-ce-quun-escroc-peut-en-faire.html"
+     }
+    ]
+   },
+   {
+    "titre": "La DGFiP coupe plusieurs services en ligne",
+    "rubrique": "Sécurité",
+    "debut": 101.78,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic visé à son tour par une tentative d'intrusion",
+    "rubrique": "Sécurité",
+    "debut": 142.18,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"
+     }
+    ]
+   },
+   {
+    "titre": "Le NIST avance l'abandon des courbes elliptiques",
+    "rubrique": "Sécurité",
+    "debut": 179.64,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html"
+     }
+    ]
+   },
+   {
+    "titre": "SpaceX aurait entraîné Grok avec les réponses de Claude",
+    "rubrique": "IA",
+    "debut": 223.32,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html"
+     },
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/"
+     }
+    ]
+   },
+   {
+    "titre": "Les modèles d'IA perdent vite leur part de marché",
+    "rubrique": "IA",
+    "debut": 268.25,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/ia-a-peine-lances-certains-modeles-perdent-la-moitie-de-leur-part-de-marche-en-deux-semaines-511137.htm#xtor=RSS-1"
+     }
+    ]
+   },
+   {
+    "titre": "Vantage Data Centers poursuivi pour le bruit de ses turbines à gaz",
+    "rubrique": "Cloud et infrastructure",
+    "debut": 303.6,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://cloud-computing.developpez.com/actu/390690/Des-riverains-poursuivent-Vantage-Data-Centers-en-justice-en-raison-du-bruit-genere-par-les-turbines-a-gaz-installees-sur-le-site/"
+     }
+    ]
+   },
+   {
+    "titre": "Snap s'engage à revoir Snapchat pour mettre fin aux procès",
+    "rubrique": "Business et régulation",
+    "debut": 342.22,
+    "liens": [
+     {
+      "source": "Next",
+      "lien": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-31-midi.mp3"
+ },
+ {
   "titre": "Journal du jeudi 31 décembre 2026, édition du matin",
   "fichier": "journal-2026-12-31-matin.mp3",
   "date": "Thu, 31 Dec 2026 05:05:26 +0000",
@@ -2109,183 +2228,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-matin.mp3"
- },
- {
-  "titre": "Journal du mercredi 23 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-23-soir.mp3",
-  "date": "Wed, 23 Dec 2026 17:06:16 +0000",
-  "taille": 3045600,
-  "duree": 508,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "InfraTrust : les équipements réseau toujours dans le viseur",
-    "rubrique": "Sécurité",
-    "debut": 17.62,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "Le Portugal active sa cellule de crise cyber",
-    "rubrique": "Sécurité",
-    "debut": 60.17,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/"
-     }
-    ]
-   },
-   {
-    "titre": "Fuite chez itch.io",
-    "rubrique": "Sécurité",
-    "debut": 92.62,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-     }
-    ]
-   },
-   {
-    "titre": "GitLab.com accepte les clés SSH post-quantiques",
-    "rubrique": "Sécurité",
-    "debut": 121.22,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI suspend EIM1 après un « mariage » virtuel",
-    "rubrique": "IA",
-    "debut": 153.53,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/openai-suspend-ses-agents-ia-eim1-apres-un-mariage-virtuel-hors-controle-510890.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "L'IA et le marché du travail des développeurs",
-    "rubrique": "IA",
-    "debut": 186.05,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/"
-     }
-    ]
-   },
-   {
-    "titre": "Des infirmières en grève contre l'IA",
-    "rubrique": "IA",
-    "debut": 220.63,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/"
-     }
-    ]
-   },
-   {
-    "titre": "Gmail et Copilot : deux changements à anticiper",
-    "rubrique": "Développement",
-    "debut": 255.12,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/gmail-la-fonction-envoyer-en-tant-que-est-sauvee-mais-voici-ce-qui-va-changer-pour-vos-adresses-orange-free-ou-outlook-en-2027-510887.htm#xtor=RSS-1"
-     },
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/nouvelle-application-copilot-vous-avez-jusquau-31-decembre-pour-sauver-vos-donnees-et-ce-qui-va-disparaitre-510882.htm#xtor=RSS-1"
-     }
-    ]
-   },
-   {
-    "titre": "Les câbles sous-marins suivent les datacenters d'IA",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 287.74,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/avec-lia-40-nouveaux-cables-sous-marins-en-2026-et-un-defi-electrique-critique-510865.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins"
-     }
-    ]
-   },
-   {
-    "titre": "Nvidia : une direction collégiale en cas de départ de Jensen Huang",
-    "rubrique": "Business et régulation",
-    "debut": 328.66,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang"
-     }
-    ]
-   },
-   {
-    "titre": "Bruxelles examinera le rachat de Hugging Face par Nvidia",
-    "rubrique": "Business et régulation",
-    "debut": 364.75,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/"
-     }
-    ]
-   },
-   {
-    "titre": "La Chine dénonce un « rideau de silicium »",
-    "rubrique": "Business et régulation",
-    "debut": 398.02,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/"
-     }
-    ]
-   },
-   {
-    "titre": "Amazon ouvre sa boutique aux agents d'achat tiers",
-    "rubrique": "Business et régulation",
-    "debut": 430.56,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/"
-     }
-    ]
-   },
-   {
-    "titre": "Grammarly paie ses faux experts",
-    "rubrique": "Business et régulation",
-    "debut": 467.16,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-soir.mp3"
  }
 ]
