@@ -1,0 +1,24 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.24,
+   "title": "La NSA confirme des faiblesses dans le chiffrement à courbes elliptiques",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+  },
+  {
+   "startTime": 68.64,
+   "title": "Boomi s'adapte aux agents d'IA souverains et locaux",
+   "url": "https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale"
+  },
+  {
+   "startTime": 118.56,
+   "title": "Firefox profite du DMA pour se rapprocher de 5 % de parts de marché en Europe",
+   "url": "https://web.developpez.com/actu/390688/Firefox-le-petit-navigateur-qui-a-su-s-imposer-fait-desormais-tourner-une-entreprise-de-800-millions-de-dollars-Sur-l-impulsion-de-la-legislation-DMA-le-navigateur-frole-5-pourcent-de-parts-de-marche-en-Europe/"
+  }
+ ]
+}

@@ -1,5 +1,54 @@
 [
  {
+  "titre": "Journal du jeudi 31 décembre 2026, édition du matin",
+  "fichier": "journal-2026-12-31-matin.mp3",
+  "date": "Thu, 31 Dec 2026 05:05:26 +0000",
+  "taille": 1005264,
+  "duree": 168,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "La NSA confirme des faiblesses dans le chiffrement à courbes elliptiques",
+    "rubrique": "Sécurité",
+    "debut": 18.24,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+     }
+    ]
+   },
+   {
+    "titre": "Boomi s'adapte aux agents d'IA souverains et locaux",
+    "rubrique": "IA",
+    "debut": 68.64,
+    "liens": [
+     {
+      "source": "LeMagIT",
+      "lien": "https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale"
+     }
+    ]
+   },
+   {
+    "titre": "Firefox profite du DMA pour se rapprocher de 5 % de parts de marché en Europe",
+    "rubrique": "Business et régulation",
+    "debut": 118.56,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://web.developpez.com/actu/390688/Firefox-le-petit-navigateur-qui-a-su-s-imposer-fait-desormais-tourner-une-entreprise-de-800-millions-de-dollars-Sur-l-impulsion-de-la-legislation-DMA-le-navigateur-frole-5-pourcent-de-parts-de-marche-en-Europe/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-31-matin.mp3"
+ },
+ {
   "titre": "Journal du mercredi 30 décembre 2026, édition du soir",
   "fichier": "journal-2026-12-30-soir.mp3",
   "date": "Wed, 30 Dec 2026 17:05:41 +0000",
@@ -2238,158 +2287,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-soir.mp3"
- },
- {
-  "titre": "Journal du mercredi 23 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-23-midi.mp3",
-  "date": "Wed, 23 Dec 2026 11:05:29 +0000",
-  "taille": 2578464,
-  "duree": 430,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "ServiceNow : une faille zero-day exploitée dans sa plateforme d'IA",
-    "rubrique": "Sécurité",
-    "debut": 19.78,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "METR a passé trois mois chez Anthropic : la supervision des agents d'IA est défaillante",
-    "rubrique": "IA",
-    "debut": 56.04,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic publie d'un coup 222 notes de Claude sur la cryptographie",
-    "rubrique": "IA",
-    "debut": 104.69,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/cyberguerre/2406947-epoque-formidable-ou-slop-anthropic-publie-dun-seul-coup-222-notes-de-claude-sur-la-cryptographie-et-laisse-les-experts-demeler-le-vrai-du-flou.html"
-     }
-    ]
-   },
-   {
-    "titre": "ElevenLabs lance ElevenAI, un assistant vocal pour les réunions",
-    "rubrique": "IA",
-    "debut": 137.81,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/elevenlabs-lance-elevenai-une-application-qui-transforme-vos-reunions-en-documents-et-vos-paroles-en-e-mails-510816.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion"
-     }
-    ]
-   },
-   {
-    "titre": "Meta : l'application Muse arrive sur Mac dans l'Union européenne",
-    "rubrique": "IA",
-    "debut": 171.48,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2406951-meta-lance-lapplication-muse-sur-mac-votre-agent-peut-maintenant-controler-votre-ordinateur-a-distance.html"
-     }
-    ]
-   },
-   {
-    "titre": "LM Studio lance Bionic pour piloter ses agents depuis l'iPhone",
-    "rubrique": "IA",
-    "debut": 200.62,
-    "liens": [
-     {
-      "source": "Numerama",
-      "lien": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html"
-     }
-    ]
-   },
-   {
-    "titre": "Bpifrance crée un laboratoire de recherche en IA bancaire",
-    "rubrique": "IA",
-    "debut": 239.02,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires"
-     }
-    ]
-   },
-   {
-    "titre": "La 6G devra atteindre 36 gigabits par seconde",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 276.5,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes"
-     }
-    ]
-   },
-   {
-    "titre": "L'Allemagne adopte la conservation des adresses IP pendant trois mois",
-    "rubrique": "Business et régulation",
-    "debut": 312.65,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/274855/lallemagne-adopte-la-conservation-des-adresses-ip-pendant-trois-mois/"
-     }
-    ]
-   },
-   {
-    "titre": "Identité numérique européenne : le portefeuille EUDI attendu en France en 2027",
-    "rubrique": "Business et régulation",
-    "debut": 351.1,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027"
-     }
-    ]
-   },
-   {
-    "titre": "Meta aurait diffusé 90 téraoctets de livres piratés sur BitTorrent",
-    "rubrique": "Business et régulation",
-    "debut": 387.94,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390436/Meta-aurait-diffuse-90-To-de-livres-pirates-via-le-site-Anna-s-Archive-dans-le-cadre-de-la-plus-grande-operation-de-piratage-de-l-histoire-2-000-serveurs-AWS-auraient-heberge-des-torrents-durant-21-mois/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-23-midi.mp3"
  }
 ]
