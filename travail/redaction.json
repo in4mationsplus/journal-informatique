@@ -1,0 +1,18 @@
+{
+  "introduction": "Bonjour, voici le journal de midi de ce vendredi 1er janvier 2027. Peu de nouveautés depuis ce matin : une nouvelle version majeure de la forge Gitea, et un tableau de bord qui recense les problèmes de mathématiques résolus avec l'aide de l'intelligence artificielle.",
+  "sujets": [
+    {
+      "titre": "Gitea 29 : files d'attente de fusion et migration simplifiée",
+      "rubrique": "Développement",
+      "articles": [5],
+      "texte": "Gitea, la forge logicielle qui permet d'héberger soi-même ses dépôts Git, publie sa version majeure 29. Le projet met en avant plusieurs nouveautés destinées aux équipes qui gèrent des dépôts très actifs. D'abord, des files d'attente de fusion, qui ordonnent l'intégration des modifications proposées. Ensuite, des suggestions de code directement dans les révisions, pour proposer une correction précise à l'auteur d'une modification. La version apporte aussi des groupes de runners, c'est-à-dire des regroupements des machines qui exécutent les tâches d'intégration continue, ainsi que des jetons OpenID Connect. Enfin, la migration depuis GitHub et Bitbucket est simplifiée. Pour un informaticien, c'est une bonne raison de regarder cette alternative auto-hébergée si son équipe cherche à reprendre la main sur sa forge logicielle."
+    },
+    {
+      "titre": "Mathématiques : un tableau de bord recense les problèmes résolus avec l'IA",
+      "rubrique": "IA",
+      "articles": [0],
+      "texte": "Un site recense désormais, chaque semaine, les grands problèmes de mathématiques qui tombent, presque toujours avec l'aide de l'intelligence artificielle. Ce tableau de bord dresse le bilan d'une année 2026 hors norme. Le constat est à double tranchant : les mathématiciens ont maintenant une montagne de corrections et de vérifications devant eux pour 2027, car ils doivent comprendre des preuves que leurs propres auteurs ne maîtrisent pas toujours. Pour les informaticiens, le parallèle est direct : quand une machine produit un résultat qu'on ne sait plus relire, la vérification devient le vrai travail, comme pour le code généré par des agents d'intelligence artificielle."
+    }
+  ],
+  "conclusion": "C'était le journal de midi. Bonne année et bon début d'après-midi."
+}
