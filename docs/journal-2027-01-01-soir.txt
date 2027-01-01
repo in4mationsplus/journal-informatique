@@ -1,0 +1,17 @@
+Bonsoir, voici le journal informatique du soir, vendredi 1er janvier 2027. Au programme : un nouveau kit d'attaque visant les iPhone, un modèle d'image d'Alibaba, les pertes d'OpenAI et le bilan de l'intelligence artificielle en Chine.
+
+Rubrique sécurité.
+
+Un nouveau kit d'exploitation baptisé d0wnp0ur est déployé sur des sites web piratés. Il cible les iPhone vulnérables, ceux qui fonctionnent sous iOS 27. Son objectif est de voler les cookies de session, ces petits fichiers qui prouvent à un site que vous êtes connecté. Avec eux, les attaquants peuvent détourner des comptes en ligne sans connaître le mot de passe. Pour un informaticien, l'enseignement est classique : un site légitime compromis peut servir de piège à ses visiteurs. Il faut donc garder les appareils à jour, et les équipes de sécurité doivent surveiller les détournements de sessions, pas seulement le vol de mots de passe.
+
+Rubrique ia.
+
+Alibaba a présenté Qwen-Image-3.5, un modèle d'intelligence artificielle multimodal consacré à l'image. Un seul système gère la génération d'images à partir de texte, la génération à partir d'une autre image et les modifications en plusieurs étapes. Alibaba promet une stabilité au niveau du pixel, même après des centaines de modifications successives. C'est un point important pour les équipes qui retouchent des visuels de manière itérative, car ce genre de chaîne dérive souvent au fil des corrections. Le modèle est présenté comme rapide, ce qui reste à vérifier à l'usage.
+
+Rubrique business et régulation.
+
+Selon Developpez.com, OpenAI a enregistré une perte d'exploitation de 13,5 milliards de dollars au troisième trimestre 2026. Ce montant dépasse les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoirait de brûler au total 45 milliards de dollars sur l'ensemble de l'année 2026. Ces chiffres montrent le coût énorme de l'intelligence artificielle de pointe, et alimentent les questions sur la viabilité financière de ces laboratoires. Pour les entreprises qui bâtissent leurs produits sur ces services, cela rappelle l'intérêt de ne pas dépendre d'un seul fournisseur.
+
+L'intelligence artificielle a été mise en avant dans le discours du Nouvel An du président chinois Xi Jinping. Selon ZDNet, le pays tire un bilan optimiste de l'année écoulée, mais veut aussi faire reposer son avenir sur une autonomie technologique élargie, au-delà de la seule IA. Pour les professionnels du secteur, c'est un signal : la Chine fait de la maîtrise de ses propres technologies un objectif central, ce qui pèse sur la concurrence mondiale entre fournisseurs. Reste à voir comment ces ambitions se traduiront concrètement dans les produits et les services.
+
+C'est la fin de ce journal du soir. Bonne soirée et bonne année.

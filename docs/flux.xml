@@ -7,6 +7,17 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du vendredi 1 janvier 2027, édition du soir</title>
+<guid isPermaLink="false">journal-2027-01-01-soir.mp3</guid>
+<pubDate>Fri, 01 Jan 2027 17:04:29 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-01-soir.mp3" length="1021392" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2027-01-01-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] d0wnp0ur : un kit d'attaque vise les iPhone&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Alibaba lance Qwen-Image-3.5&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390730/Alibaba-lance-Qwen-Image-3-5-un-modele-d-IA-multimodale-de-generation-rapide-d-image-qui-promet-une-stabilite-au-niveau-du-pixel-meme-apres-des-centaines-de-modifications/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] OpenAI : 13,5 milliards de pertes au troisième trimestre&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Business et régulation] IA : la Chine dresse un bilan optimiste&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/ia-la-chine-tire-un-bilan-optimiste-et-compte-aussi-sur-dautres-domaines-511194.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du vendredi 1 janvier 2027, édition de midi</title>
 <guid isPermaLink="false">journal-2027-01-01-midi.mp3</guid>
 <pubDate>Fri, 01 Jan 2027 11:04:25 +0000</pubDate>
@@ -281,16 +292,6 @@
 <enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-midi.mp3" length="295776" type="audio/mpeg"/>
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-25-midi.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Govee : une faille expose 37 millions de guirlandes connectées&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du vendredi 25 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-25-matin.mp3</guid>
-<pubDate>Fri, 25 Dec 2026 05:05:17 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-matin.mp3" length="1069488" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-25-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Amendes.gouv.fr : une fuite revendiquée&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Singapour : 1,1 million de personnes touchées dans la santé&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Développement] PowerToys 0.103 : plus de fiabilité&lt;/b&gt; — &lt;a href="https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

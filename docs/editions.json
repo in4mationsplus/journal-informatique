@@ -1,5 +1,65 @@
 [
  {
+  "titre": "Journal du vendredi 1 janvier 2027, édition du soir",
+  "fichier": "journal-2027-01-01-soir.mp3",
+  "date": "Fri, 01 Jan 2027 17:04:29 +0000",
+  "taille": 1021392,
+  "duree": 170,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "d0wnp0ur : un kit d'attaque vise les iPhone",
+    "rubrique": "Sécurité",
+    "debut": 15.46,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+     }
+    ]
+   },
+   {
+    "titre": "Alibaba lance Qwen-Image-3.5",
+    "rubrique": "IA",
+    "debut": 57.38,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390730/Alibaba-lance-Qwen-Image-3-5-un-modele-d-IA-multimodale-de-generation-rapide-d-image-qui-promet-une-stabilite-au-niveau-du-pixel-meme-apres-des-centaines-de-modifications/"
+     }
+    ]
+   },
+   {
+    "titre": "OpenAI : 13,5 milliards de pertes au troisième trimestre",
+    "rubrique": "Business et régulation",
+    "debut": 94.13,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/"
+     }
+    ]
+   },
+   {
+    "titre": "IA : la Chine dresse un bilan optimiste",
+    "rubrique": "Business et régulation",
+    "debut": 132.89,
+    "liens": [
+     {
+      "source": "ZDNet",
+      "lien": "https://www.zdnet.fr/actualites/ia-la-chine-tire-un-bilan-optimiste-et-compte-aussi-sur-dautres-domaines-511194.htm#xtor=RSS-1"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-01-soir.mp3"
+ },
+ {
   "titre": "Journal du vendredi 1 janvier 2027, édition de midi",
   "fichier": "journal-2027-01-01-midi.mp3",
   "date": "Fri, 01 Jan 2027 11:04:25 +0000",
@@ -1950,54 +2010,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-midi.mp3"
- },
- {
-  "titre": "Journal du vendredi 25 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-25-matin.mp3",
-  "date": "Fri, 25 Dec 2026 05:05:17 +0000",
-  "taille": 1069488,
-  "duree": 178,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Amendes.gouv.fr : une fuite revendiquée",
-    "rubrique": "Sécurité",
-    "debut": 18.02,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
-     }
-    ]
-   },
-   {
-    "titre": "Singapour : 1,1 million de personnes touchées dans la santé",
-    "rubrique": "Sécurité",
-    "debut": 76.46,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-     }
-    ]
-   },
-   {
-    "titre": "PowerToys 0.103 : plus de fiabilité",
-    "rubrique": "Développement",
-    "debut": 126.1,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-matin.mp3"
  }
 ]
