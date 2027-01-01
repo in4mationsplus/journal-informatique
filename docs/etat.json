@@ -2501,73 +2501,13 @@
   "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/": 1798736779.6359646,
   "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": 1798736779.6359646,
   "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": 1798736779.6359646,
-  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": 1798736779.6359646
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": 1798736779.6359646,
+  "https://www.zdnet.fr/blogs/l-esprit-libre/libre-et-open-source-express-dons-aux-associations-gimp-universite-de-tours-souverains-et-tech-libera-suite-511178.htm#xtor=RSS-1": 1798779865.4934096,
+  "https://www.zdnet.fr/actualites/ces-2027-lg-electronics-devoile-lg-onspire-sa-solution-dia-pour-lautomobile-511172.htm#xtor=RSS-1": 1798779865.4934096,
+  "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/": 1798779865.4934096,
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": 1798779865.4934096
  },
  "sujets_recents": [
-  {
-   "titre": "PaperCut : des attaques assistées par IA et un correctif annoncé",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Fuites de données revendiquées en France",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "BNP Paribas Factor suspend son portail",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Cohere finalise sa fusion avec Aleph Alpha",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "OpenAI abandonne les Mac Intel le 15 janvier",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Quantification : un test de douze versions de Qwen4-35B-A3B",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "VAST Data lance DataEnclave pour l'informatique confidentielle",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Oracle envisagerait de supprimer plus de 41 000 emplois",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
-   "t": 1798132013.2510111
-  },
-  {
-   "titre": "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
-   "t": 1798132013.2510111
-  },
   {
    "titre": "Amendes.gouv.fr : une fuite revendiquée",
    "t": 1798175117.0678031
@@ -3111,9 +3051,40 @@
   {
    "titre": "Corée du Sud : les employés de centres d'appel pourront raccrocher au nez des agents IA",
    "t": 1798736779.6359646
+  },
+  {
+   "titre": "La Virginie déclare l'état d'urgence face aux cyberattaques assistées par IA",
+   "t": 1798779865.4934096
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du vendredi 1 janvier 2027, édition du matin",
+   "fichier": "journal-2027-01-01-matin.mp3",
+   "date": "Fri, 01 Jan 2027 05:04:25 +0000",
+   "taille": 363024,
+   "duree": 61,
+   "notes": "<p><b>[Sécurité] La Virginie déclare l'état d'urgence face aux cyberattaques assistées par IA</b> — <a href=\"https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/\">BleepingComputer</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "La Virginie déclare l'état d'urgence face aux cyberattaques assistées par IA",
+     "rubrique": "Sécurité",
+     "debut": 15.55,
+     "liens": [
+      {
+       "source": "BleepingComputer",
+       "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du jeudi 31 décembre 2026, édition du soir",
    "fichier": "journal-2026-12-31-soir.mp3",
@@ -5269,121 +5240,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://droit.developpez.com/actu/390486/Donald-Trump-avertit-que-la-loi-adoptee-par-le-Congres-pour-renforcer-les-controles-a-l-exportation-des-puces-IA-avancees-pourrait-declencher-une-guerre-commerciale-a-grande-echelle-voire-pire/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du jeudi 24 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-24-midi.mp3",
-   "date": "Thu, 24 Dec 2026 11:05:43 +0000",
-   "taille": 2223360,
-   "duree": 371,
-   "notes": "<p><b>[Sécurité] Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation</b> — <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/\">BleepingComputer</a></p>\n<p><b>[Sécurité] MongoDB : une faille critique dans Ops Manager</b> — <a href=\"https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/\">BleepingComputer</a></p>\n<p><b>[Sécurité] Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels</b> — <a href=\"https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html\">Numerama</a></p>\n<p><b>[Sécurité] Des cybercriminels délèguent leurs attaques à des agents d'IA</b> — <a href=\"https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia\">Le Monde Informatique</a></p>\n<p><b>[IA] Sam Altman demande à l'État de limiter les capacités des modèles d'IA</b> — <a href=\"https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html\">Numerama</a></p>\n<p><b>[IA] OpenAI reprend les tests de son modèle EIM1</b> — <a href=\"https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage\">Le Monde Informatique</a></p>\n<p><b>[IA] GPT 6.3 Astra et les documents déchiquetés</b> — <a href=\"https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1\">ZDNet</a></p>\n<p><b>[IA] Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic</b> — <a href=\"https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html\">Numerama</a></p>\n<p><b>[Business et régulation] Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous</b> — <a href=\"https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html\">Numerama</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation",
-     "rubrique": "Sécurité",
-     "debut": 17.59,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
-      }
-     ]
-    },
-    {
-     "titre": "MongoDB : une faille critique dans Ops Manager",
-     "rubrique": "Sécurité",
-     "debut": 59.88,
-     "liens": [
-      {
-       "source": "BleepingComputer",
-       "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-      }
-     ]
-    },
-    {
-     "titre": "Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels",
-     "rubrique": "Sécurité",
-     "debut": 98.52,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html"
-      }
-     ]
-    },
-    {
-     "titre": "Des cybercriminels délèguent leurs attaques à des agents d'IA",
-     "rubrique": "Sécurité",
-     "debut": 138.14,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia"
-      }
-     ]
-    },
-    {
-     "titre": "Sam Altman demande à l'État de limiter les capacités des modèles d'IA",
-     "rubrique": "IA",
-     "debut": 179.64,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html"
-      }
-     ]
-    },
-    {
-     "titre": "OpenAI reprend les tests de son modèle EIM1",
-     "rubrique": "IA",
-     "debut": 216.0,
-     "liens": [
-      {
-       "source": "Le Monde Informatique",
-       "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage"
-      }
-     ]
-    },
-    {
-     "titre": "GPT 6.3 Astra et les documents déchiquetés",
-     "rubrique": "IA",
-     "debut": 254.35,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1"
-      }
-     ]
-    },
-    {
-     "titre": "Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic",
-     "rubrique": "IA",
-     "debut": 290.59,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html"
-      }
-     ]
-    },
-    {
-     "titre": "Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous",
-     "rubrique": "Business et régulation",
-     "debut": 325.85,
-     "liens": [
-      {
-       "source": "Numerama",
-       "lien": "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html"
       }
      ]
     }

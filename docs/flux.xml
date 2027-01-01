@@ -7,6 +7,14 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du vendredi 1 janvier 2027, édition du matin</title>
+<guid isPermaLink="false">journal-2027-01-01-matin.mp3</guid>
+<pubDate>Fri, 01 Jan 2027 05:04:25 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-01-matin.mp3" length="363024" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2027-01-01-matin.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] La Virginie déclare l'état d'urgence face aux cyberattaques assistées par IA&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du jeudi 31 décembre 2026, édition du soir</title>
 <guid isPermaLink="false">journal-2026-12-31-soir.mp3</guid>
 <pubDate>Thu, 31 Dec 2026 17:06:19 +0000</pubDate>
@@ -297,22 +305,6 @@
 &lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Oracle envisagerait de supprimer plus de 41 000 emplois&lt;/b&gt; — &lt;a href="https://emploi.developpez.com/actu/390488/Oracle-envisagerait-de-supprimer-plus-de-41-000-emplois-supplementaires-afin-de-ramener-ses-effectifs-sous-la-barre-des-100-000-dans-le-cadre-d-un-pari-de-95-milliards-de-dollars-sur-l-IA/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Pays-Bas : Meta interdit de vendre ses lunettes connectées&lt;/b&gt; — &lt;a href="https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/"&gt;Next&lt;/a&gt; · &lt;a href="https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;[Business et régulation] Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390486/Donald-Trump-avertit-que-la-loi-adoptee-par-le-Congres-pour-renforcer-les-controles-a-l-exportation-des-puces-IA-avancees-pourrait-declencher-une-guerre-commerciale-a-grande-echelle-voire-pire/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du jeudi 24 décembre 2026, édition de midi</title>
-<guid isPermaLink="false">journal-2026-12-24-midi.mp3</guid>
-<pubDate>Thu, 24 Dec 2026 11:05:43 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-midi.mp3" length="2223360" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-24-midi.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Sécurité] Windows : une faille SMB non corrigée, Microsoft publie des mesures d'atténuation&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] MongoDB : une faille critique dans Ops Manager&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Beauvau : le ministère de l'Intérieur suspend les mails sur les téléphones professionnels&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Sécurité] Des cybercriminels délèguent leurs attaques à des agents d'IA&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Sam Altman demande à l'État de limiter les capacités des modèles d'IA&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] OpenAI reprend les tests de son modèle EIM1&lt;/b&gt; — &lt;a href="https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage"&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] GPT 6.3 Astra et les documents déchiquetés&lt;/b&gt; — &lt;a href="https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1"&gt;ZDNet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[IA] Une « bibliothèque d'or » des mathématiques vérifiable, avec l'appui d'Anthropic&lt;/b&gt; — &lt;a href="https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Voitures connectées : Bruxelles veut inscrire dans la loi des garde-fous&lt;/b&gt; — &lt;a href="https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
