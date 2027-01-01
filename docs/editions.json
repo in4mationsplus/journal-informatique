@@ -1,5 +1,43 @@
 [
  {
+  "titre": "Journal du vendredi 1 janvier 2027, édition de midi",
+  "fichier": "journal-2027-01-01-midi.mp3",
+  "date": "Fri, 01 Jan 2027 11:04:25 +0000",
+  "taille": 668160,
+  "duree": 111,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Mathématiques : un tableau de bord recense les problèmes résolus avec l'IA",
+    "rubrique": "IA",
+    "debut": 16.2,
+    "liens": [
+     {
+      "source": "Numerama",
+      "lien": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html"
+     }
+    ]
+   },
+   {
+    "titre": "Gitea 29 : files d'attente de fusion et migration simplifiée",
+    "rubrique": "Développement",
+    "debut": 55.37,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://alm.developpez.com/actu/390721/Gitea-la-forge-logicielle-de-gestion-de-projets-Git-sort-sa-version-majeure-29-avec-des-files-d-attente-de-fusion-des-suggestions-de-code-et-une-migration-simplifiee-depuis-GitHub-et-Bitbucket/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-01-midi.mp3"
+ },
+ {
   "titre": "Journal du vendredi 1 janvier 2027, édition du matin",
   "fichier": "journal-2027-01-01-matin.mp3",
   "date": "Fri, 01 Jan 2027 05:04:25 +0000",
@@ -1961,229 +1999,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-matin.mp3"
- },
- {
-  "titre": "Journal du jeudi 24 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-24-soir.mp3",
-  "date": "Thu, 24 Dec 2026 17:06:53 +0000",
-  "taille": 4140720,
-  "duree": 690,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "PaperCut : des attaques assistées par IA et un correctif annoncé",
-    "rubrique": "Sécurité",
-    "debut": 17.62,
-    "liens": [
-     {
-      "source": "CERT-FR alertes",
-      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
-     },
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-     }
-    ]
-   },
-   {
-    "titre": "KFC Japon : jusqu'à 17,45 millions de clients concernés par une fuite",
-    "rubrique": "Sécurité",
-    "debut": 65.98,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-     }
-    ]
-   },
-   {
-    "titre": "Fuites de données revendiquées en France",
-    "rubrique": "Sécurité",
-    "debut": 106.03,
-    "liens": [
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/"
-     },
-     {
-      "source": "ZATAZ",
-      "lien": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/"
-     }
-    ]
-   },
-   {
-    "titre": "BNP Paribas Factor suspend son portail",
-    "rubrique": "Sécurité",
-    "debut": 151.54,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles"
-     }
-    ]
-   },
-   {
-    "titre": "L'IA change l'échelle des cyberattaques : Cloudflare et Allstate",
-    "rubrique": "Sécurité",
-    "debut": 192.67,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390487/Le-fournisseur-d-infrastructures-Internet-Cloudflare-a-enregistre-une-hausse-de-3-000-pourcent-des-appels-lies-a-des-cyberattaques-en-decembre-2026-alors-que-le-piratage-assiste-par-IA-prend-le-dessus/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://securite.developpez.com/actu/390493/Des-cyberattaques-a-base-d-IA-sont-a-l-origine-de-la-panne-massive-subie-par-Allstate-Elles-font-suite-a-la-suppression-de-centaines-de-postes-dont-ceux-de-membres-de-ses-equipes-de-support-IT/"
-     }
-    ]
-   },
-   {
-    "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique",
-    "rubrique": "IA",
-    "debut": 236.54,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/mistral-discovery-loffensive-scientifique-de-mistral-ai-qui-pose-question-510944.htm#xtor=RSS-1"
-     },
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/"
-     }
-    ]
-   },
-   {
-    "titre": "Sam Altman propose une agence fédérale pour encadrer les IA les plus avancées",
-    "rubrique": "IA",
-    "debut": 284.38,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees"
-     }
-    ]
-   },
-   {
-    "titre": "Anthropic bloquera la recherche sur le pré-entraînement avec son prochain Claude Opus",
-    "rubrique": "IA",
-    "debut": 325.61,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI : GPT-Ada via Voyager et GPT 6.2 Cyber, des modèles à accès restreint",
-    "rubrique": "IA",
-    "debut": 367.42,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/"
-     },
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390479/OpenAI-lance-GPT-6-2-Cyber-un-modele-d-IA-specialise-et-restreint-concu-pour-detecter-et-corriger-des-vulnerabilites-destine-aux-chercheurs-en-cybersecurite-pour-des-tests-offensifs-autorises/"
-     }
-    ]
-   },
-   {
-    "titre": "Cohere finalise sa fusion avec Aleph Alpha",
-    "rubrique": "IA",
-    "debut": 414.48,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha"
-     }
-    ]
-   },
-   {
-    "titre": "OpenAI abandonne les Mac Intel le 15 janvier",
-    "rubrique": "Développement",
-    "debut": 452.5,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel"
-     }
-    ]
-   },
-   {
-    "titre": "Quantification : un test de douze versions de Qwen4-35B-A3B",
-    "rubrique": "Développement",
-    "debut": 492.17,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/"
-     }
-    ]
-   },
-   {
-    "titre": "VAST Data lance DataEnclave pour l'informatique confidentielle",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 531.46,
-    "liens": [
-     {
-      "source": "LeMagIT",
-      "lien": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM"
-     }
-    ]
-   },
-   {
-    "titre": "Oracle envisagerait de supprimer plus de 41 000 emplois",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 571.44,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://emploi.developpez.com/actu/390488/Oracle-envisagerait-de-supprimer-plus-de-41-000-emplois-supplementaires-afin-de-ramener-ses-effectifs-sous-la-barre-des-100-000-dans-le-cadre-d-un-pari-de-95-milliards-de-dollars-sur-l-IA/"
-     }
-    ]
-   },
-   {
-    "titre": "Pays-Bas : Meta interdit de vendre ses lunettes connectées",
-    "rubrique": "Business et régulation",
-    "debut": 608.54,
-    "liens": [
-     {
-      "source": "Next",
-      "lien": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/"
-     },
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees"
-     }
-    ]
-   },
-   {
-    "titre": "Washington : un projet de contrôle des exportations de puces IA qui inquiète Trump",
-    "rubrique": "Business et régulation",
-    "debut": 650.64,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390486/Donald-Trump-avertit-que-la-loi-adoptee-par-le-Congres-pour-renforcer-les-controles-a-l-exportation-des-puces-IA-avancees-pourrait-declencher-une-guerre-commerciale-a-grande-echelle-voire-pire/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-24-soir.mp3"
  }
 ]
