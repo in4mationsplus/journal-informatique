@@ -2450,33 +2450,12 @@
   "https://www.zdnet.fr/actualites/ia-la-chine-tire-un-bilan-optimiste-et-compte-aussi-sur-dautres-domaines-511194.htm#xtor=RSS-1": 1798823069.163091,
   "https://intelligence-artificielle.developpez.com/actu/390730/Alibaba-lance-Qwen-Image-3-5-un-modele-d-IA-multimodale-de-generation-rapide-d-image-qui-promet-une-stabilite-au-niveau-du-pixel-meme-apres-des-centaines-de-modifications/": 1798823069.163091,
   "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/": 1798823069.163091,
-  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": 1798823069.163091
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": 1798823069.163091,
+  "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html": 1798866293.3355212,
+  "https://www.zdnet.fr/pratique/ipad-lent-pendant-les-fetes-le-grand-menage-express-pour-eviter-quil-ne-plante-entre-les-mains-des-enfants-509606.htm#xtor=RSS-1": 1798866293.3355212,
+  "https://intelligence-artificielle.developpez.com/actu/390732/SpaceX-lance-le-modele-d-IA-Grok-5-en-version-beta-destine-a-la-resolution-de-problemes-de-programmation-d-ingenierie-de-mathematiques-et-de-sciences-avec-un-bond-en-avant-par-rapport-a-son-predecesseur/": 1798866293.3355212
  },
  "sujets_recents": [
-  {
-   "titre": "Anacron : une porte dérobée vieille d'un an dans Debian",
-   "t": 1798218272.2033274
-  },
-  {
-   "titre": "Cyberattaques en série à Noël en France",
-   "t": 1798218272.2033274
-  },
-  {
-   "titre": "Texas : un projet de loi pour refuser la personnalité juridique aux IA",
-   "t": 1798218272.2033274
-  },
-  {
-   "titre": "Boris Cherny et la « singularité logicielle »",
-   "t": 1798218272.2033274
-  },
-  {
-   "titre": "Windows 11 : un pilote NVMe natif pour les SSD",
-   "t": 1798261482.5775888
-  },
-  {
-   "titre": "Tri des candidatures par IA : syndicats et étudiants réclament une régulation",
-   "t": 1798261482.5775888
-  },
   {
    "titre": "Amendes : le paiement en ligne reste suspendu après le piratage",
    "t": 1798283075.6284537
@@ -3008,9 +2987,40 @@
   {
    "titre": "IA : la Chine dresse un bilan optimiste",
    "t": 1798823069.163091
+  },
+  {
+   "titre": "SpaceX lance Grok 5 en version bêta",
+   "t": 1798866293.3355212
   }
  ],
  "episodes": [
+  {
+   "titre": "Journal du samedi 2 janvier 2027, édition du matin",
+   "fichier": "journal-2027-01-02-matin.mp3",
+   "date": "Sat, 02 Jan 2027 05:04:53 +0000",
+   "taille": 405648,
+   "duree": 68,
+   "notes": "<p><b>[IA] SpaceX lance Grok 5 en version bêta</b> — <a href=\"https://intelligence-artificielle.developpez.com/actu/390732/SpaceX-lance-le-modele-d-IA-Grok-5-en-version-beta-destine-a-la-resolution-de-problemes-de-programmation-d-ingenierie-de-mathematiques-et-de-sciences-avec-un-bond-en-avant-par-rapport-a-son-predecesseur/\">Developpez.com</a></p>",
+   "chapitres": [
+    {
+     "titre": "Introduction",
+     "rubrique": null,
+     "debut": 0.0,
+     "liens": []
+    },
+    {
+     "titre": "SpaceX lance Grok 5 en version bêta",
+     "rubrique": "IA",
+     "debut": 13.08,
+     "liens": [
+      {
+       "source": "Developpez.com",
+       "lien": "https://intelligence-artificielle.developpez.com/actu/390732/SpaceX-lance-le-modele-d-IA-Grok-5-en-version-beta-destine-a-la-resolution-de-problemes-de-programmation-d-ingenierie-de-mathematiques-et-de-sciences-avec-un-bond-en-avant-par-rapport-a-son-predecesseur/"
+      }
+     ]
+    }
+   ]
+  },
   {
    "titre": "Journal du vendredi 1 janvier 2027, édition du soir",
    "fichier": "journal-2027-01-01-soir.mp3",
@@ -4991,33 +5001,6 @@
       {
        "source": "Developpez.com",
        "lien": "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titre": "Journal du vendredi 25 décembre 2026, édition de midi",
-   "fichier": "journal-2026-12-25-midi.mp3",
-   "date": "Fri, 25 Dec 2026 11:03:55 +0000",
-   "taille": 295776,
-   "duree": 49,
-   "notes": "<p><b>[Sécurité] Govee : une faille expose 37 millions de guirlandes connectées</b> — <a href=\"https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1\">ZDNet</a></p>",
-   "chapitres": [
-    {
-     "titre": "Introduction",
-     "rubrique": null,
-     "debut": 0.0,
-     "liens": []
-    },
-    {
-     "titre": "Govee : une faille expose 37 millions de guirlandes connectées",
-     "rubrique": "Sécurité",
-     "debut": 11.52,
-     "liens": [
-      {
-       "source": "ZDNet",
-       "lien": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1"
       }
      ]
     }

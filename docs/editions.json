@@ -1,5 +1,32 @@
 [
  {
+  "titre": "Journal du samedi 2 janvier 2027, édition du matin",
+  "fichier": "journal-2027-01-02-matin.mp3",
+  "date": "Sat, 02 Jan 2027 05:04:53 +0000",
+  "taille": 405648,
+  "duree": 68,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "SpaceX lance Grok 5 en version bêta",
+    "rubrique": "IA",
+    "debut": 13.08,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390732/SpaceX-lance-le-modele-d-IA-Grok-5-en-version-beta-destine-a-la-resolution-de-problemes-de-programmation-d-ingenierie-de-mathematiques-et-de-sciences-avec-un-bond-en-avant-par-rapport-a-son-predecesseur/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-02-matin.mp3"
+ },
+ {
   "titre": "Journal du vendredi 1 janvier 2027, édition du soir",
   "fichier": "journal-2027-01-01-soir.mp3",
   "date": "Fri, 01 Jan 2027 17:04:29 +0000",
@@ -1983,32 +2010,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-soir.mp3"
- },
- {
-  "titre": "Journal du vendredi 25 décembre 2026, édition de midi",
-  "fichier": "journal-2026-12-25-midi.mp3",
-  "date": "Fri, 25 Dec 2026 11:03:55 +0000",
-  "taille": 295776,
-  "duree": 49,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Govee : une faille expose 37 millions de guirlandes connectées",
-    "rubrique": "Sécurité",
-    "debut": 11.52,
-    "liens": [
-     {
-      "source": "ZDNet",
-      "lien": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-midi.mp3"
  }
 ]
