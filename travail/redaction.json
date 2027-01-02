@@ -1,0 +1,12 @@
+{
+  "introduction": "Bonjour, voici le journal de midi du samedi 2 janvier 2027. Peu de nouveautés ce midi : un seul sujet, une erreur de transmission de données chez Anthropic.",
+  "sujets": [
+    {
+      "titre": "Claude : des titres de conversations transmis par erreur à un prestataire antifraude",
+      "rubrique": "Sécurité",
+      "articles": [7],
+      "texte": "Anthropic a reconnu avoir envoyé par erreur, pendant deux ans et demi, des informations issues de Claude à Sift, une société spécialisée dans la lutte contre la fraude. De juin 2024 à décembre 2026, ce prestataire a reçu les titres de conversations, de projets et d'artefacts, c'est-à-dire des documents ou du code générés dans la conversation. Tous les forfaits étaient concernés. En revanche, l'interface de programmation, l'API, n'a transmis aucun titre. Le contenu même des échanges n'est pas mentionné dans cette affaire. Pour un informaticien, l'enjeu est concret : un titre de conversation peut révéler le nom d'un client, d'un projet ou d'une faille en cours de traitement. Une entreprise cliente peut donc devoir évaluer l'incident au regard du règlement européen sur la protection des données, le RGPD, et demander à Anthropic quels comptes et quels titres sont concernés."
+    }
+  ],
+  "conclusion": "C'était le journal de midi. Bonne route et bon samedi."
+}
