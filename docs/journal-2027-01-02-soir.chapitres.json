@@ -1,0 +1,24 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 18.74,
+   "title": "Roblox : des jeux malveillants piratent des PC Windows",
+   "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+  },
+  {
+   "startTime": 64.3,
+   "title": "Cybersécurité : les grandes histoires de 2026",
+   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
+  },
+  {
+   "startTime": 101.23,
+   "title": "Anthropic s'excuse pour l'envoi de données à un prestataire",
+   "url": "https://intelligence-artificielle.developpez.com/actu/390735/Anthropic-affirme-avoir-transmis-par-inadvertance-deux-ans-de-donnees-utilisateur-a-une-societe-tierce-et-s-excuse-pour-le-partage-des-titres-de-conversations-des-utilisateurs/"
+  }
+ ]
+}

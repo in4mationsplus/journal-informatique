@@ -1,5 +1,54 @@
 [
  {
+  "titre": "Journal du samedi 2 janvier 2027, édition du soir",
+  "fichier": "journal-2027-01-02-soir.mp3",
+  "date": "Sat, 02 Jan 2027 17:04:48 +0000",
+  "taille": 921744,
+  "duree": 154,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Roblox : des jeux malveillants piratent des PC Windows",
+    "rubrique": "Sécurité",
+    "debut": 18.74,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+     }
+    ]
+   },
+   {
+    "titre": "Cybersécurité : les grandes histoires de 2026",
+    "rubrique": "Sécurité",
+    "debut": 64.3,
+    "liens": [
+     {
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
+     }
+    ]
+   },
+   {
+    "titre": "Anthropic s'excuse pour l'envoi de données à un prestataire",
+    "rubrique": "IA",
+    "debut": 101.23,
+    "liens": [
+     {
+      "source": "Developpez.com",
+      "lien": "https://intelligence-artificielle.developpez.com/actu/390735/Anthropic-affirme-avoir-transmis-par-inadvertance-deux-ans-de-donnees-utilisateur-a-une-societe-tierce-et-s-excuse-pour-le-partage-des-titres-de-conversations-des-utilisateurs/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-02-soir.mp3"
+ },
+ {
   "titre": "Journal du samedi 2 janvier 2027, édition de midi",
   "fichier": "journal-2027-01-02-midi.mp3",
   "date": "Sat, 02 Jan 2027 11:04:29 +0000",
@@ -1939,43 +1988,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-midi.mp3"
- },
- {
-  "titre": "Journal du samedi 26 décembre 2026, édition du matin",
-  "fichier": "journal-2026-12-26-matin.mp3",
-  "date": "Sat, 26 Dec 2026 05:04:42 +0000",
-  "taille": 686448,
-  "duree": 114,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Windows 11 : un pilote NVMe natif pour les SSD",
-    "rubrique": "Cloud et infrastructure",
-    "debut": 15.96,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/"
-     }
-    ]
-   },
-   {
-    "titre": "Tri des candidatures par IA : syndicats et étudiants réclament une régulation",
-    "rubrique": "Business et régulation",
-    "debut": 67.73,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-matin.mp3"
  }
 ]

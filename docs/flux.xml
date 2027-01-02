@@ -7,6 +7,16 @@
 <description>Les news informatiques du jour, sans doublons, en 15 minutes.</description>
 <itunes:block>Yes</itunes:block>
 <item>
+<title>Journal du samedi 2 janvier 2027, édition du soir</title>
+<guid isPermaLink="false">journal-2027-01-02-soir.mp3</guid>
+<pubDate>Sat, 02 Jan 2027 17:04:48 +0000</pubDate>
+<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-02-soir.mp3" length="921744" type="audio/mpeg"/>
+<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2027-01-02-soir.chapitres.json" type="application/json+chapters"/>
+<description>&lt;p&gt;&lt;b&gt;[Sécurité] Roblox : des jeux malveillants piratent des PC Windows&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[IA] Anthropic s'excuse pour l'envoi de données à un prestataire&lt;/b&gt; — &lt;a href="https://intelligence-artificielle.developpez.com/actu/390735/Anthropic-affirme-avoir-transmis-par-inadvertance-deux-ans-de-donnees-utilisateur-a-une-societe-tierce-et-s-excuse-pour-le-partage-des-titres-de-conversations-des-utilisateurs/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;[Sécurité] Cybersécurité : les grandes histoires de 2026&lt;/b&gt; — &lt;a href="https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Journal du samedi 2 janvier 2027, édition de midi</title>
 <guid isPermaLink="false">journal-2027-01-02-midi.mp3</guid>
 <pubDate>Sat, 02 Jan 2027 11:04:29 +0000</pubDate>
@@ -280,15 +290,6 @@
 <enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-midi.mp3" length="410688" type="audio/mpeg"/>
 <podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-26-midi.chapitres.json" type="application/json+chapters"/>
 <description>&lt;p&gt;&lt;b&gt;[Sécurité] Amendes : le paiement en ligne reste suspendu après le piratage&lt;/b&gt; — &lt;a href="https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html"&gt;Numerama&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Journal du samedi 26 décembre 2026, édition du matin</title>
-<guid isPermaLink="false">journal-2026-12-26-matin.mp3</guid>
-<pubDate>Sat, 26 Dec 2026 05:04:42 +0000</pubDate>
-<enclosure url="https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-matin.mp3" length="686448" type="audio/mpeg"/>
-<podcast:chapters url="https://in4mationsplus.github.io/journal-informatique/journal-2026-12-26-matin.chapitres.json" type="application/json+chapters"/>
-<description>&lt;p&gt;&lt;b&gt;[Cloud et infrastructure] Windows 11 : un pilote NVMe natif pour les SSD&lt;/b&gt; — &lt;a href="https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;b&gt;[Business et régulation] Tri des candidatures par IA : syndicats et étudiants réclament une régulation&lt;/b&gt; — &lt;a href="https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"&gt;Developpez.com&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
