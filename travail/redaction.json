@@ -1,0 +1,12 @@
+{
+  "introduction": "Bonjour, nous sommes le samedi 2 janvier 2027, voici le journal informatique du matin. Édition réduite pour ce début d'année : une seule vraie nouveauté, le lancement de Grok 5 en version bêta.",
+  "sujets": [
+    {
+      "titre": "SpaceX lance Grok 5 en version bêta",
+      "rubrique": "IA",
+      "articles": [2],
+      "texte": "SpaceX a lancé la version bêta de Grok 5, son nouveau modèle d'intelligence artificielle. Pour l'instant, il n'est accessible qu'aux abonnés de l'offre Ultra et à des testeurs invités. Le modèle est présenté comme conçu pour résoudre des problèmes de programmation, d'ingénierie, de mathématiques et de sciences. SpaceX lui attribue un score de 60 sur l'Artificial Analysis Intelligence Index, un indice qui compare les modèles d'IA entre eux, et parle d'un bond en avant par rapport à son prédécesseur. Pour un informaticien, l'intérêt est surtout du côté de la programmation : c'est un nouveau concurrent parmi les assistants de code. Attention toutefois : ces chiffres viennent de l'éditeur lui-même, et il s'agit d'une bêta. Il faudra attendre des essais indépendants pour savoir si ce modèle tient ses promesses au quotidien."
+    }
+  ],
+  "conclusion": "C'était le journal du matin, bonne journée et bonne route."
+}
