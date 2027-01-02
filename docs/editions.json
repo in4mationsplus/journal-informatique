@@ -1,5 +1,32 @@
 [
  {
+  "titre": "Journal du samedi 2 janvier 2027, édition de midi",
+  "fichier": "journal-2027-01-02-midi.mp3",
+  "date": "Sat, 02 Jan 2027 11:04:29 +0000",
+  "taille": 427536,
+  "duree": 71,
+  "chapitres": [
+   {
+    "titre": "Introduction",
+    "rubrique": null,
+    "debut": 0.0,
+    "liens": []
+   },
+   {
+    "titre": "Claude : des titres de conversations transmis par erreur à un prestataire antifraude",
+    "rubrique": "Sécurité",
+    "debut": 11.18,
+    "liens": [
+     {
+      "source": "ActuIA",
+      "lien": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2027-01-02-midi.mp3"
+ },
+ {
   "titre": "Journal du samedi 2 janvier 2027, édition du matin",
   "fichier": "journal-2027-01-02-matin.mp3",
   "date": "Sat, 02 Jan 2027 05:04:53 +0000",
@@ -1950,65 +1977,5 @@
    }
   ],
   "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-26-matin.mp3"
- },
- {
-  "titre": "Journal du vendredi 25 décembre 2026, édition du soir",
-  "fichier": "journal-2026-12-25-soir.mp3",
-  "date": "Fri, 25 Dec 2026 17:04:32 +0000",
-  "taille": 1241280,
-  "duree": 207,
-  "chapitres": [
-   {
-    "titre": "Introduction",
-    "rubrique": null,
-    "debut": 0.0,
-    "liens": []
-   },
-   {
-    "titre": "Anacron : une porte dérobée vieille d'un an dans Debian",
-    "rubrique": "Sécurité",
-    "debut": 18.91,
-    "liens": [
-     {
-      "source": "BleepingComputer",
-      "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
-     }
-    ]
-   },
-   {
-    "titre": "Cyberattaques en série à Noël en France",
-    "rubrique": "Sécurité",
-    "debut": 65.3,
-    "liens": [
-     {
-      "source": "Le Monde Informatique",
-      "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
-     }
-    ]
-   },
-   {
-    "titre": "Boris Cherny et la « singularité logicielle »",
-    "rubrique": "Développement",
-    "debut": 109.1,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/"
-     }
-    ]
-   },
-   {
-    "titre": "Texas : un projet de loi pour refuser la personnalité juridique aux IA",
-    "rubrique": "Business et régulation",
-    "debut": 153.1,
-    "liens": [
-     {
-      "source": "Developpez.com",
-      "lien": "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/"
-     }
-    ]
-   }
-  ],
-  "url": "https://github.com/in4mationsplus/journal-informatique/releases/download/episodes/journal-2026-12-25-soir.mp3"
  }
 ]
