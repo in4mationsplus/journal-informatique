@@ -1,0 +1,30 @@
+{
+ "introduction": "Bonsoir, voici le journal informatique du samedi 2 janvier 2027, édition du soir. Au programme : des jeux Roblox piégés qui visent les ordinateurs Windows, les excuses d'Anthropic après l'envoi de données d'utilisateurs à un prestataire, et un retour sur les grandes histoires de cybersécurité de l'année.",
+ "sujets": [
+  {
+   "titre": "Roblox : des jeux malveillants piratent des PC Windows",
+   "rubrique": "Sécurité",
+   "articles": [
+    11
+   ],
+   "texte": "Roblox met en garde ses joueurs contre des jeux malveillants. Selon la plateforme, des attaquants ont exploité des vulnérabilités d'exécution de code à distance, c'est-à-dire des failles qui permettent de lancer du code de son choix sur la machine de la victime, pour exécuter des programmes sur des ordinateurs Windows. Le but est de voler des identifiants de connexion et d'installer des logiciels malveillants. Le simple fait de lancer un de ces jeux pourrait donc suffire à compromettre un poste. Pour un informaticien, l'alerte rappelle que des contenus téléchargés en apparence anodins peuvent servir de porte d'entrée vers un poste de travail, et donc vers des identifiants professionnels. Les détails techniques des failles ne sont pas précisés dans l'article dont nous disposons."
+  },
+  {
+   "titre": "Anthropic s'excuse pour l'envoi de données à un prestataire",
+   "rubrique": "IA",
+   "articles": [
+    10
+   ],
+   "texte": "Nous en avions parlé : des titres de conversations d'utilisateurs de Claude avaient été transmis par erreur à un prestataire antifraude. Il y a du nouveau. Anthropic affirme désormais avoir transmis par inadvertance deux ans de données d'utilisateurs à une société tierce, et présente ses excuses pour ce partage des titres de conversations. L'entreprise évoque en fait deux incidents liés à la confidentialité, survenus en fin d'année. Elle indique aussi qu'elle mène actuellement un audit de l'ensemble de ses prestataires. Son directeur technique, Rahul Patil, s'est exprimé à ce sujet. Pour les équipes qui utilisent des assistants d'IA dans leur travail, l'épisode rappelle qu'il faut connaître la chaîne de sous-traitants qui peut recevoir les données saisies, et ce que les conditions d'utilisation autorisent réellement."
+  },
+  {
+   "titre": "Cybersécurité : les grandes histoires de 2026",
+   "rubrique": "Sécurité",
+   "articles": [
+    12
+   ],
+   "texte": "Pour clore l'année, le site BleepingComputer a publié son bilan des quinze histoires de cybersécurité qui l'ont le plus marqué en 2026. Son constat : l'année a marqué une transformation du domaine, avec l'apparition de cyberattaques autonomes pilotées par l'intelligence artificielle, une multiplication des attaques sur la chaîne d'approvisionnement logicielle, de nombreuses fuites de données, et une hausse sans précédent du nombre de vulnérabilités découvertes. Pour les équipes informatiques, ce tableau confirme que la sécurité de la chaîne logicielle et la gestion des vulnérabilités restent des sujets centraux. L'article complet détaille les quinze cas retenus."
+  }
+ ],
+ "conclusion": "Voilà pour ce soir, bonne soirée et à demain pour l'édition du matin."
+}
